@@ -1,5 +1,6 @@
 import { pintiaExtractor as api } from './extraction/api-extractor';
 import { assistantPanel } from './assistant/assistant-panel';
+import { PintiaApiError } from '../shared/pintia-api-error';
 import type { PintiaQuestionBankResult } from '../shared/types';
 
   let cachedResult: PintiaQuestionBankResult | null = null;
@@ -132,7 +133,10 @@ import type { PintiaQuestionBankResult } from '../shared/types';
         message.includeProblemStatus === true
       )
         .then((result) => sendResponse({ result }))
-        .catch((error) => sendResponse({ error: errorMessage(error, '题目集导出失败。') }));
+        .catch((error) => sendResponse({
+          error: errorMessage(error, '题目集导出失败。'),
+          ...(error instanceof PintiaApiError ? { errorCode: error.code } : {})
+        }));
       return true;
     }
     if (message.type === 'check-review-problem-set-progress') {

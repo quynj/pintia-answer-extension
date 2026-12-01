@@ -1,5 +1,6 @@
 import { extractorApi as commonApi } from './extractor-common';
 import { submissionResults } from './review-submissions';
+import { PintiaApiError, isPintiaPermissionDenied } from '../../shared/pintia-api-error';
 import {
   calculateQuestionProgress,
   examResponseData,
@@ -136,10 +137,42 @@ type FetchQuestionOptions = {
 
   async function responseData(response: Response): Promise<ResponseData> {
     const contentType = response.headers.get('content-type') || '';
-    if (contentType.includes('json')) return { data: await response.json(), binary: null };
+    if (contentType.includes('json')) {
+      const data: unknown = await response.json();
+      const error = apiErrorFromData(data);
+      if (error) throw error;
+      return { data, binary: null };
+    }
     const binary = new Uint8Array(await response.arrayBuffer());
-    try { return { data: JSON.parse(new TextDecoder().decode(binary)), binary: null }; }
-    catch (_) { return { data: null, binary }; }
+    try {
+      const data: unknown = JSON.parse(new TextDecoder().decode(binary));
+      const error = apiErrorFromData(data);
+      if (error) throw error;
+      return { data, binary: null };
+    } catch (error) {
+      if (error instanceof PintiaApiError) throw error;
+      if (error instanceof SyntaxError) return { data: null, binary };
+      throw error;
+    }
+  }
+
+  function apiErrorFromData(data: unknown): PintiaApiError | null {
+    const error = asRecord(asRecord(data).error);
+    if (typeof error.code !== 'string') return null;
+    const message = typeof error.message === 'string'
+      ? error.message
+      : `Pintia API 请求失败（${error.code}）。`;
+    return new PintiaApiError(error.code, message);
+  }
+
+  async function apiErrorFromResponse(response: Response): Promise<PintiaApiError | null> {
+    if (!(response.headers.get('content-type') || '').includes('json')) return null;
+    try {
+      return apiErrorFromData(await response.clone().json());
+    } catch (error) {
+      if (error instanceof SyntaxError) return null;
+      throw error;
+    }
   }
 
   function apiUrls(): string[] {
@@ -212,7 +245,10 @@ type FetchQuestionOptions = {
         const response = await fetch(url, { credentials: 'include', cache: 'no-store', headers: { accept: 'application/json, */*' } });
         if (response.ok) return response;
         if (response.status === 401 || response.status === 403) lastFailureReason = 'auth';
+        const apiError = await apiErrorFromResponse(response);
+        if (apiError) throw apiError;
       } catch (error) {
+        if (error instanceof PintiaApiError) throw error;
         if (attempt === 1) throw error;
       }
     }
@@ -522,6 +558,7 @@ type FetchQuestionOptions = {
             return questions;
           }
         } catch (error) {
+          if (isPintiaPermissionDenied(error)) throw error;
           console.warn('程序填空题目集合接口读取失败，将尝试列表接口：', error);
         }
       }

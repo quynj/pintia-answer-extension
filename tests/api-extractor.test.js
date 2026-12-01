@@ -129,3 +129,53 @@ test('extracts program fill questions from either endpoint and batches latest su
     );
   }
 });
+
+test('preserves permission-denied API errors and does not try an alternate question endpoint', async () => {
+  const originals = new Map(
+    ['fetch', 'location', 'chrome'].map((key) => [
+      key,
+      Object.getOwnPropertyDescriptor(globalThis, key)
+    ])
+  );
+  const requestedUrls = [];
+
+  globalThis.location = new URL(`https://pintia.cn/problem-sets/${problemSetId}/exam/overview`);
+  globalThis.chrome = {
+    runtime: {
+      sendMessage(_message, callback) {
+        callback({ entries: {} });
+      }
+    }
+  };
+  globalThis.fetch = async (input) => {
+    const url = new URL(String(input));
+    requestedUrls.push(url);
+    if (url.pathname.endsWith('/problem-summaries')) {
+      return jsonResponse({ summaries: { [problemType]: { total: 1 } } });
+    }
+    if (url.pathname.endsWith('/exam-problems')) {
+      return jsonResponse({
+        error: { code: 'PERMISSION_DENIED', message: '无操作权限' }
+      });
+    }
+    throw new Error(`Unexpected request: ${url.href}`);
+  };
+
+  try {
+    await assert.rejects(
+      pintiaExtractor.extractProblemSetForReview({
+        id: problemSetId,
+        name: '无权限题目集',
+        examId
+      }, 0, false),
+      (error) => error.code === 'PERMISSION_DENIED'
+    );
+    assert.equal(requestedUrls.length, 2);
+    assert.equal(requestedUrls.some((url) => url.pathname.endsWith('/exam-problem-list')), false);
+  } finally {
+    for (const [key, descriptor] of originals) {
+      if (descriptor) Object.defineProperty(globalThis, key, descriptor);
+      else Reflect.deleteProperty(globalThis, key);
+    }
+  }
+});

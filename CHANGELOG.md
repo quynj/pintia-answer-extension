@@ -1,5 +1,17 @@
 # 更新日志
 
+## v1.10.0
+
+### 更新日志
+
+- 导出题目集列表新增作者筛选和当前可见题目集全选，筛选不会改变已隐藏题目集的选择状态。
+- 批量导出遇到无权限题目集时会跳过并继续处理其他题目集；同一页面会话内不重复请求已确认无权限的题目集。
+
+### Change Log
+
+- Added owner filtering and select-all for visible problem sets in the export list. Filtering preserves selections for hidden problem sets.
+- Batch exports now skip problem sets without permission and continue with the remaining selections. Confirmed permission denials are not requested again during the same page session.
+
 ## v1.9.0
 
 ### 更新日志

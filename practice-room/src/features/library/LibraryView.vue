@@ -127,6 +127,9 @@ function handleBankChange(event: Event): void {
     </p>
 
     <div v-else class="bank-browser">
+      <p v-if="isPlatformBankLoading" class="platform-bank-loading" role="status">
+        平台题库正在继续载入...
+      </p>
       <div class="bank-filters">
         <label class="bank-search">
           <span aria-hidden="true">⌕</span>

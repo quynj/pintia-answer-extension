@@ -97,6 +97,7 @@ h1 em { color: var(--accent); font-weight: 400; }
 .bank-category-filter-active { background: rgba(40,68,58,.07); }
 .bank-category-filter span { padding-left: 5px; color: var(--accent); font: 8px var(--mono); }
 .bank-selection-summary { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; margin: 0 0 12px; color: var(--forest); font-size: 9px; }
+.platform-bank-loading { margin: 0 0 12px; color: var(--muted); font-size: 9px; }
 .bank-selection-summary span { color: var(--muted); }
 .bank-selection-summary button { margin-left: 5px; padding: 0; border: 0; background: transparent; color: var(--accent); cursor: pointer; font: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .bank-category-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 11px; }

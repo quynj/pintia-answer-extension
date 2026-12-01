@@ -1,0 +1,2331 @@
+{
+  "title": "26秋-2前端技术-第4章1-3习题",
+  "problemSetName": "26秋-2前端技术-第4章1-3习题",
+  "problemSetId": "2112023388838641664",
+  "examId": "2115696657764687872",
+  "source": "https://pintia.cn/problem-sets/2112023388838641664",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:51.700Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 15,
+      "totalScore": 15
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 17,
+      "totalScore": 34
+    },
+    "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER": {
+      "total": 17,
+      "totalScore": 51
+    }
+  },
+  "questions": [
+    {
+      "id": "2112023388872196101",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "将已有边框设置为不可见时，使用border-color:transparent与取消边框样式（如border-style:none）的效果完全相同。【考核知识点：4-2.1边框属性】",
+      "content": "将已有边框设置为不可见时，使用border-color:transparent与取消边框样式（如border-style:none）的效果完全相同。【考核知识点：4-2.1边框属性】",
+      "title": "项目4【考核知识点：4-2.1边框属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196101",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.1边框属性】",
+        "content": "将已有边框设置为不可见时，使用border-color:transparent与取消边框样式（如border-style:none）的效果完全相同。【考核知识点：4-2.1边框属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587634966531",
+        "description": "将已有边框设置为不可见时，使用border-color:transparent与取消边框样式（如border-style:none）的效果完全相同。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196098",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "每个盒子都由元素的内容、宽度、高度、内边距、边框和外边距组成，因此每个盒子都必须定义这些属性。【考核知识点：4-1.3盒子模型注意事项】",
+      "content": "每个盒子都由元素的内容、宽度、高度、内边距、边框和外边距组成，因此每个盒子都必须定义这些属性。【考核知识点：4-1.3盒子模型注意事项】",
+      "title": "项目4【考核知识点：4-1.3盒子模型注意事项】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196098",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.3盒子模型注意事项】",
+        "content": "每个盒子都由元素的内容、宽度、高度、内边距、边框和外边距组成，因此每个盒子都必须定义这些属性。【考核知识点：4-1.3盒子模型注意事项】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587634966528",
+        "description": "每个盒子都由元素的内容、宽度、高度、内边距、边框和外边距组成，因此每个盒子都必须定义这些属性。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196102",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "padding是指元素边框与相邻元素之间的距离，也被称为内填充。【考核知识点：4-2.2内边距属性】",
+      "content": "padding是指元素边框与相邻元素之间的距离，也被称为内填充。【考核知识点：4-2.2内边距属性】",
+      "title": "项目4【考核知识点：4-2.2内边距属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196102",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.2内边距属性】",
+        "content": "padding是指元素边框与相邻元素之间的距离，也被称为内填充。【考核知识点：4-2.2内边距属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587639160832",
+        "description": "padding是指元素边框与相邻元素之间的距离，也被称为内填充。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196110",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在线性渐变中，渐变角度0deg对应to right。【考核知识点：4-3.4渐变】",
+      "content": "在线性渐变中，渐变角度0deg对应to right。【考核知识点：4-3.4渐变】",
+      "title": "项目4【考核知识点：4-3.4渐变】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196110",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.4渐变】",
+        "content": "在线性渐变中，渐变角度0deg对应to right。【考核知识点：4-3.4渐变】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587643355138",
+        "description": "在线性渐变中，渐变角度0deg对应to right。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196105",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "盒子的总高度=height+上下内边距之和+上下边框宽度之和+上下外边距之和。【考核知识点：4-2.5宽度属性和高度属性】",
+      "content": "盒子的总高度=height+上下内边距之和+上下边框宽度之和+上下外边距之和。【考核知识点：4-2.5宽度属性和高度属性】",
+      "title": "项目4【考核知识点：4-2.5宽度属性和高度属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196105",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.5宽度属性和高度属性】",
+        "content": "盒子的总高度=height+上下内边距之和+上下边框宽度之和+上下外边距之和。【考核知识点：4-2.5宽度属性和高度属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587639160835",
+        "description": "盒子的总高度=height+上下内边距之和+上下边框宽度之和+上下外边距之和。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196103",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "制作网页时，可使用*{margin:0;padding:0;}清除元素默认的内边距和外边距。【考核知识点：4-2.3外边距属性】",
+      "content": "制作网页时，可使用*{margin:0;padding:0;}清除元素默认的内边距和外边距。【考核知识点：4-2.3外边距属性】",
+      "title": "项目4【考核知识点：4-2.3外边距属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196103",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.3外边距属性】",
+        "content": "制作网页时，可使用*{margin:0;padding:0;}清除元素默认的内边距和外边距。【考核知识点：4-2.3外边距属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587639160833",
+        "description": "制作网页时，可使用\\*{margin:0;padding:0;}清除元素默认的内边距和外边距。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196109",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "box-shadow属性中，水平阴影位置和垂直阴影位置是可选参数，可以省略不写。【考核知识点：4-3.3阴影】",
+      "content": "box-shadow属性中，水平阴影位置和垂直阴影位置是可选参数，可以省略不写。【考核知识点：4-3.3阴影】",
+      "title": "项目4【考核知识点：4-3.3阴影】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196109",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.3阴影】",
+        "content": "box-shadow属性中，水平阴影位置和垂直阴影位置是可选参数，可以省略不写。【考核知识点：4-3.3阴影】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587643355137",
+        "description": "box-shadow属性中，水平阴影位置和垂直阴影位置是可选参数，可以省略不写。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196106",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "RGBA模式中的alpha参数值是一个介于0和1之间的数字，参数值为0时完全透明，为1时完全不透明。【考核知识点：4-3.1透明度】",
+      "content": "RGBA模式中的alpha参数值是一个介于0和1之间的数字，参数值为0时完全透明，为1时完全不透明。【考核知识点：4-3.1透明度】",
+      "title": "项目4【考核知识点：4-3.1透明",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196106",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.1透明",
+        "content": "RGBA模式中的alpha参数值是一个介于0和1之间的数字，参数值为0时完全透明，为1时完全不透明。【考核知识点：4-3.1透明度】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587639160836",
+        "description": "RGBA模式中的alpha参数值是一个介于0和1之间的数字，参数值为0时完全透明，为1时完全不透明。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196108",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "border-radius属性的水平半径参数和垂直半径参数最多只能各设置2个，超过2个将不生效。【考核知识点：4-3.2圆角】",
+      "content": "border-radius属性的水平半径参数和垂直半径参数最多只能各设置2个，超过2个将不生效。【考核知识点：4-3.2圆角】",
+      "title": "项目4【考核知识点：4-3.2圆角】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196108",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.2圆角】",
+        "content": "border-radius属性的水平半径参数和垂直半径参数最多只能各设置2个，超过2个将不生效。【考核知识点：4-3.2圆角】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587643355136",
+        "description": "border-radius属性的水平半径参数和垂直半径参数最多只能各设置2个，超过2个将不生效。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196097",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "按照W3C规范，盒子的总宽度由width、左右内边距之和、左右边框宽度之和与左右外边距之和相加得到，说明在默认盒模型模式下width指的是内容区（content）的宽度。【考核知识点：4-1.2盒子的组成】",
+      "content": "按照W3C规范，盒子的总宽度由width、左右内边距之和、左右边框宽度之和与左右外边距之和相加得到，说明在默认盒模型模式下width指的是内容区（content）的宽度。【考核知识点：4-1.2盒子的组成】",
+      "title": "项目4【考核知识点：4-1.2盒子的组成】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196097",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.2盒子的组成】",
+        "content": "按照W3C规范，盒子的总宽度由width、左右内边距之和、左右边框宽度之和与左右外边距之和相加得到，说明在默认盒模型模式下width指的是内容区（content）的宽度。【考核知识点：4-1.2盒子的组成】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587630772224",
+        "description": "按照W3C规范，盒子的总宽度由width、左右内边距之和、左右边框宽度之和与左右外边距之和相加得到，说明在默认盒模型模式下width指的是内容区（content）的宽度。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196096",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "盒子模型就是把HTML页面中的元素看作盒子，也就是盛装内容的容器。【考核知识点：4-1.1盒子模型的概念】",
+      "content": "盒子模型就是把HTML页面中的元素看作盒子，也就是盛装内容的容器。【考核知识点：4-1.1盒子模型的概念】",
+      "title": "项目4【考核知识点：4-1.1盒子模型的概念】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196096",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.1盒子模型的概念】",
+        "content": "盒子模型就是把HTML页面中的元素看作盒子，也就是盛装内容的容器。【考核知识点：4-1.1盒子模型的概念】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587626577920",
+        "description": "盒子模型就是把HTML页面中的元素看作盒子，也就是盛装内容的容器。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196107",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "opacity属性能够使任何元素呈现透明效果，其作用范围要比RGBA模式大得多。【考核知识点：4-3.1透明度】",
+      "content": "opacity属性能够使任何元素呈现透明效果，其作用范围要比RGBA模式大得多。【考核知识点：4-3.1透明度】",
+      "title": "项目4【考核知识点：4-3.1透明度】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196107",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.1透明度】",
+        "content": "opacity属性能够使任何元素呈现透明效果，其作用范围要比RGBA模式大得多。【考核知识点：4-3.1透明度】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587639160837",
+        "description": "opacity属性能够使任何元素呈现透明效果，其作用范围要比RGBA模式大得多。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196099",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "盒子模型是网页布局的基础，只有掌握了盒子模型的各种规律，才能更好地控制网页中的各个元素。【考核知识点：4-1.1盒子模型的概念】",
+      "content": "盒子模型是网页布局的基础，只有掌握了盒子模型的各种规律，才能更好地控制网页中的各个元素。【考核知识点：4-1.1盒子模型的概念】",
+      "title": "项目4【考核知识点：4-1.1盒子模型的概念】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196099",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.1盒子模型的概念】",
+        "content": "盒子模型是网页布局的基础，只有掌握了盒子模型的各种规律，才能更好地控制网页中的各个元素。【考核知识点：4-1.1盒子模型的概念】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587634966529",
+        "description": "盒子模型是网页布局的基础，只有掌握了盒子模型的各种规律，才能更好地控制网页中的各个元素。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196104",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "background-position属性只设置1个数值时，该数值表示垂直坐标，水平坐标默认居中设置。【考核知识点：4-2.4背景属性】",
+      "content": "background-position属性只设置1个数值时，该数值表示垂直坐标，水平坐标默认居中设置。【考核知识点：4-2.4背景属性】",
+      "title": "项目4【考核知识点：4-2.4背景属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196104",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.4背景属性】",
+        "content": "background-position属性只设置1个数值时，该数值表示垂直坐标，水平坐标默认居中设置。【考核知识点：4-2.4背景属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587639160834",
+        "description": "background-position属性只设置1个数值时，该数值表示垂直坐标，水平坐标默认居中设置。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196100",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "border-style属性的默认值是none，表示没有边框，即忽略所有边框的宽度。【考核知识点：4-2.1边框属性】",
+      "content": "border-style属性的默认值是none，表示没有边框，即忽略所有边框的宽度。【考核知识点：4-2.1边框属性】",
+      "title": "项目4【考核知识点：4-2.1边框属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112023388872196100",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.1边框属性】",
+        "content": "border-style属性的默认值是none，表示没有边框，即忽略所有边框的宽度。【考核知识点：4-2.1边框属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112020587634966530",
+        "description": "border-style属性的默认值是none，表示没有边框，即忽略所有边框的宽度。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196115",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于盒子模型的基本属性，下列说法正确的是（ ）。【考核知识点：4-1.3盒子模型注意事项】",
+      "content": "关于盒子模型的基本属性，下列说法正确的是（    ）。【考核知识点：4-1.3盒子模型注意事项】",
+      "title": "项目4【考核知识点：4-1.3盒子模型注意事项】",
+      "options": [
+        "每个盒子都必须定义内容、宽度、高度、内边距、边框和外边距",
+        "盒子模型拥有内边距、边框、外边距、宽度和高度这些基本属性，但并不要求每个盒子都必须定义这些属性",
+        "没有定义边框的盒子将无法在页面中显示",
+        "外边距（margin）属于盒子内容的一部分"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196115",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "每个盒子都必须定义内容、宽度、高度、内边距、边框和外边距",
+              "盒子模型拥有内边距、边框、外边距、宽度和高度这些基本属性，但并不要求每个盒子都必须定义这些属性",
+              "没有定义边框的盒子将无法在页面中显示",
+              "外边距（margin）属于盒子内容的一部分"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.3盒子模型注意事项】",
+        "content": "关于盒子模型的基本属性，下列说法正确的是（    ）。【考核知识点：4-1.3盒子模型注意事项】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780038508545",
+        "description": "关于盒子模型的基本属性，下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196126",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若要将一个正方形图片显示为圆形，应使用的声明是（ ）。【考核知识点：4-3.2圆角】",
+      "content": "若要将一个正方形图片显示为圆形，应使用的声明是（    ）。【考核知识点：4-3.2圆角】",
+      "title": "项目4【考核知识点：4-3.2圆角】",
+      "options": [
+        "border-radius:50px;",
+        "border-radius:100%;",
+        "border-radius:50%;",
+        "border-radius:25px 25px 25px 25px;"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196126",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "border-radius:50px;",
+              "border-radius:100%;",
+              "border-radius:50%;",
+              "border-radius:25px 25px 25px 25px;"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.2圆角】",
+        "content": "若要将一个正方形图片显示为圆形，应使用的声明是（    ）。【考核知识点：4-3.2圆角】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780059480066",
+        "description": "若要将一个正方形图片显示为圆形，应使用的声明是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196118",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下，与p{border-top:2px solid#ccc;}等价的是（ ）。【考核知识点：4-2.1边框属性】",
+      "content": "有代码如下，与p{border-top:2px solid#ccc;}等价的是（    ）。【考核知识点：4-2.1边框属性】",
+      "title": "项目4【考核知识点：4-2.1边框属性】",
+      "options": [
+        "p{border:2px solid#ccc;}",
+        "p{border-top-width:2px;border-top-style:solid;border-top-color:#ccc;}",
+        "p{border-bottom:2px solid#ccc;}",
+        "p{border-width:2px;border-style:solid;border-color:#ccc;}"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196118",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "p{border:2px solid#ccc;}",
+              "p{border-top-width:2px;border-top-style:solid;border-top-color:#ccc;}",
+              "p{border-bottom:2px solid#ccc;}",
+              "p{border-width:2px;border-style:solid;border-color:#ccc;}"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.1边框属性】",
+        "content": "有代码如下，与p{border-top:2px solid#ccc;}等价的是（    ）。【考核知识点：4-2.1边框属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780046897152",
+        "description": "有代码如下，与p{border-top:2px solid#ccc;}等价的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196122",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在浏览器默认的盒模型模式下，有代码如下： .box{width:200px;height:100px;padding:10px;border:2px solid#333;margin:5px; 该盒子占据的总宽度是（ ）。【考核知识点：4-2.5宽度属性和高度属性】",
+      "content": "在浏览器默认的盒模型模式下，有代码如下：\n.box{width:200px;height:100px;padding:10px;border:2px solid#333;margin:5px;\n该盒子占据的总宽度是（    ）。【考核知识点：4-2.5宽度属性和高度属性】",
+      "title": "项目4【考核知识点：4-2.5宽度属性和高度属性】",
+      "options": [
+        "200px",
+        "224px",
+        "234px",
+        "244px"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196122",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "200px",
+              "224px",
+              "234px",
+              "244px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.5宽度属性和高度属性】",
+        "content": "在浏览器默认的盒模型模式下，有代码如下：\n.box{width:200px;height:100px;padding:10px;border:2px solid#333;margin:5px;\n该盒子占据的总宽度是（    ）。【考核知识点：4-2.5宽度属性和高度属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780055285761",
+        "description": "在浏览器默认的盒模型模式下，有代码如下：\\\n.box{width:200px;height:100px;padding:10px;border:2px solid#333;margin:5px;\\\n该盒子占据的总宽度是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196120",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当对块元素应用宽度属性width，并将左侧和右侧的外边距属性的值都设置为auto时，可实现的效果是（ ）。【考核知识点：4-2.3外边距属性】",
+      "content": "当对块元素应用宽度属性width，并将左侧和右侧的外边距属性的值都设置为auto时，可实现的效果是（    ）。【考核知识点：4-2.3外边距属性】",
+      "title": "项目4【考核知识点：4-2.3外边距属性】",
+      "options": [
+        "块元素水平居中",
+        "块元素垂直居中",
+        "块元素左对齐",
+        "块元素右对齐"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196120",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "块元素水平居中",
+              "块元素垂直居中",
+              "块元素左对齐",
+              "块元素右对齐"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.3外边距属性】",
+        "content": "当对块元素应用宽度属性width，并将左侧和右侧的外边距属性的值都设置为auto时，可实现的效果是（    ）。【考核知识点：4-2.3外边距属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780051091456",
+        "description": "当对块元素应用宽度属性width，并将左侧和右侧的外边距属性的值都设置为auto时，可实现的效果是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196123",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "CSS3中rgba(255,0,0,0.5)的最后一个参数0.5表示（ ）。【考核知识点：4-3.1透明度】",
+      "content": "CSS3中rgba(255,0,0,0.5)的最后一个参数0.5表示（    ）。【考核知识点：4-3.1透明度】",
+      "title": "项目4【考核知识点：4-3.1透明度】",
+      "options": [
+        "红色的浓度",
+        "阴影模糊半径",
+        "边框宽度",
+        "透明度，0.5表示半透明"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196123",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "红色的浓度",
+              "阴影模糊半径",
+              "边框宽度",
+              "透明度，0.5表示半透明"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.1透明度】",
+        "content": "CSS3中rgba(255,0,0,0.5)的最后一个参数0.5表示（    ）。【考核知识点：4-3.1透明度】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780055285762",
+        "description": "CSS3中rgba(255,0,0,0.5)的最后一个参数0.5表示（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196116",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列border-style属性值中，表示边框为“双实线”的是（ ）。【考核知识点：4-2.1边框属性】",
+      "content": "下列border-style属性值中，表示边框为“双实线”的是（    ）。【考核知识点：4-2.1边框属性】",
+      "title": "项目4【考核知识点：4-2.1边框属性】",
+      "options": [
+        "solid",
+        "dashed",
+        "double",
+        "dotted"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196116",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "solid",
+              "dashed",
+              "double",
+              "dotted"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.1边框属性】",
+        "content": "下列border-style属性值中，表示边框为“双实线”的是（    ）。【考核知识点：4-2.1边框属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780038508546",
+        "description": "下列border-style属性值中，表示边框为“双实线”的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196128",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：background-image:linear-gradient(90deg,#0f0,#00f);该线性渐变的渐变方向是（ ）。【考核知识点：4-3.4渐变】",
+      "content": "有代码如下：background-image:linear-gradient(90deg,#0f0,#00f);该线性渐变的渐变方向是（    ）。【考核知识点：4-3.4渐变】",
+      "title": "项目4【考核知识点：4-3.4渐变】",
+      "options": [
+        "从顶部到底部（to top）",
+        "从左侧到右侧（to right）",
+        "从右侧到左侧（to left）",
+        "从底部到顶部（to bottom）"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196128",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "从顶部到底部（to top）",
+              "从左侧到右侧（to right）",
+              "从右侧到左侧（to left）",
+              "从底部到顶部（to bottom）"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.4渐变】",
+        "content": "有代码如下：background-image:linear-gradient(90deg,#0f0,#00f);该线性渐变的渐变方向是（    ）。【考核知识点：4-3.4渐变】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780067868673",
+        "description": "有代码如下：background-image:linear-gradient(90deg,#0f0,#00f);该线性渐变的渐变方向是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196114",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某盒子的CSS代码如下： .box{width:200px;height:80px;padding:30px; border:10px solid#00695c;margin:20px;} 在浏览器默认的盒模型模式下，下列说法正确的是（ ）。【考核知识点：4-1.2盒子的组成】",
+      "content": "某盒子的CSS代码如下：\n.box{width:200px;height:80px;padding:30px;\nborder:10px solid#00695c;margin:20px;}\n在浏览器默认的盒模型模式下，下列说法正确的是（    ）。【考核知识点：4-1.2盒子的组成】",
+      "title": "项目4【考核知识点：4-1.2盒子的组成】",
+      "options": [
+        "内容区宽高为200px×80px",
+        "盒子的总宽度为200px",
+        "盒子的总宽度为320px",
+        "盒子的总高度为80px"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196114",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "内容区宽高为200px×80px",
+              "盒子的总宽度为200px",
+              "盒子的总宽度为320px",
+              "盒子的总高度为80px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.2盒子的组成】",
+        "content": "某盒子的CSS代码如下：\n.box{width:200px;height:80px;padding:30px;\nborder:10px solid#00695c;margin:20px;}\n在浏览器默认的盒模型模式下，下列说法正确的是（    ）。【考核知识点：4-1.2盒子的组成】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780038508544",
+        "description": "某盒子的CSS代码如下：\\\n.box{width:200px;height:80px;padding:30px;\\\nborder:10px solid#00695c;margin:20px;}\\\n在浏览器默认的盒模型模式下，下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196113",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列各项中，不属于盒子模型组成部分的是（ ）。【考核知识点：4-1.2盒子的组成】",
+      "content": "下列各项中，不属于盒子模型组成部分的是（    ）。【考核知识点：4-1.2盒子的组成】",
+      "title": "项目4【考核知识点：4-1.2盒子的组成】",
+      "options": [
+        "内边距（padding）",
+        "边框（border）",
+        "浮动（float）",
+        "外边距（margin）"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196113",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "内边距（padding）",
+              "边框（border）",
+              "浮动（float）",
+              "外边距（margin）"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.2盒子的组成】",
+        "content": "下列各项中，不属于盒子模型组成部分的是（    ）。【考核知识点：4-1.2盒子的组成】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780034314241",
+        "description": "下列各项中，不属于盒子模型组成部分的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196127",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：div{box-shadow:5px 5px 10px 2px#999 inset;}其中inset的作用是（ ）。【考核知识点：4-3.3阴影】",
+      "content": "有代码如下：div{box-shadow:5px 5px 10px 2px#999 inset;}其中inset的作用是（    ）。【考核知识点：4-3.3阴影】",
+      "title": "项目4【考核知识点：4-3.3阴影】",
+      "options": [
+        "将阴影设置为内阴影",
+        "将阴影设置为外阴影",
+        "设置阴影的水平偏移量",
+        "设置阴影的模糊半径"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196127",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "将阴影设置为内阴影",
+              "将阴影设置为外阴影",
+              "设置阴影的水平偏移量",
+              "设置阴影的模糊半径"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.3阴影】",
+        "content": "有代码如下：div{box-shadow:5px 5px 10px 2px#999 inset;}其中inset的作用是（    ）。【考核知识点：4-3.3阴影】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780067868672",
+        "description": "有代码如下：div{box-shadow:5px 5px 10px 2px#999 inset;}其中inset的作用是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196119",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：div{padding:10px 20px 30px 40px;}该div的左内边距是（ ）。【考核知识点：4-2.2内边距属性】",
+      "content": "有代码如下：div{padding:10px 20px 30px 40px;}该div的左内边距是（    ）。【考核知识点：4-2.2内边距属性】",
+      "title": "项目4【考核知识点：4-2.2内边距属性】",
+      "options": [
+        "10px",
+        "20px",
+        "30px",
+        "40px"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196119",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "10px",
+              "20px",
+              "30px",
+              "40px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.2内边距属性】",
+        "content": "有代码如下：div{padding:10px 20px 30px 40px;}该div的左内边距是（    ）。【考核知识点：4-2.2内边距属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780046897153",
+        "description": "有代码如下：div{padding:10px 20px 30px 40px;}该div的左内边距是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196112",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某盒子的CSS代码如下： .box{width:200px;height:100px;padding:20px; border:5px solid red;margin:10px;} 在浏览器默认的盒模型模式下，该盒子内容区（content）的尺寸是（ ）。【考核知识点：4-1.2盒子的组成】",
+      "content": "某盒子的CSS代码如下：\n.box{width:200px;height:100px;padding:20px;\nborder:5px solid red;margin:10px;}\n在浏览器默认的盒模型模式下，该盒子内容区（content）的尺寸是（    ）。【考核知识点：4-1.2盒子的组成】",
+      "title": "项目4【考核知识点：4-1.2盒子的组成】",
+      "options": [
+        "240px×140px",
+        "250px×150px",
+        "150px×50px",
+        "200px×100px"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196112",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "240px×140px",
+              "250px×150px",
+              "150px×50px",
+              "200px×100px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.2盒子的组成】",
+        "content": "某盒子的CSS代码如下：\n.box{width:200px;height:100px;padding:20px;\nborder:5px solid red;margin:10px;}\n在浏览器默认的盒模型模式下，该盒子内容区（content）的尺寸是（    ）。【考核知识点：4-1.2盒子的组成】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780034314240",
+        "description": "某盒子的CSS代码如下：\\\n.box{width:200px;height:100px;padding:20px;\\\nborder:5px solid red;margin:10px;}\\\n在浏览器默认的盒模型模式下，该盒子内容区（content）的尺寸是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196125",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：img{border-radius:50px 20px/30px 60px;}下列关于该圆角设置的说法正确的是（ ）。【考核知识点：4-3.2圆角】",
+      "content": "有代码如下：img{border-radius:50px 20px/30px 60px;}下列关于该圆角设置的说法正确的是（    ）。【考核知识点：4-3.2圆角】",
+      "title": "项目4【考核知识点：4-3.2圆角】",
+      "options": [
+        "4个角的水平半径均为50px",
+        "左上和右下角的水平半径为50px，右上和左下角的水平半径为20px",
+        "4个角的圆角半径完全相同",
+        "该图片将显示为圆形"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196125",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "4个角的水平半径均为50px",
+              "左上和右下角的水平半径为50px，右上和左下角的水平半径为20px",
+              "4个角的圆角半径完全相同",
+              "该图片将显示为圆形"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.2圆角】",
+        "content": "有代码如下：img{border-radius:50px 20px/30px 60px;}下列关于该圆角设置的说法正确的是（    ）。【考核知识点：4-3.2圆角】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780059480065",
+        "description": "有代码如下：img{border-radius:50px 20px/30px 60px;}下列关于该圆角设置的说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196117",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：p{border-style:dashed solid;}该段落上下边框与左右边框的样式分别是（ ）。【考核知识点：4-2.1边框属性】",
+      "content": "有代码如下：p{border-style:dashed solid;}该段落上下边框与左右边框的样式分别是（    ）。【考核知识点：4-2.1边框属性】",
+      "title": "项目4【考核知识点：4-2.1边框属性】",
+      "options": [
+        "上下实线、左右虚线",
+        "四边均为实线",
+        "四边均为虚线",
+        "上下虚线、左右实线"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196117",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "上下实线、左右虚线",
+              "四边均为实线",
+              "四边均为虚线",
+              "上下虚线、左右实线"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.1边框属性】",
+        "content": "有代码如下：p{border-style:dashed solid;}该段落上下边框与左右边框的样式分别是（    ）。【考核知识点：4-2.1边框属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780042702848",
+        "description": "有代码如下：p{border-style:dashed solid;}该段落上下边框与左右边框的样式分别是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196121",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：body{background:url(images/bg.png) no-repeat 50px 80px fixed;}下列说法正确的是（ ）。【考核知识点：4-2.4背景属性】",
+      "content": "有代码如下：body{background:url(images/bg.png) no-repeat 50px 80px fixed;}下列说法正确的是（    ）。【考核知识点：4-2.4背景属性】",
+      "title": "项目4【考核知识点：4-2.4背景属性】",
+      "options": [
+        "背景图像沿水平和竖直两个方向平铺",
+        "背景图像只沿水平方向平铺",
+        "背景图像只显示一次，且固定在屏幕上不随页面滚动",
+        "背景图像只显示一次，且随页面一起滚动"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196121",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "背景图像沿水平和竖直两个方向平铺",
+              "背景图像只沿水平方向平铺",
+              "背景图像只显示一次，且固定在屏幕上不随页面滚动",
+              "背景图像只显示一次，且随页面一起滚动"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.4背景属性】",
+        "content": "有代码如下：body{background:url(images/bg.png) no-repeat 50px 80px fixed;}下列说法正确的是（    ）。【考核知识点：4-2.4背景属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780055285760",
+        "description": "有代码如下：body{background:url(images/bg.png) no-repeat 50px 80px fixed;}下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196124",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于opacity属性与RGBA模式，下列说法正确的是（ ）。【考核知识点：4-3.1透明度】",
+      "content": "关于opacity属性与RGBA模式，下列说法正确的是（    ）。【考核知识点：4-3.1透明度】",
+      "title": "项目4【考核知识点：4-3.1透明度】",
+      "options": [
+        "opacity只能用于设置背景色的透明度",
+        "RGBA模式可以设置任何元素的透明度，作用范围比opacity大",
+        "opacity的作用范围比RGBA模式大得多，能够使任何元素呈现透明效果",
+        "两者的作用范围完全相同"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2112023388872196124",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "opacity只能用于设置背景色的透明度",
+              "RGBA模式可以设置任何元素的透明度，作用范围比opacity大",
+              "opacity的作用范围比RGBA模式大得多，能够使任何元素呈现透明效果",
+              "两者的作用范围完全相同"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.1透明度】",
+        "content": "关于opacity属性与RGBA模式，下列说法正确的是（    ）。【考核知识点：4-3.1透明度】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112019780059480064",
+        "description": "关于opacity属性与RGBA模式，下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196131",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于盒子模型，下列说法正确的有（ ）。【考核知识点：4-1.3盒子模型注意事项】",
+      "content": "关于盒子模型，下列说法正确的有（   ）。【考核知识点：4-1.3盒子模型注意事项】",
+      "title": "项目4【考核知识点：4-1.3盒子模型注意事项】",
+      "options": [
+        "盒子模型是网页布局的基础",
+        "只有掌握了盒子模型的各种规律，才能更好地控制网页中的各个元素",
+        "每个盒子都必须定义内容、宽度、高度、内边距、边框和外边距",
+        "盒子模型拥有内边距、边框、外边距、宽度和高度这些基本属性"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196131",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "盒子模型是网页布局的基础",
+              "只有掌握了盒子模型的各种规律，才能更好地控制网页中的各个元素",
+              "每个盒子都必须定义内容、宽度、高度、内边距、边框和外边距",
+              "盒子模型拥有内边距、边框、外边距、宽度和高度这些基本属性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.3盒子模型注意事项】",
+        "content": "关于盒子模型，下列说法正确的有（   ）。【考核知识点：4-1.3盒子模型注意事项】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606871810049",
+        "description": "关于盒子模型，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196147",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于CSS3的渐变，下列说法正确的有（ ）。【考核知识点：4-3.4渐变】",
+      "content": "关于CSS3的渐变，下列说法正确的有（   ）。【考核知识点：4-3.4渐变】",
+      "title": "项目4【考核知识点：4-3.4渐变】",
+      "options": [
+        "CSS3的渐变属性主要包括线性渐变、径向渐变和重复渐变3种",
+        "运用background-image:linear-gradient(参数值);可以实现线性渐变",
+        "运用background-image:radial-gradient(参数值);可以实现径向渐变",
+        "重复渐变可以分为重复线性渐变和重复径向渐变两类"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196147",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "CSS3的渐变属性主要包括线性渐变、径向渐变和重复渐变3种",
+              "运用background-image:linear-gradient(参数值);可以实现线性渐变",
+              "运用background-image:radial-gradient(参数值);可以实现径向渐变",
+              "重复渐变可以分为重复线性渐变和重复径向渐变两类"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.4渐变】",
+        "content": "关于CSS3的渐变，下列说法正确的有（   ）。【考核知识点：4-3.4渐变】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606884392963",
+        "description": "关于CSS3的渐变，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196134",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于border-style常用值的有（ ）。【考核知识点：4-2.1边框属性】",
+      "content": "下列属于border-style常用值的有（   ）。【考核知识点：4-2.1边框属性】",
+      "title": "项目4【考核知识点：4-2.1边框属性】",
+      "options": [
+        "solid",
+        "dashed",
+        "dotted",
+        "hidden"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196134",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "solid",
+              "dashed",
+              "dotted",
+              "hidden"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.1边框属性】",
+        "content": "下列属于border-style常用值的有（   ）。【考核知识点：4-2.1边框属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606876004353",
+        "description": "下列属于border-style常用值的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196138",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "有代码如下：div{padding:10px 20px 30px 40px;}下列说法正确的有（ ）。【考核知识点：4-2.2内边距属性】",
+      "content": "有代码如下：div{padding:10px 20px 30px 40px;}下列说法正确的有（   ）。【考核知识点：4-2.2内边距属性】",
+      "title": "项目4【考核知识点：4-2.2内边距属性】",
+      "options": [
+        "上内边距为10px",
+        "右内边距为40px",
+        "下内边距为30px",
+        "左内边距为10px"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196138",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "上内边距为10px",
+              "右内边距为40px",
+              "下内边距为30px",
+              "左内边距为10px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.2内边距属性】",
+        "content": "有代码如下：div{padding:10px 20px 30px 40px;}下列说法正确的有（   ）。【考核知识点：4-2.2内边距属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606880198656",
+        "description": "有代码如下：div{padding:10px 20px 30px 40px;}下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196143",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于opacity属性，下列说法正确的有（ ）。【考核知识点：4-3.1透明度】",
+      "content": "关于opacity属性，下列说法正确的有（   ）。【考核知识点：4-3.1透明度】",
+      "title": "项目4【考核知识点：4-3.1透明度】",
+      "options": [
+        "opacity只能设置背景颜色的透明度",
+        "opacity能够使任何元素呈现透明效果",
+        "opacity的作用范围比RGBA模式大得多",
+        "其语法格式为opacity:参数;"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196143",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "opacity只能设置背景颜色的透明度",
+              "opacity能够使任何元素呈现透明效果",
+              "opacity的作用范围比RGBA模式大得多",
+              "其语法格式为opacity:参数;"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.1透明度】",
+        "content": "关于opacity属性，下列说法正确的有（   ）。【考核知识点：4-3.1透明度】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606880198661",
+        "description": "关于opacity属性，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196144",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于border-radius属性，下列说法正确的有（ ）。【考核知识点：4-3.2圆角】",
+      "content": "关于border-radius属性，下列说法正确的有（   ）。【考核知识点：4-3.2圆角】",
+      "title": "项目4【考核知识点：4-3.2圆角】",
+      "options": [
+        "运用border-radius属性可以将矩形边框四角圆角化，实现圆角效果",
+        "其水平半径参数和垂直半径参数均可以设置1～4个",
+        "均设置4个值时，第1个值代表左上角、第2个代表右上角、第3个代表右下角、第4个代表左下角",
+        "border-radius:50%;可以将任意矩形图片显示为圆形"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196144",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "运用border-radius属性可以将矩形边框四角圆角化，实现圆角效果",
+              "其水平半径参数和垂直半径参数均可以设置1～4个",
+              "均设置4个值时，第1个值代表左上角、第2个代表右上角、第3个代表右下角、第4个代表左下角",
+              "border-radius:50%;可以将任意矩形图片显示为圆形"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.2圆角】",
+        "content": "关于border-radius属性，下列说法正确的有（   ）。【考核知识点：4-3.2圆角】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606884392960",
+        "description": "关于border-radius属性，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196130",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "某盒子的CSS代码如下：.box{width:240px;height:80px;padding:20px;border:2px solid red;margin:10px;float:left;}其中属于盒子模型基本属性的声明有（ ）。【考核知识点：4-1.2盒子的组成】",
+      "content": "某盒子的CSS代码如下：.box{width:240px;height:80px;padding:20px;border:2px solid red;margin:10px;float:left;}其中属于盒子模型基本属性的声明有（   ）。【考核知识点：4-1.2盒子的组成】",
+      "title": "项目4【考核知识点：4-1.2盒子的组成】",
+      "options": [
+        "width和height",
+        "padding",
+        "border",
+        "margin"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196130",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "width和height",
+              "padding",
+              "border",
+              "margin"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.2盒子的组成】",
+        "content": "某盒子的CSS代码如下：.box{width:240px;height:80px;padding:20px;border:2px solid red;margin:10px;float:left;}其中属于盒子模型基本属性的声明有（   ）。【考核知识点：4-1.2盒子的组成】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606871810048",
+        "description": "某盒子的CSS代码如下：.box{width:240px;height:80px;padding:20px;border:2px solid red;margin:10px;float:left;}其中属于盒子模型基本属性的声明有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196135",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于边框属性，下列说法正确的有（ ）。【考核知识点：4-2.1边框属性】",
+      "content": "关于边框属性，下列说法正确的有（   ）。【考核知识点：4-2.1边框属性】",
+      "title": "项目4【考核知识点：4-2.1边框属性】",
+      "options": [
+        "可以针对上、下、左、右分别设置单边框的样式、宽度和颜色",
+        "border-style属性的默认值是solid",
+        "综合设置边框样式时，各属性值之间用空格分开",
+        "边框的默认颜色为元素的文本颜色"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196135",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "可以针对上、下、左、右分别设置单边框的样式、宽度和颜色",
+              "border-style属性的默认值是solid",
+              "综合设置边框样式时，各属性值之间用空格分开",
+              "边框的默认颜色为元素的文本颜色"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.1边框属性】",
+        "content": "关于边框属性，下列说法正确的有（   ）。【考核知识点：4-2.1边框属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606876004354",
+        "description": "关于边框属性，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196139",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于margin属性，下列说法正确的有（ ）。【考核知识点：4-2.3外边距属性】",
+      "content": "关于margin属性，下列说法正确的有（   ）。【考核知识点：4-2.3外边距属性】",
+      "title": "【考核知识点：4-2.4背景属性】【考核知识点：4-2.3外边距属性】",
+      "options": [
+        "margin指元素边框与相邻元素之间的距离",
+        "margin:0 auto;可使应用了宽度属性的块元素水平居中",
+        "制作网页时常用*{margin:0;padding:0;}清除元素默认的内边距和外边距",
+        "margin:10px 20px 30px;表示上10px、右20px、下30px、左10px"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196139",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "margin指元素边框与相邻元素之间的距离",
+              "margin:0 auto;可使应用了宽度属性的块元素水平居中",
+              "制作网页时常用*{margin:0;padding:0;}清除元素默认的内边距和外边距",
+              "margin:10px 20px 30px;表示上10px、右20px、下30px、左10px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "【考核知识点：4-2.4背景属性】【考核知识点：4-2.3外边距属性】",
+        "content": "关于margin属性，下列说法正确的有（   ）。【考核知识点：4-2.3外边距属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606880198657",
+        "description": "关于margin属性，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196140",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "有代码如下：body{background:url(images/bg.png) no-repeat 50px 80px fixed;}下列说法正确的有（ ）。【考核知识点：4-2.4背景属性】",
+      "content": "有代码如下：body{background:url(images/bg.png) no-repeat 50px 80px fixed;}下列说法正确的有（   ）。【考核知识点：4-2.4背景属性】",
+      "title": "项目4【考核知识点：4-2.4背景属性】",
+      "options": [
+        "背景图像只显示一次，不平铺",
+        "背景图像沿水平和竖直两个方向平铺",
+        "背景图像左上角位于元素水平50px、垂直80px处",
+        "背景图像固定在屏幕上，不随页面滚动"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196140",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "背景图像只显示一次，不平铺",
+              "背景图像沿水平和竖直两个方向平铺",
+              "背景图像左上角位于元素水平50px、垂直80px处",
+              "背景图像固定在屏幕上，不随页面滚动"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.4背景属性】",
+        "content": "有代码如下：body{background:url(images/bg.png) no-repeat 50px 80px fixed;}下列说法正确的有（   ）。【考核知识点：4-2.4背景属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606880198658",
+        "description": "有代码如下：body{background:url(images/bg.png) no-repeat 50px 80px fixed;}下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196133",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列关于盒子模型的说法，正确的有（ ）。【考核知识点：4-1.1盒子模型的概念】",
+      "content": "下列关于盒子模型的说法，正确的有（   ）。【考核知识点：4-1.1盒子模型的概念】",
+      "title": "项目4【考核知识点：4-1.1盒子模型的概念】",
+      "options": [
+        "浏览网站时，页面的内容都是按照区域划分的，每个区域分别承载不同的内容",
+        "网页的内容虽然零散，但在版式排列上依然清晰、有条理",
+        "盒子模型就是把HTML页面中的元素看作盛装内容的容器",
+        "盒子模型只能应用于< div>标签"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196133",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "浏览网站时，页面的内容都是按照区域划分的，每个区域分别承载不同的内容",
+              "网页的内容虽然零散，但在版式排列上依然清晰、有条理",
+              "盒子模型就是把HTML页面中的元素看作盛装内容的容器",
+              "盒子模型只能应用于<  div>标签"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.1盒子模型的概念】",
+        "content": "下列关于盒子模型的说法，正确的有（   ）。【考核知识点：4-1.1盒子模型的概念】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606876004352",
+        "description": "下列关于盒子模型的说法，正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196141",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "在浏览器默认的盒模型模式下，有代码如下： .box{width:200px;height:100px;padding:10px;border:2px solid#333;margin:5px;}下列说法正确的有（ ）。【考核知识点：4-2.5宽度属性和高度属性】",
+      "content": "在浏览器默认的盒模型模式下，有代码如下：\n.box{width:200px;height:100px;padding:10px;border:2px solid#333;margin:5px;}下列说法正确的有（   ）。【考核知识点：4-2.5宽度属性和高度属性】",
+      "title": "项目4【考核知识点：4-2.5宽度属性和高度属性】",
+      "options": [
+        "盒子的总宽度为234px",
+        "盒子的总高度为134px",
+        "盒子的总高度为100px",
+        "内容区尺寸为220px×120px"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196141",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "盒子的总宽度为234px",
+              "盒子的总高度为134px",
+              "盒子的总高度为100px",
+              "内容区尺寸为220px×120px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.5宽度属性和高度属性】",
+        "content": "在浏览器默认的盒模型模式下，有代码如下：\n.box{width:200px;height:100px;padding:10px;border:2px solid#333;margin:5px;}下列说法正确的有（   ）。【考核知识点：4-2.5宽度属性和高度属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606880198659",
+        "description": "在浏览器默认的盒模型模式下，有代码如下：\\\n.box{width:200px;height:100px;padding:10px;border:2px solid#333;margin:5px;}下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196142",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于RGBA模式，下列说法正确的有（ ）。【考核知识点：4-3.1透明度】",
+      "content": "关于RGBA模式，下列说法正确的有（   ）。【考核知识点：4-3.1透明度】",
+      "title": "项目4【考核知识点：4-3.1透明度】",
+      "options": [
+        "RGBA模式是CSS3新增的颜色模式",
+        "RGBA模式在红、绿、蓝三原色的基础上添加了透明度参数",
+        "alpha参数值可以是任意正数",
+        "alpha参数值为0时完全透明，为1时完全不透明"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196142",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "RGBA模式是CSS3新增的颜色模式",
+              "RGBA模式在红、绿、蓝三原色的基础上添加了透明度参数",
+              "alpha参数值可以是任意正数",
+              "alpha参数值为0时完全透明，为1时完全不透明"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.1透明度】",
+        "content": "关于RGBA模式，下列说法正确的有（   ）。【考核知识点：4-3.1透明度】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606880198660",
+        "description": "关于RGBA模式，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196145",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "有代码如下：img{border-radius:50px 20px/30px 60px;}下列说法正确的有（ ）。【考核知识点：4-3.2圆角】",
+      "content": "有代码如下：img{border-radius:50px 20px/30px 60px;}下列说法正确的有（   ）。【考核知识点：4-3.2圆角】",
+      "title": "项目4【考核知识点：4-3.2圆角】",
+      "options": [
+        "左上角的垂直半径为50px",
+        "左上角的水平半径为50px、垂直半径为30px",
+        "右上角的水平半径为30px",
+        "右上角的水平半径为20px、垂直半径为60px"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196145",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "左上角的垂直半径为50px",
+              "左上角的水平半径为50px、垂直半径为30px",
+              "右上角的水平半径为30px",
+              "右上角的水平半径为20px、垂直半径为60px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-3.2圆角】",
+        "content": "有代码如下：img{border-radius:50px 20px/30px 60px;}下列说法正确的有（   ）。【考核知识点：4-3.2圆角】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606884392961",
+        "description": "有代码如下：img{border-radius:50px 20px/30px 60px;}下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196132",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "某盒子的CSS代码如下： .box{width:300px;height:200px;padding:0;border:0;margin:0;}在浏览器默认的盒模型模式下，下列说法正确的有（ ）。【考核知识点：4-1.2盒子的组成】",
+      "content": "某盒子的CSS代码如下：\n.box{width:300px;height:200px;padding:0;border:0;margin:0;}在浏览器默认的盒模型模式下，下列说法正确的有（   ）。【考核知识点：4-1.2盒子的组成】",
+      "title": "项目4【考核知识点：4-1.2盒子的组成】",
+      "options": [
+        "内容区尺寸为300px×200px",
+        "盒子总宽度大于300px",
+        "盒子总高度为200px",
+        "内容区尺寸小于300px×200px"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196132",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "内容区尺寸为300px×200px",
+              "盒子总宽度大于300px",
+              "盒子总高度为200px",
+              "内容区尺寸小于300px×200px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-1.2盒子的组成】",
+        "content": "某盒子的CSS代码如下：\n.box{width:300px;height:200px;padding:0;border:0;margin:0;}在浏览器默认的盒模型模式下，下列说法正确的有（   ）。【考核知识点：4-1.2盒子的组成】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606871810050",
+        "description": "某盒子的CSS代码如下：\\\n.box{width:300px;height:200px;padding:0;border:0;margin:0;}在浏览器默认的盒模型模式下，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196136",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "有代码如下：h2{border-style:solid;border-bottom-color:red;}下列说法正确的有（ ））。【考核知识点：4-2.1边框属性】",
+      "content": "有代码如下：h2{border-style:solid;border-bottom-color:red;}下列说法正确的有（   ））。【考核知识点：4-2.1边框属性】",
+      "title": "项目4【考核知识点：4-2.1边框属性】",
+      "options": [
+        "h2只有下边框可见，其余边框的宽度为0",
+        "h2四条边框的样式均为实线",
+        "h2四条边框均为红色",
+        "h2下边框为红色，其余边框采用默认文本的颜色"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196136",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "h2只有下边框可见，其余边框的宽度为0",
+              "h2四条边框的样式均为实线",
+              "h2四条边框均为红色",
+              "h2下边框为红色，其余边框采用默认文本的颜色"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.1边框属性】",
+        "content": "有代码如下：h2{border-style:solid;border-bottom-color:red;}下列说法正确的有（   ））。【考核知识点：4-2.1边框属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606876004355",
+        "description": "有代码如下：h2{border-style:solid;border-bottom-color:red;}下列说法正确的有（   ））。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112023388872196137",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于border-color:transparent，下列说法正确的有（ ）。【考核知识点：4-2.1边框属性】",
+      "content": "关于border-color:transparent，下列说法正确的有（   ）。【考核知识点：4-2.1边框属性】",
+      "title": "项目4【考核知识点：4-2.1边框属性】",
+      "options": [
+        "此时边框显示透明色",
+        "边框的宽度变为0",
+        "可以保证元素的区域不发生变化",
+        "与取消边框样式的效果完全相同"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112023388872196137",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "此时边框显示透明色",
+              "边框的宽度变为0",
+              "可以保证元素的区域不发生变化",
+              "与取消边框样式的效果完全相同"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-2.1边框属性】",
+        "content": "关于border-color:transparent，下列说法正确的有（   ）。【考核知识点：4-2.1边框属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112023388838641664",
+        "problemId": "2112021606876004356",
+        "description": "关于border-color:transparent，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

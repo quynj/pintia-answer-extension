@@ -1,0 +1,1892 @@
+{
+  "title": "26秋《数据库系统原理》期中测试-26软工专升本",
+  "problemSetName": "26秋《数据库系统原理》期中测试-26软工专升本",
+  "problemSetId": "2121877436559540224",
+  "examId": "2122153407106154496",
+  "source": "https://pintia.cn/problem-sets/2121877436559540224",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:17:31.705Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 10,
+      "totalScore": 10
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 13,
+      "totalScore": 26
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 2,
+      "totalScore": 24
+    },
+    "SQL_PROGRAMMING": {
+      "total": 8,
+      "totalScore": 40
+    }
+  },
+  "questions": [
+    {
+      "id": "2121877436609871880",
+      "number": 5,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "MySQL数据库管理系统只能在Windows操作系统下运行。",
+      "content": "MySQL数据库管理系统只能在Windows操作系统下运行。",
+      "title": "MySQL数据库管理系统只能在Windows操作系统下运行。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436609871880",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "MySQL数据库管理系统只能在Windows操作系统下运行。",
+        "content": "MySQL数据库管理系统只能在Windows操作系统下运行。",
+        "type": "TRUE_OR_FALSE",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1722231829646090240",
+        "description": "MySQL数据库管理系统只能在Windows操作系统下运行。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436609871874",
+      "number": 2,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在数据表中，某些列的值可能为空值(NULL)，那么在SQL语句中可以通过 ”= NULL”来判断是否为空值。",
+      "content": "在数据表中，某些列的值可能为空值(NULL)，那么在SQL语句中可以通过\n\n”= NULL”来判断是否为空值。",
+      "title": "在数据表中，某些列的值可能为空值(NULL)，那么在SQL语句中可以通过 ”= NULL”来判断是否为空值。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436609871874",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在数据表中，某些列的值可能为空值(NULL)，那么在SQL语句中可以通过 ”= NULL”来判断是否为空值。",
+        "content": "在数据表中，某些列的值可能为空值(NULL)，那么在SQL语句中可以通过\n\n”= NULL”来判断是否为空值。",
+        "type": "TRUE_OR_FALSE",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1732369545783869440",
+        "description": "在数据表中，某些列的值可能为空值(NULL)，那么在SQL语句中可以通过\n\n”= NULL”来判断是否为空值。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436609871872",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "唯一性约束不可重复，不允许为空值。",
+      "content": "唯一性约束不可重复，不允许为空值。",
+      "title": "唯一性约束不可重复，不允许为空值。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436609871872",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "唯一性约束不可重复，不允许为空值。",
+        "content": "唯一性约束不可重复，不允许为空值。\n\n",
+        "type": "TRUE_OR_FALSE",
+        "author": "gallary",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1376760693316395008",
+        "description": "唯一性约束不可重复，不允许为空值。\n\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436609871876",
+      "number": 3,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "SELECT语句中可以使用AS关键字指定表名的别名或字段的别名，AS关键字也可以省略不写。",
+      "content": "SELECT语句中可以使用AS关键字指定表名的别名或字段的别名，AS关键字也可以省略不写。",
+      "title": "SELECT语句中可以使用AS关键字指定表名的别名或字段的别名，AS关键字也可以省略不写。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436609871876",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "SELECT语句中可以使用AS关键字指定表名的别名或字段的别名，AS关键字也可以省略不写。",
+        "content": "SELECT语句中可以使用AS关键字指定表名的别名或字段的别名，AS关键字也可以省略不写。",
+        "type": "TRUE_OR_FALSE",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1732369244595105792",
+        "description": "SELECT语句中可以使用AS关键字指定表名的别名或字段的别名，AS关键字不可省略。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436609871881",
+      "number": 6,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "关系表中的每一行称为属性。",
+      "content": "关系表中的每一行称为属性。",
+      "title": "关系表中的每一行称为属性。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436609871881",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关系表中的每一行称为属性。",
+        "content": "关系表中的每一行称为属性。",
+        "type": "TRUE_OR_FALSE",
+        "author": "shang",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1369543214163615744",
+        "description": "关系表中的每一行称为属性。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436609871883",
+      "number": 7,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "当用户违反了参照完整性时，DBMS会采取一些策略加以处理，包括拒绝，级联操作和设置为空值。",
+      "content": "当用户违反了参照完整性时，DBMS会采取一些策略加以处理，包括拒绝，级联操作和设置为空值。",
+      "title": "当用户违反了参照完整性时，DBMS会采取一些策略加以处理，包括拒绝，级联操作和设置为空值。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436609871883",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当用户违反了参照完整性时，DBMS会采取一些策略加以处理，包括拒绝，级联操作和设置为空值。",
+        "content": "当用户违反了参照完整性时，DBMS会采取一些策略加以处理，包括拒绝，级联操作和设置为空值。",
+        "type": "TRUE_OR_FALSE",
+        "author": "DB课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1403169040960999424",
+        "description": "当用户违反了参照完整性时，DBMS会采取一些策略加以处理，包括拒绝，级联操作和设置为空值。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436609871878",
+      "number": 4,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "一个数据库服务器可以管理多个数据库，一个数据库可以包含多个表。",
+      "content": "一个数据库服务器可以管理多个数据库，一个数据库可以包含多个表。",
+      "title": "一个数据库服务器可以管理多个数据库，一个数据库可以包含多个表。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436609871878",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个数据库服务器可以管理多个数据库，一个数据库可以包含多个表。",
+        "content": "一个数据库服务器可以管理多个数据库，一个数据库可以包含多个表。",
+        "type": "TRUE_OR_FALSE",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1629019691136147456",
+        "description": "一个数据库服务器可以管理多个数据库，一个数据库可以包含多个表。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436614066180",
+      "number": 9,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在关系模型中，同一表中的不同属性命名可以相同。",
+      "content": "在关系模型中，同一表中的不同属性命名可以相同。",
+      "title": "在关系模型中，同一表中的不同属性命名可以相同。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436614066180",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在关系模型中，同一表中的不同属性命名可以相同。",
+        "content": "在关系模型中，同一表中的不同属性命名可以相同。",
+        "type": "TRUE_OR_FALSE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1441305412388900864",
+        "description": "在关系模型中，同一表中的不同属性命名可以相同。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436614066183",
+      "number": 10,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "SELECT语句中的条件可以用WHERE或HAVING引出，但HAVING必须在GROUP BY之后使用。",
+      "content": "SELECT语句中的条件可以用WHERE或HAVING引出，但HAVING必须在GROUP BY之后使用。",
+      "title": "SELECT语句中的条件可以用WHERE或HAVING引出，但HAVING必须在GROUP BY之后使用。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436614066183",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "SELECT语句中的条件可以用WHERE或HAVING引出，但HAVING必须在GROUP BY之后使用。",
+        "content": "SELECT语句中的条件可以用WHERE或HAVING引出，但HAVING必须在GROUP BY之后使用。",
+        "type": "TRUE_OR_FALSE",
+        "author": "sy",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1376423968060743680",
+        "description": "SELECT语句中的条件可以用WHERE或HAVING引出，但HAVING必须在GROUP BY之后使用。",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436614066177",
+      "number": 8,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在关系数据库设计中，设计关系模式属于数据库设计的物理设计阶段。",
+      "content": "在关系数据库设计中，设计关系模式属于数据库设计的物理设计阶段。",
+      "title": "在关系数据库设计中，设计关系模式属于数据库设计的物理设计阶段。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2121877436614066177",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在关系数据库设计中，设计关系模式属于数据库设计的物理设计阶段。",
+        "content": "在关系数据库设计中，设计关系模式属于数据库设计的物理设计阶段。",
+        "type": "TRUE_OR_FALSE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1441243134180315136",
+        "description": "在关系数据库设计中，设计关系模式属于数据库设计的物理设计阶段。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260490",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "与AGE BETWEEN 18 AND 30语义相同的是 ____",
+      "options": [
+        "`AGE > 18 AND AGE < 30`",
+        "`AGE >= 18 AND AGE <= 30`",
+        "`AGE > 18 OR AGE < 30`",
+        "`AGE >= 18 OR AGE <= 30`"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260490",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "`AGE > 18 AND AGE < 30`",
+              "`AGE >= 18 AND AGE <= 30`",
+              "`AGE > 18 OR AGE < 30`",
+              "`AGE >= 18 OR AGE <= 30`"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "与AGE BETWEEN 18 AND 30语义相同的是 ____",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "陈娟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1992608533453156352",
+        "description": "与`AGE BETWEEN 18 AND 30`语义相同的是（ ）",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436614066186",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下述SQL命令中，允许用户定义新关系时，引用其他关系的主码作为外码的是（ ）。 @[](2) A. INSERT B. DELETE C. REFERENCES D. SELECT",
+      "content": "下述SQL命令中，允许用户定义新关系时，引用其他关系的主码作为外码的是（ ）。 \n@[](2)\n\nA. INSERT\nB. DELETE\nC. REFERENCES\nD. SELECT",
+      "title": "下述SQL命令中，允许用户定义新关系时，引用其他关系的主码作为外码的是（ ）。 ",
+      "options": [
+        "INSERT",
+        "DELETE",
+        "REFERENCES",
+        "SELECT"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436614066186",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "INSERT",
+              "DELETE",
+              "REFERENCES",
+              "SELECT"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下述SQL命令中，允许用户定义新关系时，引用其他关系的主码作为外码的是（ ）。 ",
+        "content": "下述SQL命令中，允许用户定义新关系时，引用其他关系的主码作为外码的是（ ）。 \n@[](2)\n\nA. INSERT\nB. DELETE\nC. REFERENCES\nD. SELECT",
+        "type": "MULTIPLE_CHOICE",
+        "author": "裴冬梅",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1260776230418100224",
+        "description": "下述SQL命令中，允许用户定义新关系时，引用其他关系的主码作为外码的是（ ）。 ",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "10",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260487",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "学生关系S（S#,SNAME,SEX）,课程关系C（C#,CNAME）,学生选课关系SC（S#,C#,GRADE）,查询选修数据库原理课的男生姓名，涉及到的关系？",
+      "content": "学生关系S（S#,SNAME,SEX）,课程关系C（C#,CNAME）,学生选课关系SC（S#,C#,GRADE）,查询选修数据库原理课的男生姓名，涉及到的关系？",
+      "title": "学生关系S（S#,SNAME,SEX）,课程关系C（C#,CNAME）,学生选课关系SC（S#,C#,GRADE）,查询选修数据",
+      "options": [
+        "S",
+        "S,SC",
+        "C,SC",
+        "S,C,SC"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260487",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "S",
+              "S,SC",
+              "C,SC",
+              "S,C,SC"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "学生关系S（S#,SNAME,SEX）,课程关系C（C#,CNAME）,学生选课关系SC（S#,C#,GRADE）,查询选修数据",
+        "content": "学生关系S（S#,SNAME,SEX）,课程关系C（C#,CNAME）,学生选课关系SC（S#,C#,GRADE）,查询选修数据库原理课的男生姓名，涉及到的关系？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "黄淑伟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1214832862753669120",
+        "description": "学生关系S（S#,SNAME,SEX）,课程关系C（C#,CNAME）,学生选课关系SC（S#,C#,GRADE）,查询选修数据库原理课的男生姓名，涉及到的关系？",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260496",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "删除数据表student的代码是：",
+      "content": "删除数据表student的代码是：",
+      "title": "删除数据表student的代码是：",
+      "options": [
+        "``` drop table student ```",
+        "``` drop student ```",
+        "``` drop database student ```",
+        "``` drop view student ```"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260496",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "```\ndrop table student\n```",
+              "```\ndrop student\n```",
+              "```\ndrop database student\t\n```",
+              "```\ndrop view student\n```"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "删除数据表student的代码是：",
+        "content": "删除数据表student的代码是：\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1567415832714346496",
+        "description": "删除数据表student的代码是：\n\n",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436614066188",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关系的完整性约束不包括？ @[](2) A. 实体完整性 B. 参照完整性 C. 用户定义完整性 D. 结构完整性",
+      "content": "关系的完整性约束不包括？   @[](2)\n\nA. 实体完整性\nB. 参照完整性\nC. 用户定义完整性\nD. 结构完整性",
+      "title": "关系的完整性约束不包括？   ",
+      "options": [
+        "实体完整性",
+        "参照完整性",
+        "用户定义完整性",
+        "结构完整性"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436614066188",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "实体完整性",
+              "参照完整性",
+              "用户定义完整性",
+              "结构完整性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关系的完整性约束不包括？   ",
+        "content": "关系的完整性约束不包括？   @[](2)\n\nA. 实体完整性\nB. 参照完整性\nC. 用户定义完整性\nD. 结构完整性\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "黄淑伟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1214822799150358528",
+        "description": "关系的完整性约束不包括？",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260486",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "“商品表” 含字段类别、价格，需先按类别降序、再按价格升序排序，正确语句是 ____",
+      "options": [
+        "`select * from 商品表 order by 类别, 价格desc`",
+        "`select * from 商品表 order by 类别desc, 价格`",
+        "`select * from 商品表 order by 类别asc, 价格asc`",
+        "`select * from 商品表 order by 类别desc, 价格desc`"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260486",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "`select * from 商品表 order by 类别, 价格desc`",
+              "`select * from 商品表 order by 类别desc, 价格`",
+              "`select * from 商品表 order by 类别asc, 价格asc`",
+              "`select * from 商品表 order by 类别desc, 价格desc`"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "“商品表” 含字段类别、价格，需先按类别降序、再按价格升序排序，正确语句是 ____",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "陈娟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1992610191843188736",
+        "description": "“商品表” 含字段`类别`、`价格`，需先按类别降序、再按价格升序排序，正确语句是（）",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260482",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "关于MySQL的端口号，说法错误的是",
+      "options": [
+        "MySQL的默认端口是3306。",
+        "在安装MySQL时，用户可以选择更改默认端口，但必须确保新端口没有被其他服务占用。",
+        "在安装MySQL时，用户可以选择动态分配默认端口，每次启动服务时都会改变。",
+        "MySQL的默认端口号可以在MySQL的配置文件中找到，通常是my.cnf或my.ini。"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260482",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "MySQL的默认端口是3306。",
+              "在安装MySQL时，用户可以选择更改默认端口，但必须确保新端口没有被其他服务占用。",
+              "在安装MySQL时，用户可以选择动态分配默认端口，每次启动服务时都会改变。",
+              "MySQL的默认端口号可以在MySQL的配置文件中找到，通常是my.cnf或my.ini。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于MySQL的端口号，说法错误的是",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1870670628311416832",
+        "description": "关于MySQL的端口号，说法**错误**的是",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260488",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "SQL语言集数据查询、数据操纵、数据定义和数据控制功能于一体，其中，CREATE、DROP、ALTER语句实现( )功能。 @[](2) A. 数据查询 B. 数据操纵 C. 数据定义 D. 数据控制",
+      "content": "SQL语言集数据查询、数据操纵、数据定义和数据控制功能于一体，其中，CREATE、DROP、ALTER语句实现( )功能。   @[](2)\n\nA. 数据查询\nB. 数据操纵\nC. 数据定义\nD. 数据控制",
+      "title": "SQL语言集数据查询、数据操纵、数据定义和数据控制功能于一体，其中，CREATE、DROP、ALTER语句实现( )功能。   ",
+      "options": [
+        "数据查询",
+        "数据操纵",
+        "数据定义",
+        "数据控制"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260488",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据查询",
+              "数据操纵",
+              "数据定义",
+              "数据控制"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "SQL语言集数据查询、数据操纵、数据定义和数据控制功能于一体，其中，CREATE、DROP、ALTER语句实现( )功能。   ",
+        "content": "SQL语言集数据查询、数据操纵、数据定义和数据控制功能于一体，其中，CREATE、DROP、ALTER语句实现( )功能。   @[](2)\n\nA. 数据查询\nB. 数据操纵\nC. 数据定义\nD. 数据控制\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "黄淑伟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1216988605586022400",
+        "description": "SQL语言集数据查询、数据操纵、数据定义和数据控制功能于一体，其中，CREATE、DROP、ALTER语句实现( )功能。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260480",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，不属于DDL语句的是",
+      "content": "下列选项中，不属于DDL语句的是",
+      "title": "下列选项中，不属于DDL语句的是",
+      "options": [
+        "CREATE语句",
+        "ALTER语句",
+        "SELECT语句",
+        "DROP语句"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260480",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CREATE语句",
+              "ALTER语句",
+              "SELECT语句",
+              "DROP语句"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列选项中，不属于DDL语句的是",
+        "content": "下列选项中，不属于DDL语句的是",
+        "type": "MULTIPLE_CHOICE",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1732367436342587392",
+        "description": "下列选项中，不属于DDL语句的是",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260483",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "数据库（DB），数据库系统（DBS）和数据库管理系统（DBMS）三者之间的关系是？ @[](2) A. DBS包括DB和DBMS B. DBMS包括DB和DBS C. DB包括DBS和DBMS D. DBS就是DB，也就是DBMS",
+      "content": "数据库（DB），数据库系统（DBS）和数据库管理系统（DBMS）三者之间的关系是？\n@[](2)\n\nA. DBS包括DB和DBMS\nB. DBMS包括DB和DBS\nC. DB包括DBS和DBMS\nD. DBS就是DB，也就是DBMS",
+      "title": "数据库（DB），数据库系统（DBS）和数据库管理系统（DBMS）三者之间的关系是？",
+      "options": [
+        "DBS包括DB和DBMS",
+        "DBMS包括DB和DBS",
+        "DB包括DBS和DBMS",
+        "DBS就是DB，也就是DBMS"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260483",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "DBS包括DB和DBMS",
+              "DBMS包括DB和DBS",
+              "DB包括DBS和DBMS",
+              "DBS就是DB，也就是DBMS"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "数据库（DB），数据库系统（DBS）和数据库管理系统（DBMS）三者之间的关系是？",
+        "content": "数据库（DB），数据库系统（DBS）和数据库管理系统（DBMS）三者之间的关系是？\n@[](2)\n\nA. DBS包括DB和DBMS\nB. DBMS包括DB和DBS\nC. DB包括DBS和DBMS\nD. DBS就是DB，也就是DBMS",
+        "type": "MULTIPLE_CHOICE",
+        "author": "黄淑伟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1214820560205717504",
+        "description": "数据库（DB），数据库系统（DBS）和数据库管理系统（DBMS）三者之间的关系是？",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260494",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "SQL语言通常称为( )。",
+      "content": "SQL语言通常称为(  )。",
+      "title": "SQL语言通常称为 ____ 。",
+      "options": [
+        "结构化查询语言",
+        "结构化控制语言",
+        "结构化定义语言",
+        "结构化操纵语言"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260494",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "结构化查询语言",
+              "结构化控制语言",
+              "结构化定义语言",
+              "结构化操纵语言"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "SQL语言通常称为 ____ 。",
+        "content": "SQL语言通常称为(  )。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wyf",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1803674793764564992",
+        "description": "SQL语言通常称为(  )。",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "99",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436614066185",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "负责数据库物理结构与逻辑结构定义和修改的人员是______。 @[](2) A. 专业用户 B. 应用程序员 C. 最终用户 D. 数据库管理员(DBA)",
+      "content": "负责数据库物理结构与逻辑结构定义和修改的人员是______。   @[](2)\n\nA. 专业用户\nB. 应用程序员\nC. 最终用户\nD. 数据库管理员(DBA)",
+      "title": "负责数据库物理结构与逻辑结构定义和修改的人员是______。   ",
+      "options": [
+        "专业用户",
+        "应用程序员",
+        "最终用户",
+        "数据库管理员(DBA)"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436614066185",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "专业用户",
+              "应用程序员",
+              "最终用户",
+              "数据库管理员(DBA)"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "负责数据库物理结构与逻辑结构定义和修改的人员是______。   ",
+        "content": "负责数据库物理结构与逻辑结构定义和修改的人员是______。   @[](2)\n\nA. 专业用户\nB. 应用程序员\nC. 最终用户\nD. 数据库管理员(DBA)\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "孙晨霞",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1235762074421067776",
+        "description": "负责数据库物理结构与逻辑结构定义和修改的人员是______。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436618260489",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "在学生表中，性别字段设置了默认值为“男”，若插入时不指定该字段的值，则会：",
+      "options": [
+        "报错",
+        "插入“男”",
+        "插入空值",
+        "插入随机值"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2121877436618260489",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": true,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "报错",
+              "插入“男”",
+              "插入空值",
+              "插入随机值"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在学生表中，性别字段设置了默认值为“男”，若插入时不指定该字段的值，则会：",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1965575204665176064",
+        "description": "在学生表中，性别字段设置了默认值为“男”，若插入时不指定该字段的值，则会：",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436622454786",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "某公司欲设计如下需求的人事管理系统。 该公司某部门下设一定人数的岗位，岗位在多个部门间可重复设置。职工就职某个部门后需要进行多门相关课程的培训。课程培训采用线上授课方式，每期培训课程具有统一的培训日期，培训成绩合格才允许结业。课程培训后，职工还需要进行进行技能考核，每期考核具有统一的考核日期、考核地点，并出具成绩。成绩合格方可具备该技能相对应的技能等级。职工将根据技能考核后具备的技能等级授聘岗位，相同岗位可聘任多名职工，但每名职工只能授聘于一个岗位。职工受聘岗位后，具有相应的工资。工资将包含基本工资，级别工资，养老金，公积金，纳税金额。公司还制定了一系列的奖惩机制，针对不同的奖惩项目设立了不同的奖惩金额，且要记录奖惩日期。 ![PTA-ER模型人事管理-ER-题目.jpg](~/5e932a40-e6f7-4cb2-962a-04f2143de4a5.jpg) 请按照语义描述，将上述ER模型补充完整。（说明：图中带有下划线的属性为该实体的主键；ER图中多端联系只能用m或n表示，例如 1:m 1:n m:n） 【填空1】 【填空2】 【填空3】 【填空4】 【填空5】 【填空6】 【填空7】 【填空8】 填空位置：________、________、________、________、________、________、________、________",
+      "content": "某公司欲设计如下需求的人事管理系统。\n\n该公司某部门下设一定人数的岗位，岗位在多个部门间可重复设置。职工就职某个部门后需要进行多门相关课程的培训。课程培训采用线上授课方式，每期培训课程具有统一的培训日期，培训成绩合格才允许结业。课程培训后，职工还需要进行进行技能考核，每期考核具有统一的考核日期、考核地点，并出具成绩。成绩合格方可具备该技能相对应的技能等级。职工将根据技能考核后具备的技能等级授聘岗位，相同岗位可聘任多名职工，但每名职工只能授聘于一个岗位。职工受聘岗位后，具有相应的工资。工资将包含基本工资，级别工资，养老金，公积金，纳税金额。公司还制定了一系列的奖惩机制，针对不同的奖惩项目设立了不同的奖惩金额，且要记录奖惩日期。\n\n![PTA-ER模型人事管理-ER-题目.jpg](~/5e932a40-e6f7-4cb2-962a-04f2143de4a5.jpg)\n\n请按照语义描述，将上述ER模型补充完整。（说明：图中带有下划线的属性为该实体的主键；ER图中多端联系只能用m或n表示，例如 1:m 1:n m:n）\n\n【填空1】   【填空2】   【填空3】     【填空4】   \n\n【填空5】  【填空6】  【填空7】    【填空8】\n\n填空位置：________、________、________、________、________、________、________、________",
+      "title": "某公司欲设计如下需求的人事管理系统。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/5e932a40-e6f7-4cb2-962a-04f2143de4a5.jpg",
+          "markdownPath": "~/5e932a40-e6f7-4cb2-962a-04f2143de4a5.jpg",
+          "location": "content",
+          "index": 318
+        },
+        {
+          "url": "https://images.ptausercontent.com/5e932a40-e6f7-4cb2-962a-04f2143de4a5.jpg",
+          "markdownPath": "~/5e932a40-e6f7-4cb2-962a-04f2143de4a5.jpg",
+          "location": "description",
+          "index": 318
+        }
+      ],
+      "score": 16,
+      "apiData": {
+        "id": "2121877436622454786",
+        "label": "",
+        "score": 16,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 470,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 478,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 487,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 496,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 506,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 513,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 521,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 530,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某公司欲设计如下需求的人事管理系统。",
+        "content": "某公司欲设计如下需求的人事管理系统。\n\n该公司某部门下设一定人数的岗位，岗位在多个部门间可重复设置。职工就职某个部门后需要进行多门相关课程的培训。课程培训采用线上授课方式，每期培训课程具有统一的培训日期，培训成绩合格才允许结业。课程培训后，职工还需要进行进行技能考核，每期考核具有统一的考核日期、考核地点，并出具成绩。成绩合格方可具备该技能相对应的技能等级。职工将根据技能考核后具备的技能等级授聘岗位，相同岗位可聘任多名职工，但每名职工只能授聘于一个岗位。职工受聘岗位后，具有相应的工资。工资将包含基本工资，级别工资，养老金，公积金，纳税金额。公司还制定了一系列的奖惩机制，针对不同的奖惩项目设立了不同的奖惩金额，且要记录奖惩日期。\n\n![PTA-ER模型人事管理-ER-题目.jpg](~/5e932a40-e6f7-4cb2-962a-04f2143de4a5.jpg)\n\n请按照语义描述，将上述ER模型补充完整。（说明：图中带有下划线的属性为该实体的主键；ER图中多端联系只能用m或n表示，例如 1:m 1:n m:n）\n\n【填空1】   【填空2】   【填空3】     【填空4】   \n\n【填空5】  【填空6】  【填空7】    【填空8】 \n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "张悦",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1400715355180539904",
+        "description": "某公司欲设计如下需求的人事管理系统。\n\n该公司某部门下设一定人数的岗位，岗位在多个部门间可重复设置。职工就职某个部门后需要进行多门相关课程的培训。课程培训采用线上授课方式，每期培训课程具有统一的培训日期，培训成绩合格才允许结业。课程培训后，职工还需要进行进行技能考核，每期考核具有统一的考核日期、考核地点，并出具成绩。成绩合格方可具备该技能相对应的技能等级。职工将根据技能考核后具备的技能等级授聘岗位，相同岗位可聘任多名职工，但每名职工只能授聘于一个岗位。职工受聘岗位后，具有相应的工资。工资将包含基本工资，级别工资，养老金，公积金，纳税金额。公司还制定了一系列的奖惩机制，针对不同的奖惩项目设立了不同的奖惩金额，且要记录奖惩日期。\n\n![PTA-ER模型人事管理-ER-题目.jpg](~/5e932a40-e6f7-4cb2-962a-04f2143de4a5.jpg)\n\n请按照语义描述，将上述ER模型补充完整。（说明：图中带有下划线的属性为该实体的主键；ER图中多端联系只能用m或n表示，例如 1:m 1:n m:n）\n\n【填空1】   【填空2】   【填空3】     【填空4】   \n\n【填空5】  【填空6】  【填空7】    【填空8】 \n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436622454789",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "按题目要求填写SQL语句，题目将用到以下表： 读者表（readers）用于记录读者数据，书籍表（books）用于记录书籍数据，借阅表（borrow）用于记录读者借阅书籍的数据。 读者表：<br>![1de6927603b9a490c4e48516659a0000.png](~/84546c34-1e03-4527-987e-bdcc438312e3.png \"1de6927603b9a490c4e48516659a0000.png\") 书籍表：<br>![f51afe83917bb7125f13eaf8296f7116.png](~/a0b50a8f-e972-4e0f-9ad1-f2b5572097c1.png \"f51afe83917bb7125f13eaf8296f7116.png\") 借阅表：<br>![81b69750be4a1eb00a6e086c54c8966e.png](~/494877c4-14e9-4591-bb0d-bcaa0d7e1375.png \"81b69750be4a1eb00a6e086c54c8966e.png\") 题目：为borrow表添加外键约束。 注意：填写时要么都小写，要么都大写，使用英文符号，单词之间一个空格分隔不要多加。 代码如下： borrow FOREIGN KEY (rno) REFERENCES , add FOREIGN KEY () REFERENCES books(bno); 填空位置：________、________、________、________",
+      "content": "按题目要求填写SQL语句，题目将用到以下表：\n\n读者表（readers）用于记录读者数据，书籍表（books）用于记录书籍数据，借阅表（borrow）用于记录读者借阅书籍的数据。\n\n读者表：<br>![1de6927603b9a490c4e48516659a0000.png](~/84546c34-1e03-4527-987e-bdcc438312e3.png \"1de6927603b9a490c4e48516659a0000.png\")\n\n书籍表：<br>![f51afe83917bb7125f13eaf8296f7116.png](~/a0b50a8f-e972-4e0f-9ad1-f2b5572097c1.png \"f51afe83917bb7125f13eaf8296f7116.png\")\n\n借阅表：<br>![81b69750be4a1eb00a6e086c54c8966e.png](~/494877c4-14e9-4591-bb0d-bcaa0d7e1375.png \"81b69750be4a1eb00a6e086c54c8966e.png\")\n\n题目：为borrow表添加外键约束。\n\n注意：填写时要么都小写，要么都大写，使用英文符号，单词之间一个空格分隔不要多加。\n\n代码如下：\n\n borrow\n\n FOREIGN KEY (rno) REFERENCES ,\n\nadd FOREIGN KEY () REFERENCES books(bno);\n\n填空位置：________、________、________、________",
+      "title": "为borrow表添加外键",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        },
+        {
+          "url": "https://images.ptausercontent.com/84546c34-1e03-4527-987e-bdcc438312e3.png",
+          "markdownPath": "~/84546c34-1e03-4527-987e-bdcc438312e3.png",
+          "location": "description",
+          "index": 99
+        },
+        {
+          "url": "https://images.ptausercontent.com/a0b50a8f-e972-4e0f-9ad1-f2b5572097c1.png",
+          "markdownPath": "~/a0b50a8f-e972-4e0f-9ad1-f2b5572097c1.png",
+          "location": "description",
+          "index": 231
+        },
+        {
+          "url": "https://images.ptausercontent.com/494877c4-14e9-4591-bb0d-bcaa0d7e1375.png",
+          "markdownPath": "~/494877c4-14e9-4591-bb0d-bcaa0d7e1375.png",
+          "location": "description",
+          "index": 363
+        }
+      ],
+      "score": 8,
+      "apiData": {
+        "id": "2121877436622454789",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "blankLength": 25,
+            "blanks": [
+              {
+                "index": 556,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 565,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 595,
+                "multipleLine": false,
+                "length": 12,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 615,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": true,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "为borrow表添加外键",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "ALTER TABLE borrow\n\nADD FOREIGN KEY (rno) REFERENCES readers(rno),\n\nadd FOREIGN KEY (bno) REFERENCES books(bno);",
+        "problemSetId": "2121877436559540224",
+        "problemId": "2121812406472060928",
+        "description": "按题目要求填写SQL语句，题目将用到以下表：\n\n读者表（readers）用于记录读者数据，书籍表（books）用于记录书籍数据，借阅表（borrow）用于记录读者借阅书籍的数据。\n\n读者表：<br>![1de6927603b9a490c4e48516659a0000.png](~/84546c34-1e03-4527-987e-bdcc438312e3.png \"1de6927603b9a490c4e48516659a0000.png\")\n\n书籍表：<br>![f51afe83917bb7125f13eaf8296f7116.png](~/a0b50a8f-e972-4e0f-9ad1-f2b5572097c1.png \"f51afe83917bb7125f13eaf8296f7116.png\")\n\n借阅表：<br>![81b69750be4a1eb00a6e086c54c8966e.png](~/494877c4-14e9-4591-bb0d-bcaa0d7e1375.png \"81b69750be4a1eb00a6e086c54c8966e.png\")\n\n题目：为borrow表添加外键约束。\n\n注意：填写时要么都小写，要么都大写，使用英文符号，单词之间一个空格分隔不要多加。\n\n代码如下：\n\n borrow\n\n FOREIGN KEY (rno) REFERENCES ,\n\nadd FOREIGN KEY () REFERENCES books(bno);",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2121877436622454790",
+      "number": 1,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n检索出```orders```表中订货数量不小于20的订单编号，供货商编号，按照订单日期降序排列。\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n\n```\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n### 输出样例:\n\n| OrdNo | Sid  |\n| ----- | ---- |\n| 2     | S02  |\n| 3     | S03  |\n| 1     | S01  |",
+      "content": "本题目要求编写SQL语句，\n检索出```orders```表中订货数量不小于20的订单编号，供货商编号，按照订单日期降序排列。\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n\n```\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n### 输出样例:\n\n| OrdNo | Sid  |\n| ----- | ---- |\n| 2     | S02  |\n| 3     | S03  |\n| 1     | S01  |",
+      "hasStatement": true,
+      "title": "查询订货数量不小于20的订单编号，供货商编号，按照订单日期降序排列",
+      "options": [],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2121877436622454790",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": true,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `orders` (\n  `OrdNo` int(11),\n  `Sid` varchar(10),\n  `Eid` varchar(10),\n  `Pid` varchar(20),\n  `Price` decimal(10,2),\n  `QTY` int(11),\n  `ordDate` date\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 3,
+                "isPublic": false
+              },
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 2,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `orders` (\n  `OrdNo` int(11),\n  `Sid` varchar(10)\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "QUERY",
+            "permissions": [
+              "SELECT"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "查询订货数量不小于20的订单编号，供货商编号，按照订单日期降序排列",
+        "content": "本题目要求编写SQL语句，\n检索出```orders```表中订货数量不小于20的订单编号，供货商编号，按照订单日期降序排列。\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n\n```\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n### 输出样例:\n\n| OrdNo | Sid  |\n| ----- | ---- |\n| 2     | S02  |\n| 3     | S03  |\n| 1     | S01  |\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "浙大城院数据库课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1503198206048137216",
+        "description": "本题目要求编写SQL语句，\n检索出```orders```表中订货数量不小于20的订单编号，供货商编号，按照订单日期降序排列。\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n\n```\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n### 输出样例:\n\n| OrdNo | Sid  |\n| ----- | ---- |\n| 2     | S02  |\n| 3     | S03  |\n| 1     | S01  |\n\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "2",
+        "hideFromExaminee": false,
+        "number": 1,
+        "examLabel": "R10-1"
+      }
+    },
+    {
+      "id": "2121877436622454794",
+      "number": 2,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，查询统计每个班级的人数，显示班级编号，人数（Num），并按人数降序排列。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.学生表：student\n######  表结构\n![student-1.png](~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png)\n######  表数据\n![student-2.png](~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png)\n##### ===>样例输出：\n![37.png](~/1f84690c-a016-4d51-813d-04c2083f8223.png)",
+      "content": "本题目要求编写SQL语句，查询统计每个班级的人数，显示班级编号，人数（Num），并按人数降序排列。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.学生表：student\n######  表结构\n![student-1.png](~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png)\n######  表数据\n![student-2.png](~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png)\n##### ===>样例输出：\n![37.png](~/1f84690c-a016-4d51-813d-04c2083f8223.png)",
+      "hasStatement": true,
+      "title": "37.统计每个班级的人数，显示班级编号，人数（Num），并按人数降序排列",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/83dc7b69-e20f-4437-9153-044b5dcc1c41.png",
+          "markdownPath": "~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png",
+          "location": "content",
+          "index": 329
+        },
+        {
+          "url": "https://images.ptausercontent.com/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png",
+          "markdownPath": "~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png",
+          "location": "content",
+          "index": 402
+        },
+        {
+          "url": "https://images.ptausercontent.com/1f84690c-a016-4d51-813d-04c2083f8223.png",
+          "markdownPath": "~/1f84690c-a016-4d51-813d-04c2083f8223.png",
+          "location": "content",
+          "index": 479
+        },
+        {
+          "url": "https://images.ptausercontent.com/83dc7b69-e20f-4437-9153-044b5dcc1c41.png",
+          "markdownPath": "~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png",
+          "location": "description",
+          "index": 329
+        },
+        {
+          "url": "https://images.ptausercontent.com/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png",
+          "markdownPath": "~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png",
+          "location": "description",
+          "index": 402
+        },
+        {
+          "url": "https://images.ptausercontent.com/1f84690c-a016-4d51-813d-04c2083f8223.png",
+          "markdownPath": "~/1f84690c-a016-4d51-813d-04c2083f8223.png",
+          "location": "description",
+          "index": 479
+        }
+      ],
+      "score": 5,
+      "apiData": {
+        "id": "2121877436622454794",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": true,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `student`  (\n  `SId` char(9),\n  `GId` char(2),\n  `SName` char(8),\n  `SSexy` char(2),\n  `SBdate` date,\n  `STele` char(11)\n) \n",
+            "cases": {
+              "test": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `student`  (\n  `GId` char(2),\n  `Num` int(11)\n) \n",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "QUERY",
+            "permissions": [
+              "SELECT"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "37.统计每个班级的人数，显示班级编号，人数（Num），并按人数降序排列",
+        "content": "本题目要求编写SQL语句，查询统计每个班级的人数，显示班级编号，人数（Num），并按人数降序排列。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.学生表：student\n######  表结构\n![student-1.png](~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png)\n######  表数据\n![student-2.png](~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png)\n##### ===>样例输出：\n![37.png](~/1f84690c-a016-4d51-813d-04c2083f8223.png)\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "宋光慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1618799927793102848",
+        "description": "本题目要求编写SQL语句，查询统计每个班级的人数，显示班级编号，人数（Num），并按人数降序排列。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.学生表：student\n######  表结构\n![student-1.png](~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png)\n######  表数据\n![student-2.png](~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png)\n##### ===>样例输出：\n![37.png](~/1f84690c-a016-4d51-813d-04c2083f8223.png)\n",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false,
+        "number": 2,
+        "examLabel": "R10-2"
+      }
+    },
+    {
+      "id": "2121877436622454797",
+      "number": 3,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\\\n检索出`sc`表、`course`表中选修课名中含有“电子”两个字的课程且成绩在60分以下的学生学号及成绩。\n\n提示：请使用嵌套查询语句作答。\n\n### **表结构:**\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\nCREATE TABLE course (\n cno char(7) ,\n cname varchar(20) NOT NULL,\n  cpno char(7),\n  ccredit int NOT NULL,\n  PRIMARY KEY (cno)\n) ;\n\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n score decimal(4,1),\n point decimal(2,1),\n PRIMARY KEY (sno,cno)\n) ;\n```\n\n### **表样例**\n\n请在这里给出上述表结构对应的表样例。例如\n\n`course`表：\n\n| cno | cname | cpno | ccredit |\n| ----- | ----- | ----- | ----- |\n| 0000002 | C语言基础 | 0000027 | 9 |\n| 0000003 | Linux操作系统 | 0000013 | 5 |\n| 0000004 | C#程序设计 | 0000002 | 6 |\n| 0000008 | 电子商务 | 000027 | 4 |\n\n`sc`表：\n\n| sno | cno | score | point |\n| ----- | ----- | ----- | ----- |\n| 1311104 | 0000011 | 53\\.0 | 0\\.0 |\n| 1311104 | 0000027 | 80\\.0 | 1\\.0 |\n| 1311105 | 0000027 | 84\\.0 | 1\\.0 |\n| 1711101 | 0000008 | 51\\.0 | 0\\.0 |\n\n### **输出样例:**\n\n请在这里给出输出样例。例如：\n\n| sno | score |\n| ----- | ----- |\n| 1711101 | 51\\.0 |",
+      "content": "本题目要求编写SQL语句，\\\n检索出`sc`表、`course`表中选修课名中含有“电子”两个字的课程且成绩在60分以下的学生学号及成绩。\n\n提示：请使用嵌套查询语句作答。\n\n### **表结构:**\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\nCREATE TABLE course (\n cno char(7) ,\n cname varchar(20) NOT NULL,\n  cpno char(7),\n  ccredit int NOT NULL,\n  PRIMARY KEY (cno)\n) ;\n\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n score decimal(4,1),\n point decimal(2,1),\n PRIMARY KEY (sno,cno)\n) ;\n```\n\n### **表样例**\n\n请在这里给出上述表结构对应的表样例。例如\n\n`course`表：\n\n| cno | cname | cpno | ccredit |\n| ----- | ----- | ----- | ----- |\n| 0000002 | C语言基础 | 0000027 | 9 |\n| 0000003 | Linux操作系统 | 0000013 | 5 |\n| 0000004 | C#程序设计 | 0000002 | 6 |\n| 0000008 | 电子商务 | 000027 | 4 |\n\n`sc`表：\n\n| sno | cno | score | point |\n| ----- | ----- | ----- | ----- |\n| 1311104 | 0000011 | 53\\.0 | 0\\.0 |\n| 1311104 | 0000027 | 80\\.0 | 1\\.0 |\n| 1311105 | 0000027 | 84\\.0 | 1\\.0 |\n| 1711101 | 0000008 | 51\\.0 | 0\\.0 |\n\n### **输出样例:**\n\n请在这里给出输出样例。例如：\n\n| sno | score |\n| ----- | ----- |\n| 1711101 | 51\\.0 |",
+      "hasStatement": true,
+      "title": "查询选修课名中含有“电子”两个字的课程且成绩在60分以下的学生学号及成绩",
+      "options": [],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2121877436622454797",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": true,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE course (\n cno char(7) ,\n cname varchar(20) NOT NULL,\n  cpno char(7),\n  ccredit int NOT NULL,\n  PRIMARY KEY (cno)\n) ;\n\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n score decimal(4,1),\n point decimal(2,1),\n PRIMARY KEY (sno,cno)\n) ;",
+            "cases": {
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE sc (\n sno char(7) ,\n score decimal(4,1)\n) ;",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "QUERY",
+            "permissions": [
+              "SELECT"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "查询选修课名中含有“电子”两个字的课程且成绩在60分以下的学生学号及成绩",
+        "content": "本题目要求编写SQL语句，\\\n检索出`sc`表、`course`表中选修课名中含有“电子”两个字的课程且成绩在60分以下的学生学号及成绩。\n\n提示：请使用嵌套查询语句作答。\n\n### **表结构:**\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\nCREATE TABLE course (\n cno char(7) ,\n cname varchar(20) NOT NULL,\n  cpno char(7),\n  ccredit int NOT NULL,\n  PRIMARY KEY (cno)\n) ;\n\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n score decimal(4,1),\n point decimal(2,1),\n PRIMARY KEY (sno,cno)\n) ;\n```\n\n### **表样例**\n\n请在这里给出上述表结构对应的表样例。例如\n\n`course`表：\n\n| cno | cname | cpno | ccredit |\n| ----- | ----- | ----- | ----- |\n| 0000002 | C语言基础 | 0000027 | 9 |\n| 0000003 | Linux操作系统 | 0000013 | 5 |\n| 0000004 | C#程序设计 | 0000002 | 6 |\n| 0000008 | 电子商务 | 000027 | 4 |\n\n`sc`表：\n\n| sno | cno | score | point |\n| ----- | ----- | ----- | ----- |\n| 1311104 | 0000011 | 53\\.0 | 0\\.0 |\n| 1311104 | 0000027 | 80\\.0 | 1\\.0 |\n| 1311105 | 0000027 | 84\\.0 | 1\\.0 |\n| 1711101 | 0000008 | 51\\.0 | 0\\.0 |\n\n### **输出样例:**\n\n请在这里给出输出样例。例如：\n\n| sno | score |\n| ----- | ----- |\n| 1711101 | 51\\.0 |\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1684386630838165504",
+        "description": "本题目要求编写SQL语句，\\\n检索出`sc`表、`course`表中选修课名中含有“电子”两个字的课程且成绩在60分以下的学生学号及成绩。\n\n提示：请使用嵌套查询语句作答。\n\n### **表结构:**\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\nCREATE TABLE course (\n cno char(7) ,\n cname varchar(20) NOT NULL,\n  cpno char(7),\n  ccredit int NOT NULL,\n  PRIMARY KEY (cno)\n) ;\n\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n score decimal(4,1),\n point decimal(2,1),\n PRIMARY KEY (sno,cno)\n) ;\n```\n\n### **表样例**\n\n请在这里给出上述表结构对应的表样例。例如\n\n`course`表：\n\n| cno | cname | cpno | ccredit |\n| ----- | ----- | ----- | ----- |\n| 0000002 | C语言基础 | 0000027 | 9 |\n| 0000003 | Linux操作系统 | 0000013 | 5 |\n| 0000004 | C#程序设计 | 0000002 | 6 |\n| 0000008 | 电子商务 | 000027 | 4 |\n\n`sc`表：\n\n| sno | cno | score | point |\n| ----- | ----- | ----- | ----- |\n| 1311104 | 0000011 | 53\\.0 | 0\\.0 |\n| 1311104 | 0000027 | 80\\.0 | 1\\.0 |\n| 1311105 | 0000027 | 84\\.0 | 1\\.0 |\n| 1711101 | 0000008 | 51\\.0 | 0\\.0 |\n\n### **输出样例:**\n\n请在这里给出输出样例。例如：\n\n| sno | score |\n| ----- | ----- |\n| 1711101 | 51\\.0 |\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false,
+        "number": 3,
+        "examLabel": "R10-3"
+      }
+    },
+    {
+      "id": "2121877436622454798",
+      "number": 4,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "查询和李勇专业相同的其他学生信息\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\ncreate table if not exists Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );\n\n```\n\n### 表样例\n\n```Student```表：\n\n![2a45e8d323a58f77efa1256e949f148.png](~/5fcfc05a-602d-4038-90d2-be184bb5fa4d.png)\n\n\n### 输出样例:\n![1710602924042.png](~/e7ed67a3-7afd-4ffd-87f7-ddaa4883d2d7.png)",
+      "content": "查询和李勇专业相同的其他学生信息\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\ncreate table if not exists Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );\n\n```\n\n### 表样例\n\n```Student```表：\n\n![2a45e8d323a58f77efa1256e949f148.png](~/5fcfc05a-602d-4038-90d2-be184bb5fa4d.png)\n\n\n### 输出样例:\n![1710602924042.png](~/e7ed67a3-7afd-4ffd-87f7-ddaa4883d2d7.png)",
+      "hasStatement": true,
+      "title": "查询和李勇专业相同的其他学生信息",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/5fcfc05a-602d-4038-90d2-be184bb5fa4d.png",
+          "markdownPath": "~/5fcfc05a-602d-4038-90d2-be184bb5fa4d.png",
+          "location": "content",
+          "index": 309
+        },
+        {
+          "url": "https://images.ptausercontent.com/e7ed67a3-7afd-4ffd-87f7-ddaa4883d2d7.png",
+          "markdownPath": "~/e7ed67a3-7afd-4ffd-87f7-ddaa4883d2d7.png",
+          "location": "content",
+          "index": 404
+        },
+        {
+          "url": "https://images.ptausercontent.com/5fcfc05a-602d-4038-90d2-be184bb5fa4d.png",
+          "markdownPath": "~/5fcfc05a-602d-4038-90d2-be184bb5fa4d.png",
+          "location": "description",
+          "index": 309
+        },
+        {
+          "url": "https://images.ptausercontent.com/e7ed67a3-7afd-4ffd-87f7-ddaa4883d2d7.png",
+          "markdownPath": "~/e7ed67a3-7afd-4ffd-87f7-ddaa4883d2d7.png",
+          "location": "description",
+          "index": 404
+        }
+      ],
+      "score": 5,
+      "apiData": {
+        "id": "2121877436622454798",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": true,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": " create table if not exists Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );",
+            "cases": {
+              "test": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "  create table if not exists Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": true,
+            "showDiff": false,
+            "sqlProblemType": "QUERY",
+            "permissions": [
+              "SELECT"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "查询和李勇专业相同的其他学生信息",
+        "content": "查询和李勇专业相同的其他学生信息\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\ncreate table if not exists Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );\n\n```\n\n### 表样例\n\n```Student```表：\n\n![2a45e8d323a58f77efa1256e949f148.png](~/5fcfc05a-602d-4038-90d2-be184bb5fa4d.png)\n\n\n### 输出样例:\n![1710602924042.png](~/e7ed67a3-7afd-4ffd-87f7-ddaa4883d2d7.png)\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "李翔坤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1769023038610411520",
+        "description": "查询和李勇专业相同的其他学生信息\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\ncreate table if not exists Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );\n\n```\n\n### 表样例\n\n```Student```表：\n\n![2a45e8d323a58f77efa1256e949f148.png](~/5fcfc05a-602d-4038-90d2-be184bb5fa4d.png)\n\n\n### 输出样例:\n![1710602924042.png](~/e7ed67a3-7afd-4ffd-87f7-ddaa4883d2d7.png)\n",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1317074433044500480",
+        "hideFromExaminee": false,
+        "number": 4,
+        "examLabel": "R10-4"
+      }
+    },
+    {
+      "id": "2121877436626649089",
+      "number": 5,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写嵌套查询SQL语句，\n查询’A01’仓库中的职工中比’A02’任意一个职工薪水少的职工编号与姓名。\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\n\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n| 0022 | 王强  | A02  |  5600  |\n| 0023 | 李军  |      |  5000  |\n| 0031 | 王林  |      |  3500  |\n\n### 输出样例:\n\n| Eid | EName \n| ---- | ---- |\n| 0010 | 张三  |\n| 0011 | 刘勇  |",
+      "content": "本题目要求编写嵌套查询SQL语句，\n查询’A01’仓库中的职工中比’A02’任意一个职工薪水少的职工编号与姓名。\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\n\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n| 0022 | 王强  | A02  |  5600  |\n| 0023 | 李军  |      |  5000  |\n| 0031 | 王林  |      |  3500  |\n\n### 输出样例:\n\n| Eid | EName \n| ---- | ---- |\n| 0010 | 张三  |\n| 0011 | 刘勇  |",
+      "hasStatement": true,
+      "title": "查询’A01’仓库中的职工中比’A02’任意一个职工薪水少的职工编号与姓名",
+      "options": [],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2121877436626649089",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": true,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `employee` (\n  `Eid` varchar(10),\n  `EName` varchar(30),\n  `Wno` varchar(10),\n  `Salary` int(11)\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `A` (\n  `Eid` varchar(10),\n  `EName` varchar(30)\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "QUERY",
+            "permissions": [
+              "SELECT"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "查询’A01’仓库中的职工中比’A02’任意一个职工薪水少的职工编号与姓名",
+        "content": "本题目要求编写嵌套查询SQL语句，\n查询’A01’仓库中的职工中比’A02’任意一个职工薪水少的职工编号与姓名。\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\n\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n| 0022 | 王强  | A02  |  5600  |\n| 0023 | 李军  |      |  5000  |\n| 0031 | 王林  |      |  3500  |\n\n### 输出样例:\n\n| Eid | EName \n| ---- | ---- |\n| 0010 | 张三  |\n| 0011 | 刘勇  |\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "浙大城院数据库课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1506261546765070336",
+        "description": "本题目要求编写嵌套查询SQL语句，\n查询’A01’仓库中的职工中比’A02’任意一个职工薪水少的职工编号与姓名。\n\n提示：请使用SELECT语句作答。\n\n### 表结构:\n\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\n\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n| 0022 | 王强  | A02  |  5600  |\n| 0023 | 李军  |      |  5000  |\n| 0031 | 王林  |      |  3500  |\n\n### 输出样例:\n\n| Eid | EName \n| ---- | ---- |\n| 0010 | 张三  |\n| 0011 | 刘勇  |\n",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "2",
+        "hideFromExaminee": false,
+        "number": 5,
+        "examLabel": "R10-5"
+      }
+    },
+    {
+      "id": "2121877436626649093",
+      "number": 6,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "### 题干:\n\n本题目要求编写INSERT语句， 在recorder表中，为编号号为C008的会员添加以下销售记录。购买G001商品，数量是3。 购买G002商品，数量是1。日期暂时为空值。\n注意：每条INSERT语句应以\"；\"结束。\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE customer(<br>\ncid CHAR(4) PRIMARY KEY,<br>\ncname VARCHAR(20) NOT NULL,<br>\nsex CHAR(1) DEFAULT '女',<br>\nphone CHAR(11) UNIQUE<br>\n);<br>\nCREATE TABLE good(<br>\ngid CHAR(4) PRIMARY KEY,<br>\ngname VARCHAR(40) NOT NULL,<br>\nprice FLOAT(10,2),<br>\nstock INT<br>\n);<br>\nCREATE TABLE recorder(<br>\nid INT PRIMARY KEY  AUTO_INCREMENT,<br>\ncid CHAR(4),<br>\ngid CHAR(4),<br>\nquantity INT NOT NULL,<br>\nsale_date DATETIME,<br>\nCONSTRAINT recorder_cid_fk FOREIGN KEY (cid) REFERENCES customer(cid),<br>\nCONSTRAINT recorder_gid_fk FOREIGN KEY (gid) REFERENCES good(gid)<br>\n);<br>\n### 表样例\n上述表结构对应的表样例：\n\n```recorder```表：\n\n![recorder.png](~/85a72a62-23c6-4ed6-a70f-e71ae85d0e97.png)\n\n### 输出样例:\n输出样例：\n\n\n![4-7.png](~/3e1ee178-5e8b-4029-8c13-ea9c1c6cd286.png)",
+      "content": "### 题干:\n\n本题目要求编写INSERT语句， 在recorder表中，为编号号为C008的会员添加以下销售记录。购买G001商品，数量是3。 购买G002商品，数量是1。日期暂时为空值。\n注意：每条INSERT语句应以\"；\"结束。\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE customer(<br>\ncid CHAR(4) PRIMARY KEY,<br>\ncname VARCHAR(20) NOT NULL,<br>\nsex CHAR(1) DEFAULT '女',<br>\nphone CHAR(11) UNIQUE<br>\n);<br>\nCREATE TABLE good(<br>\ngid CHAR(4) PRIMARY KEY,<br>\ngname VARCHAR(40) NOT NULL,<br>\nprice FLOAT(10,2),<br>\nstock INT<br>\n);<br>\nCREATE TABLE recorder(<br>\nid INT PRIMARY KEY  AUTO_INCREMENT,<br>\ncid CHAR(4),<br>\ngid CHAR(4),<br>\nquantity INT NOT NULL,<br>\nsale_date DATETIME,<br>\nCONSTRAINT recorder_cid_fk FOREIGN KEY (cid) REFERENCES customer(cid),<br>\nCONSTRAINT recorder_gid_fk FOREIGN KEY (gid) REFERENCES good(gid)<br>\n);<br>\n### 表样例\n上述表结构对应的表样例：\n\n```recorder```表：\n\n![recorder.png](~/85a72a62-23c6-4ed6-a70f-e71ae85d0e97.png)\n\n### 输出样例:\n输出样例：\n\n\n![4-7.png](~/3e1ee178-5e8b-4029-8c13-ea9c1c6cd286.png)",
+      "hasStatement": true,
+      "title": "添加销售记录。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/85a72a62-23c6-4ed6-a70f-e71ae85d0e97.png",
+          "markdownPath": "~/85a72a62-23c6-4ed6-a70f-e71ae85d0e97.png",
+          "location": "content",
+          "index": 771
+        },
+        {
+          "url": "https://images.ptausercontent.com/3e1ee178-5e8b-4029-8c13-ea9c1c6cd286.png",
+          "markdownPath": "~/3e1ee178-5e8b-4029-8c13-ea9c1c6cd286.png",
+          "location": "content",
+          "index": 850
+        },
+        {
+          "url": "https://images.ptausercontent.com/85a72a62-23c6-4ed6-a70f-e71ae85d0e97.png",
+          "markdownPath": "~/85a72a62-23c6-4ed6-a70f-e71ae85d0e97.png",
+          "location": "description",
+          "index": 771
+        },
+        {
+          "url": "https://images.ptausercontent.com/3e1ee178-5e8b-4029-8c13-ea9c1c6cd286.png",
+          "markdownPath": "~/3e1ee178-5e8b-4029-8c13-ea9c1c6cd286.png",
+          "location": "description",
+          "index": 850
+        }
+      ],
+      "score": 5,
+      "apiData": {
+        "id": "2121877436626649093",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": true,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE recorder(\nid INT PRIMARY KEY  AUTO_INCREMENT,\ncid CHAR(4),\ngid CHAR(4),\nquantity INT NOT NULL,\nsale_date DATETIME\n);",
+            "cases": {
+              "4-7": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE recorder(\nid INT PRIMARY KEY  AUTO_INCREMENT,\ncid CHAR(4),\ngid CHAR(4),\nquantity INT NOT NULL,\nsale_date DATETIME\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "INSERT"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "添加销售记录。",
+        "content": "### 题干:\n\n本题目要求编写INSERT语句， 在recorder表中，为编号号为C008的会员添加以下销售记录。购买G001商品，数量是3。 购买G002商品，数量是1。日期暂时为空值。\n注意：每条INSERT语句应以\"；\"结束。\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE customer(<br>\ncid CHAR(4) PRIMARY KEY,<br>\ncname VARCHAR(20) NOT NULL,<br>\nsex CHAR(1) DEFAULT '女',<br>\nphone CHAR(11) UNIQUE<br>\n);<br>\nCREATE TABLE good(<br>\ngid CHAR(4) PRIMARY KEY,<br>\ngname VARCHAR(40) NOT NULL,<br>\nprice FLOAT(10,2),<br>\nstock INT<br>\n);<br>\nCREATE TABLE recorder(<br>\nid INT PRIMARY KEY  AUTO_INCREMENT,<br>\ncid CHAR(4),<br>\ngid CHAR(4),<br>\nquantity INT NOT NULL,<br>\nsale_date DATETIME,<br>\nCONSTRAINT recorder_cid_fk FOREIGN KEY (cid) REFERENCES customer(cid),<br>\nCONSTRAINT recorder_gid_fk FOREIGN KEY (gid) REFERENCES good(gid)<br>\n);<br>\n### 表样例\n上述表结构对应的表样例：\n\n```recorder```表：\n\n![recorder.png](~/85a72a62-23c6-4ed6-a70f-e71ae85d0e97.png)\n\n### 输出样例:\n输出样例：\n\n\n![4-7.png](~/3e1ee178-5e8b-4029-8c13-ea9c1c6cd286.png)\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "白彦辉",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1329820384253227008",
+        "description": "### 题干:\n\n本题目要求编写INSERT语句， 在recorder表中，为编号号为C008的会员添加以下销售记录。购买G001商品，数量是3。 购买G002商品，数量是1。日期暂时为空值。\n注意：每条INSERT语句应以\"；\"结束。\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE customer(<br>\ncid CHAR(4) PRIMARY KEY,<br>\ncname VARCHAR(20) NOT NULL,<br>\nsex CHAR(1) DEFAULT '女',<br>\nphone CHAR(11) UNIQUE<br>\n);<br>\nCREATE TABLE good(<br>\ngid CHAR(4) PRIMARY KEY,<br>\ngname VARCHAR(40) NOT NULL,<br>\nprice FLOAT(10,2),<br>\nstock INT<br>\n);<br>\nCREATE TABLE recorder(<br>\nid INT PRIMARY KEY  AUTO_INCREMENT,<br>\ncid CHAR(4),<br>\ngid CHAR(4),<br>\nquantity INT NOT NULL,<br>\nsale_date DATETIME,<br>\nCONSTRAINT recorder_cid_fk FOREIGN KEY (cid) REFERENCES customer(cid),<br>\nCONSTRAINT recorder_gid_fk FOREIGN KEY (gid) REFERENCES good(gid)<br>\n);<br>\n### 表样例\n上述表结构对应的表样例：\n\n```recorder```表：\n\n![recorder.png](~/85a72a62-23c6-4ed6-a70f-e71ae85d0e97.png)\n\n### 输出样例:\n输出样例：\n\n\n![4-7.png](~/3e1ee178-5e8b-4029-8c13-ea9c1c6cd286.png)\n",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "975756327607476224",
+        "hideFromExaminee": false,
+        "number": 6,
+        "examLabel": "R10-6"
+      }
+    },
+    {
+      "id": "2121877436626649094",
+      "number": 7,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "### 题干:\n将身份证号码为152221199710182012的学生所在院部改为“数计学院”。<br>\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE student (<br>\n  sno varchar(6) NOT NULL ,<br>\n  sname varchar(10) ,<br>\n  sex char(2) ,<br>\n  nation char(2) ,<br>\n  pnum char(18) ,<br>\n  birth date ,<br>\n  phone char(11) ,<br>\n  dept varchar(20) ,<br>\n  PRIMARY KEY (sno)<br>\n) ;\n\n### 表样例\n上述表结构对应的表样例：\n\n```student```表：\n\n![student.png](~/228acb9b-9639-4a2b-921a-5cbc2dea6ef4.png)\n\n\n### 输出样例:\n输出样例，部分数据如下：\n\n![5-6.png](~/f9797b4e-d3d2-4535-a21e-dca201bc9d21.png)",
+      "content": "### 题干:\n将身份证号码为152221199710182012的学生所在院部改为“数计学院”。<br>\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE student (<br>\n  sno varchar(6) NOT NULL ,<br>\n  sname varchar(10) ,<br>\n  sex char(2) ,<br>\n  nation char(2) ,<br>\n  pnum char(18) ,<br>\n  birth date ,<br>\n  phone char(11) ,<br>\n  dept varchar(20) ,<br>\n  PRIMARY KEY (sno)<br>\n) ;\n\n### 表样例\n上述表结构对应的表样例：\n\n```student```表：\n\n![student.png](~/228acb9b-9639-4a2b-921a-5cbc2dea6ef4.png)\n\n\n### 输出样例:\n输出样例，部分数据如下：\n\n![5-6.png](~/f9797b4e-d3d2-4535-a21e-dca201bc9d21.png)",
+      "hasStatement": true,
+      "title": "修改学生基本信息。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/228acb9b-9639-4a2b-921a-5cbc2dea6ef4.png",
+          "markdownPath": "~/228acb9b-9639-4a2b-921a-5cbc2dea6ef4.png",
+          "location": "content",
+          "index": 369
+        },
+        {
+          "url": "https://images.ptausercontent.com/f9797b4e-d3d2-4535-a21e-dca201bc9d21.png",
+          "markdownPath": "~/f9797b4e-d3d2-4535-a21e-dca201bc9d21.png",
+          "location": "content",
+          "index": 454
+        },
+        {
+          "url": "https://images.ptausercontent.com/228acb9b-9639-4a2b-921a-5cbc2dea6ef4.png",
+          "markdownPath": "~/228acb9b-9639-4a2b-921a-5cbc2dea6ef4.png",
+          "location": "description",
+          "index": 369
+        },
+        {
+          "url": "https://images.ptausercontent.com/f9797b4e-d3d2-4535-a21e-dca201bc9d21.png",
+          "markdownPath": "~/f9797b4e-d3d2-4535-a21e-dca201bc9d21.png",
+          "location": "description",
+          "index": 454
+        }
+      ],
+      "score": 5,
+      "apiData": {
+        "id": "2121877436626649094",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": true,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE student (\n  sno varchar(6) NOT NULL ,\n  sname varchar(10) ,\n  sex char(2) ,\n  nation char(2) ,\n  pnum char(18) ,\n  birth date ,\n  phone char(11) ,\n  dept varchar(20) ,\n  PRIMARY KEY (sno)\n) ;",
+            "cases": {
+              "5-6": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE student (\n  sno varchar(6) NOT NULL ,\n  sname varchar(10) ,\n  sex char(2) ,\n  nation char(2) ,\n  pnum char(18) ,\n  birth date ,\n  phone char(11) ,\n  dept varchar(20) ,\n  PRIMARY KEY (sno)\n) ;",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "UPDATE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "修改学生基本信息。",
+        "content": "### 题干:\n将身份证号码为152221199710182012的学生所在院部改为“数计学院”。<br>\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE student (<br>\n  sno varchar(6) NOT NULL ,<br>\n  sname varchar(10) ,<br>\n  sex char(2) ,<br>\n  nation char(2) ,<br>\n  pnum char(18) ,<br>\n  birth date ,<br>\n  phone char(11) ,<br>\n  dept varchar(20) ,<br>\n  PRIMARY KEY (sno)<br>\n) ;\n\n### 表样例\n上述表结构对应的表样例：\n\n```student```表：\n\n![student.png](~/228acb9b-9639-4a2b-921a-5cbc2dea6ef4.png)\n\n\n### 输出样例:\n输出样例，部分数据如下：\n\n![5-6.png](~/f9797b4e-d3d2-4535-a21e-dca201bc9d21.png)\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "白彦辉",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1331432389586243584",
+        "description": "### 题干:\n将身份证号码为152221199710182012的学生所在院部改为“数计学院”。<br>\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE student (<br>\n  sno varchar(6) NOT NULL ,<br>\n  sname varchar(10) ,<br>\n  sex char(2) ,<br>\n  nation char(2) ,<br>\n  pnum char(18) ,<br>\n  birth date ,<br>\n  phone char(11) ,<br>\n  dept varchar(20) ,<br>\n  PRIMARY KEY (sno)<br>\n) ;\n\n### 表样例\n上述表结构对应的表样例：\n\n```student```表：\n\n![student.png](~/228acb9b-9639-4a2b-921a-5cbc2dea6ef4.png)\n\n\n### 输出样例:\n输出样例，部分数据如下：\n\n![5-6.png](~/f9797b4e-d3d2-4535-a21e-dca201bc9d21.png)\n",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "975756327607476224",
+        "hideFromExaminee": false,
+        "number": 7,
+        "examLabel": "R10-7"
+      }
+    },
+    {
+      "id": "2121877436626649098",
+      "number": 8,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n检索出```students```表和```sc```表中所有学生的选课情况（包括学号，姓名，课号，成绩），结果中包括没有选课的学生。\n\n提示：请使用join连接作答。\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\nCREATE TABLE students (\n sno char(7) ,\n  sname char(8) NOT NULL,\n  class char(10),\n  ssex char(2),\n  bday date ,\n  bplace char(10) ,\n  IDNum char(18) ,\n  sdept char(16),\n  phone char(11),\n  PRIMARY KEY (sno)\n) ;\n\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n score decimal(4,1),\n point decimal(2,1),\n PRIMARY KEY (sno,cno)\n) ;\n\n```\n### 表样例\n\n请在这里给出上述表结构对应的表样例。例如\n\n```students```表：\n\n|sno|sname|class|ssex|bday|bplace|IDNum|sdept|phone|\n|----|-------|-----|-----|-----|--------|-------|-------|-------|\n|1311104|李嘉欣|13英语1|女|1994-05-28|山西太原|330204199405281056|人文学院|15900002211|\n|1311105|苏有明|13英语1|男|1995-04-16|内蒙古包头|330204199504162036|人文学院|15900002222|\n|1711101|赵薇|17物流1|女|1999-02-11|安徽合肥|330203199902110925|经管学院|15900001177|\n|1711102|董洁|17物流1|女|1999-02-17|上海|330203199902170017|经管学院|15900001188|\n\n```sc```表：\n\n|sno|cno|score|point|\n|----|----|------|------|\n|1311104|0000011|53.0|0.0|\n|1311104|0000027|80.0|1.0|\n|1311105|0000027|84.0|1.0|\n|1711101|0000052|71.0|2.0|\n\n### 输出样例:\n\n请在这里给出输出样例。例如：\n\n|sno|sname|cno|score|\n|----|-------|----|------|\n|1311104|李嘉欣|0000011|53.0|\n|1311104|李嘉欣|0000027|80.0|\n|1311105|苏有明|0000027|84.0|\n|1711101|赵薇|0000052|71.0|\n|1711102|董洁|NULL|NULL|",
+      "content": "本题目要求编写SQL语句，\n检索出```students```表和```sc```表中所有学生的选课情况（包括学号，姓名，课号，成绩），结果中包括没有选课的学生。\n\n提示：请使用join连接作答。\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\nCREATE TABLE students (\n sno char(7) ,\n  sname char(8) NOT NULL,\n  class char(10),\n  ssex char(2),\n  bday date ,\n  bplace char(10) ,\n  IDNum char(18) ,\n  sdept char(16),\n  phone char(11),\n  PRIMARY KEY (sno)\n) ;\n\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n score decimal(4,1),\n point decimal(2,1),\n PRIMARY KEY (sno,cno)\n) ;\n\n```\n### 表样例\n\n请在这里给出上述表结构对应的表样例。例如\n\n```students```表：\n\n|sno|sname|class|ssex|bday|bplace|IDNum|sdept|phone|\n|----|-------|-----|-----|-----|--------|-------|-------|-------|\n|1311104|李嘉欣|13英语1|女|1994-05-28|山西太原|330204199405281056|人文学院|15900002211|\n|1311105|苏有明|13英语1|男|1995-04-16|内蒙古包头|330204199504162036|人文学院|15900002222|\n|1711101|赵薇|17物流1|女|1999-02-11|安徽合肥|330203199902110925|经管学院|15900001177|\n|1711102|董洁|17物流1|女|1999-02-17|上海|330203199902170017|经管学院|15900001188|\n\n```sc```表：\n\n|sno|cno|score|point|\n|----|----|------|------|\n|1311104|0000011|53.0|0.0|\n|1311104|0000027|80.0|1.0|\n|1311105|0000027|84.0|1.0|\n|1711101|0000052|71.0|2.0|\n\n### 输出样例:\n\n请在这里给出输出样例。例如：\n\n|sno|sname|cno|score|\n|----|-------|----|------|\n|1311104|李嘉欣|0000011|53.0|\n|1311104|李嘉欣|0000027|80.0|\n|1311105|苏有明|0000027|84.0|\n|1711101|赵薇|0000052|71.0|\n|1711102|董洁|NULL|NULL|",
+      "hasStatement": true,
+      "title": "列出所有学生的选课情况（包括学号，姓名，课号，成绩），结果中包括没有选课的学生",
+      "options": [],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2121877436626649098",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": true,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE students (\n sno char(7) ,\n  sname char(8) NOT NULL,\n  class char(10),\n  ssex char(2),\n  bday date ,\n  bplace char(10) ,\n  IDNum char(18) ,\n  sdept char(16),\n  phone char(11),\n  PRIMARY KEY (sno)\n) ;\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n  score decimal(4,1),\n\tpoint decimal(2,1),\n  PRIMARY KEY (sno,cno)\n) ;",
+            "cases": {
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE sc (\n sno char(7) ,\n sname char(8) ,\n cno char(7) ,\n score decimal(4,1)\n) ;",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": true,
+            "showDiff": false,
+            "sqlProblemType": "QUERY",
+            "permissions": [
+              "SELECT"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "列出所有学生的选课情况（包括学号，姓名，课号，成绩），结果中包括没有选课的学生",
+        "content": "本题目要求编写SQL语句，\n检索出```students```表和```sc```表中所有学生的选课情况（包括学号，姓名，课号，成绩），结果中包括没有选课的学生。\n\n提示：请使用join连接作答。\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\nCREATE TABLE students (\n sno char(7) ,\n  sname char(8) NOT NULL,\n  class char(10),\n  ssex char(2),\n  bday date ,\n  bplace char(10) ,\n  IDNum char(18) ,\n  sdept char(16),\n  phone char(11),\n  PRIMARY KEY (sno)\n) ;\n\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n score decimal(4,1),\n point decimal(2,1),\n PRIMARY KEY (sno,cno)\n) ;\n\n```\n### 表样例\n\n请在这里给出上述表结构对应的表样例。例如\n\n```students```表：\n\n|sno|sname|class|ssex|bday|bplace|IDNum|sdept|phone|\n|----|-------|-----|-----|-----|--------|-------|-------|-------|\n|1311104|李嘉欣|13英语1|女|1994-05-28|山西太原|330204199405281056|人文学院|15900002211|\n|1311105|苏有明|13英语1|男|1995-04-16|内蒙古包头|330204199504162036|人文学院|15900002222|\n|1711101|赵薇|17物流1|女|1999-02-11|安徽合肥|330203199902110925|经管学院|15900001177|\n|1711102|董洁|17物流1|女|1999-02-17|上海|330203199902170017|经管学院|15900001188|\n\n```sc```表：\n\n|sno|cno|score|point|\n|----|----|------|------|\n|1311104|0000011|53.0|0.0|\n|1311104|0000027|80.0|1.0|\n|1311105|0000027|84.0|1.0|\n|1711101|0000052|71.0|2.0|\n\n### 输出样例:\n\n请在这里给出输出样例。例如：\n\n|sno|sname|cno|score|\n|----|-------|----|------|\n|1311104|李嘉欣|0000011|53.0|\n|1311104|李嘉欣|0000027|80.0|\n|1311105|苏有明|0000027|84.0|\n|1711101|赵薇|0000052|71.0|\n|1711102|董洁|NULL|NULL|\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "sy",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121877436559540224",
+        "problemId": "1385850973121830912",
+        "description": "本题目要求编写SQL语句，\n检索出```students```表和```sc```表中所有学生的选课情况（包括学号，姓名，课号，成绩），结果中包括没有选课的学生。\n\n提示：请使用join连接作答。\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\nCREATE TABLE students (\n sno char(7) ,\n  sname char(8) NOT NULL,\n  class char(10),\n  ssex char(2),\n  bday date ,\n  bplace char(10) ,\n  IDNum char(18) ,\n  sdept char(16),\n  phone char(11),\n  PRIMARY KEY (sno)\n) ;\n\nCREATE TABLE sc (\n sno char(7) ,\n cno char(7) ,\n score decimal(4,1),\n point decimal(2,1),\n PRIMARY KEY (sno,cno)\n) ;\n\n```\n### 表样例\n\n请在这里给出上述表结构对应的表样例。例如\n\n```students```表：\n\n|sno|sname|class|ssex|bday|bplace|IDNum|sdept|phone|\n|----|-------|-----|-----|-----|--------|-------|-------|-------|\n|1311104|李嘉欣|13英语1|女|1994-05-28|山西太原|330204199405281056|人文学院|15900002211|\n|1311105|苏有明|13英语1|男|1995-04-16|内蒙古包头|330204199504162036|人文学院|15900002222|\n|1711101|赵薇|17物流1|女|1999-02-11|安徽合肥|330203199902110925|经管学院|15900001177|\n|1711102|董洁|17物流1|女|1999-02-17|上海|330203199902170017|经管学院|15900001188|\n\n```sc```表：\n\n|sno|cno|score|point|\n|----|----|------|------|\n|1311104|0000011|53.0|0.0|\n|1311104|0000027|80.0|1.0|\n|1311105|0000027|84.0|1.0|\n|1711101|0000052|71.0|2.0|\n\n### 输出样例:\n\n请在这里给出输出样例。例如：\n\n|sno|sname|cno|score|\n|----|-------|----|------|\n|1311104|李嘉欣|0000011|53.0|\n|1311104|李嘉欣|0000027|80.0|\n|1311105|苏有明|0000027|84.0|\n|1711101|赵薇|0000052|71.0|\n|1711102|董洁|NULL|NULL|\n",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false,
+        "number": 8,
+        "examLabel": "R10-8"
+      }
+    }
+  ]
+}

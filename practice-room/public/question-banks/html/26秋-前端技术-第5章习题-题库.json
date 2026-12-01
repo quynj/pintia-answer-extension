@@ -1,0 +1,2426 @@
+{
+  "title": "26秋-前端技术-第5章习题",
+  "problemSetName": "26秋-前端技术-第5章习题",
+  "problemSetId": "2119078843525419008",
+  "examId": "2125778795608928256",
+  "source": "https://pintia.cn/problem-sets/2119078843525419008",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:43.126Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 19,
+      "totalScore": 19
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 18,
+      "totalScore": 36
+    },
+    "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER": {
+      "total": 15,
+      "totalScore": 45
+    }
+  },
+  "questions": [
+    {
+      "id": "2119078843554779138",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< li> 相当于一个容器，可以嵌套其他元素。【考核知识点：5-1.1无序列表】",
+      "content": "< li> 相当于一个容器，可以嵌套其他元素。【考核知识点：5-1.1无序列表】",
+      "title": "项目5【考核知识点：5-1.1无序列表】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779138",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.1无序列表】",
+        "content": "< li> 相当于一个容器，可以嵌套其他元素。【考核知识点：5-1.1无序列表】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604321112064",
+        "description": "< li> 相当于一个容器，可以嵌套其他元素。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779151",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "将 href 属性值定义为“#”，表示该超链接暂时为一个空的超链接。【考核知识点：5-3.1创建超链接】",
+      "content": "将 href 属性值定义为“#”，表示该超链接暂时为一个空的超链接。【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779151",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "将 href 属性值定义为“#”，表示该超链接暂时为一个空的超链接。【考核知识点：5-3.1创建超链接】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604350472192",
+        "description": "将 href 属性值定义为“#”，表示该超链接暂时为一个空的超链接。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779149",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在 HTML 中使用 < a>< /a> 标签嵌套需要成为链接的对象即可创建超链接。【考核知识点：5-3.1创建超链接】",
+      "content": "在 HTML 中使用 < a>< /a> 标签嵌套需要成为链接的对象即可创建超链接。【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779149",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "在 HTML 中使用 < a>< /a> 标签嵌套需要成为链接的对象即可创建超链接。【考核知识点：5-3.1创建超链接】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604342083585",
+        "description": "在 HTML 中使用 < a>< /a> 标签嵌套需要成为链接的对象即可创建超链接。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779146",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "list-style:none 可以去掉列表的项目符号。【考核知识点：5-2.1list-style复合属性】",
+      "content": "list-style:none 可以去掉列表的项目符号。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779146",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "list-style:none 可以去掉列表的项目符号。【考核知识点：5-2.1list-style复合属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604337889280",
+        "description": "list-style:none 可以去掉列表的项目符号。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779137",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在 < ul>< /ul> 中只能嵌套 < li>< /li>。【考核知识点：5-1.1无序列表】",
+      "content": "在 < ul>< /ul> 中只能嵌套 < li>< /li>。【考核知识点：5-1.1无序列表】",
+      "title": "项目5【考核知识点：5-1.1无序列表】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779137",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.1无序列表】",
+        "content": "在 < ul>< /ul> 中只能嵌套 < li>< /li>。【考核知识点：5-1.1无序列表】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604316917760",
+        "description": "在 < ul>< /ul> 中只能嵌套 < li>< /li>。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779139",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "HTML 中推荐使用 < ul> 的 type 属性指定项目符号。【考核知识点：5-1.1无序列表】",
+      "content": "HTML 中推荐使用 < ul> 的 type 属性指定项目符号。【考核知识点：5-1.1无序列表】",
+      "title": "项目5【考核知识点：5-1.1无序列表】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779139",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.1无序列表】",
+        "content": "HTML 中推荐使用 < ul> 的 type 属性指定项目符号。【考核知识点：5-1.1无序列表】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604321112065",
+        "description": "HTML 中推荐使用 < ul> 的 type 属性指定项目符号。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779136",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "无序列表的各列表项之间有级别之分，必须按顺序排列。【考核知识点：5-1.1无序列表】",
+      "content": "无序列表的各列表项之间有级别之分，必须按顺序排列。【考核知识点：5-1.1无序列表】",
+      "title": "项目5【考核知识点：5-1.1无序列表】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779136",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.1无序列表】",
+        "content": "无序列表的各列表项之间有级别之分，必须按顺序排列。【考核知识点：5-1.1无序列表】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604304334848",
+        "description": "无序列表的各列表项之间有级别之分，必须按顺序排列。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779150",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "target 属性的默认值是 _blank，表示在新窗口中打开。【考核知识点：5-3.1创建超链接】",
+      "content": "target 属性的默认值是 _blank，表示在新窗口中打开。【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779150",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "target 属性的默认值是 _blank，表示在新窗口中打开。【考核知识点：5-3.1创建超链接】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604346277888",
+        "description": "target 属性的默认值是 \\_blank，表示在新窗口中打开。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779147",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "list-style-image 可以精确控制项目符号的位置，实际工作中优先使用它而不是背景图像。【考核知识点：5-2.2背景图像作项目符号】",
+      "content": "list-style-image 可以精确控制项目符号的位置，实际工作中优先使用它而不是背景图像。【考核知识点：5-2.2背景图像作项目符号】",
+      "title": "项目5【考核知识点：5-2.2背景图像作项目符号】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779147",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.2背景图像作项目符号】",
+        "content": "list-style-image 可以精确控制项目符号的位置，实际工作中优先使用它而不是背景图像。【考核知识点：5-2.2背景图像作项目符号】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604337889281",
+        "description": "list-style-image 可以精确控制项目符号的位置，实际工作中优先使用它而不是背景图像。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779148",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "为 < li> 设置背景图像做项目符号时，常配合 padding-left 给符号留出位置。【考核知识点：5-2.2背景图像作项目符号】",
+      "content": "为 < li> 设置背景图像做项目符号时，常配合 padding-left 给符号留出位置。【考核知识点：5-2.2背景图像作项目符号】",
+      "title": "项目5【考核知识点：5-2.2背景图像作项目符号】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779148",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.2背景图像作项目符号】",
+        "content": "为 < li> 设置背景图像做项目符号时，常配合 padding-left 给符号留出位置。【考核知识点：5-2.2背景图像作项目符号】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604342083584",
+        "description": "为 < li> 设置背景图像做项目符号时，常配合 padding-left 给符号留出位置。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779141",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< ol> 的 type、start、value 属性在网页设计中被大量使用。【考核知识点：5-1.2有序列表】",
+      "content": "< ol> 的 type、start、value 属性在网页设计中被大量使用。【考核知识点：5-1.2有序列表】",
+      "title": "项目5【考核知识点：5-1.2有序列表】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779141",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.2有序列表】",
+        "content": "< ol> 的 type、start、value 属性在网页设计中被大量使用。【考核知识点：5-1.2有序列表】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604325306369",
+        "description": "< ol> 的 type、start、value 属性在网页设计中被大量使用。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779144",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "列表嵌套时，子列表应写在父 < li> 标签内部。【考核知识点：5-1.4列表的嵌套应用】",
+      "content": "列表嵌套时，子列表应写在父 < li> 标签内部。【考核知识点：5-1.4列表的嵌套应用】",
+      "title": "项目5【考核知识点：5-1.4列表的嵌套应用】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779144",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.4列表的嵌套应用】",
+        "content": "列表嵌套时，子列表应写在父 < li> 标签内部。【考核知识点：5-1.4列表的嵌套应用】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604333694976",
+        "description": "列表嵌套时，子列表应写在父 < li> 标签内部。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779145",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "list-style 是一个复合属性，可把列表相关的样式综合定义在一起。【考核知识点：5-2.1list-style复合属性】",
+      "content": "list-style 是一个复合属性，可把列表相关的样式综合定义在一起。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779145",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "list-style 是一个复合属性，可把列表相关的样式综合定义在一起。【考核知识点：5-2.1list-style复合属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604333694977",
+        "description": "list-style 是一个复合属性，可把列表相关的样式综合定义在一起。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779154",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "同时使用 4 种链接伪类时，书写顺序可以随意调换。【考核知识点：5-3.3链接伪类】",
+      "content": "同时使用 4 种链接伪类时，书写顺序可以随意调换。【考核知识点：5-3.3链接伪类】",
+      "title": "项目5【考核知识点：5-3.3链接伪类】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779154",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.3链接伪类】",
+        "content": "同时使用 4 种链接伪类时，书写顺序可以随意调换。【考核知识点：5-3.3链接伪类】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604358860800",
+        "description": "同时使用 4 种链接伪类时，书写顺序可以随意调换。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779155",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "链接伪类除了控制文本样式，还可用于控制超链接的背景、边框等样式。【考核知识点：5-3.3链接伪类】",
+      "content": "链接伪类除了控制文本样式，还可用于控制超链接的背景、边框等样式。【考核知识点：5-3.3链接伪类】",
+      "title": "项目5【考核知识点：5-3.3链接伪类】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779155",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.3链接伪类】",
+        "content": "链接伪类除了控制文本样式，还可用于控制超链接的背景、边框等样式。【考核知识点：5-3.3链接伪类】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604363055104",
+        "description": "链接伪类除了控制文本样式，还可用于控制超链接的背景、边框等样式。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779153",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "通过锚点链接，用户能够快速定位到目标内容。【考核知识点：5-3.2锚点链接】",
+      "content": "通过锚点链接，用户能够快速定位到目标内容。【考核知识点：5-3.2锚点链接】",
+      "title": "项目5【考核知识点：5-3.2锚点链接】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779153",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.2锚点链接】",
+        "content": "通过锚点链接，用户能够快速定位到目标内容。【考核知识点：5-3.2锚点链接】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604354666496",
+        "description": "通过锚点链接，用户能够快速定位到目标内容。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779143",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "定义列表中一个 < dt> 只能对应一个 < dd>。【考核知识点：5-1.3定义列表】",
+      "content": "定义列表中一个 < dt> 只能对应一个 < dd>。【考核知识点：5-1.3定义列表】",
+      "title": "项目5【考核知识点：5-1.3定义列表】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779143",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.3定义列表】",
+        "content": "定义列表中一个 < dt> 只能对应一个 < dd>。【考核知识点：5-1.3定义列表】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604329500673",
+        "description": "定义列表中一个 < dt> 只能对应一个 < dd>。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779152",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在网页中只能为文本创建超链接。【考核知识点：5-3.1创建超链接】",
+      "content": "在网页中只能为文本创建超链接。【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779152",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "在网页中只能为文本创建超链接。【考核知识点：5-3.1创建超链接】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604350472193",
+        "description": "在网页中只能为文本创建超链接。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779142",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "定义列表的列表项前没有任何项目符号。【考核知识点：5-1.3定义列表】",
+      "content": "定义列表的列表项前没有任何项目符号。【考核知识点：5-1.3定义列表】",
+      "title": "项目5【考核知识点：5-1.3定义列表】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2119078843554779142",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.3定义列表】",
+        "content": "定义列表的列表项前没有任何项目符号。【考核知识点：5-1.3定义列表】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117888604329500672",
+        "description": "定义列表的列表项前没有任何项目符",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779167",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "CSS 中控制列表样式的复合属性是（ ）。【考核知识点：5-2.1list-style复合属性】",
+      "content": "CSS 中控制列表样式的复合属性是（　　　　）。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [
+        "list-style",
+        "list-type",
+        "list-image",
+        "style-list"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779167",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "list-style",
+              "list-type",
+              "list-image",
+              "style-list"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "CSS 中控制列表样式的复合属性是（　　　　）。【考核知识点：5-2.1list-style复合属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182132867072",
+        "description": "CSS 中控制列表样式的复合属性是（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779168",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列不属于 list-style 子属性的是（ ）。【考核知识点：5-2.1list-style复合属性】",
+      "content": "下列不属于 list-style 子属性的是（　　　　）。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [
+        "list-style-type",
+        "list-style-position",
+        "list-style-image",
+        "list-style-color"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779168",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "list-style-type",
+              "list-style-position",
+              "list-style-image",
+              "list-style-color"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "下列不属于 list-style 子属性的是（　　　　）。【考核知识点：5-2.1list-style复合属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182137061376",
+        "description": "下列不属于 list-style 子属性的是（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779159",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于 < li> 标签，下列说法正确的是（ ）。【考核知识点：5-1.1无序列表】",
+      "content": "关于 < li> 标签，下列说法正确的是（　　　　）。【考核知识点：5-1.1无序列表】",
+      "title": "项目5【考核知识点：5-1.1无序列表】",
+      "options": [
+        "< li> 里不能再嵌套其他元素",
+        "< li> 只能出现在 < ol> 中",
+        "< li> 里只能放文字",
+        "< li> 相当于一个容器，可以嵌套其他元素"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779159",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< li> 里不能再嵌套其他元素",
+              "< li> 只能出现在 < ol> 中",
+              "< li> 里只能放文字",
+              "< li> 相当于一个容器，可以嵌套其他元素"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.1无序列表】",
+        "content": "关于 < li> 标签，下列说法正确的是（　　　　）。【考核知识点：5-1.1无序列表】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182095118337",
+        "description": "关于 < li> 标签，下列说法正确的是（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779177",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "创建锚点链接时，第一步应（ ）。【考核知识点：5-3.2锚点链接】",
+      "content": "创建锚点链接时，第一步应（　　　　）。【考核知识点：5-3.2锚点链接】",
+      "title": "项目5【考核知识点：5-3.2锚点链接】",
+      "options": [
+        "直接书写 < a href=\"#\">",
+        "使用相应的 id 名标注跳转目标的位置",
+        "设置 target 属性",
+        "为链接添加 class"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779177",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "直接书写 < a href=\"#\">",
+              "使用相应的 id 名标注跳转目标的位置",
+              "设置 target 属性",
+              "为链接添加 class"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.2锚点链接】",
+        "content": "创建锚点链接时，第一步应（　　　　）。【考核知识点：5-3.2锚点链接】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182158032896",
+        "description": "创建锚点链接时，第一步应（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 22,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779162",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "< ol> 和 < li> 拥有 type、start、value 等属性，网页设计中通常（ ）。【考核知识点：5-1.2有序列表】",
+      "content": "< ol> 和 < li> 拥有 type、start、value 等属性，网页设计中通常（　　　　）。【考核知识点：5-1.2有序列表】",
+      "title": "项目5【考核知识点：5-1.2有序列表】",
+      "options": [
+        "必须使用 type 属性",
+        "必须使用 start 属性",
+        "三个属性必须同时使用",
+        "不常使用，一般通过 CSS 样式属性替代"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779162",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "必须使用 type 属性",
+              "必须使用 start 属性",
+              "三个属性必须同时使用",
+              "不常使用，一般通过 CSS 样式属性替代"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.2有序列表】",
+        "content": "< ol> 和 < li> 拥有 type、start、value 等属性，网页设计中通常（　　　　）。【考核知识点：5-1.2有序列表】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182103506945",
+        "description": "< ol> 和 < li> 拥有 type、start、value 等属性，网页设计中通常（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779178",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "鼠标指针经过、悬停时超链接的状态对应的伪类是（ ）。【考核知识点：5-3.3链接伪类】",
+      "content": "鼠标指针经过、悬停时超链接的状态对应的伪类是（　　　　）。【考核知识点：5-3.3链接伪类】",
+      "title": "项目5【考核知识点：5-3.3链接伪类】",
+      "options": [
+        "a:link",
+        "a:visited",
+        "a:hover",
+        "a:active"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779178",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "a:link",
+              "a:visited",
+              "a:hover",
+              "a:active"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.3链接伪类】",
+        "content": "鼠标指针经过、悬停时超链接的状态对应的伪类是（　　　　）。【考核知识点：5-3.3链接伪类】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182158032897",
+        "description": "鼠标指针经过、悬停时超链接的状态对应的伪类是（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 23,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779172",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用背景图像做项目符号时，通常需要配合（ ）给符号留出显示位置。【考核知识点：5-2.2背景图像作项目符号】",
+      "content": "用背景图像做项目符号时，通常需要配合（　　　　）给符号留出显示位置。【考核知识点：5-2.2背景图像作项目符号】",
+      "title": "项目5【考核知识点：5-2.2背景图像作项目符号】",
+      "options": [
+        "margin-right",
+        "float:left",
+        "padding-left",
+        "text-indent:-2em"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779172",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "margin-right",
+              "float:left",
+              "padding-left",
+              "text-indent:-2em"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.2背景图像作项目符号】",
+        "content": "用背景图像做项目符号时，通常需要配合（　　　　）给符号留出显示位置。【考核知识点：5-2.2背景图像作项目符号】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182145449984",
+        "description": "用背景图像做项目符号时，通常需要配合（　　　　）给符号留出显示位置。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779165",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于 < dt> 与 < dd> 的关系，下列说法正确的是（ ）。【考核知识点：5-1.3定义列表】",
+      "content": "关于 < dt> 与 < dd> 的关系，下列说法正确的是（　　　　）。【考核知识点：5-1.3定义列表】",
+      "title": "项目5【考核知识点：5-1.3定义列表】",
+      "options": [
+        "< dd> 必须嵌套在 < dt> 内部",
+        "一个 < dt> 只能对应一个 < dd>",
+        "二者是平级关系，一个 < dt> 后可跟多个 < dd>",
+        "< dt> 和 < dd> 可以省略其一且不能共存"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779165",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< dd> 必须嵌套在 < dt> 内部",
+              "一个 < dt> 只能对应一个 < dd>",
+              "二者是平级关系，一个 < dt> 后可跟多个 < dd>",
+              "< dt> 和 < dd> 可以省略其一且不能共存"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.3定义列表】",
+        "content": "关于 < dt> 与 < dd> 的关系，下列说法正确的是（　　　　）。【考核知识点：5-1.3定义列表】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182111895553",
+        "description": "关于 < dt> 与 < dd> 的关系，下列说法正确的是（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779158",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在 < ul>< /ul> 中可以直接嵌套的标签是（ ）。【考核知识点：5-1.1无序列表】",
+      "content": "在 < ul>< /ul> 中可以直接嵌套的标签是（　　　　）。【考核知识点：5-1.1无序列表】",
+      "title": "项目5【考核知识点：5-1.1无序列表】",
+      "options": [
+        "< p>",
+        "< li>",
+        "< div>",
+        "< a>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779158",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< p>",
+              "< li>",
+              "< div>",
+              "< a>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.1无序列表】",
+        "content": "在 < ul>< /ul> 中可以直接嵌套的标签是（　　　　）。【考核知识点：5-1.1无序列表】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182095118336",
+        "description": "在 < ul>< /ul> 中可以直接嵌套的标签是（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779171",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "由于列表样式对项目符号的控制能力不强，实际工作中常通过（ ）的方式控制列表项目符号。【考核知识点：5-2.2背景图像作项目符号】",
+      "content": "由于列表样式对项目符号的控制能力不强，实际工作中常通过（　　　　）的方式控制列表项目符号。【考核知识点：5-2.2背景图像作项目符号】",
+      "title": "项目5【考核知识点：5-2.2背景图像作项目符号】",
+      "options": [
+        "为 < ul> 设置 type 属性",
+        "为 < li> 设置背景图像",
+        "为 < li> 设置 value 属性",
+        "使用 < img> 插入每一行"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779171",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "为 < ul> 设置 type 属性",
+              "为 < li> 设置背景图像",
+              "为 < li> 设置 value 属性",
+              "使用 < img> 插入每一行"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.2背景图像作项目符号】",
+        "content": "由于列表样式对项目符号的控制能力不强，实际工作中常通过（　　　　）的方式控制列表项目符号。【考核知识点：5-2.2背景图像作项目符号】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182141255681",
+        "description": "由于列表样式对项目符号的控制能力不强，实际工作中常通过（　　　　）的方式控制列表项目符号。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779164",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在定义列表中，用于书写“名词”的标签是（ ）。【考核知识点：5-1.3定义列表】",
+      "content": "在定义列表中，用于书写“名词”的标签是（　　　　）。【考核知识点：5-1.3定义列表】",
+      "title": "项目5【考核知识点：5-1.3定义列表】",
+      "options": [
+        "< dd>",
+        "< dt>",
+        "< dl>",
+        "< li>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779164",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< dd>",
+              "< dt>",
+              "< dl>",
+              "< li>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.3定义列表】",
+        "content": "在定义列表中，用于书写“名词”的标签是（　　　　）。【考核知识点：5-1.3定义列表】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182111895552",
+        "description": "在定义列表中，用于书写“名词”的标签是（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779170",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "list-style-position 取值 inside 表示（ ）。【考核知识点：5-2.1list-style复合属性】",
+      "content": "list-style-position 取值 inside 表示（　　　　）。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [
+        "项目符号显示在文本块内部",
+        "项目符号显示在文本块外侧",
+        "项目符号用图像代替",
+        "去掉项目符号"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779170",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "项目符号显示在文本块内部",
+              "项目符号显示在文本块外侧",
+              "项目符号用图像代替",
+              "去掉项目符号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "list-style-position 取值 inside 表示（　　　　）。【考核知识点：5-2.1list-style复合属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182141255680",
+        "description": "list-style-position 取值 inside 表示（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779176",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "暂时没有确定超链接的链接目标时，通常将 href 属性值定义为（ ）。【考核知识点：5-3.1创建超链接】",
+      "content": "暂时没有确定超链接的链接目标时，通常将 href 属性值定义为（　　　　）。【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [
+        "\"#\"",
+        "\"void\"",
+        "\"null\"",
+        "\"javascript\""
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779176",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "\"#\"",
+              "\"void\"",
+              "\"null\"",
+              "\"javascript\""
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "暂时没有确定超链接的链接目标时，通常将 href 属性值定义为（　　　　）。【考核知识点：5-3.1创建超链接】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182153838592",
+        "description": "暂时没有确定超链接的链接目标时，通常将 href 属性值定义为（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 21,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779173",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在 HTML 中创建超链接使用的标签是（ ）。【考核知识点：5-3.1创建超链接】",
+      "content": "在 HTML 中创建超链接使用的标签是（　　　　）。【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [
+        "< a>",
+        "< link>",
+        "< href>",
+        "< url>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779173",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< a>",
+              "< link>",
+              "< href>",
+              "< url>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "在 HTML 中创建超链接使用的标签是（　　　　）。【考核知识点：5-3.1创建超链接】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182145449985",
+        "description": "在 HTML 中创建超链接使用的标签是（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779161",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有序列表默认的项目符号是（ ）。【考核知识点：5-1.2有序列表】",
+      "content": "有序列表默认的项目符号是（　　　　）。【考核知识点：5-1.2有序列表】",
+      "title": "项目5【考核知识点：5-1.2有序列表】",
+      "options": [
+        "实心圆点",
+        "空心圆圈",
+        "数字",
+        "方块"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779161",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "实心圆点",
+              "空心圆圈",
+              "数字",
+              "方块"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.2有序列表】",
+        "content": "有序列表默认的项目符号是（　　　　）。【考核知识点：5-1.2有序列表】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182103506944",
+        "description": "有序列表默认的项目符号是（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779160",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "网页中的歌曲排行榜、游戏排行榜等更适合用（ ）定义。【考核知识点：5-1.2有序列表】",
+      "content": "网页中的歌曲排行榜、游戏排行榜等更适合用（　　　　）定义。【考核知识点：5-1.2有序列表】",
+      "title": "项目5【考核知识点：5-1.2有序列表】",
+      "options": [
+        "无序列表",
+        "有序列表",
+        "定义列表",
+        "段落"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779160",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "无序列表",
+              "有序列表",
+              "定义列表",
+              "段落"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.2有序列表】",
+        "content": "网页中的歌曲排行榜、游戏排行榜等更适合用（　　　　）定义。【考核知识点：5-1.2有序列表】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182099312640",
+        "description": "网页中的歌曲排行榜、游戏排行榜等更适合用（　　　　）定义。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779174",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "< a> 标签具有超链接功能的前提是设置了（ ）属性。【考核知识点：5-3.1创建超链接】",
+      "content": "< a> 标签具有超链接功能的前提是设置了（　　　　）属性。【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [
+        "target",
+        "href",
+        "src",
+        "name"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779174",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "target",
+              "href",
+              "src",
+              "name"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "< a> 标签具有超链接功能的前提是设置了（　　　　）属性。【考核知识点：5-3.1创建超链接】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182149644288",
+        "description": "< a> 标签具有超链接功能的前提是设置了（　　　　）属性。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779169",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "要去掉列表的项目符号，应使用（ ）。【考核知识点：5-2.1list-style复合属性】",
+      "content": "要去掉列表的项目符号，应使用（　　　　）。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [
+        "list-style:disc;",
+        "list-style:square;",
+        "list-style:none;",
+        "list-style:decimal;"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2119078843554779169",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "list-style:disc;",
+              "list-style:square;",
+              "list-style:none;",
+              "list-style:decimal;"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "要去掉列表的项目符号，应使用（　　　　）。【考核知识点：5-2.1list-style复合属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117885182137061377",
+        "description": "要去掉列表的项目符号，应使用（　　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779193",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "< a> 标签的链接伪类包括（ ）。【考核知识点：5-3.3链接伪类】",
+      "content": "< a> 标签的链接伪类包括（　　　）。【考核知识点：5-3.3链接伪类】",
+      "title": "项目5【考核知识点：5-3.3链接伪类】",
+      "options": [
+        "a:link",
+        "a:visited",
+        "a:hover",
+        "a:active"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779193",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "a:link",
+              "a:visited",
+              "a:hover",
+              "a:active"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.3链接伪类】",
+        "content": "< a> 标签的链接伪类包括（　　　）。【考核知识点：5-3.3链接伪类】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690875424768",
+        "description": "< a> 标签的链接伪类包括（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779188",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "“通过标签属性控制列表项目符号不符合结构与表现分离原则”，对这句话理解正确的有（ ）。【考核知识点：5-2.1list-style复合属性】",
+      "content": "“通过标签属性控制列表项目符号不符合结构与表现分离原则”，对这句话理解正确的有（　　　）。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [
+        "HTML 负责结构，CSS 负责表现",
+        "type 属性是控制符号的最佳方式",
+        "应使用 CSS 的 list-style 属性控制符号",
+        "结构与表现必须写在同一个文件里"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779188",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "HTML 负责结构，CSS 负责表现",
+              "type 属性是控制符号的最佳方式",
+              "应使用 CSS 的 list-style 属性控制符号",
+              "结构与表现必须写在同一个文件里"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "“通过标签属性控制列表项目符号不符合结构与表现分离原则”，对这句话理解正确的有（　　　）。【考核知识点：5-2.1list-style复合属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690858647552",
+        "description": "“通过标签属性控制列表项目符号不符合结构与表现分离原则”，对这句话理解正确的有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779189",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "< a> 标签的常用属性有（ ）。【考核知识点：5-3.1创建超链接】",
+      "content": "< a> 标签的常用属性有（　　　）。【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [
+        "href，用于指定链接目标的 URL 地址",
+        "target，用于指定链接页面的打开方式",
+        "type，用于指定符号类型",
+        "value，用于指定起始编号"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779189",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "href，用于指定链接目标的 URL 地址",
+              "target，用于指定链接页面的打开方式",
+              "type，用于指定符号类型",
+              "value，用于指定起始编号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "< a> 标签的常用属性有（　　　）。【考核知识点：5-3.1创建超链接】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690858647553",
+        "description": "< a> 标签的常用属性有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779184",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "list-style 复合属性包含的子属性有（ ）。【考核知识点：5-2.1list-style复合属性】",
+      "content": "list-style 复合属性包含的子属性有（　　　）。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [
+        "list-style-type",
+        "list-style-position",
+        "list-style-image",
+        "list-style-color"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779184",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "list-style-type",
+              "list-style-position",
+              "list-style-image",
+              "list-style-color"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "list-style 复合属性包含的子属性有（　　　）。【考核知识点：5-2.1list-style复合属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690841870337",
+        "description": "list-style 复合属性包含的子属性有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779185",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于 list-style-type 合法取值的有（ ）。【考核知识点：5-2.1list-style复合属性】",
+      "content": "下列属于 list-style-type 合法取值的有（　　　）。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [
+        "disc",
+        "circle",
+        "square",
+        "decimal"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779185",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "disc",
+              "circle",
+              "square",
+              "decimal"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "下列属于 list-style-type 合法取值的有（　　　）。【考核知识点：5-2.1list-style复合属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690846064640",
+        "description": "下列属于 list-style-type 合法取值的有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779183",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于列表嵌套，下列说法正确的有（ ）。【考核知识点：5-1.4列表的嵌套应用】",
+      "content": "关于列表嵌套，下列说法正确的有（　　　）。【考核知识点：5-1.4列表的嵌套应用】",
+      "title": "项目5【考核知识点：5-1.4列表的嵌套应用】",
+      "options": [
+        "列表项中可以包含若干子列表项",
+        "子列表应写在父 < li> 内部",
+        "无序列表可以嵌套有序列表",
+        "嵌套后子列表必须使用 type 属性区分层级"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779183",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "列表项中可以包含若干子列表项",
+              "子列表应写在父 < li> 内部",
+              "无序列表可以嵌套有序列表",
+              "嵌套后子列表必须使用 type 属性区分层级"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.4列表的嵌套应用】",
+        "content": "关于列表嵌套，下列说法正确的有（　　　）。【考核知识点：5-1.4列表的嵌套应用】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690841870336",
+        "description": "关于列表嵌套，下列说法正确的有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779194",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于链接伪类，下列说法正确的有（ ）。【考核知识点：5-3.3链接伪类】",
+      "content": "关于链接伪类，下列说法正确的有（　　　）。【考核知识点：5-3.3链接伪类】",
+      "title": "项目5【考核知识点：5-3.3链接伪类】",
+      "options": [
+        "4 种伪类同时使用时必须按 a:link、a:visited、a:hover、a:active 的顺序书写",
+        "a:hover 表示鼠标指针经过、悬停时的状态",
+        "链接伪类还可用于控制超链接的背景、边框等样式",
+        "伪类的顺序可以随意调换"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779194",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "4 种伪类同时使用时必须按 a:link、a:visited、a:hover、a:active 的顺序书写",
+              "a:hover 表示鼠标指针经过、悬停时的状态",
+              "链接伪类还可用于控制超链接的背景、边框等样式",
+              "伪类的顺序可以随意调换"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.3链接伪类】",
+        "content": "关于链接伪类，下列说法正确的有（　　　）。【考核知识点：5-3.3链接伪类】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690879619072",
+        "description": "关于链接伪类，下列说法正确的有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779187",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "用背景图像作为列表项目符号，需要（ ）。【考核知识点：5-2.2背景图像作项目符号】",
+      "content": "用背景图像作为列表项目符号，需要（　　　）。【考核知识点：5-2.2背景图像作项目符号】",
+      "title": "项目5【【考核知识点：5-2.2背景图像作项目符号】",
+      "options": [
+        "设置 list-style:square",
+        "先设置 list-style:none 去掉默认符号",
+        "为 < li> 设置 background 并配合 padding-left",
+        "把 < li> 改为行内元素"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779187",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "设置 list-style:square",
+              "先设置 list-style:none 去掉默认符号",
+              "为 < li> 设置 background 并配合 padding-left",
+              "把 < li> 改为行内元素"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【【考核知识点：5-2.2背景图像作项目符号】",
+        "content": "用背景图像作为列表项目符号，需要（　　　）。【考核知识点：5-2.2背景图像作项目符号】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690854453248",
+        "description": "用背景图像作为列表项目符号，需要（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779181",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于有序列表，下列说法正确的有（ ）。【考核知识点：5-1.2有序列表】",
+      "content": "关于有序列表，下列说法正确的有（　　　）。【考核知识点：5-1.2有序列表】",
+      "title": "项目5【考核知识点：5-1.2有序列表】",
+      "options": [
+        "各列表项按照一定的顺序排列",
+        "默认项目符号为数字",
+        "必须使用 start 属性才能显示编号",
+        "常用于排行榜等场景"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779181",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "各列表项按照一定的顺序排列",
+              "默认项目符号为数字",
+              "必须使用 start 属性才能显示编号",
+              "常用于排行榜等场景"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.2有序列表】",
+        "content": "关于有序列表，下列说法正确的有（　　　）。【考核知识点：5-1.2有序列表】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690833481728",
+        "description": "关于有序列表，下列说法正确的有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779190",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "target 属性的合法取值包括（ ）。【考核知识点：5-3.1创建超链接】",
+      "content": "target 属性的合法取值包括（　　　）。【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [
+        "_self",
+        "_blank",
+        "_new",
+        "_top"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779190",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "_self",
+              "_blank",
+              "_new",
+              "_top"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "target 属性的合法取值包括（　　　）。【考核知识点：5-3.1创建超链接】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690862841856",
+        "description": "target 属性的合法取值包括（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779186",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于 list-style-position，下列说法正确的有（ ）。【考核知识点：5-2.1list-style复合属性】",
+      "content": "关于 list-style-position，下列说法正确的有（　　　）。【考核知识点：5-2.1list-style复合属性】",
+      "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+      "options": [
+        "取值 inside 表示符号显示在文本块内部",
+        "默认值是 outside",
+        "取值只有 center 和 middle",
+        "它决定项目符号的图像"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779186",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "取值 inside 表示符号显示在文本块内部",
+              "默认值是 outside",
+              "取值只有 center 和 middle",
+              "它决定项目符号的图像"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-2.1list-style复合属性】",
+        "content": "关于 list-style-position，下列说法正确的有（　　　）。【考核知识点：5-2.1list-style复合属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690850258944",
+        "description": "关于 list-style-position，下列说法正确的有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779180",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于无序列表，下列说法正确的有（ ）。【考核知识点：5-1.1无序列表】",
+      "content": "关于无序列表，下列说法正确的有（　　　）。【考核知识点：5-1.1无序列表】",
+      "title": "项目5【考核知识点：5-1.1无序列表】",
+      "options": [
+        "各列表项之间没有级别之分，通常是并列的",
+        "< ul> 中只能嵌套 < li>",
+        "不推荐使用 type 属性指定项目符号，一般通过 CSS 替代",
+        "列表项前默认显示数字编号"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779180",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "各列表项之间没有级别之分，通常是并列的",
+              "< ul> 中只能嵌套 < li>",
+              "不推荐使用 type 属性指定项目符号，一般通过 CSS 替代",
+              "列表项前默认显示数字编号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.1无序列表】",
+        "content": "关于无序列表，下列说法正确的有（　　　）。【考核知识点：5-1.1无序列表】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690820898816",
+        "description": "关于无序列表，下列说法正确的有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779192",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "创建锚点链接的步骤包括（ ）。【考核知识点：5-3.2锚点链接】",
+      "content": "创建锚点链接的步骤包括（　　　）。【考核知识点：5-3.2锚点链接】",
+      "title": "项目5【考核知识点：5-3.2锚点链接】",
+      "options": [
+        "使用相应的 id 名标注跳转目标的位置",
+        "把目标页面放到同一文件夹",
+        "使用 < a href=\"#id名\">链接文本< /a> 创建链接文本",
+        "必须设置 target=\"_blank\""
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779192",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "使用相应的 id 名标注跳转目标的位置",
+              "把目标页面放到同一文件夹",
+              "使用 < a href=\"#id名\">链接文本< /a> 创建链接文本",
+              "必须设置 target=\"_blank\""
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.2锚点链接】",
+        "content": "创建锚点链接的步骤包括（　　　）。【考核知识点：5-3.2锚点链接】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690871230464",
+        "description": "创建锚点链接的步骤包括（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779191",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "在网页中可以为下列哪些元素创建超链接？（ ）【考核知识点：5-3.1创建超链接】",
+      "content": "在网页中可以为下列哪些元素创建超链接？（　　　）【考核知识点：5-3.1创建超链接】",
+      "title": "项目5【考核知识点：5-3.1创建超链接】",
+      "options": [
+        "文本",
+        "图像",
+        "表格",
+        "音频、视频"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779191",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "文本",
+              "图像",
+              "表格",
+              "音频、视频"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-3.1创建超链接】",
+        "content": "在网页中可以为下列哪些元素创建超链接？（　　　）【考核知识点：5-3.1创建超链接】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690867036160",
+        "description": "在网页中可以为下列哪些元素创建超链接？（　　　）",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119078843554779182",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于定义列表，下列说法正确的有（ ）。【考核知识点：5-1.3定义列表】",
+      "content": "关于定义列表，下列说法正确的有（　　　）。【考核知识点：5-1.3定义列表】",
+      "title": "项目5【考核知识点：5-1.3定义列表】",
+      "options": [
+        "常用于对术语名词进行解释和描述",
+        "列表项前默认有实心圆点",
+        "< dt> 用于定义名词，< dd> 用于解释",
+        "一个 < dt> 后可跟多个 < dd>"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2119078843554779182",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "常用于对术语名词进行解释和描述",
+              "列表项前默认有实心圆点",
+              "< dt> 用于定义名词，< dd> 用于解释",
+              "一个 < dt> 后可跟多个 < dd>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目5【考核知识点：5-1.3定义列表】",
+        "content": "关于定义列表，下列说法正确的有（　　　）。【考核知识点：5-1.3定义列表】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119078843525419008",
+        "problemId": "2117886690837676032",
+        "description": "关于定义列表，下列说法正确的有（　　　）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

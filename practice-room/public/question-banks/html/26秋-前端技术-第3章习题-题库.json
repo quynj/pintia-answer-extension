@@ -1,0 +1,2824 @@
+{
+  "title": "26秋-前端技术-第3章习题",
+  "problemSetName": "26秋-前端技术-第3章习题",
+  "problemSetId": "2102956374441660416",
+  "examId": "2112073247574691840",
+  "source": "https://pintia.cn/problem-sets/2102956374441660416",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:52.989Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 20,
+      "totalScore": 20
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 21,
+      "totalScore": 42
+    },
+    "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER": {
+      "total": 19,
+      "totalScore": 38
+    }
+  },
+  "questions": [
+    {
+      "id": "2102956374475214848",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在HTML标签中直接使用属性设置样式，符合\"结构与表现分离\"的原则。【考核知识点：3-1.1结构与表现分离】",
+      "content": "在HTML标签中直接使用属性设置样式，符合\"结构与表现分离\"的原则。【考核知识点：3-1.1结构与表现分离】",
+      "title": "项目3【考核知识点：3-1.1结构与表现分离】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214848",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.1结构与表现分离】",
+        "content": "在HTML标签中直接使用属性设置样式，符合\"结构与表现分离\"的原则。【考核知识点：3-1.1结构与表现分离】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722151092224",
+        "description": "在HTML标签中直接使用属性设置样式，符合\"结构与表现分离\"的原则。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214849",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "CSS中属性值与单位之间不允许出现空格，例如font-size:20 px的写法是错误的。【考核知识点：3-1.2 CSS样式规则】",
+      "content": "CSS中属性值与单位之间不允许出现空格，例如font-size:20 px的写法是错误的。【考核知识点：3-1.2 CSS样式规则】",
+      "title": "项目3【考核知识点：3-1.2 CSS样式规则】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214849",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.2 CSS样式规则】",
+        "content": "CSS中属性值与单位之间不允许出现空格，例如font-size:20 px的写法是错误的。【考核知识点：3-1.2 CSS样式规则】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722155286528",
+        "description": "CSS中属性值与单位之间不允许出现空格，例如font-size:20 px的写法是错误的。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214850",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "外部式CSS样式是通过在HTML中书写< style>标签并使用@import实现的。【考核知识点：3-1.3 CSS样式引入】",
+      "content": "外部式CSS样式是通过在HTML中书写< style>标签并使用@import实现的。【考核知识点：3-1.3 CSS样式引入】",
+      "title": "项目3【考核知识点：3-1.3 CSS样式引入】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214850",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.3 CSS样式引入】",
+        "content": "外部式CSS样式是通过在HTML中书写< style>标签并使用@import实现的。【考核知识点：3-1.3 CSS样式引入】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722155286529",
+        "description": "外部式CSS样式是通过在HTML中书写< style>标签并使用@import实现的。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214851",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "通配符选择器*可以匹配页面中的所有元素，常用于清除浏览器的默认边距。【考核知识点：3-1.4 CSS基础选择器】",
+      "content": "通配符选择器*可以匹配页面中的所有元素，常用于清除浏览器的默认边距。【考核知识点：3-1.4 CSS基础选择器】",
+      "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214851",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+        "content": "通配符选择器*可以匹配页面中的所有元素，常用于清除浏览器的默认边距。【考核知识点：3-1.4 CSS基础选择器】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722155286530",
+        "description": "通配符选择器\\*可以匹配页面中的所有元素，常用于清除浏览器的默认边距。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214852",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "同一个id属性值可以在页面的多个元素上重复使用。【考核知识点：3-1.4 CSS基础选择器】",
+      "content": "同一个id属性值可以在页面的多个元素上重复使用。【考核知识点：3-1.4 CSS基础选择器】",
+      "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214852",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+        "content": "同一个id属性值可以在页面的多个元素上重复使用。【考核知识点：3-1.4 CSS基础选择器】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722159480832",
+        "description": "同一个id属性值可以在页面的多个元素上重复使用。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214854",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "使用font综合属性时，必须写出font-size和font-family，否则整条声明不生效。【考核知识点：3-2.1字体样式属性】",
+      "content": "使用font综合属性时，必须写出font-size和font-family，否则整条声明不生效。【考核知识点：3-2.1字体样式属性】",
+      "title": "项目3【考核知识点：3-2.1字体样式属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214854",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.1字体样式属性】",
+        "content": "使用font综合属性时，必须写出font-size和font-family，否则整条声明不生效。【考核知识点：3-2.1字体样式属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722159480834",
+        "description": "使用font综合属性时，必须写出font-size和font-family，否则整条声明不生效。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214856",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "line-height属性用于设置字符与字符之间的距离。【考核知识点：3-2.3文本外观属性（上）】",
+      "content": "line-height属性用于设置字符与字符之间的距离。【考核知识点：3-2.3文本外观属性（上）】",
+      "title": "项目3【考核知识点：3-2.3文本外观属性（上）】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214856",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.3文本外观属性（上）】",
+        "content": "line-height属性用于设置字符与字符之间的距离。【考核知识点：3-2.3文本外观属性（上）】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722159480836",
+        "description": "line-height属性用于设置字符与字符之间的距离。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214857",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "word-spacing属性可以拉开汉字与汉字之间的距离。【考核知识点：3-2.3文本外观属性（上）】",
+      "content": "word-spacing属性可以拉开汉字与汉字之间的距离。【考核知识点：3-2.3文本外观属性（上）】",
+      "title": "项目3【考核知识点：3-2.3文本外观属性（上）】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214857",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.3文本外观属性（上）】",
+        "content": "word-spacing属性可以拉开汉字与汉字之间的距离。【考核知识点：3-2.3文本外观属性（上）】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722159480837",
+        "description": "word-spacing属性可以拉开汉字与汉字之间的距离。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214859",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "text-shadow用于给文本添加阴影效果，是CSS3新增的属性。【考核知识点：3-2.4文本外观属性（下）】",
+      "content": "text-shadow用于给文本添加阴影效果，是CSS3新增的属性。【考核知识点：3-2.4文本外观属性（下）】",
+      "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214859",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+        "content": "text-shadow用于给文本添加阴影效果，是CSS3新增的属性。【考核知识点：3-2.4文本外观属性（下）】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722163675136",
+        "description": "text-shadow用于给文本添加阴影效果，是CSS3新增的属性。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214860",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "background-color属性可以被子元素继承。【考核知识点：3-2.5知识拓展background-color】",
+      "content": "background-color属性可以被子元素继承。【考核知识点：3-2.5知识拓展background-color】",
+      "title": "项目3【考核知识点：3-2.5知识拓展background-color】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214860",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.5知识拓展background-color】",
+        "content": "background-color属性可以被子元素继承。【考核知识点：3-2.5知识拓展background-color】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722163675137",
+        "description": "background-color属性可以被子元素继承。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214861",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "并集选择器使用英文逗号连接，标签选择器、类选择器、id选择器都可以作为它的一部分。【考核知识点：3-3.1 CSS复合选择器】",
+      "content": "并集选择器使用英文逗号连接，标签选择器、类选择器、id选择器都可以作为它的一部分。【考核知识点：3-3.1 CSS复合选择器】",
+      "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214861",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+        "content": "并集选择器使用英文逗号连接，标签选择器、类选择器、id选择器都可以作为它的一部分。【考核知识点：3-3.1 CSS复合选择器】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722163675138",
+        "description": "并集选择器使用英文逗号连接，标签选择器、类选择器、id选择器都可以作为它的一部分。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214862",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "p.special与p.special的含义完全相同。【考核知识点：3-3.1 CSS复合选择器】",
+      "content": "p.special与p.special的含义完全相同。【考核知识点：3-3.1 CSS复合选择器】",
+      "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214862",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+        "content": "p.special与p.special的含义完全相同。【考核知识点：3-3.1 CSS复合选择器】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722163675139",
+        "description": "p.special与p.special的含义完全相同。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214863",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "继承性使子标签继承父标签的某些样式，不必在每个后代元素上重复设置。【考核知识点：3-3.2层叠性与继承性】",
+      "content": "继承性使子标签继承父标签的某些样式，不必在每个后代元素上重复设置。【考核知识点：3-3.2层叠性与继承性】",
+      "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214863",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+        "content": "继承性使子标签继承父标签的某些样式，不必在每个后代元素上重复设置。【考核知识点：3-3.2层叠性与继承性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722167869440",
+        "description": "继承性使子标签继承父标签的某些样式，不必在每个后代元素上重复设置。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214864",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "CSS中所有的属性都可以被子元素继承。【考核知识点：3-3.2层叠性与继承性】",
+      "content": "CSS中所有的属性都可以被子元素继承。【考核知识点：3-3.2层叠性与继承性】",
+      "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214864",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+        "content": "CSS中所有的属性都可以被子元素继承。【考核知识点：3-3.2层叠性与继承性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722167869441",
+        "description": "CSS中所有的属性都可以被子元素继承。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214865",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "继承样式的权重与父元素选择器的权重相同，父元素权重越大继承的样式优先级越高。【考核知识点：3-3.3 CSS优先级】",
+      "content": "继承样式的权重与父元素选择器的权重相同，父元素权重越大继承的样式优先级越高。【考核知识点：3-3.3 CSS优先级】",
+      "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214865",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+        "content": "继承样式的权重与父元素选择器的权重相同，父元素权重越大继承的样式优先级越高。【考核知识点：3-3.3 CSS优先级】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722167869442",
+        "description": "继承样式的权重与父元素选择器的权重相同，父元素权重越大继承的样式优先级越高。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214866",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "权重相同的两条样式规则，写在前面的优先生效。【考核知识点：3-3.3 CSS优先级】",
+      "content": "权重相同的两条样式规则，写在前面的优先生效。【考核知识点：3-3.3 CSS优先级】",
+      "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214866",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+        "content": "权重相同的两条样式规则，写在前面的优先生效。【考核知识点：3-3.3 CSS优先级】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722167869443",
+        "description": "权重相同的两条样式规则，写在前面的优先生效。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214867",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "为样式声明添加!important后，它将具有最高优先级，不再比较权重和位置关系。【考核知识点：3-3.3 CSS优先级】",
+      "content": "为样式声明添加!important后，它将具有最高优先级，不再比较权重和位置关系。【考核知识点：3-3.3 CSS优先级】",
+      "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214867",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+        "content": "为样式声明添加!important后，它将具有最高优先级，不再比较权重和位置关系。【考核知识点：3-3.3 CSS优先级】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722167869444",
+        "description": "为样式声明添加!important后，它将具有最高优先级，不再比较权重和位置关系。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214868",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< div>标签本身没有语义，在页面布局中常作为容器来划分模块。【考核知识点：3-4.1页面分析】",
+      "content": "< div>标签本身没有语义，在页面布局中常作为容器来划分模块。【考核知识点：3-4.1页面分析】",
+      "title": "项目3【考核知识点：3-4.1页面分析】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214868",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-4.1页面分析】",
+        "content": "< div>标签本身没有语义，在页面布局中常作为容器来划分模块。【考核知识点：3-4.1页面分析】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722167869445",
+        "description": "< div>标签本身没有语义，在页面布局中常作为容器来划分模块。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 21,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214869",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "引入外部样式表时，应把< link>标签写在< body>的末尾。【考核知识点：3-4.2定义基础样式】",
+      "content": "引入外部样式表时，应把< link>标签写在< body>的末尾。【考核知识点：3-4.2定义基础样式】",
+      "title": "项目3【考核知识点：3-4.2定义基础样式】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214869",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-4.2定义基础样式】",
+        "content": "引入外部样式表时，应把< link>标签写在< body>的末尾。【考核知识点：3-4.2定义基础样式】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722167869446",
+        "description": "引入外部样式表时，应把< link>标签写在< body>的末尾。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 22,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214871",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "text-indent:2em中的em是绝对单位，固定等于32像素。【考核知识点：3-7.1制作热卖模块】",
+      "content": "text-indent:2em中的em是绝对单位，固定等于32像素。【考核知识点：3-7.1制作热卖模块】",
+      "title": "项目3【考核知识点：3-7.1制作热卖模块】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102956374475214871",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-7.1制作热卖模块】",
+        "content": "text-indent:2em中的em是绝对单位，固定等于32像素。【考核知识点：3-7.1制作热卖模块】\n\n",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102017722172063746",
+        "description": "text-indent:2em中的em是绝对单位，固定等于32像素。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 24,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214872",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "\"结构与表现分离\"在网页制作中的含义是（）。【考核知识点：3-1.1结构与表现分离】",
+      "content": "\"结构与表现分离\"在网页制作中的含义是（）。【考核知识点：3-1.1结构与表现分离】",
+      "title": "项目3【考核知识点：3-1.1结构与表现分离】",
+      "options": [
+        "HTML只负责搭建网页结构，所有显示样式交给CSS设置",
+        "把所有样式都写在HTML标签的属性中最符合该原则",
+        "必须使用表格来控制页面的整体布局",
+        "所有显示效果都必须由JavaScript来设置"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214872",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "HTML只负责搭建网页结构，所有显示样式交给CSS设置",
+              "把所有样式都写在HTML标签的属性中最符合该原则",
+              "必须使用表格来控制页面的整体布局",
+              "所有显示效果都必须由JavaScript来设置"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.1结构与表现分离】",
+        "content": "\"结构与表现分离\"在网页制作中的含义是（）。【考核知识点：3-1.1结构与表现分离】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022829719552",
+        "description": "\"结构与表现分离\"在网页制作中的含义是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214873",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "CSS样式规则中，属性与属性值之间使用的分隔符是（）。【考核知识点：3-1.2 CSS样式规则】",
+      "content": "CSS样式规则中，属性与属性值之间使用的分隔符是（）。【考核知识点：3-1.2 CSS样式规则】",
+      "title": "项目3【考核知识点：3-1.2 CSS样式规则】",
+      "options": [
+        "英文冒号:",
+        "英文分号;",
+        "英文逗号,",
+        "空格"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214873",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "英文冒号:",
+              "英文分号;",
+              "英文逗号,",
+              "空格"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.2 CSS样式规则】",
+        "content": "CSS样式规则中，属性与属性值之间使用的分隔符是（）。【考核知识点：3-1.2 CSS样式规则】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022838108160",
+        "description": "CSS样式规则中，属性与属性值之间使用的分隔符是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214874",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "行内式CSS样式是通过什么来设置的？【考核知识点：3-1.3 CSS样式引入】",
+      "content": "行内式CSS样式是通过什么来设置的？【考核知识点：3-1.3 CSS样式引入】",
+      "title": "项目3【考核知识点：3-1.3 CSS样式引入】",
+      "options": [
+        "标签的style属性",
+        "< link>标签",
+        "< style>标签",
+        "@import规则"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214874",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "标签的style属性",
+              "< link>标签",
+              "< style>标签",
+              "@import规则"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.3 CSS样式引入】",
+        "content": "行内式CSS样式是通过什么来设置的？【考核知识点：3-1.3 CSS样式引入】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022842302464",
+        "description": "行内式CSS样式是通过什么来设置的？",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214875",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "使用外部式引入CSS样式文件时，应使用的标签是（）。【考核知识点：3-1.3 CSS样式引入】",
+      "content": "使用外部式引入CSS样式文件时，应使用的标签是（）。【考核知识点：3-1.3 CSS样式引入】",
+      "title": "项目3【考核知识点：3-1.3 CSS样式引入】",
+      "options": [
+        "< style>",
+        "< link>",
+        "< script>",
+        "< meta>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214875",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< style>",
+              "< link>",
+              "< script>",
+              "< meta>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.3 CSS样式引入】",
+        "content": "使用外部式引入CSS样式文件时，应使用的标签是（）。【考核知识点：3-1.3 CSS样式引入】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022842302465",
+        "description": "使用外部式引入CSS样式文件时，应使用的标签是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214876",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选择器中，以英文句点\".\"开头的是（）。【考核知识点：3-1.4 CSS基础选择器】",
+      "content": "下列选择器中，以英文句点\".\"开头的是（）。【考核知识点：3-1.4 CSS基础选择器】",
+      "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+      "options": [
+        "id选择器",
+        "类选择器",
+        "通配符选择器",
+        "标签选择器"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214876",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "id选择器",
+              "类选择器",
+              "通配符选择器",
+              "标签选择器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+        "content": "下列选择器中，以英文句点\".\"开头的是（）。【考核知识点：3-1.4 CSS基础选择器】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022842302466",
+        "description": "下列选择器中，以英文句点\".\"开头的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214877",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "能够匹配页面中所有元素的选择器是（）。【考核知识点：3-1.4 CSS基础选择器】",
+      "content": "能够匹配页面中所有元素的选择器是（）。【考核知识点：3-1.4 CSS基础选择器】",
+      "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+      "options": [
+        "后代选择器",
+        "标签选择器",
+        "类选择器",
+        "通配符选择器*"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214877",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "后代选择器",
+              "标签选择器",
+              "类选择器",
+              "通配符选择器*"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+        "content": "能够匹配页面中所有元素的选择器是（）。【考核知识点：3-1.4 CSS基础选择器】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022842302467",
+        "description": "能够匹配页面中所有元素的选择器是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214878",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "声明font-weight:bold相当于下列哪个数值？【考核知识点：3-2.1字体样式属性】",
+      "content": "声明font-weight:bold相当于下列哪个数值？【考核知识点：3-2.1字体样式属性】",
+      "title": "项目3【考核知识点：3-2.1字体样式属性】",
+      "options": [
+        "400",
+        "700",
+        "900",
+        "100"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214878",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "400",
+              "700",
+              "900",
+              "100"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.1字体样式属性】",
+        "content": "声明font-weight:bold相当于下列哪个数值？【考核知识点：3-2.1字体样式属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022842302468",
+        "description": "声明font-weight:bold相当于下列哪个数值？",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214879",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "可以一次性综合设置字体风格、粗细、字号和字体的属性是（）。【考核知识点：3-2.1字体样式属性】",
+      "content": "可以一次性综合设置字体风格、粗细、字号和字体的属性是（）。【考核知识点：3-2.1字体样式属性】",
+      "title": "项目3【考核知识点：3-2.1字体样式属性】",
+      "options": [
+        "font",
+        "font-family",
+        "font-size",
+        "text-font"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214879",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "font",
+              "font-family",
+              "font-size",
+              "text-font"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.1字体样式属性】",
+        "content": "可以一次性综合设置字体风格、粗细、字号和字体的属性是（）。【考核知识点：3-2.1字体样式属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022846496768",
+        "description": "可以一次性综合设置字体风格、粗细、字号和字体的属性是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214880",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在@font-face规则中，用于指定字体文件路径的是（）。【考核知识点：3-2.2@font-face规则】",
+      "content": "在@font-face规则中，用于指定字体文件路径的是（）。【考核知识点：3-2.2@font-face规则】",
+      "title": "项目3【考核知识点：3-2.2 ____ font-face规则】",
+      "options": [
+        "link",
+        "font-family",
+        "href",
+        "src"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214880",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "link",
+              "font-family",
+              "href",
+              "src"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.2 ____ font-face规则】",
+        "content": "在@font-face规则中，用于指定字体文件路径的是（）。【考核知识点：3-2.2@font-face规则】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022846496769",
+        "description": "在@font-face规则中，用于指定字体文件路径的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214882",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "word-spacing属性主要用于设置（）。【考核知识点：3-2.3文本外观属性（上）】",
+      "content": "word-spacing属性主要用于设置（）。【考核知识点：3-2.3文本外观属性（上）】",
+      "title": "项目3【考核知识点：3-2.3文本外观属性（上）】",
+      "options": [
+        "段落之间的距离",
+        "行与行之间的距离",
+        "字符之间的距离",
+        "英文单词之间的间距"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214882",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "段落之间的距离",
+              "行与行之间的距离",
+              "字符之间的距离",
+              "英文单词之间的间距"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.3文本外观属性（上）】",
+        "content": "word-spacing属性主要用于设置（）。【考核知识点：3-2.3文本外观属性（上）】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022846496771",
+        "description": "word-spacing属性主要用于设置（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214883",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "要使段落首行缩进两个字符，应使用的声明是（）。【考核知识点：3-2.4文本外观属性（下）】",
+      "content": "要使段落首行缩进两个字符，应使用的声明是（）。【考核知识点：3-2.4文本外观属性（下）】",
+      "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+      "options": [
+        "text-indent:2em",
+        "text-align:2em",
+        "padding-left:2px",
+        "letter-spacing:2em"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214883",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "text-indent:2em",
+              "text-align:2em",
+              "padding-left:2px",
+              "letter-spacing:2em"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+        "content": "要使段落首行缩进两个字符，应使用的声明是（）。【考核知识点：3-2.4文本外观属性（下）】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022846496772",
+        "description": "要使段落首行缩进两个字符，应使用的声明是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214884",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "为文本添加下画线，正确的声明是（）。【考核知识点：3-2.4文本外观属性（下）】",
+      "content": "为文本添加下画线，正确的声明是（）。【考核知识点：3-2.4文本外观属性（下）】",
+      "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+      "options": [
+        "text-shadow:underline",
+        "text-transform:underline",
+        "font-style:underline",
+        "text-decoration:underline"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214884",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "text-shadow:underline",
+              "text-transform:underline",
+              "font-style:underline",
+              "text-decoration:underline"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+        "content": "为文本添加下画线，正确的声明是（）。【考核知识点：3-2.4文本外观属性（下）】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022850691072",
+        "description": "为文本添加下画线，正确的声明是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214885",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设置元素背景颜色的CSS属性是（）。【考核知识点：3-2.5知识拓展background-color】",
+      "content": "设置元素背景颜色的CSS属性是（）。【考核知识点：3-2.5知识拓展background-color】",
+      "title": "项目3【考核知识点：3-2.5知识拓展background-color】",
+      "options": [
+        "background-color",
+        "color",
+        "bgcolor",
+        "background-image"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214885",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "background-color",
+              "color",
+              "bgcolor",
+              "background-image"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.5知识拓展background-color】",
+        "content": "设置元素背景颜色的CSS属性是（）。【考核知识点：3-2.5知识拓展background-color】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022850691073",
+        "description": "设置元素背景颜色的CSS属性是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214886",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于标签指定式选择器p.special，下列说法正确的是（）。【考核知识点：3-3.1 CSS复合选择器】",
+      "content": "关于标签指定式选择器p.special，下列说法正确的是（）。【考核知识点：3-3.1 CSS复合选择器】",
+      "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+      "options": [
+        "两个选择器之间用英文逗号连接",
+        "两个选择器之间必须留一个空格",
+        "由标签选择器和类选择器构成，两者之间不能有空格",
+        "只能选中id为special的段落"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214886",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "两个选择器之间用英文逗号连接",
+              "两个选择器之间必须留一个空格",
+              "由标签选择器和类选择器构成，两者之间不能有空格",
+              "只能选中id为special的段落"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+        "content": "关于标签指定式选择器p.special，下列说法正确的是（）。【考核知识点：3-3.1 CSS复合选择器】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022850691074",
+        "description": "关于标签指定式选择器p.special，下列说法正确的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214887",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "后代选择器的写法是（）。【考核知识点：3-3.1 CSS复合选择器】",
+      "content": "后代选择器的写法是（）。【考核知识点：3-3.1 CSS复合选择器】",
+      "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+      "options": [
+        "外层标签写在前面，内层标签写在后面，中间用空格分隔",
+        "各选择器之间用英文逗号连接",
+        "各选择器之间用大于号>连接",
+        "两个选择器紧挨着书写，中间无空格"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214887",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "外层标签写在前面，内层标签写在后面，中间用空格分隔",
+              "各选择器之间用英文逗号连接",
+              "各选择器之间用大于号>连接",
+              "两个选择器紧挨着书写，中间无空格"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+        "content": "后代选择器的写法是（）。【考核知识点：3-3.1 CSS复合选择器】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022850691075",
+        "description": "后代选择器的写法是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214888",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "CSS的层叠性是指（）。【考核知识点：3-3.2层叠性与继承性】",
+      "content": "CSS的层叠性是指（）。【考核知识点：3-3.2层叠性与继承性】",
+      "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+      "options": [
+        "子标签会自动继承父标签的样式",
+        "多种CSS样式可以叠加作用在同一个元素上",
+        "后写的样式一定不会生效",
+        "只有id选择器定义的样式会生效"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214888",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "子标签会自动继承父标签的样式",
+              "多种CSS样式可以叠加作用在同一个元素上",
+              "后写的样式一定不会生效",
+              "只有id选择器定义的样式会生效"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+        "content": "CSS的层叠性是指（）。【考核知识点：3-3.2层叠性与继承性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022850691076",
+        "description": "CSS的层叠性是指（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214889",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列CSS属性中，能够被子元素继承的是（）。【考核知识点：3-3.2层叠性与继承性】",
+      "content": "下列CSS属性中，能够被子元素继承的是（）。【考核知识点：3-3.2层叠性与继承性】",
+      "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+      "options": [
+        "margin",
+        "border",
+        "color",
+        "padding"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214889",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "margin",
+              "border",
+              "color",
+              "padding"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+        "content": "下列CSS属性中，能够被子元素继承的是（）。【考核知识点：3-3.2层叠性与继承性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022854885376",
+        "description": "下列CSS属性中，能够被子元素继承的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214891",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当两条样式规则的权重完全相同时，CSS遵循的原则是（）。【考核知识点：3-3.3 CSS优先级】",
+      "content": "当两条样式规则的权重完全相同时，CSS遵循的原则是（）。【考核知识点：3-3.3 CSS优先级】",
+      "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+      "options": [
+        "类选择器一定优先",
+        "id选择器一定优先",
+        "就近原则，排在最下面的样式优先",
+        "行内式一定优先"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214891",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "类选择器一定优先",
+              "id选择器一定优先",
+              "就近原则，排在最下面的样式优先",
+              "行内式一定优先"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+        "content": "当两条样式规则的权重完全相同时，CSS遵循的原则是（）。【考核知识点：3-3.3 CSS优先级】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022854885378",
+        "description": "当两条样式规则的权重完全相同时，CSS遵循的原则是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214892",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列样式中，优先级最高的是（）。【考核知识点：3-3.3 CSS优先级】",
+      "content": "下列样式中，优先级最高的是（）。【考核知识点：3-3.3 CSS优先级】",
+      "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+      "options": [
+        "标签选择器",
+        "id选择器",
+        "类选择器",
+        "行内式样式（style属性）"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214892",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "标签选择器",
+              "id选择器",
+              "类选择器",
+              "行内式样式（style属性）"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+        "content": "下列样式中，优先级最高的是（）。【考核知识点：3-3.3 CSS优先级】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022854885379",
+        "description": "下列样式中，优先级最高的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 21,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214893",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "清除浏览器默认边距最常用的写法是（）。【考核知识点：3-4.2定义基础样式】",
+      "content": "清除浏览器默认边距最常用的写法是（）。【考核知识点：3-4.2定义基础样式】",
+      "title": "项目3【考核知识点：3-4.2定义基础样式】",
+      "options": [
+        "div{clear:both;}",
+        "body{margin:auto;}",
+        "*{margin:0;padding:0;}",
+        "p{padding:0;}"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214893",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "div{clear:both;}",
+              "body{margin:auto;}",
+              "*{margin:0;padding:0;}",
+              "p{padding:0;}"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-4.2定义基础样式】",
+        "content": "清除浏览器默认边距最常用的写法是（）。【考核知识点：3-4.2定义基础样式】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022854885380",
+        "description": "清除浏览器默认边距最常用的写法是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 22,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214894",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "让一个固定宽度的块级元素在页面中水平居中，以下写法正确的是（）。【考核知识点：3-4.2定义基础样式】",
+      "content": "让一个固定宽度的块级元素在页面中水平居中，以下写法正确的是（）。【考核知识点：3-4.2定义基础样式】",
+      "title": "项目3【考核知识点：3-4.2定义基础样式】",
+      "options": [
+        "text-align:center;",
+        "width:980px;margin:0 auto;",
+        "float:center;",
+        "position:center;"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214894",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "text-align:center;",
+              "width:980px;margin:0 auto;",
+              "float:center;",
+              "position:center;"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-4.2定义基础样式】",
+        "content": "让一个固定宽度的块级元素在页面中水平居中，以下写法正确的是（）。【考核知识点：3-4.2定义基础样式】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102007022859079680",
+        "description": "让一个固定宽度的块级元素在页面中水平居中，以下写法正确的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 23,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214895",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列做法符合\"结构与表现分离\"原则的有（）。【考核知识点：3-1.1结构与表现分离】",
+      "content": "下列做法符合\"结构与表现分离\"原则的有（）。【考核知识点：3-1.1结构与表现分离】",
+      "title": "项目3【考核知识点：3-1.1结构与表现分离】",
+      "options": [
+        "使用< font>标签设置字体",
+        "CSS集中写在head中的style标签里",
+        "使用外部样式表文件",
+        "在每个标签上使用style属性设置样式"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214895",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "使用< font>标签设置字体",
+              "CSS集中写在head中的style标签里",
+              "使用外部样式表文件",
+              "在每个标签上使用style属性设置样式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.1结构与表现分离】",
+        "content": "下列做法符合\"结构与表现分离\"原则的有（）。【考核知识点：3-1.1结构与表现分离】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633097191424",
+        "description": "下列做法符合\"结构与表现分离\"原则的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214896",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于CSS样式规则，下列说法正确的有（）。【考核知识点：3-1.2 CSS样式规则】",
+      "content": "关于CSS样式规则，下列说法正确的有（）。【考核知识点：3-1.2 CSS样式规则】",
+      "title": "项目3【考核知识点：3-1.2 CSS样式规则】",
+      "options": [
+        "CSS中的空格会被解析，因此不能随意换行排版",
+        "多个属性之间用英文分号分隔",
+        "属性值中包含空格时必须加英文引号",
+        "基本格式为\"选择器{属性:属性值;}\""
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214896",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "CSS中的空格会被解析，因此不能随意换行排版",
+              "多个属性之间用英文分号分隔",
+              "属性值中包含空格时必须加英文引号",
+              "基本格式为\"选择器{属性:属性值;}\""
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.2 CSS样式规则】",
+        "content": "关于CSS样式规则，下列说法正确的有（）。【考核知识点：3-1.2 CSS样式规则】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633105580032",
+        "description": "关于CSS样式规则，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214897",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "以下属于CSS引入方式的是（）。【考核知识点：3-1.3 CSS样式引入】",
+      "content": "以下属于CSS引入方式的是（）。【考核知识点：3-1.3 CSS样式引入】",
+      "title": "项目3【考核知识点：3-1.3 CSS样式引入】",
+      "options": [
+        "外部式",
+        "导入式",
+        "内嵌式",
+        "行内式"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214897",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "外部式",
+              "导入式",
+              "内嵌式",
+              "行内式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.3 CSS样式引入】",
+        "content": "以下属于CSS引入方式的是（）。【考核知识点：3-1.3 CSS样式引入】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633105580033",
+        "description": "以下属于CSS引入方式的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214898",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于CSS基础选择器的有（）。【考核知识点：3-1.4 CSS基础选择器】",
+      "content": "下列属于CSS基础选择器的有（）。【考核知识点：3-1.4 CSS基础选择器】",
+      "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+      "options": [
+        "标签选择器",
+        "类选择器",
+        "id选择器",
+        "通配符选择器"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214898",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "标签选择器",
+              "类选择器",
+              "id选择器",
+              "通配符选择器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-1.4 CSS基础选择器】",
+        "content": "下列属于CSS基础选择器的有（）。【考核知识点：3-1.4 CSS基础选择器】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633109774336",
+        "description": "下列属于CSS基础选择器的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214899",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于CSS字体样式属性的有（）。【考核知识点：3-2.1字体样式属性】",
+      "content": "下列属于CSS字体样式属性的有（）。【考核知识点：3-2.1字体样式属性】",
+      "title": "项目3【考核知识点：3-2.1字体样式属性】",
+      "options": [
+        "text-align",
+        "font-weight",
+        "font-size",
+        "font-family"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214899",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "text-align",
+              "font-weight",
+              "font-size",
+              "font-family"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.1字体样式属性】",
+        "content": "下列属于CSS字体样式属性的有（）。【考核知识点：3-2.1字体样式属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633109774337",
+        "description": "下列属于CSS字体样式属性的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214900",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于font-size属性的单位，下列说法正确的有（）。【考核知识点：3-2.1字体样式属性】",
+      "content": "关于font-size属性的单位，下列说法正确的有（）。【考核知识点：3-2.1字体样式属性】",
+      "title": "项目3【考核知识点：3-2.1字体样式属性】",
+      "options": [
+        "em是相对于当前对象内文本的字体倍率",
+        "%是相对于父元素字号的百分比",
+        "px是像素单位，是网页设计中最常用的单位",
+        "以上三种单位都不能用于网页"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214900",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "em是相对于当前对象内文本的字体倍率",
+              "%是相对于父元素字号的百分比",
+              "px是像素单位，是网页设计中最常用的单位",
+              "以上三种单位都不能用于网页"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.1字体样式属性】",
+        "content": "关于font-size属性的单位，下列说法正确的有（）。【考核知识点：3-2.1字体样式属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633109774338",
+        "description": "关于font-size属性的单位，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214901",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "使用服务器字体（@font-face）的正确步骤包括（）。【考核知识点：3-2.2@font-face规则】",
+      "content": "使用服务器字体（@font-face）的正确步骤包括（）。【考核知识点：3-2.2@font-face规则】",
+      "title": "项目3【考核知识点：3-2.2使用服务器字体",
+      "options": [
+        "下载字体并存放到相应的文件夹中",
+        "必须使用JavaScript加载字体文件",
+        "使用@font-face规则定义服务器字体",
+        "对元素应用font-family字体样式"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214901",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "下载字体并存放到相应的文件夹中",
+              "必须使用JavaScript加载字体文件",
+              "使用@font-face规则定义服务器字体",
+              "对元素应用font-family字体样式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.2使用服务器字体",
+        "content": "使用服务器字体（@font-face）的正确步骤包括（）。【考核知识点：3-2.2@font-face规则】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633109774339",
+        "description": "使用服务器字体（@font-face）的正确步骤包括（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214902",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于color属性的取值方式，下列说法正确的有（）。【考核知识点：3-2.3文本外观属性（上）】",
+      "content": "关于color属性的取值方式，下列说法正确的有（）。【考核知识点：3-2.3文本外观属性（上）】",
+      "title": "项目3【考核知识点：3-2.3文本外观属性（上）】",
+      "options": [
+        "RGB颜色值，如rgb(255,0,0)",
+        "只能使用十六进制颜色值",
+        "颜色的英文单词，如red",
+        "十六进制颜色值，如#FF0000"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214902",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "RGB颜色值，如rgb(255,0,0)",
+              "只能使用十六进制颜色值",
+              "颜色的英文单词，如red",
+              "十六进制颜色值，如#FF0000"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.3文本外观属性（上）】",
+        "content": "关于color属性的取值方式，下列说法正确的有（）。【考核知识点：3-2.3文本外观属性（上）】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633113968640",
+        "description": "关于color属性的取值方式，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214903",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于text-decoration常用取值的有（）。【考核知识点：3-2.4文本外观属性（下）】",
+      "content": "下列属于text-decoration常用取值的有（）。【考核知识点：3-2.4文本外观属性（下）】",
+      "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+      "options": [
+        "overline",
+        "underline",
+        "line-through",
+        "none"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214903",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "overline",
+              "underline",
+              "line-through",
+              "none"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+        "content": "下列属于text-decoration常用取值的有（）。【考核知识点：3-2.4文本外观属性（下）】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633113968641",
+        "description": "下列属于text-decoration常用取值的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214904",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于text-align属性，下列说法正确的有（）。【考核知识点：3-2.4文本外观属性（下）】",
+      "content": "关于text-align属性，下列说法正确的有（）。【考核知识点：3-2.4文本外观属性（下）】",
+      "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+      "options": [
+        "它可以让块级元素本身在页面中水平居中",
+        "用于设置文本的水平对齐方式",
+        "常用取值有left、center、right",
+        "它作用于块级元素内的行内内容"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214904",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "它可以让块级元素本身在页面中水平居中",
+              "用于设置文本的水平对齐方式",
+              "常用取值有left、center、right",
+              "它作用于块级元素内的行内内容"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.4文本外观属性（下）】",
+        "content": "关于text-align属性，下列说法正确的有（）。【考核知识点：3-2.4文本外观属性（下）】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633113968642",
+        "description": "关于text-align属性，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214905",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "不具有继承性的CSS属性包括（）。【考核知识点：3-2.5知识拓展background-color】",
+      "content": "不具有继承性的CSS属性包括（）。【考核知识点：3-2.5知识拓展background-color】",
+      "title": "项目3【考核知识点：3-2.5知识拓展background-color】",
+      "options": [
+        "外边距属性",
+        "内边距属性",
+        "边框属性",
+        "背景属性"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214905",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "外边距属性",
+              "内边距属性",
+              "边框属性",
+              "背景属性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-2.5知识拓展background-color】",
+        "content": "不具有继承性的CSS属性包括（）。【考核知识点：3-2.5知识拓展background-color】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633113968643",
+        "description": "不具有继承性的CSS属性包括（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214906",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "CSS复合选择器包括（）。【考核知识点：3-3.1 CSS复合选择器】",
+      "content": "CSS复合选择器包括（）。【考核知识点：3-3.1 CSS复合选择器】",
+      "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+      "options": [
+        "标签指定式选择器",
+        "并集选择器",
+        "通配符选择器",
+        "后代选择器"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214906",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "标签指定式选择器",
+              "并集选择器",
+              "通配符选择器",
+              "后代选择器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+        "content": "CSS复合选择器包括（）。【考核知识点：3-3.1 CSS复合选择器】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633113968644",
+        "description": "CSS复合选择器包括（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214907",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于并集选择器，下列说法正确的有（）。【考核知识点：3-3.1 CSS复合选择器】",
+      "content": "关于并集选择器，下列说法正确的有（）。【考核知识点：3-3.1 CSS复合选择器】",
+      "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+      "options": [
+        "可以为不同的选择器定义相同的样式",
+        "标签、类、id选择器都可作为其中的一部分",
+        "并集选择器作为一个整体参与权重比较",
+        "各部分之间用英文逗号连接"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214907",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "可以为不同的选择器定义相同的样式",
+              "标签、类、id选择器都可作为其中的一部分",
+              "并集选择器作为一个整体参与权重比较",
+              "各部分之间用英文逗号连接"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.1 CSS复合选择器】",
+        "content": "关于并集选择器，下列说法正确的有（）。【考核知识点：3-3.1 CSS复合选择器】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633113968645",
+        "description": "关于并集选择器，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214908",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列CSS属性中，不能被子元素继承的有（）。【考核知识点：3-3.2层叠性与继承性】",
+      "content": "下列CSS属性中，不能被子元素继承的有（）。【考核知识点：3-3.2层叠性与继承性】",
+      "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+      "options": [
+        "background",
+        "border",
+        "margin",
+        "padding"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214908",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "background",
+              "border",
+              "margin",
+              "padding"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.2层叠性与继承性】",
+        "content": "下列CSS属性中，不能被子元素继承的有（）。【考核知识点：3-3.2层叠性与继承性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633118162944",
+        "description": "下列CSS属性中，不能被子元素继承的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214909",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于复合选择器权重的比较规则，下列说法正确的有（）。【考核知识点：3-3.3 CSS优先级】",
+      "content": "关于复合选择器权重的比较规则，下列说法正确的有（）。【考核知识点：3-3.3 CSS优先级】",
+      "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+      "options": [
+        ".id数量及类数量相同时再比较标签选择器的数量",
+        "先比较id选择器的数量",
+        "权重与选择器的书写顺序有关",
+        "id数量相同时再比较类选择器的数量"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214909",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              ".id数量及类数量相同时再比较标签选择器的数量",
+              "先比较id选择器的数量",
+              "权重与选择器的书写顺序有关",
+              "id数量相同时再比较类选择器的数量"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+        "content": "关于复合选择器权重的比较规则，下列说法正确的有（）。【考核知识点：3-3.3 CSS优先级】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633118162945",
+        "description": "关于复合选择器权重的比较规则，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214910",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列可以提升样式优先级的做法有（）。【考核知识点：3-3.3 CSS优先级】",
+      "content": "下列可以提升样式优先级的做法有（）。【考核知识点：3-3.3 CSS优先级】",
+      "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+      "options": [
+        "使用行内式样式",
+        "把样式写在更靠前的位置",
+        "在选择器中增加id选择器",
+        "为其声明添加!important"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214910",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "使用行内式样式",
+              "把样式写在更靠前的位置",
+              "在选择器中增加id选择器",
+              "为其声明添加!important"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-3.3 CSS优先级】",
+        "content": "下列可以提升样式优先级的做法有（）。【考核知识点：3-3.3 CSS优先级】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633118162946",
+        "description": "下列可以提升样式优先级的做法有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214911",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于使用< link>标签引入外部样式表，下列说法正确的有（）。【考核知识点：3-4.2定义基础样式】",
+      "content": "关于使用< link>标签引入外部样式表，下列说法正确的有（）。【考核知识点：3-4.2定义基础样式】",
+      "title": "项目3【考核知识点：3-4.2定义基础样式】",
+      "options": [
+        "应写在< head>标签中",
+        "必须写在< body>的末尾",
+        "rel属性值为stylesheet",
+        "href属性指向CSS文件的路径"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214911",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "应写在< head>标签中",
+              "必须写在< body>的末尾",
+              "rel属性值为stylesheet",
+              "href属性指向CSS文件的路径"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-4.2定义基础样式】",
+        "content": "关于使用< link>标签引入外部样式表，下列说法正确的有（）。【考核知识点：3-4.2定义基础样式】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633118162947",
+        "description": "关于使用< link>标签引入外部样式表，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214912",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "要去掉< h1>与< strong>标签的默认粗体，可以使用的声明有（）。【考核知识点：3-5.1制作标题模块】",
+      "content": "要去掉< h1>与< strong>标签的默认粗体，可以使用的声明有（）。【考核知识点：3-5.1制作标题模块】",
+      "title": "项目3【考核知识点：3-5.1制作标题模块】",
+      "options": [
+        "text-decoration:none",
+        "font-style:normal",
+        "font-weight:normal",
+        "font-weight:400"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214912",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "text-decoration:none",
+              "font-style:normal",
+              "font-weight:normal",
+              "font-weight:400"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：3-5.1制作标题模块】",
+        "content": "要去掉< h1>与< strong>标签的默认粗体，可以使用的声明有（）。【考核知识点：3-5.1制作标题模块】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633118162948",
+        "description": "要去掉< h1>与< strong>标签的默认粗体，可以使用的声明有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102956374475214913",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于Emmet缩写，下列说法正确的有（）。【考核知识点：1.2.1 Emmet使用方法】",
+      "content": "关于Emmet缩写，下列说法正确的有（）。【考核知识点：1.2.1 Emmet使用方法】",
+      "title": "项目3【考核知识点：1.2.1 Emmet使用方法】",
+      "options": [
+        "div.box生成class为box的div",
+        "!可生成HTML5文档骨架",
+        "+表示兄弟并列",
+        "\\>表示子级嵌套"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102956374475214913",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "div.box生成class为box的div",
+              "!可生成HTML5文档骨架",
+              "+表示兄弟并列",
+              "\\>表示子级嵌套"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目3【考核知识点：1.2.1 Emmet使用方法】",
+        "content": "关于Emmet缩写，下列说法正确的有（）。【考核知识点：1.2.1 Emmet使用方法】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102956374441660416",
+        "problemId": "2102012633118162949",
+        "description": "关于Emmet缩写，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1296 @@
+{
+  "title": "第十五次课MySQL-视图20261123",
+  "problemSetName": "第十五次课MySQL-视图20261123",
+  "problemSetId": "2122233625847574528",
+  "examId": "2124692217554579456",
+  "source": "https://pintia.cn/problem-sets/2122233625847574528",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:17:09.724Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 5,
+      "totalScore": 10
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 3,
+      "totalScore": 18
+    },
+    "SQL_PROGRAMMING": {
+      "total": 9,
+      "totalScore": 72
+    }
+  },
+  "questions": [
+    {
+      "id": "2122233626124734464",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "视图创建后，数据库中存放的是。 @[](2) A. 查询语句 B. 查询结果 C. 视图定义 D. 所引用基本表的定义",
+      "content": "视图创建后，数据库中存放的是。   @[](2)\n\nA. 查询语句\nB. 查询结果\nC. 视图定义\nD. 所引用基本表的定义",
+      "title": "视图创建后，数据库中存放的是。   ",
+      "options": [
+        "查询语句",
+        "查询结果",
+        "视图定义",
+        "所引用基本表的定义"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2122233626124734464",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "查询语句",
+              "查询结果",
+              "视图定义",
+              "所引用基本表的定义"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "视图创建后，数据库中存放的是。   ",
+        "content": "视图创建后，数据库中存放的是。   @[](2)\n\nA. 查询语句\nB. 查询结果\nC. 视图定义\nD. 所引用基本表的定义\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "黄淑伟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1219440478893760512",
+        "description": "视图创建后，数据库中存放的是。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2122233626124734465",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "创建视图的原则正确的是（）。 @[](2) A. 只能建立在一个基本表上 B. 能建立在多个基本表上，但不能建立在视图上 C. 可以建立在视图上，但不能同时建立在基本表和视图上 D. 可以建立在基本表和视图上",
+      "content": "创建视图的原则正确的是（）。   @[](2)\n\nA. 只能建立在一个基本表上\nB. 能建立在多个基本表上，但不能建立在视图上\nC. 可以建立在视图上，但不能同时建立在基本表和视图上\nD. 可以建立在基本表和视图上",
+      "title": "创建视图的原则正确的是（）。   ",
+      "options": [
+        "只能建立在一个基本表上",
+        "能建立在多个基本表上，但不能建立在视图上",
+        "可以建立在视图上，但不能同时建立在基本表和视图上",
+        "可以建立在基本表和视图上"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2122233626124734465",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "只能建立在一个基本表上",
+              "能建立在多个基本表上，但不能建立在视图上",
+              "可以建立在视图上，但不能同时建立在基本表和视图上",
+              "可以建立在基本表和视图上"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建视图的原则正确的是（）。   ",
+        "content": "创建视图的原则正确的是（）。   @[](2)\n\nA. 只能建立在一个基本表上\nB. 能建立在多个基本表上，但不能建立在视图上\nC. 可以建立在视图上，但不能同时建立在基本表和视图上\nD. 可以建立在基本表和视图上\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "黄淑伟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1219460967276077056",
+        "description": "创建视图的原则正确的是（）。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124494892951973888",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在SQL语言中的视图VIEW是数据库的( )。 @[](2) A. 外模式 B. 模式 C. 内模式 D. 存储模式",
+      "content": "在SQL语言中的视图VIEW是数据库的( )。   @[](2)\n\nA. 外模式\nB. 模式\nC. 内模式\nD. 存储模式",
+      "title": "在SQL语言中的视图VIEW是数据库的( )。   ",
+      "options": [
+        "外模式",
+        "模式",
+        "内模式",
+        "存储模式"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124494892951973888",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "外模式",
+              "模式",
+              "内模式",
+              "存储模式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在SQL语言中的视图VIEW是数据库的( )。   ",
+        "content": "在SQL语言中的视图VIEW是数据库的( )。   @[](2)\n\nA. 外模式\nB. 模式\nC. 内模式\nD. 存储模式\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "黄淑伟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1216990010157776896",
+        "description": "在SQL语言中的视图VIEW是数据库的( )。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124494892956168192",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "删除视图的正确语句是：",
+      "content": "删除视图的正确语句是：",
+      "title": "删除视图的正确语句是：",
+      "options": [
+        "DELETE VIEW 视图名",
+        "DELETE FROM VIEW 视图名",
+        "DROP FROM VIEW 视图名",
+        "DROP VIEW 视图名"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124494892956168192",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "DELETE VIEW 视图名",
+              "DELETE FROM VIEW 视图名",
+              "DROP FROM  VIEW 视图名",
+              "DROP  VIEW 视图名"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "删除视图的正确语句是：",
+        "content": "删除视图的正确语句是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1442413681334243328",
+        "description": "删除视图的正确语句是：",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124494892956168193",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "创建视图的主要作用是：",
+      "content": "创建视图的主要作用是：",
+      "title": "创建视图的主要作用是",
+      "options": [
+        "提高数据查询效率",
+        "维护数据的完整性约束",
+        "维护数据的一致性",
+        "提供用户视角的数据"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124494892956168193",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "提高数据查询效率",
+              "维护数据的完整性约束",
+              "维护数据的一致性",
+              "提供用户视角的数据"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建视图的主要作用是",
+        "content": "创建视图的主要作用是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1582206096017977344",
+        "description": "创建视图的主要作用是：",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2122233626124734466",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "本题目要求填写SQL语句，\\ 根据`v_sc`视图，创建一个名为`v_sc_39`的视图用于查询课程号“0000039”的所有学生的选修情况。\\ `v_sc`视图部分效果如下： ![image.png](~/d7be773e-3667-459b-9aa5-866351888919.png \"image.png\") 提示：请使用CREATE VIEW语句作答。 注意：填写时要么都小写，要么都大写。 **代码如下：** **CREATE view** **SELECT \\* from** **where cno='0000039';**<br>",
+      "content": "本题目要求填写SQL语句，\\\n根据`v_sc`视图，创建一个名为`v_sc_39`的视图用于查询课程号“0000039”的所有学生的选修情况。\\\n`v_sc`视图部分效果如下：\n\n![image.png](~/d7be773e-3667-459b-9aa5-866351888919.png \"image.png\")\n\n提示：请使用CREATE VIEW语句作答。\n\n注意：填写时要么都小写，要么都大写。\n\n**代码如下：**\n\n**CREATE view** \n\n\n\n**SELECT \\* from** \n\n**where cno='0000039';**<br>",
+      "title": "从视图v_sc中创建一个视图v_sc_39，能够查询出课程号“0000039”的所有学生的选修情况。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/d7be773e-3667-459b-9aa5-866351888919.png",
+          "markdownPath": "~/d7be773e-3667-459b-9aa5-866351888919.png",
+          "location": "content",
+          "index": 90
+        },
+        {
+          "url": "https://images.ptausercontent.com/d7be773e-3667-459b-9aa5-866351888919.png",
+          "markdownPath": "~/d7be773e-3667-459b-9aa5-866351888919.png",
+          "location": "description",
+          "index": 90
+        }
+      ],
+      "score": 6,
+      "apiData": {
+        "id": "2122233626124734466",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2
+            ],
+            "blankLength": 15,
+            "blanks": [
+              {
+                "index": 231,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 233,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 254,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "从视图v_sc中创建一个视图v_sc_39，能够查询出课程号“0000039”的所有学生的选修情况。",
+        "content": "本题目要求填写SQL语句，\\\n根据`v_sc`视图，创建一个名为`v_sc_39`的视图用于查询课程号“0000039”的所有学生的选修情况。\\\n`v_sc`视图部分效果如下：\n\n![image.png](~/d7be773e-3667-459b-9aa5-866351888919.png \"image.png\")\n\n提示：请使用CREATE VIEW语句作答。\n\n注意：填写时要么都小写，要么都大写。\n\n**代码如下：**\n\n**CREATE view **\n\n****\n\n**SELECT \\* from **\n\n**where cno='0000039';**<br>",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1684457574705258496",
+        "description": "本题目要求填写SQL语句，\\\n根据`v_sc`视图，创建一个名为`v_sc_39`的视图用于查询课程号“0000039”的所有学生的选修情况。\\\n`v_sc`视图部分效果如下：\n\n![image.png](~/d7be773e-3667-459b-9aa5-866351888919.png \"image.png\")\n\n提示：请使用CREATE VIEW语句作答。\n\n注意：填写时要么都小写，要么都大写。\n\n**代码如下：**\n\n**CREATE view** \n\n\n\n**SELECT \\* from** \n\n**where cno='0000039';**<br>",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2122233626124734467",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "本题目要求填写SQL语句，\\ 根据选课表，已有一个名为`v_sc`的视图用于查询所有学生选修课程的信息。 要求：将视图v_sc中学号为“1911201”、课程号为“0000039”的成绩改为63。 `v_sc`视图部分效果如下： ![image.png](~/cb7424a5-cf1b-4be3-a823-ebf4b319d2ba.png \"image.png\") 注意：填写时要么都小写，要么都大写，使用英文符号。 **代码如下：** **UPDATE** **set** **where sno='1911201'** **cno='0000039';**",
+      "content": "本题目要求填写SQL语句，\\\n根据选课表，已有一个名为`v_sc`的视图用于查询所有学生选修课程的信息。\n\n要求：将视图v_sc中学号为“1911201”、课程号为“0000039”的成绩改为63。\n\n`v_sc`视图部分效果如下：\n\n![image.png](~/cb7424a5-cf1b-4be3-a823-ebf4b319d2ba.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n**UPDATE**  **set** \n\n**where sno='1911201'**  **cno='0000039';**",
+      "title": "将视图v_sc中学号为“1911201”、课程号为“0000039”的成绩改为63。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/cb7424a5-cf1b-4be3-a823-ebf4b319d2ba.png",
+          "markdownPath": "~/cb7424a5-cf1b-4be3-a823-ebf4b319d2ba.png",
+          "location": "content",
+          "index": 118
+        },
+        {
+          "url": "https://images.ptausercontent.com/cb7424a5-cf1b-4be3-a823-ebf4b319d2ba.png",
+          "markdownPath": "~/cb7424a5-cf1b-4be3-a823-ebf4b319d2ba.png",
+          "location": "description",
+          "index": 118
+        }
+      ],
+      "score": 6,
+      "apiData": {
+        "id": "2122233626124734467",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2
+            ],
+            "blankLength": 39,
+            "blanks": [
+              {
+                "index": 237,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 246,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 272,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "将视图v_sc中学号为“1911201”、课程号为“0000039”的成绩改为63。",
+        "content": "本题目要求填写SQL语句，\\\n根据选课表，已有一个名为`v_sc`的视图用于查询所有学生选修课程的信息。\n\n要求：将视图v_sc中学号为“1911201”、课程号为“0000039”的成绩改为63。\n\n`v_sc`视图部分效果如下：\n\n![image.png](~/cb7424a5-cf1b-4be3-a823-ebf4b319d2ba.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n**UPDATE**  **set** \n\n**where sno='1911201'**  **cno='0000039';**",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1684796581301661696",
+        "description": "本题目要求填写SQL语句，\\\n根据选课表，已有一个名为`v_sc`的视图用于查询所有学生选修课程的信息。\n\n要求：将视图v_sc中学号为“1911201”、课程号为“0000039”的成绩改为63。\n\n`v_sc`视图部分效果如下：\n\n![image.png](~/cb7424a5-cf1b-4be3-a823-ebf4b319d2ba.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n**UPDATE**  **set** \n\n**where sno='1911201'**  **cno='0000039';**",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2122233626124734468",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "本题目要求填写SQL语句，\\ 根据学生表，已有一个名为`v_students_ii`的视图用于查询信息学院的学生信息。 要求：从视图`v_students_ii`中将学号为“1701101”的学生信息删除。 `v_students_ii`视图部分效果如下： ![image.png](~/22e3a250-d4c3-4308-8ecb-8e1fdaac02a2.png \"image.png\") 注意：填写时要么都小写，要么都大写。 **代码如下：** **from** **where** **;**<br>",
+      "content": "本题目要求填写SQL语句，\\\n根据学生表，已有一个名为`v_students_ii`的视图用于查询信息学院的学生信息。\n\n要求：从视图`v_students_ii`中将学号为“1701101”的学生信息删除。\n\n`v_students_ii`视图部分效果如下：\n\n![image.png](~/22e3a250-d4c3-4308-8ecb-8e1fdaac02a2.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写。\n\n**代码如下：**\n\n **from**  **where** **;**<br>",
+      "title": "从视图v_students_ii中将学号为“1701101”的学生信息删除。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/22e3a250-d4c3-4308-8ecb-8e1fdaac02a2.png",
+          "markdownPath": "~/22e3a250-d4c3-4308-8ecb-8e1fdaac02a2.png",
+          "location": "content",
+          "index": 132
+        },
+        {
+          "url": "https://images.ptausercontent.com/22e3a250-d4c3-4308-8ecb-8e1fdaac02a2.png",
+          "markdownPath": "~/22e3a250-d4c3-4308-8ecb-8e1fdaac02a2.png",
+          "location": "description",
+          "index": 132
+        }
+      ],
+      "score": 6,
+      "apiData": {
+        "id": "2122233626124734468",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2
+            ],
+            "blankLength": 59,
+            "blanks": [
+              {
+                "index": 233,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 243,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 254,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "从视图v_students_ii中将学号为“1701101”的学生信息删除。",
+        "content": "本题目要求填写SQL语句，\\\n根据学生表，已有一个名为`v_students_ii`的视图用于查询信息学院的学生信息。\n\n要求：从视图`v_students_ii`中将学号为“1701101”的学生信息删除。\n\n`v_students_ii`视图部分效果如下：\n\n![image.png](~/22e3a250-d4c3-4308-8ecb-8e1fdaac02a2.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写。\n\n**代码如下：**\n\n **from**  **where** **;**<br>",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1684798582068551680",
+        "description": "本题目要求填写SQL语句，\\\n根据学生表，已有一个名为`v_students_ii`的视图用于查询信息学院的学生信息。\n\n要求：从视图`v_students_ii`中将学号为“1701101”的学生信息删除。\n\n`v_students_ii`视图部分效果如下：\n\n![image.png](~/22e3a250-d4c3-4308-8ecb-8e1fdaac02a2.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写。\n\n**代码如下：**\n\n **from**  **where** **;**<br>",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2122233626124734469",
+      "number": 1,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n创建视图v2，用于统计每个学生的修课总学分，列出学生学号和总学分。\n注意：考试成绩大于等于60才可获得此门课程的学分。\n\n\n### 表结构:\n\n```\nCreate table Grade(\nCourseID   char(8) ,    --班级编号\nStudentID char(12) ,    --学号\nSemester  int not null, --学期\nSchoolYear int ,        --学年\nGrade decimal(5,1),     --成绩\nprimary key(CourseID,StudentID)  \n);\n\nCreate table Course(\nCourseID   char(8) primary key,  --课程号\nCourseName varchar(60) not null, --课程名\nBookNmae  varchar(80) not null,  --教材名\nperiod int not null,             --学时\ncredit int not null              --学分\n);\n```\n\n### 表样例\n\n\n```Course```表：\n\n![Course表.PNG](~/d5196211-4d16-4cac-8449-5e0758e2cba6.PNG)\n\n\n```Grade```表：\n\n![Grade表第1部分.PNG](~/21fc2fd6-2ecf-49b6-b354-946eab3bb0ba.PNG)\n\n![Grade表第2部分.PNG](~/b7134d53-3255-4113-8258-06ffc742dd7b.PNG)\n\n![Grade表第3部分.PNG](~/b360af45-95f7-4bdd-8877-bbae6dec0089.PNG)\n\n\n### 输出样例:\n\n\n![答案.PNG](~/c0268c4f-5150-46cc-b3bd-c9069d0612c3.PNG)",
+      "content": "本题目要求编写SQL语句，\n创建视图v2，用于统计每个学生的修课总学分，列出学生学号和总学分。\n注意：考试成绩大于等于60才可获得此门课程的学分。\n\n\n### 表结构:\n\n```\nCreate table Grade(\nCourseID   char(8) ,    --班级编号\nStudentID char(12) ,    --学号\nSemester  int not null, --学期\nSchoolYear int ,        --学年\nGrade decimal(5,1),     --成绩\nprimary key(CourseID,StudentID)  \n);\n\nCreate table Course(\nCourseID   char(8) primary key,  --课程号\nCourseName varchar(60) not null, --课程名\nBookNmae  varchar(80) not null,  --教材名\nperiod int not null,             --学时\ncredit int not null              --学分\n);\n```\n\n### 表样例\n\n\n```Course```表：\n\n![Course表.PNG](~/d5196211-4d16-4cac-8449-5e0758e2cba6.PNG)\n\n\n```Grade```表：\n\n![Grade表第1部分.PNG](~/21fc2fd6-2ecf-49b6-b354-946eab3bb0ba.PNG)\n\n![Grade表第2部分.PNG](~/b7134d53-3255-4113-8258-06ffc742dd7b.PNG)\n\n![Grade表第3部分.PNG](~/b360af45-95f7-4bdd-8877-bbae6dec0089.PNG)\n\n\n### 输出样例:\n\n\n![答案.PNG](~/c0268c4f-5150-46cc-b3bd-c9069d0612c3.PNG)",
+      "hasStatement": true,
+      "title": "创建视图，用于统计每个学生的修课总学分，列出学生学号和总学分。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/d5196211-4d16-4cac-8449-5e0758e2cba6.PNG",
+          "markdownPath": "~/d5196211-4d16-4cac-8449-5e0758e2cba6.PNG",
+          "location": "content",
+          "index": 543
+        },
+        {
+          "url": "https://images.ptausercontent.com/21fc2fd6-2ecf-49b6-b354-946eab3bb0ba.PNG",
+          "markdownPath": "~/21fc2fd6-2ecf-49b6-b354-946eab3bb0ba.PNG",
+          "location": "content",
+          "index": 619
+        },
+        {
+          "url": "https://images.ptausercontent.com/b7134d53-3255-4113-8258-06ffc742dd7b.PNG",
+          "markdownPath": "~/b7134d53-3255-4113-8258-06ffc742dd7b.PNG",
+          "location": "content",
+          "index": 682
+        },
+        {
+          "url": "https://images.ptausercontent.com/b360af45-95f7-4bdd-8877-bbae6dec0089.PNG",
+          "markdownPath": "~/b360af45-95f7-4bdd-8877-bbae6dec0089.PNG",
+          "location": "content",
+          "index": 745
+        },
+        {
+          "url": "https://images.ptausercontent.com/c0268c4f-5150-46cc-b3bd-c9069d0612c3.PNG",
+          "markdownPath": "~/c0268c4f-5150-46cc-b3bd-c9069d0612c3.PNG",
+          "location": "content",
+          "index": 821
+        },
+        {
+          "url": "https://images.ptausercontent.com/d5196211-4d16-4cac-8449-5e0758e2cba6.PNG",
+          "markdownPath": "~/d5196211-4d16-4cac-8449-5e0758e2cba6.PNG",
+          "location": "description",
+          "index": 543
+        },
+        {
+          "url": "https://images.ptausercontent.com/21fc2fd6-2ecf-49b6-b354-946eab3bb0ba.PNG",
+          "markdownPath": "~/21fc2fd6-2ecf-49b6-b354-946eab3bb0ba.PNG",
+          "location": "description",
+          "index": 619
+        },
+        {
+          "url": "https://images.ptausercontent.com/b7134d53-3255-4113-8258-06ffc742dd7b.PNG",
+          "markdownPath": "~/b7134d53-3255-4113-8258-06ffc742dd7b.PNG",
+          "location": "description",
+          "index": 682
+        },
+        {
+          "url": "https://images.ptausercontent.com/b360af45-95f7-4bdd-8877-bbae6dec0089.PNG",
+          "markdownPath": "~/b360af45-95f7-4bdd-8877-bbae6dec0089.PNG",
+          "location": "description",
+          "index": 745
+        },
+        {
+          "url": "https://images.ptausercontent.com/c0268c4f-5150-46cc-b3bd-c9069d0612c3.PNG",
+          "markdownPath": "~/c0268c4f-5150-46cc-b3bd-c9069d0612c3.PNG",
+          "location": "description",
+          "index": 821
+        }
+      ],
+      "score": 8,
+      "apiData": {
+        "id": "2122233626124734469",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "Create table Grade(\nCourseID   char(8) ,    --班级编号\nStudentID char(12) ,    --学号\nSemester  int not null, --学期\nSchoolYear int ,        --学年\nGrade decimal(5,1),     --成绩\nprimary key(CourseID,StudentID)  \n);\n\nCreate table Course(\nCourseID   char(8) primary key,\nCourseName varchar(60) not null,\nBookNmae  varchar(80) not null,\nperiod int not null,\ncredit int not null\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              },
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "Create table v2(\nStudentID char(12) ,    --学号\ntotal_credit int        --所获总学分\n);",
+            "dialect": "SQLSERVER",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "CREATE_VIEW"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建视图，用于统计每个学生的修课总学分，列出学生学号和总学分。",
+        "content": "本题目要求编写SQL语句，\n创建视图v2，用于统计每个学生的修课总学分，列出学生学号和总学分。\n注意：考试成绩大于等于60才可获得此门课程的学分。\n\n\n### 表结构:\n\n```\nCreate table Grade(\nCourseID   char(8) ,    --班级编号\nStudentID char(12) ,    --学号\nSemester  int not null, --学期\nSchoolYear int ,        --学年\nGrade decimal(5,1),     --成绩\nprimary key(CourseID,StudentID)  \n);\n\nCreate table Course(\nCourseID   char(8) primary key,  --课程号\nCourseName varchar(60) not null, --课程名\nBookNmae  varchar(80) not null,  --教材名\nperiod int not null,             --学时\ncredit int not null              --学分\n);\n```\n\n### 表样例\n\n\n```Course```表：\n\n![Course表.PNG](~/d5196211-4d16-4cac-8449-5e0758e2cba6.PNG)\n\n\n```Grade```表：\n\n![Grade表第1部分.PNG](~/21fc2fd6-2ecf-49b6-b354-946eab3bb0ba.PNG)\n\n![Grade表第2部分.PNG](~/b7134d53-3255-4113-8258-06ffc742dd7b.PNG)\n\n![Grade表第3部分.PNG](~/b360af45-95f7-4bdd-8877-bbae6dec0089.PNG)\n\n\n### 输出样例:\n\n\n![答案.PNG](~/c0268c4f-5150-46cc-b3bd-c9069d0612c3.PNG)\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1458687434883706880",
+        "description": "本题目要求编写SQL语句，\n创建视图v2，用于统计每个学生的修课总学分，列出学生学号和总学分。\n注意：考试成绩大于等于60才可获得此门课程的学分。\n\n\n### 表结构:\n\n```\nCreate table Grade(\nCourseID   char(8) ,    --班级编号\nStudentID char(12) ,    --学号\nSemester  int not null, --学期\nSchoolYear int ,        --学年\nGrade decimal(5,1),     --成绩\nprimary key(CourseID,StudentID)  \n);\n\nCreate table Course(\nCourseID   char(8) primary key,  --课程号\nCourseName varchar(60) not null, --课程名\nBookNmae  varchar(80) not null,  --教材名\nperiod int not null,             --学时\ncredit int not null              --学分\n);\n```\n\n### 表样例\n\n\n```Course```表：\n\n![Course表.PNG](~/d5196211-4d16-4cac-8449-5e0758e2cba6.PNG)\n\n\n```Grade```表：\n\n![Grade表第1部分.PNG](~/21fc2fd6-2ecf-49b6-b354-946eab3bb0ba.PNG)\n\n![Grade表第2部分.PNG](~/b7134d53-3255-4113-8258-06ffc742dd7b.PNG)\n\n![Grade表第3部分.PNG](~/b360af45-95f7-4bdd-8877-bbae6dec0089.PNG)\n\n\n### 输出样例:\n\n\n![答案.PNG](~/c0268c4f-5150-46cc-b3bd-c9069d0612c3.PNG)\n\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false,
+        "number": 1,
+        "examLabel": "10-1"
+      }
+    },
+    {
+      "id": "2122233626124734470",
+      "number": 2,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "创建出满足下述三个条件的视图 `ViewPractice`，使用 `Product`表作为参照表。\n条件 1：销售单价小于等于 100 。\n条件 2：登记日期是 2019 年 9 月 20 日。\n条件 3：包含商品名称、销售单价和登记日期三列。\n\n### 表结构:\n\n```\nCREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n```\n\n### 表样例：\n`Product`表\n\n![图1.png](~/65da6b45-99eb-4335-a206-315323d999fd.png)\n\n\n### 视图样例:\n`ViewPractice`视图\n\n![图2.png](~/697d6ad7-0dca-46a9-a331-811088930c5f.png)",
+      "content": "创建出满足下述三个条件的视图 `ViewPractice`，使用 `Product`表作为参照表。\n条件 1：销售单价小于等于 100 。\n条件 2：登记日期是 2019 年 9 月 20 日。\n条件 3：包含商品名称、销售单价和登记日期三列。\n\n### 表结构:\n\n```\nCREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n```\n\n### 表样例：\n`Product`表\n\n![图1.png](~/65da6b45-99eb-4335-a206-315323d999fd.png)\n\n\n### 视图样例:\n`ViewPractice`视图\n\n![图2.png](~/697d6ad7-0dca-46a9-a331-811088930c5f.png)",
+      "hasStatement": true,
+      "title": "基于Product表创建符合条件的视图",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/65da6b45-99eb-4335-a206-315323d999fd.png",
+          "markdownPath": "~/65da6b45-99eb-4335-a206-315323d999fd.png",
+          "location": "content",
+          "index": 496
+        },
+        {
+          "url": "https://images.ptausercontent.com/697d6ad7-0dca-46a9-a331-811088930c5f.png",
+          "markdownPath": "~/697d6ad7-0dca-46a9-a331-811088930c5f.png",
+          "location": "content",
+          "index": 580
+        },
+        {
+          "url": "https://images.ptausercontent.com/65da6b45-99eb-4335-a206-315323d999fd.png",
+          "markdownPath": "~/65da6b45-99eb-4335-a206-315323d999fd.png",
+          "location": "description",
+          "index": 496
+        },
+        {
+          "url": "https://images.ptausercontent.com/697d6ad7-0dca-46a9-a331-811088930c5f.png",
+          "markdownPath": "~/697d6ad7-0dca-46a9-a331-811088930c5f.png",
+          "location": "description",
+          "index": 580
+        }
+      ],
+      "score": 8,
+      "apiData": {
+        "id": "2122233626124734470",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              },
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE ViewPractice\n(name    VARCHAR(100) NOT NULL, --商品名称\n price   INTEGER ,              --销售价格\n pdate   DATE                   --登记日期\n); ",
+            "dialect": "SQLSERVER",
+            "ignoreResultSetOrder": true,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "CREATE_VIEW"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "基于Product表创建符合条件的视图",
+        "content": "创建出满足下述三个条件的视图 `ViewPractice`，使用 `Product`表作为参照表。\n条件 1：销售单价小于等于 100 。\n条件 2：登记日期是 2019 年 9 月 20 日。\n条件 3：包含商品名称、销售单价和登记日期三列。\n\n### 表结构:\n\n```\nCREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n```\n\n### 表样例：\n`Product`表\n\n![图1.png](~/65da6b45-99eb-4335-a206-315323d999fd.png)\n\n\n### 视图样例:\n`ViewPractice`视图\n\n![图2.png](~/697d6ad7-0dca-46a9-a331-811088930c5f.png)\n\n\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1598205566277910528",
+        "description": "创建出满足下述三个条件的视图 `ViewPractice`，使用 `Product`表作为参照表。\n条件 1：销售单价小于等于 100 。\n条件 2：登记日期是 2019 年 9 月 20 日。\n条件 3：包含商品名称、销售单价和登记日期三列。\n\n### 表结构:\n\n```\nCREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n```\n\n### 表样例：\n`Product`表\n\n![图1.png](~/65da6b45-99eb-4335-a206-315323d999fd.png)\n\n\n### 视图样例:\n`ViewPractice`视图\n\n![图2.png](~/697d6ad7-0dca-46a9-a331-811088930c5f.png)\n\n\n\n",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false,
+        "number": 2,
+        "examLabel": "10-2"
+      }
+    },
+    {
+      "id": "2122233626124734471",
+      "number": 3,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n利用`sh_goods`表创建视图`view_goods`，包含商品打折前后的价格信息。视图中包含四列，分别为商品id，商品名称，商品原价格（`old_price`）和商品打五折后的价格（`new_price`）\n\n\n### 表结构:\n\n```\nCREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;\n```\n\n### 表样例\n\n`sh_goods`表：\n\n\n![sh_goods表数据.PNG](~/29bedb7b-7a45-4439-90b1-91ff450c51b3.PNG)\n\n\n### 查询视图样例:\n\n\n![答案.PNG](~/d20f5001-d147-498e-8698-10a9a19207b8.PNG)",
+      "content": "本题目要求编写SQL语句，\n利用`sh_goods`表创建视图`view_goods`，包含商品打折前后的价格信息。视图中包含四列，分别为商品id，商品名称，商品原价格（`old_price`）和商品打五折后的价格（`new_price`）\n\n\n### 表结构:\n\n```\nCREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;\n```\n\n### 表样例\n\n`sh_goods`表：\n\n\n![sh_goods表数据.PNG](~/29bedb7b-7a45-4439-90b1-91ff450c51b3.PNG)\n\n\n### 查询视图样例:\n\n\n![答案.PNG](~/d20f5001-d147-498e-8698-10a9a19207b8.PNG)",
+      "hasStatement": true,
+      "title": "创建视图，包含商品打折前后的价格信息",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/29bedb7b-7a45-4439-90b1-91ff450c51b3.PNG",
+          "markdownPath": "~/29bedb7b-7a45-4439-90b1-91ff450c51b3.PNG",
+          "location": "content",
+          "index": 684
+        },
+        {
+          "url": "https://images.ptausercontent.com/d20f5001-d147-498e-8698-10a9a19207b8.PNG",
+          "markdownPath": "~/d20f5001-d147-498e-8698-10a9a19207b8.PNG",
+          "location": "content",
+          "index": 763
+        },
+        {
+          "url": "https://images.ptausercontent.com/29bedb7b-7a45-4439-90b1-91ff450c51b3.PNG",
+          "markdownPath": "~/29bedb7b-7a45-4439-90b1-91ff450c51b3.PNG",
+          "location": "description",
+          "index": 684
+        },
+        {
+          "url": "https://images.ptausercontent.com/d20f5001-d147-498e-8698-10a9a19207b8.PNG",
+          "markdownPath": "~/d20f5001-d147-498e-8698-10a9a19207b8.PNG",
+          "location": "description",
+          "index": 763
+        }
+      ],
+      "score": 8,
+      "apiData": {
+        "id": "2122233626124734471",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              },
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE sh_goods (\n  id INT  ,                   --商品id\n  name VARCHAR(120) ,         --商品名称\n  old_price DECIMAL(10, 2) ,  --打折前价格\n  new_price DECIMAL(10, 2)    --打折后价格\n);",
+            "dialect": "SQLSERVER",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "CREATE_VIEW"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建视图，包含商品打折前后的价格信息",
+        "content": "本题目要求编写SQL语句，\n利用`sh_goods`表创建视图`view_goods`，包含商品打折前后的价格信息。视图中包含四列，分别为商品id，商品名称，商品原价格（`old_price`）和商品打五折后的价格（`new_price`）\n\n\n### 表结构:\n\n```\nCREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;\n```\n\n### 表样例\n\n`sh_goods`表：\n\n\n![sh_goods表数据.PNG](~/29bedb7b-7a45-4439-90b1-91ff450c51b3.PNG)\n\n\n### 查询视图样例:\n\n\n![答案.PNG](~/d20f5001-d147-498e-8698-10a9a19207b8.PNG)\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1445997043898159104",
+        "description": "本题目要求编写SQL语句，\n利用`sh_goods`表创建视图`view_goods`，包含商品打折前后的价格信息。视图中包含四列，分别为商品id，商品名称，商品原价格（`old_price`）和商品打五折后的价格（`new_price`）\n\n\n### 表结构:\n\n```\nCREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;\n```\n\n### 表样例\n\n`sh_goods`表：\n\n\n![sh_goods表数据.PNG](~/29bedb7b-7a45-4439-90b1-91ff450c51b3.PNG)\n\n\n### 查询视图样例:\n\n\n![答案.PNG](~/d20f5001-d147-498e-8698-10a9a19207b8.PNG)\n\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false,
+        "number": 3,
+        "examLabel": "10-3"
+      }
+    },
+    {
+      "id": "2122234490553999360",
+      "number": 4,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n结合`sh_goods`表和`sh_goods_attr_value`表创建视图`view_goods_2`，包含拥有属性值的数量大于1个的商品对应的商品`id`和`name`。\n\n\n### 表结构:\n\n\n```\nCREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;\n```\n\n```\nCREATE TABLE sh_goods_attr_value (\nid INT PRIMARY KEY ,-- 属性值id,\ngoods_id INT NOT NULL DEFAULT 0 , --商品id\nattr_id INT  NOT NULL DEFAULT 0 ,-- 属性id\nattr_value VARCHAR(80) NOT NULL  --属性值\n);\n```\n\n\n### 表样例\n\n\n`sh_goods`表：\n\n\n![sh_goods表数据.PNG](~/03ce283b-2e3b-4c5d-b937-27f0d9772011.PNG)\n\n\n`sh_goods_attr_value`表：\n\n\n![sh_goods_attr_value表数据.PNG](~/16c49e63-6387-4e90-913f-ccd5d410b29e.PNG)\n\n\n\n### 视图样例:\n\n![答案.PNG](~/7da2909f-0442-4e73-9e4a-672048a6a0c9.PNG)",
+      "content": "本题目要求编写SQL语句，\n结合`sh_goods`表和`sh_goods_attr_value`表创建视图`view_goods_2`，包含拥有属性值的数量大于1个的商品对应的商品`id`和`name`。\n\n\n### 表结构:\n\n\n```\nCREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;\n```\n\n```\nCREATE TABLE sh_goods_attr_value (\nid INT PRIMARY KEY ,-- 属性值id,\ngoods_id INT NOT NULL DEFAULT 0 , --商品id\nattr_id INT  NOT NULL DEFAULT 0 ,-- 属性id\nattr_value VARCHAR(80) NOT NULL  --属性值\n);\n```\n\n\n### 表样例\n\n\n`sh_goods`表：\n\n\n![sh_goods表数据.PNG](~/03ce283b-2e3b-4c5d-b937-27f0d9772011.PNG)\n\n\n`sh_goods_attr_value`表：\n\n\n![sh_goods_attr_value表数据.PNG](~/16c49e63-6387-4e90-913f-ccd5d410b29e.PNG)\n\n\n\n### 视图样例:\n\n![答案.PNG](~/7da2909f-0442-4e73-9e4a-672048a6a0c9.PNG)",
+      "hasStatement": true,
+      "title": "创建视图，包含拥有属性值个数大于1的商品信息",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/03ce283b-2e3b-4c5d-b937-27f0d9772011.PNG",
+          "markdownPath": "~/03ce283b-2e3b-4c5d-b937-27f0d9772011.PNG",
+          "location": "content",
+          "index": 868
+        },
+        {
+          "url": "https://images.ptausercontent.com/16c49e63-6387-4e90-913f-ccd5d410b29e.PNG",
+          "markdownPath": "~/16c49e63-6387-4e90-913f-ccd5d410b29e.PNG",
+          "location": "content",
+          "index": 959
+        },
+        {
+          "url": "https://images.ptausercontent.com/7da2909f-0442-4e73-9e4a-672048a6a0c9.PNG",
+          "markdownPath": "~/7da2909f-0442-4e73-9e4a-672048a6a0c9.PNG",
+          "location": "content",
+          "index": 1047
+        },
+        {
+          "url": "https://images.ptausercontent.com/03ce283b-2e3b-4c5d-b937-27f0d9772011.PNG",
+          "markdownPath": "~/03ce283b-2e3b-4c5d-b937-27f0d9772011.PNG",
+          "location": "description",
+          "index": 868
+        },
+        {
+          "url": "https://images.ptausercontent.com/16c49e63-6387-4e90-913f-ccd5d410b29e.PNG",
+          "markdownPath": "~/16c49e63-6387-4e90-913f-ccd5d410b29e.PNG",
+          "location": "description",
+          "index": 959
+        },
+        {
+          "url": "https://images.ptausercontent.com/7da2909f-0442-4e73-9e4a-672048a6a0c9.PNG",
+          "markdownPath": "~/7da2909f-0442-4e73-9e4a-672048a6a0c9.PNG",
+          "location": "description",
+          "index": 1047
+        }
+      ],
+      "score": 8,
+      "apiData": {
+        "id": "2122234490553999360",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;\n\nCREATE TABLE sh_goods_attr_value (\nid INT PRIMARY KEY ,-- 属性值id,\ngoods_id INT NOT NULL DEFAULT 0 , --商品id\nattr_id INT  NOT NULL DEFAULT 0 ,-- 属性id\nattr_value VARCHAR(80) NOT NULL  --属性值\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              },
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE sh_goods (\n  id INT  ,               --商品id\n  name VARCHAR(120)       --商品名称\n) ;",
+            "dialect": "SQLSERVER",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "CREATE_VIEW"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建视图，包含拥有属性值个数大于1的商品信息",
+        "content": "本题目要求编写SQL语句，\n结合`sh_goods`表和`sh_goods_attr_value`表创建视图`view_goods_2`，包含拥有属性值的数量大于1个的商品对应的商品`id`和`name`。\n\n\n### 表结构:\n\n\n```\nCREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;\n```\n\n```\nCREATE TABLE sh_goods_attr_value (\nid INT PRIMARY KEY ,-- 属性值id,\ngoods_id INT NOT NULL DEFAULT 0 , --商品id\nattr_id INT  NOT NULL DEFAULT 0 ,-- 属性id\nattr_value VARCHAR(80) NOT NULL  --属性值\n);\n```\n\n\n### 表样例\n\n\n`sh_goods`表：\n\n\n![sh_goods表数据.PNG](~/03ce283b-2e3b-4c5d-b937-27f0d9772011.PNG)\n\n\n`sh_goods_attr_value`表：\n\n\n![sh_goods_attr_value表数据.PNG](~/16c49e63-6387-4e90-913f-ccd5d410b29e.PNG)\n\n\n\n### 视图样例:\n\n![答案.PNG](~/7da2909f-0442-4e73-9e4a-672048a6a0c9.PNG)\n\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1446103073848725504",
+        "description": "本题目要求编写SQL语句，\n结合`sh_goods`表和`sh_goods_attr_value`表创建视图`view_goods_2`，包含拥有属性值的数量大于1个的商品对应的商品`id`和`name`。\n\n\n### 表结构:\n\n\n```\nCREATE TABLE sh_goods (\n  id INT  PRIMARY KEY,                         --商品id\n  category_id INT  NOT NULL DEFAULT 0 ,        -- 商品分类id\n  name VARCHAR(120) NOT NULL,                  --商品名称\n  keyword VARCHAR(255) NOT NULL,               -- 关键词编号\n  content TEXT NOT NULL ,                      --商品详情\n  price DECIMAL(10, 2)  NOT NULL DEFAULT 0 ,   --价格\n  stock INT  NOT NULL DEFAULT 0,               -- 库存\n  score DECIMAL(3, 2)  NOT NULL DEFAULT 0 ,    -- 用户评分\n  comment_count INT  NOT NULL DEFAULT 0        -- 评论数量\n) ;\n```\n\n```\nCREATE TABLE sh_goods_attr_value (\nid INT PRIMARY KEY ,-- 属性值id,\ngoods_id INT NOT NULL DEFAULT 0 , --商品id\nattr_id INT  NOT NULL DEFAULT 0 ,-- 属性id\nattr_value VARCHAR(80) NOT NULL  --属性值\n);\n```\n\n\n### 表样例\n\n\n`sh_goods`表：\n\n\n![sh_goods表数据.PNG](~/03ce283b-2e3b-4c5d-b937-27f0d9772011.PNG)\n\n\n`sh_goods_attr_value`表：\n\n\n![sh_goods_attr_value表数据.PNG](~/16c49e63-6387-4e90-913f-ccd5d410b29e.PNG)\n\n\n\n### 视图样例:\n\n![答案.PNG](~/7da2909f-0442-4e73-9e4a-672048a6a0c9.PNG)\n\n\n",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false,
+        "number": 4,
+        "examLabel": "10-4"
+      }
+    },
+    {
+      "id": "2122234490558193664",
+      "number": 5,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n建立’天津’的供应商视图vSup。\n\n\n### 表结构:\n\n```\nCREATE TABLE `supplier` (\n  `Sid` varchar(10),   --供应商编号\n  `SName` varchar(50), --供应商名称\n  `City` varchar(20)   --供应商地址\n);\n```\n\n### 表样例\n\n```supplier```表：\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 天津 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S05  | 长城机电     | 杭州 |\n\n\n### 输出样例:\n\n```vSup```\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 天津 |",
+      "content": "本题目要求编写SQL语句，\n建立’天津’的供应商视图vSup。\n\n\n### 表结构:\n\n```\nCREATE TABLE `supplier` (\n  `Sid` varchar(10),   --供应商编号\n  `SName` varchar(50), --供应商名称\n  `City` varchar(20)   --供应商地址\n);\n```\n\n### 表样例\n\n```supplier```表：\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 天津 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S05  | 长城机电     | 杭州 |\n\n\n### 输出样例:\n\n```vSup```\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 天津 |",
+      "hasStatement": true,
+      "title": "建立’天津’的供应商视图vSup",
+      "options": [],
+      "images": [],
+      "score": 8,
+      "apiData": {
+        "id": "2122234490558193664",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `supplier` (\n  `Sid` varchar(10),\n  `SName` varchar(50),\n  `City` varchar(20)\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 8,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `supplier` (\n  `Sid` varchar(10),\n  `SName` varchar(50),\n  `City` varchar(20)\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "CREATE_VIEW"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "建立’天津’的供应商视图vSup",
+        "content": "本题目要求编写SQL语句，\n建立’天津’的供应商视图vSup。\n\n\n### 表结构:\n\n```\nCREATE TABLE `supplier` (\n  `Sid` varchar(10),   --供应商编号\n  `SName` varchar(50), --供应商名称\n  `City` varchar(20)   --供应商地址\n);\n```\n\n### 表样例\n\n```supplier```表：\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 天津 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S05  | 长城机电     | 杭州 |\n\n\n### 输出样例:\n\n```vSup```\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 天津 |",
+        "type": "SQL_PROGRAMMING",
+        "author": "浙大城院数据库课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1507983768521224192",
+        "description": "本题目要求编写SQL语句，\n建立’天津’的供应商视图vSup。\n\n\n### 表结构:\n\n```\nCREATE TABLE `supplier` (\n  `Sid` varchar(10),   --供应商编号\n  `SName` varchar(50), --供应商名称\n  `City` varchar(20)   --供应商地址\n);\n```\n\n### 表样例\n\n```supplier```表：\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 天津 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S05  | 长城机电     | 杭州 |\n\n\n### 输出样例:\n\n```vSup```\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 天津 |",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "2",
+        "hideFromExaminee": false,
+        "number": 5,
+        "examLabel": "10-5"
+      }
+    },
+    {
+      "id": "2122234490558193666",
+      "number": 6,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句， 利用`Product`表创建视图`view_goods` ，包含原售价大于100元的商品在打折前后的价格信息。视图中包含四列，分别为商品id，商品名称，商品原价格（old_price） 和商品打五折后的价格（new_price）。\n\n### 表结构:\n\n```\nCREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n```\n\n### 表样例：\n`Product`表\n\n![图1.png](~/6352498c-ca9d-44c1-8796-ae0096f6e181.png)\n\n\n### 视图样例:\n`view_goods` 视图\n\n![图2.png](~/8dba8250-d54c-4083-80c2-25b82818c851.png)",
+      "content": "本题目要求编写SQL语句， 利用`Product`表创建视图`view_goods` ，包含原售价大于100元的商品在打折前后的价格信息。视图中包含四列，分别为商品id，商品名称，商品原价格（old_price） 和商品打五折后的价格（new_price）。\n\n### 表结构:\n\n```\nCREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n```\n\n### 表样例：\n`Product`表\n\n![图1.png](~/6352498c-ca9d-44c1-8796-ae0096f6e181.png)\n\n\n### 视图样例:\n`view_goods` 视图\n\n![图2.png](~/8dba8250-d54c-4083-80c2-25b82818c851.png)",
+      "hasStatement": true,
+      "title": "创建视图，包含Product表中部分商品打折前后的价格信息",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/6352498c-ca9d-44c1-8796-ae0096f6e181.png",
+          "markdownPath": "~/6352498c-ca9d-44c1-8796-ae0096f6e181.png",
+          "location": "content",
+          "index": 503
+        },
+        {
+          "url": "https://images.ptausercontent.com/8dba8250-d54c-4083-80c2-25b82818c851.png",
+          "markdownPath": "~/8dba8250-d54c-4083-80c2-25b82818c851.png",
+          "location": "content",
+          "index": 586
+        },
+        {
+          "url": "https://images.ptausercontent.com/6352498c-ca9d-44c1-8796-ae0096f6e181.png",
+          "markdownPath": "~/6352498c-ca9d-44c1-8796-ae0096f6e181.png",
+          "location": "description",
+          "index": 503
+        },
+        {
+          "url": "https://images.ptausercontent.com/8dba8250-d54c-4083-80c2-25b82818c851.png",
+          "markdownPath": "~/8dba8250-d54c-4083-80c2-25b82818c851.png",
+          "location": "description",
+          "index": 586
+        }
+      ],
+      "score": 8,
+      "apiData": {
+        "id": "2122234490558193666",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              },
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 4,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE view_goods\n(id      CHAR(4)      NOT NULL, --商品编号\n name    VARCHAR(100) NOT NULL, --商品名称\n old_price      INTEGER ,       --销售原价\n new_price      decimal(5,1)    --折扣价格\n ); ",
+            "dialect": "SQLSERVER",
+            "ignoreResultSetOrder": true,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "CREATE_VIEW"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建视图，包含Product表中部分商品打折前后的价格信息",
+        "content": "本题目要求编写SQL语句， 利用`Product`表创建视图`view_goods` ，包含原售价大于100元的商品在打折前后的价格信息。视图中包含四列，分别为商品id，商品名称，商品原价格（old_price） 和商品打五折后的价格（new_price）。\n\n### 表结构:\n\n```\nCREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n```\n\n### 表样例：\n`Product`表\n\n![图1.png](~/6352498c-ca9d-44c1-8796-ae0096f6e181.png)\n\n\n### 视图样例:\n`view_goods` 视图\n\n![图2.png](~/8dba8250-d54c-4083-80c2-25b82818c851.png)\n\n\n\n\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1598193582161514496",
+        "description": "本题目要求编写SQL语句， 利用`Product`表创建视图`view_goods` ，包含原售价大于100元的商品在打折前后的价格信息。视图中包含四列，分别为商品id，商品名称，商品原价格（old_price） 和商品打五折后的价格（new_price）。\n\n### 表结构:\n\n```\nCREATE TABLE Product\n(product_id      CHAR(4)      NOT NULL, --商品编号\n product_name    VARCHAR(100) NOT NULL, --商品名称\n product_type    VARCHAR(32)  NOT NULL, --商品种类\n sale_price      INTEGER ,              --销售价格\n purchase_price  INTEGER ,              --进货价格\n regist_date     DATE ,                 --登记日期\n PRIMARY KEY (product_id)); \n```\n\n### 表样例：\n`Product`表\n\n![图1.png](~/6352498c-ca9d-44c1-8796-ae0096f6e181.png)\n\n\n### 视图样例:\n`view_goods` 视图\n\n![图2.png](~/8dba8250-d54c-4083-80c2-25b82818c851.png)\n\n\n\n\n\n",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false,
+        "number": 6,
+        "examLabel": "10-6"
+      }
+    },
+    {
+      "id": "2122234490558193667",
+      "number": 7,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "基于上题中的视图ViewALL，创建“计算机科学”专业学生选修课程的视图JSJView，包含学生学号、姓名、课程号、课程名和成绩。\n\nViewALL视图结构:\n\n```\ncreate view ViewALL (学号, 姓名, 专业, 课程号, 课程名, 学分, 成绩)\nas SELECT Student.sno, sname, major, Course.cno, cname, ccredit, grade \nFROM student join sc on student.sno=sc.sno join course on course.cno=sc.cno;\n```\n\nViewALL视图数据样例\n\n```ViewALL```视图：\n\n|学号|姓名|专业|课程号|课程名|学分|成绩|\n|--------|---------|------------|-----|-------------|-----|-----|\n|21012101|李勇|计算机科学|c01|计算机文化基础|2|90|\n|21012101|李勇|计算机科学|c02|C语言|6|86|\n|21012101|李勇|计算机科学|c03|数据结构|4| |\t\n|21012102|刘晨|计算机科学|c02|C语言|6|78|\n|21012102|刘晨|计算机科学|c03|数据结构|4|66|\n|21021102|吴宾|软件工程|c01|计算机文化基础|2|82|\n|21021102|吴宾|软件工程|c02|C语言|6|75|\n|21021102|吴宾|软件工程|c03|数据结构|4| |\n|21021102|吴宾|软件工程|c05|数据库原理|3|50|\n|21021103|张海|软件工程|c02|C语言|6|68|\n|21021103|张海|软件工程|c04|Java编程思想|4|92|\n|21031101|钱晓萍|网络工程|c01|计算机文化基础|2|80|\n|21031101|钱晓萍|网络工程|c02|C语言|6|95|\n|21041102|郭霖|数据科学|c02|C语言|6|56|\n|21041102|郭霖|数据科学|c05|数据库原理|3|88|\n\n新视图JSJView 输出数据样例:\n\n\n|学号|姓名|专业|课程号|课程名|学分|成绩|\n|--------|---------|------------|-----|-------------|-----|-----|\n|21012101|李勇|计算机科学|c01|计算机文化基础|2|90|\n|21012101|李勇|计算机科学|c02|C语言|6|86|\n|21012101|李勇|计算机科学|c03|数据结构|4| |\t\n|21012102|刘晨|计算机科学|c02|C语言|6|78|\n|21012102|刘晨|计算机科学|c03|数据结构|4|66|",
+      "content": "基于上题中的视图ViewALL，创建“计算机科学”专业学生选修课程的视图JSJView，包含学生学号、姓名、课程号、课程名和成绩。\n\nViewALL视图结构:\n\n```\ncreate view ViewALL (学号, 姓名, 专业, 课程号, 课程名, 学分, 成绩)\nas SELECT Student.sno, sname, major, Course.cno, cname, ccredit, grade \nFROM student join sc on student.sno=sc.sno join course on course.cno=sc.cno;\n```\n\nViewALL视图数据样例\n\n```ViewALL```视图：\n\n|学号|姓名|专业|课程号|课程名|学分|成绩|\n|--------|---------|------------|-----|-------------|-----|-----|\n|21012101|李勇|计算机科学|c01|计算机文化基础|2|90|\n|21012101|李勇|计算机科学|c02|C语言|6|86|\n|21012101|李勇|计算机科学|c03|数据结构|4| |\t\n|21012102|刘晨|计算机科学|c02|C语言|6|78|\n|21012102|刘晨|计算机科学|c03|数据结构|4|66|\n|21021102|吴宾|软件工程|c01|计算机文化基础|2|82|\n|21021102|吴宾|软件工程|c02|C语言|6|75|\n|21021102|吴宾|软件工程|c03|数据结构|4| |\n|21021102|吴宾|软件工程|c05|数据库原理|3|50|\n|21021103|张海|软件工程|c02|C语言|6|68|\n|21021103|张海|软件工程|c04|Java编程思想|4|92|\n|21031101|钱晓萍|网络工程|c01|计算机文化基础|2|80|\n|21031101|钱晓萍|网络工程|c02|C语言|6|95|\n|21041102|郭霖|数据科学|c02|C语言|6|56|\n|21041102|郭霖|数据科学|c05|数据库原理|3|88|\n\n新视图JSJView 输出数据样例:\n\n\n|学号|姓名|专业|课程号|课程名|学分|成绩|\n|--------|---------|------------|-----|-------------|-----|-----|\n|21012101|李勇|计算机科学|c01|计算机文化基础|2|90|\n|21012101|李勇|计算机科学|c02|C语言|6|86|\n|21012101|李勇|计算机科学|c03|数据结构|4| |\t\n|21012102|刘晨|计算机科学|c02|C语言|6|78|\n|21012102|刘晨|计算机科学|c03|数据结构|4|66|",
+      "hasStatement": true,
+      "title": "创建基于视图的视图",
+      "options": [],
+      "images": [],
+      "score": 8,
+      "apiData": {
+        "id": "2122234490558193667",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": " create table ViewALL (学号 char(8), 姓名 varchar(10), 专业 varchar(50), 课程号 char(10), 课程名 varchar(50), 学分 int, 成绩 int);",
+            "cases": {
+              "test1": {
+                "hint": "",
+                "showHint": false,
+                "score": 8,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": " create table JSJView(学号 char(8), 姓名 varchar(10), 课程号 char(10), 课程名 varchar(50), 成绩 int);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": true,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "CREATE_VIEW"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建基于视图的视图",
+        "content": "基于上题中的视图ViewALL，创建“计算机科学”专业学生选修课程的视图JSJView，包含学生学号、姓名、课程号、课程名和成绩。\n\nViewALL视图结构:\n\n```\ncreate view ViewALL (学号, 姓名, 专业, 课程号, 课程名, 学分, 成绩)\nas SELECT Student.sno, sname, major, Course.cno, cname, ccredit, grade \nFROM student join sc on student.sno=sc.sno join course on course.cno=sc.cno;\n```\n\nViewALL视图数据样例\n\n```ViewALL```视图：\n\n|学号|姓名|专业|课程号|课程名|学分|成绩|\n|--------|---------|------------|-----|-------------|-----|-----|\n|21012101|李勇|计算机科学|c01|计算机文化基础|2|90|\n|21012101|李勇|计算机科学|c02|C语言|6|86|\n|21012101|李勇|计算机科学|c03|数据结构|4| |\t\n|21012102|刘晨|计算机科学|c02|C语言|6|78|\n|21012102|刘晨|计算机科学|c03|数据结构|4|66|\n|21021102|吴宾|软件工程|c01|计算机文化基础|2|82|\n|21021102|吴宾|软件工程|c02|C语言|6|75|\n|21021102|吴宾|软件工程|c03|数据结构|4| |\n|21021102|吴宾|软件工程|c05|数据库原理|3|50|\n|21021103|张海|软件工程|c02|C语言|6|68|\n|21021103|张海|软件工程|c04|Java编程思想|4|92|\n|21031101|钱晓萍|网络工程|c01|计算机文化基础|2|80|\n|21031101|钱晓萍|网络工程|c02|C语言|6|95|\n|21041102|郭霖|数据科学|c02|C语言|6|56|\n|21041102|郭霖|数据科学|c05|数据库原理|3|88|\n\n新视图JSJView 输出数据样例:\n\n\n|学号|姓名|专业|课程号|课程名|学分|成绩|\n|--------|---------|------------|-----|-------------|-----|-----|\n|21012101|李勇|计算机科学|c01|计算机文化基础|2|90|\n|21012101|李勇|计算机科学|c02|C语言|6|86|\n|21012101|李勇|计算机科学|c03|数据结构|4| |\t\n|21012102|刘晨|计算机科学|c02|C语言|6|78|\n|21012102|刘晨|计算机科学|c03|数据结构|4|66|\n\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "李翔坤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1768556395513999360",
+        "description": "基于上题中的视图ViewALL，创建“计算机科学”专业学生选修课程的视图JSJView，包含学生学号、姓名、课程号、课程名和成绩。\n\nViewALL视图结构:\n\n```\ncreate view ViewALL (学号, 姓名, 专业, 课程号, 课程名, 学分, 成绩)\nas SELECT Student.sno, sname, major, Course.cno, cname, ccredit, grade \nFROM student join sc on student.sno=sc.sno join course on course.cno=sc.cno;\n```\n\nViewALL视图数据样例\n\n```ViewALL```视图：\n\n|学号|姓名|专业|课程号|课程名|学分|成绩|\n|--------|---------|------------|-----|-------------|-----|-----|\n|21012101|李勇|计算机科学|c01|计算机文化基础|2|90|\n|21012101|李勇|计算机科学|c02|C语言|6|86|\n|21012101|李勇|计算机科学|c03|数据结构|4| |\t\n|21012102|刘晨|计算机科学|c02|C语言|6|78|\n|21012102|刘晨|计算机科学|c03|数据结构|4|66|\n|21021102|吴宾|软件工程|c01|计算机文化基础|2|82|\n|21021102|吴宾|软件工程|c02|C语言|6|75|\n|21021102|吴宾|软件工程|c03|数据结构|4| |\n|21021102|吴宾|软件工程|c05|数据库原理|3|50|\n|21021103|张海|软件工程|c02|C语言|6|68|\n|21021103|张海|软件工程|c04|Java编程思想|4|92|\n|21031101|钱晓萍|网络工程|c01|计算机文化基础|2|80|\n|21031101|钱晓萍|网络工程|c02|C语言|6|95|\n|21041102|郭霖|数据科学|c02|C语言|6|56|\n|21041102|郭霖|数据科学|c05|数据库原理|3|88|\n\n新视图JSJView 输出数据样例:\n\n\n|学号|姓名|专业|课程号|课程名|学分|成绩|\n|--------|---------|------------|-----|-------------|-----|-----|\n|21012101|李勇|计算机科学|c01|计算机文化基础|2|90|\n|21012101|李勇|计算机科学|c02|C语言|6|86|\n|21012101|李勇|计算机科学|c03|数据结构|4| |\t\n|21012102|刘晨|计算机科学|c02|C语言|6|78|\n|21012102|刘晨|计算机科学|c03|数据结构|4|66|\n\n\n",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1317074433044500480",
+        "hideFromExaminee": false,
+        "number": 7,
+        "examLabel": "10-7"
+      }
+    },
+    {
+      "id": "2122234490558193668",
+      "number": 8,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "创建每个专业学生修课信息的视图PerView，包括每个专业的专业名称、修课的学生人数、平均成绩。\n\n\n### 表结构:\n\n```\ncreate table Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );\n\ncreate table SC(  \n  scid  int auto_increment  primary key,\n  sno char(8)   references Student(sno),\n  cno char(10)  references Course(cno),\n  tno char(15)  references Teacher(tno),\n  grade int check(grade>=0 and grade<=100),\n  gpoint  decimal(2,1),   \n  memo  text(100)  \n  );\n```\n\n### 表样例\n\n```Student```表：\n\n|sno|sname|gender|birthdate|major|\n|--------|--------|----|----------|--------------|\n|21012101|李勇|男|2005-10-20|计算机科学|\n|21012102|刘晨|男|2006-5-5|计算机科学|\n|21012103|王晓敏|女|2005-10-6|计算机科学|\n|21021101|李佳睿|男|2006-3-30|软件工程|\n|21021102|吴宾|男|2005-9-21|软件工程|\n|21021103|张海|男|2005-10-20|软件工程|\n|21031101|钱晓萍|女|2006-6-1|网络工程|\n|21031102|王大力|男|2005-11-15|网络工程|\n|21041101|于洋|男|2006-3-15|数据科学|\n|21041102|郭霖|男|2006-3-2|数据科学|\n\n```SC```表：\n\n|scid|sno|cno|tno|grade|gpoint|memo|\n|----|---------|---------|-----------|----|----|--------|\n|null|21012101|c01|t200306m12132|90|null|null|\n|null|21012101|c02|t200703m12218|86|null|null|\n|null|21012101|c03|t200703m12218|null|null|缺考|\n|null|21012102|c02|t200703m12218|78|null|null|\n|null|21012102|c03|t200703m12218|66|null|null|\n|null|21021102|c01|t200306m12132|82|null|null|\n|null|21021102|c02|t200608f12205|75|null|null|\n|null|21021102|c03|t200306m12132|null|null|缓考|\n|null|21021102|c05|t201803f12405|50|null|null|\n|null|21021103|c02|t200703m12218|68|null|null|\n|null|21021103|c04|t201208m12308|92|null|null|\n|null|21031101|c01|t200306m12132|80|null|null|\n|null|21031101|c02|t200608f12205|95|null|null|\n|null|21041102|c02|t200608f12205|56|null|null|\n|null|21041102|c05|t201803f12405|88|null|null|\n\n### 输出样例:\n\n```PerView```视图：\n![图片.png](~/2d20998d-e6bf-4107-baff-ba470857a298.png)",
+      "content": "创建每个专业学生修课信息的视图PerView，包括每个专业的专业名称、修课的学生人数、平均成绩。\n\n\n### 表结构:\n\n```\ncreate table Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );\n\ncreate table SC(  \n  scid  int auto_increment  primary key,\n  sno char(8)   references Student(sno),\n  cno char(10)  references Course(cno),\n  tno char(15)  references Teacher(tno),\n  grade int check(grade>=0 and grade<=100),\n  gpoint  decimal(2,1),   \n  memo  text(100)  \n  );\n```\n\n### 表样例\n\n```Student```表：\n\n|sno|sname|gender|birthdate|major|\n|--------|--------|----|----------|--------------|\n|21012101|李勇|男|2005-10-20|计算机科学|\n|21012102|刘晨|男|2006-5-5|计算机科学|\n|21012103|王晓敏|女|2005-10-6|计算机科学|\n|21021101|李佳睿|男|2006-3-30|软件工程|\n|21021102|吴宾|男|2005-9-21|软件工程|\n|21021103|张海|男|2005-10-20|软件工程|\n|21031101|钱晓萍|女|2006-6-1|网络工程|\n|21031102|王大力|男|2005-11-15|网络工程|\n|21041101|于洋|男|2006-3-15|数据科学|\n|21041102|郭霖|男|2006-3-2|数据科学|\n\n```SC```表：\n\n|scid|sno|cno|tno|grade|gpoint|memo|\n|----|---------|---------|-----------|----|----|--------|\n|null|21012101|c01|t200306m12132|90|null|null|\n|null|21012101|c02|t200703m12218|86|null|null|\n|null|21012101|c03|t200703m12218|null|null|缺考|\n|null|21012102|c02|t200703m12218|78|null|null|\n|null|21012102|c03|t200703m12218|66|null|null|\n|null|21021102|c01|t200306m12132|82|null|null|\n|null|21021102|c02|t200608f12205|75|null|null|\n|null|21021102|c03|t200306m12132|null|null|缓考|\n|null|21021102|c05|t201803f12405|50|null|null|\n|null|21021103|c02|t200703m12218|68|null|null|\n|null|21021103|c04|t201208m12308|92|null|null|\n|null|21031101|c01|t200306m12132|80|null|null|\n|null|21031101|c02|t200608f12205|95|null|null|\n|null|21041102|c02|t200608f12205|56|null|null|\n|null|21041102|c05|t201803f12405|88|null|null|\n\n### 输出样例:\n\n```PerView```视图：\n![图片.png](~/2d20998d-e6bf-4107-baff-ba470857a298.png)",
+      "hasStatement": true,
+      "title": "创建分组统计视图。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/2d20998d-e6bf-4107-baff-ba470857a298.png",
+          "markdownPath": "~/2d20998d-e6bf-4107-baff-ba470857a298.png",
+          "location": "content",
+          "index": 1810
+        },
+        {
+          "url": "https://images.ptausercontent.com/2d20998d-e6bf-4107-baff-ba470857a298.png",
+          "markdownPath": "~/2d20998d-e6bf-4107-baff-ba470857a298.png",
+          "location": "description",
+          "index": 1810
+        }
+      ],
+      "score": 8,
+      "apiData": {
+        "id": "2122234490558193668",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": " create table Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );\n  create table  Course(\n  cno char(10) primary key,\n  cname varchar(20) not null,\n  ccredit int check(ccredit>0), \n  semester int check(semester>0),  \n  period int  check(period>0)    \n  );\n  create table Teacher(\n   Tno char(15) primary key,\n   Tname varchar(10) not null,\n   gender char(2),\n   deptname varchar(50) ,  \n   title varchar(20)     \n);\ncreate table SC(  \n  scid  int auto_increment  primary key,\n  sno char(8)   references Student(sno),\n  cno char(10)  references Course(cno),\n  tno char(15)  references Teacher(tno),\n  grade int check(grade>=0 and grade<=100),\n  gpoint  decimal(2,1),   \n  memo  text(100)  \n  );",
+            "cases": {
+              "test1": {
+                "hint": "",
+                "showHint": false,
+                "score": 8,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": " create table PerView(专业名 varchar(50), 修课人数 int , 平均成绩 dec(6,4));",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": true,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "CREATE_VIEW"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建分组统计视图。",
+        "content": "创建每个专业学生修课信息的视图PerView，包括每个专业的专业名称、修课的学生人数、平均成绩。\n\n\n### 表结构:\n\n```\ncreate table Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );\n\ncreate table SC(  \n  scid  int auto_increment  primary key,\n  sno char(8)   references Student(sno),\n  cno char(10)  references Course(cno),\n  tno char(15)  references Teacher(tno),\n  grade int check(grade>=0 and grade<=100),\n  gpoint  decimal(2,1),   \n  memo  text(100)  \n  );\n```\n\n### 表样例\n\n```Student```表：\n\n|sno|sname|gender|birthdate|major|\n|--------|--------|----|----------|--------------|\n|21012101|李勇|男|2005-10-20|计算机科学|\n|21012102|刘晨|男|2006-5-5|计算机科学|\n|21012103|王晓敏|女|2005-10-6|计算机科学|\n|21021101|李佳睿|男|2006-3-30|软件工程|\n|21021102|吴宾|男|2005-9-21|软件工程|\n|21021103|张海|男|2005-10-20|软件工程|\n|21031101|钱晓萍|女|2006-6-1|网络工程|\n|21031102|王大力|男|2005-11-15|网络工程|\n|21041101|于洋|男|2006-3-15|数据科学|\n|21041102|郭霖|男|2006-3-2|数据科学|\n\n```SC```表：\n\n|scid|sno|cno|tno|grade|gpoint|memo|\n|----|---------|---------|-----------|----|----|--------|\n|null|21012101|c01|t200306m12132|90|null|null|\n|null|21012101|c02|t200703m12218|86|null|null|\n|null|21012101|c03|t200703m12218|null|null|缺考|\n|null|21012102|c02|t200703m12218|78|null|null|\n|null|21012102|c03|t200703m12218|66|null|null|\n|null|21021102|c01|t200306m12132|82|null|null|\n|null|21021102|c02|t200608f12205|75|null|null|\n|null|21021102|c03|t200306m12132|null|null|缓考|\n|null|21021102|c05|t201803f12405|50|null|null|\n|null|21021103|c02|t200703m12218|68|null|null|\n|null|21021103|c04|t201208m12308|92|null|null|\n|null|21031101|c01|t200306m12132|80|null|null|\n|null|21031101|c02|t200608f12205|95|null|null|\n|null|21041102|c02|t200608f12205|56|null|null|\n|null|21041102|c05|t201803f12405|88|null|null|\n\n### 输出样例:\n\n```PerView```视图：\n![图片.png](~/2d20998d-e6bf-4107-baff-ba470857a298.png)\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "李翔坤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1768989783773376512",
+        "description": "创建每个专业学生修课信息的视图PerView，包括每个专业的专业名称、修课的学生人数、平均成绩。\n\n\n### 表结构:\n\n```\ncreate table Student(\n  sno char(8)  primary key,\n  sname varchar(10) not null,\n  gender char(2) check(gender='男' or gender='女'),\n  birthdate  date,\n  major varchar(20)  default '软件工程'\n  );\n\ncreate table SC(  \n  scid  int auto_increment  primary key,\n  sno char(8)   references Student(sno),\n  cno char(10)  references Course(cno),\n  tno char(15)  references Teacher(tno),\n  grade int check(grade>=0 and grade<=100),\n  gpoint  decimal(2,1),   \n  memo  text(100)  \n  );\n```\n\n### 表样例\n\n```Student```表：\n\n|sno|sname|gender|birthdate|major|\n|--------|--------|----|----------|--------------|\n|21012101|李勇|男|2005-10-20|计算机科学|\n|21012102|刘晨|男|2006-5-5|计算机科学|\n|21012103|王晓敏|女|2005-10-6|计算机科学|\n|21021101|李佳睿|男|2006-3-30|软件工程|\n|21021102|吴宾|男|2005-9-21|软件工程|\n|21021103|张海|男|2005-10-20|软件工程|\n|21031101|钱晓萍|女|2006-6-1|网络工程|\n|21031102|王大力|男|2005-11-15|网络工程|\n|21041101|于洋|男|2006-3-15|数据科学|\n|21041102|郭霖|男|2006-3-2|数据科学|\n\n```SC```表：\n\n|scid|sno|cno|tno|grade|gpoint|memo|\n|----|---------|---------|-----------|----|----|--------|\n|null|21012101|c01|t200306m12132|90|null|null|\n|null|21012101|c02|t200703m12218|86|null|null|\n|null|21012101|c03|t200703m12218|null|null|缺考|\n|null|21012102|c02|t200703m12218|78|null|null|\n|null|21012102|c03|t200703m12218|66|null|null|\n|null|21021102|c01|t200306m12132|82|null|null|\n|null|21021102|c02|t200608f12205|75|null|null|\n|null|21021102|c03|t200306m12132|null|null|缓考|\n|null|21021102|c05|t201803f12405|50|null|null|\n|null|21021103|c02|t200703m12218|68|null|null|\n|null|21021103|c04|t201208m12308|92|null|null|\n|null|21031101|c01|t200306m12132|80|null|null|\n|null|21031101|c02|t200608f12205|95|null|null|\n|null|21041102|c02|t200608f12205|56|null|null|\n|null|21041102|c05|t201803f12405|88|null|null|\n\n### 输出样例:\n\n```PerView```视图：\n![图片.png](~/2d20998d-e6bf-4107-baff-ba470857a298.png)\n\n",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1317074433044500480",
+        "hideFromExaminee": false,
+        "number": 8,
+        "examLabel": "10-8"
+      }
+    },
+    {
+      "id": "2122234490558193669",
+      "number": 9,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "从上题中创建的视图PerView中查询平均成绩超过75分的专业有哪些。\n\n\n### PerView视图结构:\n\n\n```\n Create view PerView(专业名, 修课人数, 平均成绩)\nAS Select major, count(distinct sc.sno), avg(grade) from student join sc on student.sno=sc.sno group by major;\n```\n\n### PerView视图数据样例\n\n\n```PerView```视图：\n\n|专业名|修课人数|平均成绩|\n|----------|----|------|\n|数据科学|1|72.0|\n|网络工程|1|87.5|\n|计算机科学|2|80.0|\n|软件工程|2|73.4|\n\n### 输出样例:\n\n\n|专业名|平均成绩|\n|----------|------|\n|网络工程|87.5|\n|计算机科学|80.0|",
+      "content": "从上题中创建的视图PerView中查询平均成绩超过75分的专业有哪些。\n\n\n### PerView视图结构:\n\n\n```\n Create view PerView(专业名, 修课人数, 平均成绩)\nAS Select major, count(distinct sc.sno), avg(grade) from student join sc on student.sno=sc.sno group by major;\n```\n\n### PerView视图数据样例\n\n\n```PerView```视图：\n\n|专业名|修课人数|平均成绩|\n|----------|----|------|\n|数据科学|1|72.0|\n|网络工程|1|87.5|\n|计算机科学|2|80.0|\n|软件工程|2|73.4|\n\n### 输出样例:\n\n\n|专业名|平均成绩|\n|----------|------|\n|网络工程|87.5|\n|计算机科学|80.0|",
+      "hasStatement": true,
+      "title": "从视图PerView中查询数据。",
+      "options": [],
+      "images": [],
+      "score": 8,
+      "apiData": {
+        "id": "2122234490558193669",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": " create table PerView(专业名 varchar(50), 修课人数 int , 平均成绩 dec(6,2));",
+            "cases": {
+              "test1": {
+                "hint": "",
+                "showHint": false,
+                "score": 8,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": " create table result(专业名 varchar(50),平均成绩 dec(6,2));",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": true,
+            "showDiff": false,
+            "sqlProblemType": "QUERY",
+            "permissions": [
+              "SELECT"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "从视图PerView中查询数据。",
+        "content": "从上题中创建的视图PerView中查询平均成绩超过75分的专业有哪些。\n\n\n### PerView视图结构:\n\n\n```\n Create view PerView(专业名, 修课人数, 平均成绩)\nAS Select major, count(distinct sc.sno), avg(grade) from student join sc on student.sno=sc.sno group by major;\n```\n\n### PerView视图数据样例\n\n\n```PerView```视图：\n\n|专业名|修课人数|平均成绩|\n|----------|----|------|\n|数据科学|1|72.0|\n|网络工程|1|87.5|\n|计算机科学|2|80.0|\n|软件工程|2|73.4|\n\n### 输出样例:\n\n\n|专业名|平均成绩|\n|----------|------|\n|网络工程|87.5|\n|计算机科学|80.0|\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "李翔坤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2122233625847574528",
+        "problemId": "1768993930723663872",
+        "description": "从上题中创建的视图PerView中查询平均成绩超过75分的专业有哪些。\n\n\n### PerView视图结构:\n\n\n```\n Create view PerView(专业名, 修课人数, 平均成绩)\nAS Select major, count(distinct sc.sno), avg(grade) from student join sc on student.sno=sc.sno group by major;\n```\n\n### PerView视图数据样例\n\n\n```PerView```视图：\n\n|专业名|修课人数|平均成绩|\n|----------|----|------|\n|数据科学|1|72.0|\n|网络工程|1|87.5|\n|计算机科学|2|80.0|\n|软件工程|2|73.4|\n\n### 输出样例:\n\n\n|专业名|平均成绩|\n|----------|------|\n|网络工程|87.5|\n|计算机科学|80.0|\n",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1317074433044500480",
+        "hideFromExaminee": false,
+        "number": 9,
+        "examLabel": "10-9"
+      }
+    }
+  ]
+}

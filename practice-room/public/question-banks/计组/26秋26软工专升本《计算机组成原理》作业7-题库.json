@@ -1,0 +1,1053 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业7",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业7",
+  "problemSetId": "2111094596674748416",
+  "examId": "2112761738709143552",
+  "source": "https://pintia.cn/problem-sets/2111094596674748416",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:17.184Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 20,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2111448024844304384",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于汉字内码，下列说法不正确的是______。 @[](2) A. 汉字内码是两字节码； B. 汉字内码是两字节码且两字节的最高位均为1； C. 汉字内码是机器存储和显示汉字所使用的编码； D. 上述说法有不正确的。",
+      "content": "关于汉字内码，下列说法不正确的是______。\n@[](2)\n\nA. 汉字内码是两字节码；\nB. 汉字内码是两字节码且两字节的最高位均为1；\nC. 汉字内码是机器存储和显示汉字所使用的编码；\nD. 上述说法有不正确的。",
+      "title": "关于汉字内码，下列说法不正确的是______。",
+      "options": [
+        "汉字内码是两字节码；",
+        "汉字内码是两字节码且两字节的最高位均为1；",
+        "汉字内码是机器存储和显示汉字所使用的编码；",
+        "上述说法有不正确的。"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111448024844304384",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "汉字内码是两字节码；",
+              "汉字内码是两字节码且两字节的最高位均为1；",
+              "汉字内码是机器存储和显示汉字所使用的编码；",
+              "上述说法有不正确的。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于汉字内码，下列说法不正确的是______。",
+        "content": "关于汉字内码，下列说法不正确的是______。\n@[](2)\n\nA. 汉字内码是两字节码；\nB. 汉字内码是两字节码且两字节的最高位均为1；\nC. 汉字内码是机器存储和显示汉字所使用的编码；\nD. 上述说法有不正确的。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "杨红梅",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1302828838350835712",
+        "description": "关于汉字内码，下列说法不正确的是______。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111448024844304385",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "对于一个24*24的汉字点阵来说，一个汉字所占存储量为( )个字节。",
+      "content": "对于一个24*24的汉字点阵来说，一个汉字所占存储量为(        )个字节。",
+      "title": "对于一个24*24的汉字点阵来说，一个汉字所占存储量为(        )个字节。",
+      "options": [
+        "16",
+        "24",
+        "72",
+        "576"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111448024844304385",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "16",
+              "24",
+              "72",
+              "576"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "对于一个24*24的汉字点阵来说，一个汉字所占存储量为(        )个字节。",
+        "content": "对于一个24*24的汉字点阵来说，一个汉字所占存储量为(        )个字节。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "蔡尚真",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1441292878290210819",
+        "description": "对于一个24*24的汉字点阵来说，一个汉字所占存储量为(        )个字节。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111448024844304386",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "根据国标规定，每个汉字在计算机内占用_____存储。",
+      "content": "根据国标规定，每个汉字在计算机内占用_____存储。",
+      "title": "根据国标规定，每个汉字在计算机内占用_____存储。",
+      "options": [
+        "一个字节",
+        "二个字节",
+        "三个字节",
+        "四个字节"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111448024844304386",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "一个字节",
+              "二个字节",
+              "三个字节",
+              "四个字节"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "根据国标规定，每个汉字在计算机内占用_____存储。",
+        "content": "根据国标规定，每个汉字在计算机内占用_____存储。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1837398473650515969",
+        "description": "根据国标规定，每个汉字在计算机内占用_____存储。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111448024844304387",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "汉字在计算机内的表示方法采用________",
+      "content": "汉字在计算机内的表示方法采用________",
+      "title": "汉字在计算机内的表示方法采用________",
+      "options": [
+        "机内码",
+        "国标码",
+        "汉字字库",
+        "ASCII码"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111448024844304387",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "机内码",
+              "国标码",
+              "汉字字库",
+              "ASCII码"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "汉字在计算机内的表示方法采用________",
+        "content": "汉字在计算机内的表示方法采用________",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1839312207507152896",
+        "description": "汉字在计算机内的表示方法采用________",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111448024844304388",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "我国的国家标准GB2312用______位二进制数来表示一个汉字",
+      "content": "我国的国家标准GB2312用______位二进制数来表示一个汉字",
+      "title": "我国的国家标准GB2312用______位二进制数来表示一个汉字",
+      "options": [
+        "8",
+        "4",
+        "16",
+        "7"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111448024844304388",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "8",
+              "4",
+              "16",
+              "7"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "我国的国家标准GB2312用______位二进制数来表示一个汉字",
+        "content": "我国的国家标准GB2312用______位二进制数来表示一个汉字",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1839312207544901632",
+        "description": "我国的国家标准GB2312用______位二进制数来表示一个汉字",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111448024844304389",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "汉字输入计算机后以机内码存放，汉字字形码用于显示和打印汉字字形点阵。关于汉字机内码、字形码，以下表述正确的是______",
+      "content": "汉字输入计算机后以机内码存放，汉字字形码用于显示和打印汉字字形点阵。关于汉字机内码、字形码，以下表述正确的是______",
+      "title": "汉字输入计算机后以机内码存放，汉字字形码用于显示和打印汉字字形点阵。关于汉字机内码、字形码，以下表述正确的是______",
+      "options": [
+        "无法确定两种编码占用空间的大小",
+        "机内码占用空间少，字形码占用空间多",
+        "字形码和机内码占用空间相同",
+        "字形码占用空间少，机内码占用空间多"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111448024844304389",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "无法确定两种编码占用空间的大小",
+              "机内码占用空间少，字形码占用空间多",
+              "字形码和机内码占用空间相同",
+              "字形码占用空间少，机内码占用空间多"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "汉字输入计算机后以机内码存放，汉字字形码用于显示和打印汉字字形点阵。关于汉字机内码、字形码，以下表述正确的是______",
+        "content": "汉字输入计算机后以机内码存放，汉字字形码用于显示和打印汉字字形点阵。关于汉字机内码、字形码，以下表述正确的是______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1839312207544901633",
+        "description": "汉字输入计算机后以机内码存放，汉字字形码用于显示和打印汉字字形点阵。关于汉字机内码、字形码，以下表述正确的是______",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111449116642590720",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（ ）",
+      "content": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+      "title": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+      "options": [
+        "48",
+        "46",
+        "36",
+        "39"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111449116642590720",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "48",
+              "46",
+              "36",
+              "39"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+        "content": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1264727900252626944",
+        "description": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111449116642590721",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "假定用编号为0-3片16K* 8位的存储芯片组成一个64K* 8位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的16K空间，则编号为2的存储芯片在64K全局空间中的地址范围是（ ）",
+      "content": "假定用编号为0-3片16K* 8位的存储芯片组成一个64K* 8位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的16K空间，则编号为2的存储芯片在64K全局空间中的地址范围是（   ）",
+      "title": "假定用编号为0-3片16K* 8位的存储芯片组成一个64K* 8位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的1",
+      "options": [
+        "8000H - BFFFH",
+        "C000H - FFFFH",
+        "4000H-7FFFH",
+        "2000H-5FFFH"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111449116642590721",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "8000H - BFFFH",
+              "C000H - FFFFH",
+              "4000H-7FFFH",
+              "2000H-5FFFH"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "假定用编号为0-3片16K* 8位的存储芯片组成一个64K* 8位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的1",
+        "content": "假定用编号为0-3片16K* 8位的存储芯片组成一个64K* 8位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的16K空间，则编号为2的存储芯片在64K全局空间中的地址范围是（   ）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1264730931308355584",
+        "description": "假定用编号为0-3片16K* 8位的存储芯片组成一个64K* 8位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的16K空间，则编号为2的存储芯片在64K全局空间中的地址范围是（   ）",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111449116642590723",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机字长32位，主存容量为128MB，按字编址，其寻址范围为( ) @[](2) A. 0 ~ 128M-1 B. 0 ~ 64M-1 C. 0 ~ 32M-1 D. 0 ~ 16M-1",
+      "content": "计算机字长32位，主存容量为128MB，按字编址，其寻址范围为(   )   @[](2)\n\nA. 0 ~ 128M-1\nB. 0 ~ 64M-1\nC. 0 ~ 32M-1\nD. 0 ~ 16M-1",
+      "title": "计算机字长32位，主存容量为128MB，按字编址，其寻址范围为(   )   ",
+      "options": [
+        "0 ~ 128M-1",
+        "0 ~ 64M-1",
+        "0 ~ 32M-1",
+        "0 ~ 16M-1"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111449116642590723",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "0 ~ 128M-1",
+              "0 ~ 64M-1",
+              "0 ~ 32M-1",
+              "0 ~ 16M-1"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机字长32位，主存容量为128MB，按字编址，其寻址范围为(   )   ",
+        "content": "计算机字长32位，主存容量为128MB，按字编址，其寻址范围为(   )   @[](2)\n\nA. 0 ~ 128M-1\nB. 0 ~ 64M-1\nC. 0 ~ 32M-1\nD. 0 ~ 16M-1\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1264752987504730112",
+        "description": "计算机字长32位，主存容量为128MB，按字编址，其寻址范围为(   )",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111449116642590724",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某计算机存储器按字节编址，主存地址空间大小为64MB，现用2MB×8 位的RAM芯片组成16MB 的主存储器，则存储器地址寄存器MAR 的位数至少是____",
+      "content": "某计算机存储器按字节编址，主存地址空间大小为64MB，现用2MB×8 位的RAM芯片组成16MB 的主存储器，则存储器地址寄存器MAR 的位数至少是____",
+      "title": "某计算机存储器按字节编址，主存地址空间大小为64MB，现用2MB×8 位的RAM芯片组成16MB 的主存储器，则存储器地址寄存器",
+      "options": [
+        "26",
+        "27",
+        "25",
+        "23"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111449116642590724",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "26",
+              "27",
+              "25",
+              "23"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某计算机存储器按字节编址，主存地址空间大小为64MB，现用2MB×8 位的RAM芯片组成16MB 的主存储器，则存储器地址寄存器",
+        "content": "某计算机存储器按字节编址，主存地址空间大小为64MB，现用2MB×8 位的RAM芯片组成16MB 的主存储器，则存储器地址寄存器MAR 的位数至少是____",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1410409340693073920",
+        "description": "某计算机存储器按字节编址，主存地址空间大小为64MB，现用2MB×8 位的RAM芯片组成16MB 的主存储器，则存储器地址寄存器MAR 的位数至少是____",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111449116642590725",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设机器字长为32位，存储容量为32MB，若按字编址 ，其寻址范围是（ ）。",
+      "content": "设机器字长为32位，存储容量为32MB，若按字编址 ，其寻址范围是（  ）。",
+      "title": "设机器字长为32位，存储容量为32MB，若按字编址 ，其寻址范围是（  ）。",
+      "options": [
+        "2M",
+        "4M",
+        "8M",
+        "16M",
+        "2MB",
+        "4MB",
+        "8MB",
+        "16MB"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111449116642590725",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "2M",
+              "4M",
+              "8M",
+              "16M",
+              "2MB",
+              "4MB",
+              "8MB",
+              "16MB"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设机器字长为32位，存储容量为32MB，若按字编址 ，其寻址范围是（  ）。",
+        "content": "设机器字长为32位，存储容量为32MB，若按字编址 ，其寻址范围是（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1507257784164958211",
+        "description": "设机器字长为32位，存储容量为32MB，若按字编址 ，其寻址范围是（  ）。",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111449116642590726",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设机器字长为64位，存储容量为128MB，若按字编址 ，其寻址范围是（ ）。",
+      "content": "设机器字长为64位，存储容量为128MB，若按字编址 ，其寻址范围是（  ）。",
+      "title": "设机器字长为64位，存储容量为128MB，若按字编址 ，其寻址范围是（  ）。",
+      "options": [
+        "2M",
+        "4M",
+        "8M",
+        "16M",
+        "2MB",
+        "4MB",
+        "8MB",
+        "16MB"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111449116642590726",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "2M",
+              "4M",
+              "8M",
+              "16M",
+              "2MB",
+              "4MB",
+              "8MB",
+              "16MB"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设机器字长为64位，存储容量为128MB，若按字编址 ，其寻址范围是（  ）。",
+        "content": "设机器字长为64位，存储容量为128MB，若按字编址 ，其寻址范围是（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1507257784164958212",
+        "description": "设机器字长为64位，存储容量为128MB，若按字编址 ，其寻址范围是（  ）。",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111449116642590727",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是( )。",
+      "content": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+      "title": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+      "options": [
+        "字扩展",
+        "位扩展",
+        "字位同时扩展",
+        "容量扩展"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111449116642590727",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "字扩展",
+              "位扩展",
+              "字位同时扩展",
+              "容量扩展"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+        "content": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1530226536207585284",
+        "description": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111449267029360640",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "一个4体并行低位交叉存储器，每个模块的容量是64K×32位，存取周期为200ns，假定四个存储可以连续访问，以下说法中，（ ）是正确的。 @[](2) A. 在连续工作一段时间后，200ns内储器向CPU提供256位二进制信息 B. 连续工作一段时间后，200ns内存储器向CPU提供128位二进制信息 C. 在连续工作一段时间后，200ns存储器向CPU提供32位二进制信息 D. 以上答案都不正确",
+      "content": "一个4体并行低位交叉存储器，每个模块的容量是64K×32位，存取周期为200ns，假定四个存储可以连续访问，以下说法中，（ ）是正确的。   @[](2)\n\nA. 在连续工作一段时间后，200ns内储器向CPU提供256位二进制信息\nB. 连续工作一段时间后，200ns内存储器向CPU提供128位二进制信息\nC. 在连续工作一段时间后，200ns存储器向CPU提供32位二进制信息\nD. 以上答案都不正确",
+      "title": "一个4体并行低位交叉存储器，每个模块的容量是64K×32位，存取周期为200ns，假定四个存储可以连续访问，以下说法中，（ ）是",
+      "options": [
+        "在连续工作一段时间后，200ns内储器向CPU提供256位二进制信息",
+        "连续工作一段时间后，200ns内存储器向CPU提供128位二进制信息",
+        "在连续工作一段时间后，200ns存储器向CPU提供32位二进制信息",
+        "以上答案都不正确"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111449267029360640",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "在连续工作一段时间后，200ns内储器向CPU提供256位二进制信息",
+              "连续工作一段时间后，200ns内存储器向CPU提供128位二进制信息",
+              "在连续工作一段时间后，200ns存储器向CPU提供32位二进制信息",
+              "以上答案都不正确"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个4体并行低位交叉存储器，每个模块的容量是64K×32位，存取周期为200ns，假定四个存储可以连续访问，以下说法中，（ ）是",
+        "content": "一个4体并行低位交叉存储器，每个模块的容量是64K×32位，存取周期为200ns，假定四个存储可以连续访问，以下说法中，（ ）是正确的。   @[](2)\n\nA. 在连续工作一段时间后，200ns内储器向CPU提供256位二进制信息\nB. 连续工作一段时间后，200ns内存储器向CPU提供128位二进制信息\nC. 在连续工作一段时间后，200ns存储器向CPU提供32位二进制信息\nD. 以上答案都不正确\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1264731574601334784",
+        "description": "一个4体并行低位交叉存储器，每个模块的容量是64K×32位，存取周期为200ns，假定四个存储可以连续访问，以下说法中，（ ）是正确的。",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111449968509927424",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "19.多模块存储器之所以能高速进行读/写，是因为_______。 @[](2) A. 采用了高速元器件 B. 各模块有独立的读写电路 C. 采用了信息预读技术 D. 模块内各单元地址连续",
+      "content": "19.多模块存储器之所以能高速进行读/写，是因为_______。\n@[](2)\n\nA. 采用了高速元器件\nB. 各模块有独立的读写电路\nC. 采用了信息预读技术\nD. 模块内各单元地址连续",
+      "title": "19.多模块存储器之所以能高速进行读/写，是因为_______。   ",
+      "options": [
+        "采用了高速元器件",
+        "各模块有独立的读写电路",
+        "采用了信息预读技术",
+        "模块内各单元地址连续"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111449968509927424",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "采用了高速元器件",
+              "各模块有独立的读写电路",
+              "采用了信息预读技术",
+              "模块内各单元地址连续"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "19.多模块存储器之所以能高速进行读/写，是因为_______。   ",
+        "content": "19.多模块存储器之所以能高速进行读/写，是因为_______。\n@[](2)\n\nA. 采用了高速元器件\nB. 各模块有独立的读写电路\nC. 采用了信息预读技术\nD. 模块内各单元地址连续",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1291265599414124544",
+        "description": "19.多模块存储器之所以能高速进行读/写，是因为_______。",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111450701602979840",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。 (+15)十的原码、反码和补码表示，正确的是________。 @[](2) A. 10001111，11110000，11110001； B. 00001111，01110000，01110001； C. 00001111，00001111，00001111； D. 00001111，01110001，01110000",
+      "content": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。\n(+15)十的原码、反码和补码表示，正确的是________。\n@[](2)\n\nA. 10001111，11110000，11110001；\nB. 00001111，01110000，01110001；\nC. 00001111，00001111，00001111；\nD. 00001111，01110001，01110000",
+      "title": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。",
+      "options": [
+        "10001111，11110000，11110001；",
+        "00001111，01110000，01110001；",
+        "00001111，00001111，00001111；",
+        "00001111，01110001，01110000"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111450701602979840",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "10001111，11110000，11110001；",
+              "00001111，01110000，01110001；",
+              "00001111，00001111，00001111；",
+              "00001111，01110001，01110000"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。",
+        "content": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。\n(+15)十的原码、反码和补码表示，正确的是________。\n@[](2)\n\nA. 10001111，11110000，11110001；\nB. 00001111，01110000，01110001；\nC. 00001111，00001111，00001111；\nD. 00001111，01110001，01110000",
+        "type": "MULTIPLE_CHOICE",
+        "author": "杨红梅",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1302825954670366720",
+        "description": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。\n(+15)十的原码、反码和补码表示，正确的是________。",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111450701602979841",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。 (-18)十的原码、反码和补码表示，正确的是________。 @[](2) A. 10010010，01101101，01101110； B. 10010010，11101101，11101110； C. 10010010，11101110，11101101； D. 00010010，01101101，01101110",
+      "content": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。\n (-18)十的原码、反码和补码表示，正确的是________。\n@[](2)\n\nA. 10010010，01101101，01101110；\nB. 10010010，11101101，11101110；\nC. 10010010，11101110，11101101；\nD. 00010010，01101101，01101110",
+      "title": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。",
+      "options": [
+        "10010010，01101101，01101110；",
+        "10010010，11101101，11101110；",
+        "10010010，11101110，11101101；",
+        "00010010，01101101，01101110"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111450701602979841",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "10010010，01101101，01101110；",
+              "10010010，11101101，11101110；",
+              "10010010，11101110，11101101；",
+              "00010010，01101101，01101110"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。",
+        "content": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。\n (-18)十的原码、反码和补码表示，正确的是________。\n@[](2)\n\nA. 10010010，01101101，01101110；\nB. 10010010，11101101，11101110；\nC. 10010010，11101110，11101101；\nD. 00010010，01101101，01101110",
+        "type": "MULTIPLE_CHOICE",
+        "author": "杨红梅",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1302826197034029056",
+        "description": "若用8位0，1表示一个二进制数，其中1位即最高位为符号位，其余7位为数值位。\n (-18)十的原码、反码和补码表示，正确的是________。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111450701602979842",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "定点数补码加法具有两个特点：一是符号位（）；二是相加后最高位的进位要舍去",
+      "content": "定点数补码加法具有两个特点：一是符号位（）；二是相加后最高位的进位要舍去",
+      "title": "定点数补码加法具有两个特点：一是符号位 ____ ；二是相加后最高位的进位要舍去",
+      "options": [
+        "与数值位分别进行运算",
+        "与数值为一起参与运算",
+        "要舍去",
+        "表示溢出"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111450701602979842",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "与数值位分别进行运算",
+              "与数值为一起参与运算",
+              "要舍去",
+              "表示溢出"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "定点数补码加法具有两个特点：一是符号位 ____ ；二是相加后最高位的进位要舍去",
+        "content": "定点数补码加法具有两个特点：一是符号位（）；二是相加后最高位的进位要舍去",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1712660474905968640",
+        "description": "定点数补码加法具有两个特点：一是符号位（）；二是相加后最高位的进位要舍去",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111450701602979843",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+      "content": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+      "title": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+      "options": [
+        "也可能产生溢出",
+        "会产生溢出",
+        "一定不会产生溢出",
+        "不一定会产生溢出"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111450701602979843",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "也可能产生溢出",
+              "会产生溢出",
+              "一定不会产生溢出",
+              "不一定会产生溢出"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+        "content": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "1712662758863880192",
+        "description": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2111453208689475584",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "假定一个存储器容量为1024MB，按字节编址，每次读写操作最多可以一次存取64位。则存储器地址寄存器MAR和存储器数据寄存器MD",
+      "options": [
+        "30，8",
+        "29，64",
+        "30，64",
+        "27，32"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2111453208689475584",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "30，8",
+              "29，64",
+              " 30，64",
+              "27，32"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "假定一个存储器容量为1024MB，按字节编址，每次读写操作最多可以一次存取64位。则存储器地址寄存器MAR和存储器数据寄存器MD",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2111094596674748416",
+        "problemId": "2004170883415121920",
+        "description": "假定一个存储器容量为1024MB，按字节编址，每次读写操作最多可以一次存取64位。则存储器地址寄存器MAR和存储器数据寄存器MDR的位数分别为( )。 ",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

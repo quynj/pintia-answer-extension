@@ -1,0 +1,427 @@
+{
+  "problemSetId": "2119078843525419008",
+  "answers": [
+    {
+      "problemId": "2119078843554779138",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779151",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779149",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779146",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779137",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779139",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779136",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779150",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779147",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779148",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779141",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779144",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779145",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779154",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779155",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779153",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779143",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779152",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779142",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779167",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779168",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779159",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779177",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779162",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779178",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779172",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779165",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779158",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779171",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779164",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779170",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779176",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779173",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779161",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779160",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779174",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779169",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779193",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "D",
+        "B",
+        "A",
+        "C"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779188",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "C",
+        "A"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779189",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "A",
+        "B"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779184",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "B",
+        "A",
+        "C"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779185",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "A",
+        "B",
+        "D",
+        "C"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779183",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "C",
+        "A",
+        "B"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779194",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "A",
+        "C",
+        "B"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779187",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "B",
+        "C"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779181",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "A",
+        "D",
+        "B"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779190",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779186",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "B",
+        "A"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779180",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "C",
+        "B",
+        "A"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779192",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "A",
+        "C"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779191",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "C",
+        "D",
+        "B",
+        "A"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119078843554779182",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "answer": [
+        "C",
+        "D",
+        "A"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    }
+  ]
+}

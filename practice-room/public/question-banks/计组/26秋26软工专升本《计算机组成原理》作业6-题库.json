@@ -1,0 +1,1037 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业6",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业6",
+  "problemSetId": "2109453542232268800",
+  "examId": "2110351171721363456",
+  "source": "https://pintia.cn/problem-sets/2109453542232268800",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:18.392Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 20,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2109455234143199232",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（ ）",
+      "content": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+      "title": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+      "options": [
+        "48",
+        "46",
+        "36",
+        "39"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234143199232",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "48",
+              "46",
+              "36",
+              "39"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+        "content": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1264727900252626944",
+        "description": "一个16K*32位的SRAM存储芯片，其数据线和地址线之和为（   ）",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234143199233",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "存储字长是指( ) @[](2) A. 存储器地址线的二进制位数 B. 存储单元的个数 C. 存放在一个存储单元中的二进制代码位数 D. 机器指令的位数",
+      "content": "存储字长是指(   )   @[](2)\n\nA. 存储器地址线的二进制位数\nB. 存储单元的个数\nC. 存放在一个存储单元中的二进制代码位数\nD. 机器指令的位数",
+      "title": "存储字长是指(   )   ",
+      "options": [
+        "存储器地址线的二进制位数",
+        "存储单元的个数",
+        "存放在一个存储单元中的二进制代码位数",
+        "机器指令的位数"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234143199233",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "存储器地址线的二进制位数",
+              "存储单元的个数",
+              "存放在一个存储单元中的二进制代码位数",
+              "机器指令的位数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "存储字长是指(   )   ",
+        "content": "存储字长是指(   )   @[](2)\n\nA. 存储器地址线的二进制位数\nB. 存储单元的个数\nC. 存放在一个存储单元中的二进制代码位数\nD. 机器指令的位数\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1264752675356237824",
+        "description": "存储字长是指(   )",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234143199235",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "3. 若计算机的主存储器容量为1GB，也就等于_______。 @[](2) A. 2^30个字节 B. 10^30个字节 C. 2^9个字节 D. 10^9个字节",
+      "content": "3. 若计算机的主存储器容量为1GB，也就等于_______。\n@[](2)\n\nA. 2^30个字节\nB. 10^30个字节\nC. 2^9个字节\nD. 10^9个字节",
+      "title": "3. 若计算机的主存储器容量为1GB，也就等于_______。   ",
+      "options": [
+        "2^30个字节",
+        "10^30个字节",
+        "2^9个字节",
+        "10^9个字节"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234143199235",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "2^30个字节",
+              "10^30个字节",
+              "2^9个字节",
+              "10^9个字节"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "3. 若计算机的主存储器容量为1GB，也就等于_______。   ",
+        "content": "3. 若计算机的主存储器容量为1GB，也就等于_______。\n@[](2)\n\nA. 2^30个字节\nB. 10^30个字节\nC. 2^9个字节\nD. 10^9个字节",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1291264093906731008",
+        "description": "3. 若计算机的主存储器容量为1GB，也就等于_______。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393536",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "4. 某SRAM芯片的容量为1024 x4位，则地址和数据引脚的数目分别为_______。 @[](2) A. 10，4 B. 5，4 C. 10, 8 D. 5，8",
+      "content": "4. 某SRAM芯片的容量为1024 x4位，则地址和数据引脚的数目分别为_______。\n@[](2)\n\nA. 10，4\nB. 5，4\nC. 10, 8\nD. 5，8",
+      "title": "4. 某SRAM芯片的容量为1024 x4位，则地址和数据引脚的数目分别为_______。   ",
+      "options": [
+        "10，4",
+        "5，4",
+        "10, 8",
+        "5，8"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393536",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "10，4",
+              "5，4",
+              "10, 8",
+              "5，8"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "4. 某SRAM芯片的容量为1024 x4位，则地址和数据引脚的数目分别为_______。   ",
+        "content": "4. 某SRAM芯片的容量为1024 x4位，则地址和数据引脚的数目分别为_______。\n@[](2)\n\nA. 10，4\nB. 5，4\nC. 10, 8\nD. 5，8",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1291264309279768576",
+        "description": "4. 某SRAM芯片的容量为1024 x4位，则地址和数据引脚的数目分别为_______。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393539",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面哪一种存储器速度最快（ ）",
+      "content": "下面哪一种存储器速度最快（ ）",
+      "title": "下面哪一种存储器速度最快（ ）",
+      "options": [
+        "高速缓冲寄存器",
+        "寄存器",
+        "内存储器",
+        "外存储器"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393539",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "高速缓冲寄存器",
+              "寄存器",
+              "内存储器",
+              "外存储器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面哪一种存储器速度最快（ ）",
+        "content": "下面哪一种存储器速度最快（ ）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1389790739199045632",
+        "description": "下面哪一种存储器速度最快（ ）",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393541",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "（ ）用来存放计算机中正在执行的程序和数据，并可以随机读写。",
+      "content": "（   ）用来存放计算机中正在执行的程序和数据，并可以随机读写。",
+      "title": "（   ）用来存放计算机中正在执行的程序和数据，并可以随机读写。",
+      "options": [
+        "CPU",
+        "硬盘",
+        "RAM",
+        "ROM"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393541",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CPU",
+              "硬盘",
+              "RAM",
+              "ROM"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "（   ）用来存放计算机中正在执行的程序和数据，并可以随机读写。",
+        "content": "（   ）用来存放计算机中正在执行的程序和数据，并可以随机读写。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1390171692664762368",
+        "description": "（   ）用来存放计算机中正在执行的程序和数据，并可以随机读写。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393543",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "数据字长是指（ ）。",
+      "content": "数据字长是指（  ）。",
+      "title": "数据字长是指（  ）。",
+      "options": [
+        "存储器地址线的二进制位数",
+        "计算机一次能处理的二进制数的位数",
+        "寄存器的数据位数",
+        "存放在一个存储单元中的二进制位数"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393543",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "存储器地址线的二进制位数",
+              "计算机一次能处理的二进制数的位数",
+              "寄存器的数据位数",
+              "存放在一个存储单元中的二进制位数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "数据字长是指（  ）。",
+        "content": "数据字长是指（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1507257784160763904",
+        "description": "数据字长是指（  ）。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393544",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "存储周期是指（ ）。",
+      "content": "存储周期是指（ ）。",
+      "title": "存储周期是指（ ）。",
+      "options": [
+        "存储器的写入时间",
+        "存储器进行连续写操作允许的最短间隔时间；",
+        "存储器进行连续读或写操作所允许的最短间隔时间",
+        "指令执行时间"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393544",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "存储器的写入时间",
+              "存储器进行连续写操作允许的最短间隔时间；",
+              "存储器进行连续读或写操作所允许的最短间隔时间",
+              "指令执行时间"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "存储周期是指（ ）。",
+        "content": "存储周期是指（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1507257784160763905",
+        "description": "存储周期是指（ ）。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393545",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "和辅存相比，主存的特点是（）。",
+      "content": "和辅存相比，主存的特点是（）。",
+      "title": "和辅存相比，主存的特点是（）。",
+      "options": [
+        "容量小，速度快，成本高",
+        "容量小，速度快，成本低",
+        "容量大，速度快，成本高",
+        "容量大，速度快，成本低"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393545",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "容量小，速度快，成本高",
+              "容量小，速度快，成本低",
+              "容量大，速度快，成本高",
+              "容量大，速度快，成本低"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "和辅存相比，主存的特点是（）。",
+        "content": "和辅存相比，主存的特点是（）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1507257784160763907",
+        "description": "和辅存相比，主存的特点是（）。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393547",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "4M的储存地址最少需要（ ）根地址线。",
+      "content": "4M的储存地址最少需要（ ）根地址线。",
+      "title": "4M的储存地址最少需要（ ）根地址线。  ",
+      "options": [
+        "11",
+        "21",
+        "22",
+        "12"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393547",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "11",
+              "21",
+              "22",
+              "12"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "4M的储存地址最少需要（ ）根地址线。  ",
+        "content": "4M的储存地址最少需要（ ）根地址线。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1530226536207585280",
+        "description": "4M的储存地址最少需要（ ）根地址线。",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393549",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是( )。",
+      "content": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+      "title": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+      "options": [
+        "字扩展",
+        "位扩展",
+        "字位同时扩展",
+        "容量扩展"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393549",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "字扩展",
+              "位扩展",
+              "字位同时扩展",
+              "容量扩展"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+        "content": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1530226536207585284",
+        "description": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393550",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列存储器中是按存储介质分类的是（ ）。 1磁存储器 2顺序存储器 3半导体存储器 4随机存储器 5光存储器 6直接存储器",
+      "content": "下列存储器中是按存储介质分类的是（ ）。\n1磁存储器 2顺序存储器 3半导体存储器 4随机存储器 5光存储器 6直接存储器",
+      "title": "下列存储器中是按存储介质分类的是（ ）。",
+      "options": [
+        "135",
+        "246",
+        "123",
+        "456"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393550",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "135",
+              "246",
+              "123",
+              "456"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列存储器中是按存储介质分类的是（ ）。",
+        "content": "下列存储器中是按存储介质分类的是（ ）。\n1磁存储器 2顺序存储器 3半导体存储器 4随机存储器 5光存储器 6直接存储器",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1530226536207585285",
+        "description": "下列存储器中是按存储介质分类的是（ ）。\n1磁存储器 2顺序存储器 3半导体存储器 4随机存储器 5光存储器 6直接存储器",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393551",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列存储系统层次排序中，访问速度由慢到快的排列是（ ）。",
+      "content": "下列存储系统层次排序中，访问速度由慢到快的排列是（ ）。",
+      "title": "下列存储系统层次排序中，访问速度由慢到快的排列是（ ）。 ",
+      "options": [
+        "磁盘→寄存器→主存→高速缓存",
+        "主存→高速缓存→寄存器→磁盘",
+        "磁盘→高速缓存→主存→寄存器",
+        "磁盘→主存→高速缓存→寄存器"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393551",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "磁盘→寄存器→主存→高速缓存",
+              "主存→高速缓存→寄存器→磁盘",
+              "磁盘→高速缓存→主存→寄存器",
+              "磁盘→主存→高速缓存→寄存器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列存储系统层次排序中，访问速度由慢到快的排列是（ ）。 ",
+        "content": "下列存储系统层次排序中，访问速度由慢到快的排列是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1530226536207585286",
+        "description": "下列存储系统层次排序中，访问速度由慢到快的排列是（ ）。",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393552",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用1K*4的存储芯片组成4KB存储器，需要这样的存储芯片数量为（ ）。",
+      "content": "用1K*4的存储芯片组成4KB存储器，需要这样的存储芯片数量为（ ）。",
+      "title": "用1K*4的存储芯片组成4KB存储器，需要这样的存储芯片数量为（ ）。",
+      "options": [
+        "5片",
+        "6片",
+        "8片",
+        "2片"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393552",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "5片",
+              "6片",
+              "8片",
+              "2片"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "用1K*4的存储芯片组成4KB存储器，需要这样的存储芯片数量为（ ）。",
+        "content": "用1K*4的存储芯片组成4KB存储器，需要这样的存储芯片数量为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1530226536207585288",
+        "description": "用1K*4的存储芯片组成4KB存储器，需要这样的存储芯片数量为（ ）。",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393553",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "存取速度与下列选项无关的是（ ）。",
+      "content": "存取速度与下列选项无关的是（ ）。",
+      "title": "存取速度与下列选项无关的是（ ）。",
+      "options": [
+        "存取时间",
+        "存取周期",
+        "存储器大小",
+        "存储器带宽"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393553",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "存取时间",
+              "存取周期",
+              "存储器大小",
+              "存储器带宽"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "存取速度与下列选项无关的是（ ）。",
+        "content": "存取速度与下列选项无关的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1530226536211779586",
+        "description": "存取速度与下列选项无关的是（ ）。",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109455234147393557",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "2M的储存地址最少需要（ ）根地址线。",
+      "content": "2M的储存地址最少需要（ ）根地址线。",
+      "title": "2M的储存地址最少需要（ ）根地址线。",
+      "options": [
+        "11",
+        "21",
+        "22",
+        "12"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109455234147393557",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "11",
+              "21",
+              "22",
+              "12"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "2M的储存地址最少需要（ ）根地址线。",
+        "content": "2M的储存地址最少需要（ ）根地址线。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1534020210951532544",
+        "description": "2M的储存地址最少需要（ ）根地址线。",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109607148734631936",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "存储器主要用来（）",
+      "content": "存储器主要用来（）",
+      "title": "存储器主要用来（）",
+      "options": [
+        "存放程序和数据",
+        "存放微程序",
+        "存放数据",
+        "存放程序"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109607148734631936",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "存放程序和数据",
+              "存放微程序",
+              "存放数据",
+              "存放程序"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "存储器主要用来（）",
+        "content": "存储器主要用来（）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1389788277813686272",
+        "description": "存储器主要用来（）",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109607148734631937",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某存储器容量为32K*16位，则（）。",
+      "content": "某存储器容量为32K*16位，则（）。",
+      "title": "某存储器容量为32K*16位，则（）。",
+      "options": [
+        "地址线为16根，数据线为32根",
+        "地址线为32根，数据线为16根",
+        "地址线为15根，数据线为16根",
+        "地址线为16根，数据线为15根"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109607148734631937",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "地址线为16根，数据线为32根",
+              "地址线为32根，数据线为16根",
+              "地址线为15根，数据线为16根",
+              "地址线为16根，数据线为15根"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某存储器容量为32K*16位，则（）。",
+        "content": "某存储器容量为32K*16位，则（）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1507262905133318145",
+        "description": "某存储器容量为32K*16位，则（）。",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109607148734631938",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机中存储数据的基本单位为。",
+      "content": "计算机中存储数据的基本单位为。",
+      "title": "计算机中存储数据的基本单位为。",
+      "options": [
+        "比特（bit）",
+        "字节(Byte)",
+        "字 （Word）",
+        "以上都不对"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109607148734631938",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "比特（bit）",
+              "字节(Byte)",
+              "字 （Word）",
+              "以上都不对"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机中存储数据的基本单位为。",
+        "content": "计算机中存储数据的基本单位为。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1837398473549852672",
+        "description": "计算机中存储数据的基本单位为。",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2109607148734631939",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "根据国标规定，每个汉字在计算机内占用_____存储。",
+      "content": "根据国标规定，每个汉字在计算机内占用_____存储。",
+      "title": "根据国标规定，每个汉字在计算机内占用_____存储。",
+      "options": [
+        "一个字节",
+        "二个字节",
+        "三个字节",
+        "四个字节"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2109607148734631939",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "一个字节",
+              "二个字节",
+              "三个字节",
+              "四个字节"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "根据国标规定，每个汉字在计算机内占用_____存储。",
+        "content": "根据国标规定，每个汉字在计算机内占用_____存储。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2109453542232268800",
+        "problemId": "1837398473650515969",
+        "description": "根据国标规定，每个汉字在计算机内占用_____存储。",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

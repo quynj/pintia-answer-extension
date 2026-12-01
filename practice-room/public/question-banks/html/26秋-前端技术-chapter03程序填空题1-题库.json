@@ -1,0 +1,221 @@
+{
+  "title": "26秋-前端技术-chapter03程序填空题1",
+  "problemSetName": "26秋-前端技术-chapter03程序填空题1",
+  "problemSetId": "2112910527033298944",
+  "examId": "2113098357249118208",
+  "source": "https://pintia.cn/problem-sets/2112910527033298944",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:49.009Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK_FOR_PROGRAMMING": {
+      "total": 1,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2112910587880075264",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是\"网上花店\"页面标题模块与分类模块的完整代码。页面整体宽 980px、水平居中；主标题\"清悠花径\"用加粗语义标签、副标题\"愿悠长岁月 温柔安在\"用斜体语义标签且字号 14px；标题文字水平居中；分类标题为二级标题、内容\"商品分类 >\"；banner 图像必须带替换文本；说明文字水平居中、行高 30px。 页面效果图为： ![chapter03-rendering1.png](~/7d1479d4-7933-4570-a67f-c5ff36951299.png \"chapter03-rendering1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。<br> 样例程序：<br> ```c++ <!DOCTYPE html> <html lang=\"zh-CN\"> <head> <meta charset=\"utf-8\"> <title>网上花店</title> <style> /* 盒子宽度、实现水平居中的margin取值、文字水平居中取值 */ .header { width: ; margin: 0 ; height: 86px; line-height: 86px; text-align: ; } .header strong { font-size: 30px; } /* 副标题字号 */ .header em { font-size: ; } .fenlei{ margin: 40px auto 0; width: 980px; } /* 说明文字水平居中取值 */ .fenlei p { width: 980px; text-align: ; line-height: 30px; } </style> </head> <body> <!-- 标题模块容器的类名（含义为\"头部\"） --> <div class=\"\"> <!-- 加粗语义标签、斜体语义标签 --> <h1><>清悠花径</>&nbsp;&nbsp;<>愿悠长岁月 温柔安在</></h1> <!-- 空9：标题与正文之间的水平分隔线标签 --> </> </div> <!-- 二级标题的层级数字 表示\">\"的字符实体 --> <div class=\"fenlei\"> <h>商品分类 &gt;</h> <!-- 图像的\"替换文本\"属性名 --> ![](<images/banner.png>) <p>我喜欢一些花儿，静静地开放，从不声张。</p> </div> </body> </html> ``` 上方是一段具有两个代码填空的程序代码，点击 **\\[复制内容\\]** 按钮（所见即所得），或选中全部代码后点击 **\\[生成评测代码\\]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\\ \\[生成评测代码\\]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\\ ***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）* 填空位置：________、________、________、________、________、________、________、________、________、________、________、________、________、________",
+      "content": "下面是\"网上花店\"页面标题模块与分类模块的完整代码。页面整体宽 980px、水平居中；主标题\"清悠花径\"用加粗语义标签、副标题\"愿悠长岁月 温柔安在\"用斜体语义标签且字号 14px；标题文字水平居中；分类标题为二级标题、内容\"商品分类 >\"；banner 图像必须带替换文本；说明文字水平居中、行高 30px。\r\n页面效果图为：\n\n![chapter03-rendering1.png](~/7d1479d4-7933-4570-a67f-c5ff36951299.png \"chapter03-rendering1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。<br>\n\n样例程序：<br>\n\n```c++\n<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>网上花店</title>\n  <style>\n    /* 盒子宽度、实现水平居中的margin取值、文字水平居中取值 */\n    .header {\n      width: ;\n      margin: 0 ;\n      height: 86px;\n      line-height: 86px;\n      text-align: ;\n    }\n    .header strong {\n      font-size: 30px;\n    }\n    /* 副标题字号 */\n    .header em {\n      font-size: ;\n    }\n    .fenlei{\n      margin: 40px auto 0;\n      width: 980px;\n    }\n    /* 说明文字水平居中取值 */\n    .fenlei p {\n      width: 980px;\n      text-align: ;\n      line-height: 30px;\n    }\n  </style>\n</head>\n<body>\n  <!-- 标题模块容器的类名（含义为\"头部\"） -->\n  <div class=\"\">\n    <!-- 加粗语义标签、斜体语义标签 -->\n    <h1><>清悠花径</>&nbsp;&nbsp;<>愿悠长岁月 温柔安在</></h1>\n    <!-- 空9：标题与正文之间的水平分隔线标签 -->\n    </>\n  </div>\n  <!-- 二级标题的层级数字　表示\">\"的字符实体 -->\n  <div class=\"fenlei\">\n    <h>商品分类 &gt;</h>\n    <!-- 图像的\"替换文本\"属性名 -->\n    ![](<images/banner.png>)\n    <p>我喜欢一些花儿，静静地开放，从不声张。</p>\n  </div>\n</body>\n</html>\n```\n\n上方是一段具有两个代码填空的程序代码，点击 **\\[复制内容\\]** 按钮（所见即所得），或选中全部代码后点击 **\\[生成评测代码\\]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\\\n \\[生成评测代码\\]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\\\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n\n填空位置：________、________、________、________、________、________、________、________、________、________、________、________、________、________",
+      "title": "chapter03程序填空题1-网上花店——标题与分类模块（14空）",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/7d1479d4-7933-4570-a67f-c5ff36951299.png",
+          "markdownPath": "~/7d1479d4-7933-4570-a67f-c5ff36951299.png",
+          "location": "description",
+          "index": 166
+        },
+        {
+          "url": "https://pintia.cn/images/banner.png",
+          "markdownPath": "images/banner.png",
+          "location": "description",
+          "index": 1184
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "description",
+          "index": 1396
+        }
+      ],
+      "score": 100,
+      "apiData": {
+        "id": "2112910587880075264",
+        "label": "",
+        "score": 100,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 6,
+            "scores": [
+              10,
+              10,
+              5,
+              10,
+              5,
+              10,
+              5,
+              5,
+              5,
+              5,
+              10,
+              5,
+              5,
+              10
+            ],
+            "cases": {
+              "chapter03_1": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 506,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 524,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 589,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 697,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 846,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 949,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 988,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 995,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1009,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1022,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1066,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1139,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1152,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1213,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter03程序填空题1-网上花店——标题与分类模块（14空）",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112910527033298944",
+        "problemId": "2112909668006285312",
+        "description": "下面是\"网上花店\"页面标题模块与分类模块的完整代码。页面整体宽 980px、水平居中；主标题\"清悠花径\"用加粗语义标签、副标题\"愿悠长岁月 温柔安在\"用斜体语义标签且字号 14px；标题文字水平居中；分类标题为二级标题、内容\"商品分类 >\"；banner 图像必须带替换文本；说明文字水平居中、行高 30px。\r\n页面效果图为：\n\n![chapter03-rendering1.png](~/7d1479d4-7933-4570-a67f-c5ff36951299.png \"chapter03-rendering1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。<br>\n\n样例程序：<br>\n\n```c++\n<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <title>网上花店</title>\n  <style>\n    /* 盒子宽度、实现水平居中的margin取值、文字水平居中取值 */\n    .header {\n      width: ;\n      margin: 0 ;\n      height: 86px;\n      line-height: 86px;\n      text-align: ;\n    }\n    .header strong {\n      font-size: 30px;\n    }\n    /* 副标题字号 */\n    .header em {\n      font-size: ;\n    }\n    .fenlei{\n      margin: 40px auto 0;\n      width: 980px;\n    }\n    /* 说明文字水平居中取值 */\n    .fenlei p {\n      width: 980px;\n      text-align: ;\n      line-height: 30px;\n    }\n  </style>\n</head>\n<body>\n  <!-- 标题模块容器的类名（含义为\"头部\"） -->\n  <div class=\"\">\n    <!-- 加粗语义标签、斜体语义标签 -->\n    <h1><>清悠花径</>&nbsp;&nbsp;<>愿悠长岁月 温柔安在</></h1>\n    <!-- 空9：标题与正文之间的水平分隔线标签 -->\n    </>\n  </div>\n  <!-- 二级标题的层级数字　表示\">\"的字符实体 -->\n  <div class=\"fenlei\">\n    <h>商品分类 &gt;</h>\n    <!-- 图像的\"替换文本\"属性名 -->\n    <img src=\"images/banner.png\" =\"网上花店\">\n    <p>我喜欢一些花儿，静静地开放，从不声张。</p>\n  </div>\n</body>\n</html>\n```\n\n上方是一段具有两个代码填空的程序代码，点击 **\\[复制内容\\]** 按钮（所见即所得），或选中全部代码后点击 **\\[生成评测代码\\]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\\\n \\[生成评测代码\\]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\\\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

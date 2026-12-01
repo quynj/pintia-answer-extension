@@ -1,0 +1,193 @@
+{
+  "problemSetId": "2123395482793861120",
+  "answers": [
+    {
+      "problemId": "2123395894098821121",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123395894098821122",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123395894098821123",
+      "questionNumber": 3,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123395894098821124",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123395894098821125",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123395894098821126",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123395894098821127",
+      "questionNumber": 7,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123395894103015424",
+      "questionNumber": 8,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123395894103015425",
+      "questionNumber": 9,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123396128213360644",
+      "questionNumber": 10,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123396128213360645",
+      "questionNumber": 11,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123396128213360646",
+      "questionNumber": 12,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123396128213360647",
+      "questionNumber": 13,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123396128213360648",
+      "questionNumber": 14,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123396445637214208",
+      "questionNumber": 15,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123419006009901056",
+      "questionNumber": 16,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123419006009901057",
+      "questionNumber": 17,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123419006009901058",
+      "questionNumber": 18,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123419006009901059",
+      "questionNumber": 19,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123419006009901060",
+      "questionNumber": 20,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123419006009901061",
+      "questionNumber": 21,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123421586233548800",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "取指令",
+        "执行指令"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123421977015652352",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "指令周期",
+        "机器周期",
+        "时钟周期"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123422374589661184",
+      "questionNumber": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "PC",
+        "IR"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2123422818930032640",
+      "questionNumber": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "功能部件",
+        "连接线"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    }
+  ]
+}

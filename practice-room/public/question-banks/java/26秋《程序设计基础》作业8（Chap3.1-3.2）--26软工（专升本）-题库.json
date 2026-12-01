@@ -1,0 +1,1184 @@
+{
+  "title": "26秋《程序设计基础》作业8（Chap3.1-3.2）--26软工（专升本）",
+  "problemSetName": "26秋《程序设计基础》作业8（Chap3.1-3.2）--26软工（专升本）",
+  "problemSetId": "2126223747121639424",
+  "examId": "2126288925572198400",
+  "source": "https://pintia.cn/problem-sets/2126223747121639424",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:10:57.894Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 8,
+      "totalScore": 24
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 17,
+      "totalScore": 76
+    }
+  },
+  "questions": [
+    {
+      "id": "2126223747176165381",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "类也是一种数据类型（type）。 ~@[](1)",
+      "content": "类也是一种数据类型（type）。  ~@[](1)",
+      "title": "类也是一种数据类型（type）。",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2126223747176165381",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类也是一种数据类型（type）。",
+        "content": "类也是一种数据类型（type）。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "张德慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "4647",
+        "description": "类也是一种数据类型（type）。  ",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "100",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747176165382",
+      "number": 2,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "对象是类的实例（instance）。 ~@[](1)",
+      "content": "对象是类的实例（instance）。  ~@[](1)",
+      "title": "对象是类的实例（instance）。",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2126223747176165382",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "对象是类的实例（instance）。",
+        "content": "对象是类的实例（instance）。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "张德慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "4648",
+        "description": "对象是类的实例（instance）。  ",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "100",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359680",
+      "number": 3,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中的类是一种数据类型，可以用来声明该类类型的变量。",
+      "content": "Java中的类是一种数据类型，可以用来声明该类类型的变量。",
+      "title": "Java中的类是一种数据类型，可以用来声明该类类型的变量。",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2126223747180359680",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中的类是一种数据类型，可以用来声明该类类型的变量。",
+        "content": "Java中的类是一种数据类型，可以用来声明该类类型的变量。\n",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1407350490199818240",
+        "description": "Java中的类是一种数据类型，可以用来声明该类类型的变量。\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359681",
+      "number": 4,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "世界万物皆对象，从具有共同特征的对象中抽取出来静态属性和动态行为的共同特征，用类来进行描述。因此，对象是具体的，类是抽象的。",
+      "content": "世界万物皆对象，从具有共同特征的对象中抽取出来静态属性和动态行为的共同特征，用类来进行描述。因此，对象是具体的，类是抽象的。",
+      "title": "世界万物皆对象，从具有共同特征的对象中抽取出来静态属性和动态行为的共同特征，用类来进行描述。因此，对象是具体的，类是抽象的。",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2126223747180359681",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "世界万物皆对象，从具有共同特征的对象中抽取出来静态属性和动态行为的共同特征，用类来进行描述。因此，对象是具体的，类是抽象的。",
+        "content": "世界万物皆对象，从具有共同特征的对象中抽取出来静态属性和动态行为的共同特征，用类来进行描述。因此，对象是具体的，类是抽象的。\n",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1407350902608953344",
+        "description": "世界万物皆对象，从具有共同特征的对象中抽取出来静态属性和动态行为的共同特征，用类来进行描述。因此，对象是具体的，类是抽象的。\n",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359686",
+      "number": 5,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "类中所有成员变量在所有成员方法中有效。",
+      "content": "类中所有成员变量在所有成员方法中有效。",
+      "title": "类中所有成员变量在所有成员方法中有效。",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2126223747180359686",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类中所有成员变量在所有成员方法中有效。",
+        "content": "类中所有成员变量在所有成员方法中有效。",
+        "type": "TRUE_OR_FALSE",
+        "author": "邱颖豫",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1301483533780996096",
+        "description": "类中所有成员变量在所有成员方法中有效。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "920672097645928448",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359687",
+      "number": 6,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "方法体内定义的变量称局部变量，局部变量仅在所定义的代码块内（花括号对内）有效。",
+      "content": "方法体内定义的变量称局部变量，局部变量仅在所定义的代码块内（花括号对内）有效。",
+      "title": "方法体内定义的变量称局部变量，局部变量仅在所定义的代码块内（花括号对内）有效。",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2126223747180359687",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "方法体内定义的变量称局部变量，局部变量仅在所定义的代码块内（花括号对内）有效。",
+        "content": "方法体内定义的变量称局部变量，局部变量仅在所定义的代码块内（花括号对内）有效。",
+        "type": "TRUE_OR_FALSE",
+        "author": "邱颖豫",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1301484067443265536",
+        "description": "方法体内定义的变量称局部变量，局部变量仅在所定义的代码块内（花括号对内）有效。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "920672097645928448",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359688",
+      "number": 7,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "局部变量可以与成员变量重名。",
+      "content": "局部变量可以与成员变量重名。",
+      "title": "局部变量可以与成员变量重名。",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2126223747180359688",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "局部变量可以与成员变量重名。",
+        "content": "局部变量可以与成员变量重名。",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1412044963418443776",
+        "description": "局部变量可以与成员变量重名。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359689",
+      "number": 8,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，成员变量在使用之前必须赋值，否则报错。",
+      "content": "Java中，成员变量在使用之前必须赋值，否则报错。",
+      "title": "Java中，成员变量在使用之前必须赋值，否则报错。",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2126223747180359689",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，成员变量在使用之前必须赋值，否则报错。",
+        "content": "Java中，成员变量在使用之前必须赋值，否则报错。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1462689948524937216",
+        "description": "Java中，成员变量在使用之前必须赋值，否则报错。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359691",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序的特性称为（ ）。 @[](1) A. 隐藏 B. 覆盖 C. 重载 D. Java不支持此特性",
+      "content": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序的特性称为（  ）。 @[](1)\nA. 隐藏              \nB. 覆盖               \nC. 重载         \nD. Java不支持此特性",
+      "title": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序",
+      "options": [
+        "隐藏",
+        "覆盖",
+        "重载",
+        "Java不支持此特性"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2126223747180359691",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "隐藏",
+              "覆盖",
+              "重载",
+              "Java不支持此特性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序",
+        "content": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序的特性称为（  ）。 @[](1)\nA. 隐藏              \nB. 覆盖               \nC. 重载         \nD. Java不支持此特性",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "2733",
+        "description": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序的特性称为（  ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359693",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面哪个函数是public void aMethod(){...}的重载函数？（ ） @[](2) A. void aMethod( ){...} B. public int aMethod(){...} C. public void aMethod ( ){...} D. public int aMethod ( int m){...}",
+      "content": "下面哪个函数是public void  aMethod(){...}的重载函数？（    ） @[](2)\nA. void  aMethod( ){...} \nB. public int  aMethod(){...} \nC. public void  aMethod ( ){...} \nD. public int  aMethod ( int m){...}",
+      "title": "下面哪个函数是public void  aMethod(){...}的重载函数？（    ）",
+      "options": [
+        "void aMethod( ){...}",
+        "public int aMethod(){...}",
+        "public void aMethod ( ){...}",
+        "public int aMethod ( int m){...}"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2126223747180359693",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "void  aMethod( ){...}",
+              "public int  aMethod(){...}",
+              "public void  aMethod ( ){...}",
+              "public int  aMethod ( int m){...}"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面哪个函数是public void  aMethod(){...}的重载函数？（    ）",
+        "content": "下面哪个函数是public void  aMethod(){...}的重载函数？（    ） @[](2)\nA. void  aMethod( ){...} \nB. public int  aMethod(){...} \nC. public void  aMethod ( ){...} \nD. public int  aMethod ( int m){...}",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "2740",
+        "description": "下面哪个函数是public void  aMethod(){...}的重载函数？（    ）",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359696",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "类的实例方法表示的是什么？（ ） @[](2) A. 父类对象的行为 B. 类的属性 C. 类对象的行为 D. 类的行为",
+      "content": "类的实例方法表示的是什么？（ ）    @[](2)\n\nA. 父类对象的行为\nB. 类的属性\nC. 类对象的行为\nD. 类的行为",
+      "title": "类的实例方法表示的是什么？（ ）",
+      "options": [
+        "父类对象的行为",
+        "类的属性",
+        "类对象的行为",
+        "类的行为"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2126223747180359696",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "父类对象的行为",
+              "类的属性",
+              "类对象的行为",
+              "类的行为"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类的实例方法表示的是什么？（ ）",
+        "content": "类的实例方法表示的是什么？（ ）    @[](2)\n\nA. 父类对象的行为\nB. 类的属性\nC. 类对象的行为\nD. 类的行为",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "2787",
+        "description": "类的实例方法表示的是什么？（ ）",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359697",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "对于类与对象的关系，以下说法错误的是（ ）。 @[](2) A. 类是对象的类型 B. 对象由类来创建 C. 类是同类对象的抽象 D. 对象是创建类的模板",
+      "content": "对于类与对象的关系，以下说法错误的是（ ）。  @[](2)\nA. 类是对象的类型                   \nB. 对象由类来创建\nC. 类是同类对象的抽象                \nD. 对象是创建类的模板",
+      "title": "对于类与对象的关系，以下说法错误的是（ ）。",
+      "options": [
+        "类是对象的类型",
+        "对象由类来创建",
+        "类是同类对象的抽象",
+        "对象是创建类的模板"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2126223747180359697",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "类是对象的类型",
+              "对象由类来创建",
+              "类是同类对象的抽象",
+              "对象是创建类的模板"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "对于类与对象的关系，以下说法错误的是（ ）。",
+        "content": "对于类与对象的关系，以下说法错误的是（ ）。  @[](2)\nA. 类是对象的类型                   \nB. 对象由类来创建\nC. 类是同类对象的抽象                \nD. 对象是创建类的模板",
+        "type": "MULTIPLE_CHOICE",
+        "author": "强彦",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "3110",
+        "description": "对于类与对象的关系，以下说法错误的是（ ）。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "97",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747180359698",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "类中某方法定义如下： double fun(int a,int b){ return a*1.0/b; } 同一类内其它方法调用该方法的正确方式是（ ）。@[](2) A. double a = fun(1,2) B. double a = fun(1.0,2.0) C. int x = fun(1,2) D. int x = fun(1.0,2.0)",
+      "content": "类中某方法定义如下：\ndouble fun(int a,int b){\nreturn a*1.0/b;\n}\n同一类内其它方法调用该方法的正确方式是（　）。@[](2)\nA. double a = fun(1,2)                 \nB. double a = fun(1.0,2.0)\nC. int x = fun(1,2)                     \nD. int x = fun(1.0,2.0)",
+      "title": "类中某方法定义如下：",
+      "options": [
+        "double a = fun(1,2)",
+        "double a = fun(1.0,2.0)",
+        "int x = fun(1,2)",
+        "int x = fun(1.0,2.0)"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2126223747180359698",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "double a = fun(1,2)",
+              "double a = fun(1.0,2.0)",
+              "int x = fun(1,2)",
+              "int x = fun(1.0,2.0)"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类中某方法定义如下：",
+        "content": "类中某方法定义如下：\ndouble fun(int a,int b){\nreturn a*1.0/b;\n}\n同一类内其它方法调用该方法的正确方式是（　）。@[](2)\nA. double a = fun(1,2)                 \nB. double a = fun(1.0,2.0)\nC. int x = fun(1,2)                     \nD. int x = fun(1.0,2.0)",
+        "type": "MULTIPLE_CHOICE",
+        "author": "强彦",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "3112",
+        "description": "类中某方法定义如下：\ndouble fun(int a,int b){\nreturn a*1.0/b;\n}\n同一类内其它方法调用该方法的正确方式是（　）。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "97",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747184553985",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面的选项中，哪一项不属于面向对象的基本特征（ ）。 @[](1) A. 封装 B. 重载 C. 继承 D. 多态",
+      "content": "下面的选项中，哪一项不属于面向对象的基本特征（     ）。 @[](1)\n\nA. 封装\nB. 重载\nC. 继承\nD. 多态",
+      "title": "下面的选项中，哪一项不属于面向对象的基本特征（     ）。 ",
+      "options": [
+        "封装",
+        "重载",
+        "继承",
+        "多态"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2126223747184553985",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "封装",
+              "重载",
+              "继承",
+              "多态"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面的选项中，哪一项不属于面向对象的基本特征（     ）。 ",
+        "content": "下面的选项中，哪一项不属于面向对象的基本特征（     ）。 @[](1)\n\nA. 封装\nB. 重载\nC. 继承\nD. 多态\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘永福",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1142449963842363392",
+        "description": "下面的选项中，哪一项不属于面向对象的基本特征（     ）。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747184553986",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下对封装的描述正确的是 @[](1) A. 只能对一个类中的方法进行封装，不能对属性进行封装 B. 如果子类继承了父类，对于父类中进行封装的方法，子类仍然可以直接调用 C. 封装的意义不大，因此在编码时尽量不要使用 D. 封装的主要作用在于对外隐藏内部实现细节，增强程序的安全性",
+      "content": "以下对封装的描述正确的是   @[](1)\n\nA. 只能对一个类中的方法进行封装，不能对属性进行封装\nB. 如果子类继承了父类，对于父类中进行封装的方法，子类仍然可以直接调用\nC. 封装的意义不大，因此在编码时尽量不要使用\nD. 封装的主要作用在于对外隐藏内部实现细节，增强程序的安全性",
+      "title": "以下对封装的描述正确的是   ",
+      "options": [
+        "只能对一个类中的方法进行封装，不能对属性进行封装",
+        "如果子类继承了父类，对于父类中进行封装的方法，子类仍然可以直接调用",
+        "封装的意义不大，因此在编码时尽量不要使用",
+        "封装的主要作用在于对外隐藏内部实现细节，增强程序的安全性"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2126223747184553986",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "只能对一个类中的方法进行封装，不能对属性进行封装",
+              "如果子类继承了父类，对于父类中进行封装的方法，子类仍然可以直接调用",
+              "封装的意义不大，因此在编码时尽量不要使用",
+              "封装的主要作用在于对外隐藏内部实现细节，增强程序的安全性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下对封装的描述正确的是   ",
+        "content": "以下对封装的描述正确的是   @[](1)\n\nA. 只能对一个类中的方法进行封装，不能对属性进行封装\nB. 如果子类继承了父类，对于父类中进行封装的方法，子类仍然可以直接调用\nC. 封装的意义不大，因此在编码时尽量不要使用\nD. 封装的主要作用在于对外隐藏内部实现细节，增强程序的安全性\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "郑如滨",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1205024089650298880",
+        "description": "以下对封装的描述正确的是",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "46",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747184553993",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "一个对象是（ ）的实例。 @[](2) A. 程序 B. 类 C. 方法 D. 数据",
+      "content": "一个对象是（   ）的实例。\n@[](2)\n\nA. 程序\nB. 类\nC. 方法\nD. 数据",
+      "title": "一个对象是（   ）的实例。",
+      "options": [
+        "程序",
+        "类",
+        "方法",
+        "数据"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2126223747184553993",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序",
+              "类",
+              "方法",
+              "数据"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个对象是（   ）的实例。",
+        "content": "一个对象是（   ）的实例。\n@[](2)\n\nA. 程序\nB. 类\nC. 方法\nD. 数据",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1243335324483514368",
+        "description": "一个对象是（   ）的实例。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747184553994",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "声明一个类是需要（ ）关键字。 @[](2) A. public B. private C. class D. 以上都是",
+      "content": "声明一个类是需要（   ）关键字。   @[](2)\n\nA. public\nB. private\nC. class\nD. 以上都是",
+      "title": "声明一个类是需要（   ）关键字。   ",
+      "options": [
+        "public",
+        "private",
+        "class",
+        "以上都是"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2126223747184553994",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "public",
+              "private",
+              "class",
+              "以上都是"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "声明一个类是需要（   ）关键字。   ",
+        "content": "声明一个类是需要（   ）关键字。   @[](2)\n\nA. public\nB. private\nC. class\nD. 以上都是\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1243335789124317184",
+        "description": "声明一个类是需要（   ）关键字。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747184553997",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "现有声明Circle x = new Circle()，如下哪句是最确切的。（ ） @[](2) A. x包含了一个int型数据。 B. x包含了一个Circle类型的对象。 C. x包含了一个Circle对象的引用。 D. x可将一个int型数据赋值给x。",
+      "content": "现有声明Circle x = new Circle()，如下哪句是最确切的。（    ）\n@[](2)\n\nA. x包含了一个int型数据。\nB. x包含了一个Circle类型的对象。\nC. x包含了一个Circle对象的引用。\nD. x可将一个int型数据赋值给x。",
+      "title": "现有声明Circle x = new Circle()，如下哪句是最确切的。（    ）",
+      "options": [
+        "x包含了一个int型数据。",
+        "x包含了一个Circle类型的对象。",
+        "x包含了一个Circle对象的引用。",
+        "x可将一个int型数据赋值给x。"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2126223747184553997",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "x包含了一个int型数据。",
+              "x包含了一个Circle类型的对象。",
+              "x包含了一个Circle对象的引用。",
+              "x可将一个int型数据赋值给x。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "现有声明Circle x = new Circle()，如下哪句是最确切的。（    ）",
+        "content": "现有声明Circle x = new Circle()，如下哪句是最确切的。（    ）\n@[](2)\n\nA. x包含了一个int型数据。\nB. x包含了一个Circle类型的对象。\nC. x包含了一个Circle对象的引用。\nD. x可将一个int型数据赋值给x。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1243340196910002176",
+        "description": "现有声明Circle x = new Circle()，如下哪句是最确切的。（    ）",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747184553999",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下程序中，横线处正确的语句是( ) @[](2) ``` class ____________ { int x; int get(){ return x; } A(int i){ x=i; } void show(){ System.out.println(x); } } ``` A. show B. get C. A D. 以上都可以",
+      "content": "以下程序中，横线处正确的语句是(   )   @[](2)\n```\nclass     ____________  {\n    int x;\n    int get(){\n        return x;\n    }\n    A(int i){\n       x=i;\n     }\n     void show(){\n         System.out.println(x);\n     }\n}\n```\nA.  show\t\nB. get\t\nC. A\t\nD. 以上都可以",
+      "title": "以下程序中，横线处正确的语句是(   )   ",
+      "options": [
+        "show",
+        "get",
+        "A",
+        "以上都可以"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2126223747184553999",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "show\t",
+              "get\t",
+              "A\t",
+              "以上都可以"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下程序中，横线处正确的语句是(   )   ",
+        "content": "以下程序中，横线处正确的语句是(   )   @[](2)\n```\nclass     ____________  {\n    int x;\n    int get(){\n        return x;\n    }\n    A(int i){\n       x=i;\n     }\n     void show(){\n         System.out.println(x);\n     }\n}\n```\nA.  show\t\nB. get\t\nC. A\t\nD. 以上都可以\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1249167786246029312",
+        "description": "以下程序中，横线处正确的语句是(   )   \n```\nclass     ____________  {\n    int x;\n    int get(){\n        return x;\n    }\n    A(int i){\n       x=i;\n     }\n     void show(){\n         System.out.println(x);\n     }\n}\n```\n",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747188748288",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "定义一个类，必须使用的关键字是( )。 @[](2) A. public B. Interface C. class D. static",
+      "content": "定义一个类，必须使用的关键字是( )。\n@[](2)\n\nA. public\nB. Interface\nC. class\nD. static",
+      "title": "定义一个类，必须使用的关键字是( )。",
+      "options": [
+        "public",
+        "Interface",
+        "class",
+        "static"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2126223747188748288",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "public",
+              "Interface",
+              "class",
+              "static"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "定义一个类，必须使用的关键字是( )。",
+        "content": "定义一个类，必须使用的关键字是( )。\n@[](2)\n\nA. public\nB. Interface\nC. class\nD. static",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zheng'jun",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1331737929197596672",
+        "description": "定义一个类，必须使用的关键字是( )。",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747188748289",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于类和对象的关系，下列说法哪种说法是错误的？",
+      "content": "关于类和对象的关系，下列说法哪种说法是错误的？",
+      "title": "关于类和对象的关系，下列说法哪种说法是错误的？",
+      "options": [
+        "类和对象都是具体的。",
+        "类是抽象的，对象是具体的。",
+        "一般情况下，在定义类之后，能创建无数个对象，可以说，类能化身千万。",
+        "类是引用型数据类型。"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2126223747188748289",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "类和对象都是具体的。\n",
+              "类是抽象的，对象是具体的。\n",
+              "一般情况下，在定义类之后，能创建无数个对象，可以说，类能化身千万。\n",
+              "类是引用型数据类型。\n"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于类和对象的关系，下列说法哪种说法是错误的？",
+        "content": "关于类和对象的关系，下列说法哪种说法是错误的？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1408038342701645824",
+        "description": "关于类和对象的关系，下列说法哪种说法是错误的？",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747188748290",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面关于类的定义，哪一个是正确的？（ ）",
+      "content": "下面关于类的定义，哪一个是正确的？（     ）",
+      "title": "下面关于类的定义，哪一个是正确的？（     ）",
+      "options": [
+        "``` public void HH{ //… } ```",
+        "``` public class MOVE(){ // … } ```",
+        "``` public class void number{ //… } ```",
+        "``` public class Car{ //… } ```"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2126223747188748290",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "```\npublic void HH{\n     //… \n}\n```",
+              "```\npublic class MOVE(){\n\t   // … \n}\t\n```",
+              "```\npublic class void number{\n    //…\n}\t\n```\n",
+              "```\npublic class Car{\n   //… \n}\n```"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面关于类的定义，哪一个是正确的？（     ）",
+        "content": "下面关于类的定义，哪一个是正确的？（     ）\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1408042069030375424",
+        "description": "下面关于类的定义，哪一个是正确的？（     ）\n",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747188748298",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Java中，对象的特征在类中表示为变量，称为类的？",
+      "content": "Java中，对象的特征在类中表示为变量，称为类的？",
+      "title": "Java中，对象的特征在类中表示为变量，称为类的？",
+      "options": [
+        "对象",
+        "属性",
+        "方法",
+        "数据类型"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2126223747188748298",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "对象",
+              "属性",
+              "方法",
+              "数据类型"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，对象的特征在类中表示为变量，称为类的？",
+        "content": "Java中，对象的特征在类中表示为变量，称为类的？\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1601070964820164608",
+        "description": "Java中，对象的特征在类中表示为变量，称为类的？\n",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747188748299",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Java语言中，下列说法哪个正确？",
+      "content": "Java语言中，下列说法哪个正确？",
+      "title": "Java语言中，下列说法哪个正确？",
+      "options": [
+        "Java中不需要定义类，就能设计主程序",
+        "每个对象中必须有属性和方法",
+        "对象的属性可以是简单变量，也可以是一个对象",
+        "对象的属性必须是简单变量"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2126223747188748299",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Java中不需要定义类，就能设计主程序",
+              "每个对象中必须有属性和方法",
+              "对象的属性可以是简单变量，也可以是一个对象",
+              "对象的属性必须是简单变量"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java语言中，下列说法哪个正确？",
+        "content": "Java语言中，下列说法哪个正确？\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1601143375125037056",
+        "description": "Java语言中，下列说法哪个正确？\n\n",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2126223747188748300",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Java中最基本的单位是。",
+      "content": "Java中最基本的单位是。",
+      "title": "Java中最基本的单位是",
+      "options": [
+        "方法",
+        "对象",
+        "类",
+        "接口"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2126223747188748300",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "方法",
+              "对象",
+              "类",
+              "接口"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中最基本的单位是",
+        "content": "Java中最基本的单位是。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2126223747121639424",
+        "problemId": "1630373650195099648",
+        "description": "Java中最基本的单位是。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

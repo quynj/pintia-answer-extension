@@ -1,0 +1,1029 @@
+{
+  "title": "第十六次课MySQL-索引20261130",
+  "problemSetName": "第十六次课MySQL-索引20261130",
+  "problemSetId": "2127001730391875584",
+  "examId": "2127240630040248320",
+  "source": "https://pintia.cn/problem-sets/2127001730391875584",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:16:58.676Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 9,
+      "totalScore": 9
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 7,
+      "totalScore": 14
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 4,
+      "totalScore": 42
+    }
+  },
+  "questions": [
+    {
+      "id": "2127001730730610688",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "索引只能创建在单个字段上。",
+      "content": "索引只能创建在单个字段上。",
+      "title": "索引只能创建在单个字段上。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2127001730730610688",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "索引只能创建在单个字段上。",
+        "content": "索引只能创建在单个字段上。",
+        "type": "TRUE_OR_FALSE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1441285989850533888",
+        "description": "索引只能创建在单个字段上。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610689",
+      "number": 2,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "索引如同书的目录一样,不会占用存储空间。",
+      "content": "索引如同书的目录一样,不会占用存储空间。",
+      "title": "索引如同书的目录一样,不会占用存储空间。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2127001730730610689",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "索引如同书的目录一样,不会占用存储空间。",
+        "content": "索引如同书的目录一样,不会占用存储空间。",
+        "type": "TRUE_OR_FALSE",
+        "author": "白彦辉",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1458473764726624256",
+        "description": "索引如同书的目录一样,不会占用存储空间。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "975756327607476224",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610690",
+      "number": 3,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "每行索引记录都包含一个指向表中数据页的逻辑指针。",
+      "content": "每行索引记录都包含一个指向表中数据页的逻辑指针。",
+      "title": "每行索引记录都包含一个指向表中数据页的逻辑指针。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2127001730730610690",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "每行索引记录都包含一个指向表中数据页的逻辑指针。",
+        "content": "每行索引记录都包含一个指向表中数据页的逻辑指针。",
+        "type": "TRUE_OR_FALSE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1710482498469085184",
+        "description": "每行索引记录都包含一个指向表中数据页的逻辑指针。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610691",
+      "number": 4,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在数据库中建立的索引越多越好。",
+      "content": "在数据库中建立的索引越多越好。",
+      "title": "在数据库中建立的索引越多越好。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2127001730730610691",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在数据库中建立的索引越多越好。",
+        "content": "在数据库中建立的索引越多越好。",
+        "type": "TRUE_OR_FALSE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1710483899261767680",
+        "description": "在数据库中建立的索引越多越好。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610692",
+      "number": 5,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "MySQL的索引可以提高查询效率，但会降低插入和更新的效率。",
+      "content": "MySQL的索引可以提高查询效率，但会降低插入和更新的效率。",
+      "title": "MySQL的索引可以提高查询效率，但会降低插入和更新的效率。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2127001730730610692",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "MySQL的索引可以提高查询效率，但会降低插入和更新的效率。",
+        "content": "MySQL的索引可以提高查询效率，但会降低插入和更新的效率。",
+        "type": "TRUE_OR_FALSE",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1722215539824992256",
+        "description": "MySQL的索引可以提高查询效率，但会降低插入和更新的效率。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610693",
+      "number": 6,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "值特别长的列适宜创建索引。 ~@[](2)",
+      "content": "值特别长的列适宜创建索引。  ~@[](2)",
+      "title": "值特别长的列适宜创建索引。  ",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2127001730730610693",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "值特别长的列适宜创建索引。  ",
+        "content": "值特别长的列适宜创建索引。  ~@[](2)",
+        "type": "TRUE_OR_FALSE",
+        "author": "柯海丰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1251721280941109248",
+        "description": "值特别长的列适宜创建索引。  ",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "2",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610694",
+      "number": 7,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "对数据文件建立索引是为了提高数据库的检索速度，改善数据库的性能 ~@[](2)",
+      "content": "对数据文件建立索引是为了提高数据库的检索速度，改善数据库的性能\n\n~@[](2)",
+      "title": "对数据文件建立索引是为了提高数据库的检索速度，改善数据库的性能",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2127001730730610694",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "对数据文件建立索引是为了提高数据库的检索速度，改善数据库的性能",
+        "content": "对数据文件建立索引是为了提高数据库的检索速度，改善数据库的性能\n\n~@[](2)",
+        "type": "TRUE_OR_FALSE",
+        "author": "康长青",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1333665666443292672",
+        "description": "对数据文件建立索引是为了提高数据库的检索速度，改善数据库的性能\n",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1037012045755973632",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610695",
+      "number": 8,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "创建索引会占用一定的空间。",
+      "content": "创建索引会占用一定的空间。",
+      "title": "创建索引会占用一定的空间。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2127001730730610695",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建索引会占用一定的空间。",
+        "content": "创建索引会占用一定的空间。",
+        "type": "TRUE_OR_FALSE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1441387467596881920",
+        "description": "创建索引会占用一定的空间。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610696",
+      "number": 9,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "根据索引的特点，应该对那些数据量大、查询频度较高、实时性要求强的基本表创建索引。",
+      "content": "根据索引的特点，应该对那些数据量大、查询频度较高、实时性要求强的基本表创建索引。",
+      "title": "根据索引的特点，应该对那些数据量大、查询频度较高、实时性要求强的基本表创建索引。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2127001730730610696",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "根据索引的特点，应该对那些数据量大、查询频度较高、实时性要求强的基本表创建索引。",
+        "content": "根据索引的特点，应该对那些数据量大、查询频度较高、实时性要求强的基本表创建索引。  ",
+        "type": "TRUE_OR_FALSE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1442444235307954176",
+        "description": "根据索引的特点，应该对那些数据量大、查询频度较高、实时性要求强的基本表创建索引。  ",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610697",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "SQL的DROP INDEX语句的作用是。 @[](2) A. 删除索引 B. 建立索引 C. 修改索引 D. 更新索引",
+      "content": "SQL的DROP　INDEX语句的作用是。   @[](2)\n\nA. 删除索引\nB. 建立索引\nC. 修改索引\nD. 更新索引",
+      "title": "SQL的DROP　INDEX语句的作用是。   ",
+      "options": [
+        "删除索引",
+        "建立索引",
+        "修改索引",
+        "更新索引"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127001730730610697",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "删除索引",
+              "建立索引",
+              "修改索引",
+              "更新索引"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "SQL的DROP　INDEX语句的作用是。   ",
+        "content": "SQL的DROP　INDEX语句的作用是。   @[](2)\n\nA. 删除索引\nB. 建立索引\nC. 修改索引\nD. 更新索引\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "黄淑伟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1219461731230801920",
+        "description": "SQL的DROP　INDEX语句的作用是。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610698",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，适合创建索引的情况是：",
+      "content": "下列选项中，适合创建索引的情况是：",
+      "title": "下列选项中，适合创建索引的情况是：",
+      "options": [
+        "查询条件中较少使用的字段",
+        "更新频繁的字段",
+        "经常作为连接和分组条件的字段",
+        "重复值高的字段"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127001730730610698",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "查询条件中较少使用的字段",
+              "更新频繁的字段",
+              "经常作为连接和分组条件的字段",
+              "重复值高的字段"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列选项中，适合创建索引的情况是：",
+        "content": "下列选项中，适合创建索引的情况是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1440669686357843968",
+        "description": "下列选项中，适合创建索引的情况是：",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610699",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面有关索引的描述正确的是( )",
+      "content": "下面有关索引的描述正确的是( )",
+      "title": "下面有关索引的描述正确的是( )",
+      "options": [
+        "不可以在多个列上创建复合索引。",
+        "可以在多个列上创建复合索引。",
+        "索引列中的数据不能重复出现。",
+        "索引列中的数据必须是数值型。"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127001730730610699",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "不可以在多个列上创建复合索引。",
+              "可以在多个列上创建复合索引。",
+              "索引列中的数据不能重复出现。",
+              "索引列中的数据必须是数值型。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面有关索引的描述正确的是( )",
+        "content": "下面有关索引的描述正确的是( )",
+        "type": "MULTIPLE_CHOICE",
+        "author": "白彦辉",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1456269150925897728",
+        "description": "下面有关索引的描述正确的是( )",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "975756327607476224",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610700",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面关于创建和管理索引正确的描述是_____。",
+      "content": "下面关于创建和管理索引正确的描述是_____。",
+      "title": "下面关于创建和管理索引正确的描述是_____。",
+      "options": [
+        "创建索引是为了便于全表扫描",
+        "索引会加快DELETE、UPDATE和INSERT语句的执行速度",
+        "索引被用于快速找到想要的记录",
+        "大量使用索引可以提高数据库的整体性能"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127001730730610700",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "创建索引是为了便于全表扫描",
+              "索引会加快DELETE、UPDATE和INSERT语句的执行速度\n",
+              "索引被用于快速找到想要的记录",
+              "大量使用索引可以提高数据库的整体性能"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面关于创建和管理索引正确的描述是_____。",
+        "content": "下面关于创建和管理索引正确的描述是_____。\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "白彦辉",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1456278688692830208",
+        "description": "下面关于创建和管理索引正确的描述是_____。\n",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "975756327607476224",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610701",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "UNIQUE惟一索引的作用是：",
+      "content": "UNIQUE惟一索引的作用是：",
+      "title": "UNIQUE惟一索引的作用是：",
+      "options": [
+        "保证各行在该索引上的值都不得重复",
+        "保证各行在该索引上的值不得为NULL",
+        "保证参加惟一索引的各列,不得再参加其他的索引",
+        "保证惟一索引不能被删除"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127001730730610701",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "保证各行在该索引上的值都不得重复",
+              "保证各行在该索引上的值不得为NULL",
+              "保证参加惟一索引的各列,不得再参加其他的索引",
+              "保证惟一索引不能被删除 "
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "UNIQUE惟一索引的作用是：",
+        "content": "UNIQUE惟一索引的作用是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1710860219917381632",
+        "description": "UNIQUE惟一索引的作用是：",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610702",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在score数据表中给math字段添加名称为math_score索引的语句中，正确的是（ ）。",
+      "content": "在score数据表中给math字段添加名称为math_score索引的语句中，正确的是（ ）。",
+      "title": "在score数据表中给math字段添加名称为math_score索引的语句中，正确的是（ ）。",
+      "options": [
+        "CREATE INDEX index_name ON score(math);",
+        "CREATE INDEX score ON score(math_score);",
+        "CREATE INDEX math_score ON studentnfo(math);",
+        "CREATE INDEX math_score ON score(math);"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127001730730610702",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CREATE INDEX index_name ON score(math);",
+              "CREATE INDEX score ON score(math_score);",
+              "CREATE INDEX math_score ON studentnfo(math);",
+              "CREATE INDEX math_score ON score(math);"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在score数据表中给math字段添加名称为math_score索引的语句中，正确的是（ ）。",
+        "content": "在score数据表中给math字段添加名称为math_score索引的语句中，正确的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "白彦辉",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1456279255083253760",
+        "description": "在score数据表中给math字段添加名称为math_score索引的语句中，正确的是（ ）。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "975756327607476224",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610703",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "最适合建立索引的列是？",
+      "content": "最适合建立索引的列是？",
+      "title": "最适合建立索引的列是？",
+      "options": [
+        "频繁修改的列",
+        "WHERE子句常引用的列",
+        "包含大量NULL值的列",
+        "数据量小的表的所有列"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127001730730610703",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "频繁修改的列",
+              "WHERE子句常引用的列",
+              "包含大量NULL值的列",
+              "数据量小的表的所有列"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "最适合建立索引的列是？",
+        "content": "最适合建立索引的列是？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "cyz",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1933152574056120324",
+        "description": "最适合建立索引的列是？",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1590982498048397312",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610704",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "题目要求填写SQL语句，\\ 为`students`表的sname字段创建索引ix_sname。 `students`表部分效果如下： ![image.png](~/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\") 注意：填写时要么都小写，要么都大写，使用英文符号。 **代码如下：** **CREATE ix_sname (sname);** 填空位置：________",
+      "content": "题目要求填写SQL语句，\\\n为`students`表的sname字段创建索引ix_sname。\n\n`students`表部分效果如下：\n\n![image.png](~/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n**CREATE  ix_sname  (sname);**\n\n填空位置：________",
+      "title": "为students表的sname字段创建索引ix_sname。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "markdownPath": "~/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "location": "content",
+          "index": 69
+        },
+        {
+          "url": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "markdownPath": "~/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "location": "description",
+          "index": 69
+        }
+      ],
+      "score": 9,
+      "apiData": {
+        "id": "2127001730730610704",
+        "label": "",
+        "score": 9,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3
+            ],
+            "blankLength": 17,
+            "blanks": [
+              {
+                "index": 186,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 196,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 197,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "为students表的sname字段创建索引ix_sname。",
+        "content": "题目要求填写SQL语句，\\\n为`students`表的sname字段创建索引ix_sname。\n\n`students`表部分效果如下：\n\n![image.png](~/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n**CREATE  ix_sname  (sname);**",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1684802235110199296",
+        "description": "题目要求填写SQL语句，\\\n为`students`表的sname字段创建索引ix_sname。\n\n`students`表部分效果如下：\n\n![image.png](~/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n**CREATE  ix_sname  (sname);**",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127001730730610705",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "题目要求填写SQL语句，\\ 为`students`表的class和sdept字段上创建名为ix_cs的组合索引。 `students`表部分效果如下： ![image.png](https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\") 注意：填写时要么都小写，要么都大写，使用英文符号。 **代码如下：** index ON ; 填空位置：________、________",
+      "content": "题目要求填写SQL语句，\\\n为`students`表的class和sdept字段上创建名为ix_cs的组合索引。\n\n`students`表部分效果如下：\n\n![image.png](https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n index  ON ;\n\n填空位置：________、________",
+      "title": "在students表的class和sdept字段上创建名为ix_cs的组合索引。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "markdownPath": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "location": "content",
+          "index": 78
+        },
+        {
+          "url": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "markdownPath": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "location": "description",
+          "index": 78
+        }
+      ],
+      "score": 9,
+      "apiData": {
+        "id": "2127001730730610705",
+        "label": "",
+        "score": 9,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3
+            ],
+            "blankLength": 89,
+            "blanks": [
+              {
+                "index": 218,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 225,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 229,
+                "multipleLine": false,
+                "length": 21,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在students表的class和sdept字段上创建名为ix_cs的组合索引。",
+        "content": "题目要求填写SQL语句，\\\n为`students`表的class和sdept字段上创建名为ix_cs的组合索引。\n\n`students`表部分效果如下：\n\n![image.png](https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n index  ON ;",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1684802668293718016",
+        "description": "题目要求填写SQL语句，\\\n为`students`表的class和sdept字段上创建名为ix_cs的组合索引。\n\n`students`表部分效果如下：\n\n![image.png](https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n index  ON ;",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127002652677382144",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "题目要求填写SQL语句， 使用alter table语句在`course`表（课程表）的cname（课程名）字段上建立名称为ix_cname的唯一索引。 注意：填写时要么都小写，要么都大写，使用英文符号。 **代码如下：** **TABLE course** **ix_cname(**);<br> 填空位置：________、________",
+      "content": "题目要求填写SQL语句，\n\n使用alter  table语句在`course`表（课程表）的cname（课程名）字段上建立名称为ix_cname的唯一索引。\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n **TABLE course**   **ix_cname(**);<br>\n\n填空位置：________、________",
+      "title": "使用alter table语句在course表的cname字段上建立名称为ix_cname的唯一索引。",
+      "options": [],
+      "images": [],
+      "score": 12,
+      "apiData": {
+        "id": "2127002652677382144",
+        "label": "",
+        "score": 12,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 39,
+            "blanks": [
+              {
+                "index": 118,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 136,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 137,
+                "multipleLine": false,
+                "length": 12,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 151,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "使用alter table语句在course表的cname字段上建立名称为ix_cname的唯一索引。",
+        "content": "题目要求填写SQL语句，\n\n使用alter  table语句在`course`表（课程表）的cname（课程名）字段上建立名称为ix_cname的唯一索引。\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n **TABLE course**   **ix_cname(**);<br>",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1684805721109495808",
+        "description": "题目要求填写SQL语句，\n\n使用alter  table语句在`course`表（课程表）的cname（课程名）字段上建立名称为ix_cname的唯一索引。\n\n注意：填写时要么都小写，要么都大写，使用英文符号。\n\n**代码如下：**\n\n **TABLE course**   **ix_cname(**);<br>",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003113027309568",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "题目要求填写SQL语句， 使用alter index语句将`students`表上的索引ix_scs和`teachers`表ix_tname删除。 注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。 **代码如下：**<br>**ALTER TABLE students ix_scs** **ALTER TABLE DROP INDEX ;** 填空位置：________",
+      "content": "题目要求填写SQL语句，\n\n使用alter index语句将`students`表上的索引ix_scs和`teachers`表ix_tname删除。\n\n注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。\n\n**代码如下：**<br>**ALTER TABLE students  ix_scs**\n\n**ALTER TABLE  DROP INDEX ;**\n\n填空位置：________",
+      "title": "利用alter table语句将students表上的索引ix_scs和teachers表ix_tname删除。",
+      "options": [],
+      "images": [],
+      "score": 12,
+      "apiData": {
+        "id": "2127003113027309568",
+        "label": "",
+        "score": 12,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 21,
+            "blanks": [
+              {
+                "index": 147,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 154,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 172,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 184,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "利用alter table语句将students表上的索引ix_scs和teachers表ix_tname删除。",
+        "content": "题目要求填写SQL语句，\n\n使用alter index语句将`students`表上的索引ix_scs和`teachers`表ix_tname删除。\n\n注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。\n\n**代码如下：**<br>**ALTER TABLE students  ix_scs**\n\n**ALTER TABLE  DROP INDEX ;**",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127001730391875584",
+        "problemId": "1684808140170137600",
+        "description": "题目要求填写SQL语句，\n\n使用alter index语句将`students`表上的索引ix_scs和`teachers`表ix_tname删除。\n\n注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。\n\n**代码如下：**<br>**ALTER TABLE students  ix_scs**\n\n**ALTER TABLE  DROP INDEX ;**",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,1037 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业1",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业1",
+  "problemSetId": "2095150104512933888",
+  "examId": "2097539347436740608",
+  "source": "https://pintia.cn/problem-sets/2095150104512933888",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:24.433Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 20,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2095150679237439488",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "运算器的核心功能部件是（ ）。",
+      "content": "运算器的核心功能部件是（     ）。",
+      "title": "运算器的核心功能部件是 ____ 。",
+      "options": [
+        "数据总线",
+        "ALU",
+        "状态条件寄存器",
+        "通用寄存器"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095150679237439488",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据总线",
+              "ALU",
+              "状态条件寄存器",
+              "通用寄存器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "运算器的核心功能部件是 ____ 。",
+        "content": "运算器的核心功能部件是（     ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1853976138122063874",
+        "description": "运算器的核心功能部件是（     ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095150679237439489",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "一个完整的计算机系统应该包括（   ）两大部分。",
+      "options": [
+        "主机和外设",
+        "硬件系统和操作系统",
+        "硬件系统和软件系统",
+        "硬件系统和系统软件"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095150679237439489",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "主机和外设",
+              "硬件系统和操作系统",
+              "硬件系统和软件系统",
+              "硬件系统和系统软件"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个完整的计算机系统应该包括（   ）两大部分。",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1856153937872379904",
+        "description": "一个完整的计算机系统应该包括（   ）两大部分。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095150679237439490",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "以下关于冯·诺依曼计算机工作方式的叙述中,错误的是( ）。",
+      "options": [
+        "计算机完成的所有任务都必须执行相应的程序来完成",
+        "某任务用某语言(如C++)编好程序后,一旦被启动,则马上可调至主存直接执行",
+        "程序执行时,CPU按指令地址自动按序到内存读取指令并执行",
+        "冯·诺依曼计算机工作方式称为“存储程序”控制方式"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095150679237439490",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "计算机完成的所有任务都必须执行相应的程序来完成",
+              "某任务用某语言(如C++)编好程序后,一旦被启动,则马上可调至主存直接执行",
+              "程序执行时,CPU按指令地址自动按序到内存读取指令并执行",
+              "冯·诺依曼计算机工作方式称为“存储程序”控制方式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下关于冯·诺依曼计算机工作方式的叙述中,错误的是( ）。",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1856155144024182784",
+        "description": "以下关于冯·诺依曼计算机工作方式的叙述中,错误的是(  ）。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095150679237439492",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "系统总线中，用于传输数据信号的总线是（ ）。",
+      "content": "系统总线中，用于传输数据信号的总线是（ ）。",
+      "title": "系统总线中，用于传输数据信号的总线是 ____ 。",
+      "options": [
+        "数据总线",
+        "地址总线",
+        "控制总线",
+        "通信总线"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095150679237439492",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据总线",
+              "地址总线",
+              "控制总线",
+              "通信总线"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "系统总线中，用于传输数据信号的总线是 ____ 。",
+        "content": "系统总线中，用于传输数据信号的总线是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1982360243798409218",
+        "description": "系统总线中，用于传输数据信号的总线是（ ）。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095150679237439493",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "总线带宽是指（ ）。",
+      "content": "总线带宽是指（ ）。",
+      "title": "总线带宽是指 ____ 。",
+      "options": [
+        "总线所能挂接的设备数量",
+        "总线时钟的频率",
+        "单位时间内总线所能传输的数据总量",
+        "总线数据线的宽度"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095150679237439493",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "总线所能挂接的设备数量",
+              "总线时钟的频率",
+              "单位时间内总线所能传输的数据总量",
+              "总线数据线的宽度"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "总线带宽是指 ____ 。",
+        "content": "总线带宽是指（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1982360243857129472",
+        "description": "总线带宽是指（ ）。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095150679237439495",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在计算机系统层次结构中，由硬件直接实现的层次是（ ）。",
+      "content": "在计算机系统层次结构中，由硬件直接实现的层次是（ ）。",
+      "title": "在计算机系统层次结构中，由硬件直接实现的层次是 ____ 。",
+      "options": [
+        "高级语言层",
+        "汇编语言层",
+        "传统机器语言层及以下",
+        "操作系统层"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095150679237439495",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "高级语言层",
+              "汇编语言层",
+              "传统机器语言层及以下",
+              "操作系统层"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在计算机系统层次结构中，由硬件直接实现的层次是 ____ 。",
+        "content": "在计算机系统层次结构中，由硬件直接实现的层次是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1982368063822368768",
+        "description": "在计算机系统层次结构中，由硬件直接实现的层次是（ ）。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095150679237439496",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机的“存储程序”工作方式由（ ）提出。",
+      "content": "计算机的“存储程序”工作方式由（ ）提出。",
+      "title": "计算机的“存储程序”工作方式由 ____ 提出。",
+      "options": [
+        "图灵",
+        "帕斯卡",
+        "冯·诺依曼",
+        "巴贝奇"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095150679237439496",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "图灵",
+              "帕斯卡",
+              "冯·诺依曼",
+              "巴贝奇"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机的“存储程序”工作方式由 ____ 提出。",
+        "content": "计算机的“存储程序”工作方式由（ ）提出。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1982368063822368769",
+        "description": "计算机的“存储程序”工作方式由（ ）提出。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095150679237439498",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "计算机唯一可以识别和执行的语言是 ____ 。",
+      "options": [
+        "机器语言",
+        "汇编语言",
+        "高级语言",
+        "硬件语言"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095150679237439498",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "机器语言",
+              "汇编语言",
+              "高级语言",
+              "硬件语言"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机唯一可以识别和执行的语言是 ____ 。",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "2004902208943562752",
+        "description": "计算机唯一可以识别和执行的语言是（  ）。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160701591554",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下有关计算机各部件功能的叙述中，错误的是_____。 @[](2) A. 运算器用来完成算术运算 B. 存储器用来存放指令和数据 C. 控制器通过执行指令来控制整个机器的运行 D. 输入/输出设备用来完成用户和计算机之间的信息交换",
+      "content": "以下有关计算机各部件功能的叙述中，错误的是_____。\n@[](2)\n\nA. 运算器用来完成算术运算\nB. 存储器用来存放指令和数据\nC. 控制器通过执行指令来控制整个机器的运行\nD. 输入/输出设备用来完成用户和计算机之间的信息交换",
+      "title": "以下有关计算机各部件功能的叙述中，错误的是_____。",
+      "options": [
+        "运算器用来完成算术运算",
+        "存储器用来存放指令和数据",
+        "控制器通过执行指令来控制整个机器的运行",
+        "输入/输出设备用来完成用户和计算机之间的信息交换"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160701591554",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "运算器用来完成算术运算",
+              "存储器用来存放指令和数据",
+              "控制器通过执行指令来控制整个机器的运行",
+              "输入/输出设备用来完成用户和计算机之间的信息交换"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下有关计算机各部件功能的叙述中，错误的是_____。",
+        "content": "以下有关计算机各部件功能的叙述中，错误的是_____。\n@[](2)\n\nA. 运算器用来完成算术运算\nB. 存储器用来存放指令和数据\nC. 控制器通过执行指令来控制整个机器的运行\nD. 输入/输出设备用来完成用户和计算机之间的信息交换",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1289107863654023168",
+        "description": "以下有关计算机各部件功能的叙述中，错误的是_____。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160701591556",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，指每个时钟周期CPU能执行的指令条数的是",
+      "content": "下列选项中，指每个时钟周期CPU能执行的指令条数的是",
+      "title": "华科教材P17（5）类型1：性能指标含义",
+      "options": [
+        "MIPS",
+        "CPI",
+        "IPC",
+        "机器字长"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160701591556",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "MIPS",
+              "CPI",
+              "IPC",
+              "机器字长"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "华科教材P17（5）类型1：性能指标含义",
+        "content": "下列选项中，指每个时钟周期CPU能执行的指令条数的是",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1496790299329040384",
+        "description": "下列选项中，指每个时钟周期CPU能执行的指令条数的是",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785856",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，指执行每条指令所需要的平均时钟周期数的是",
+      "content": "下列选项中，指执行每条指令所需要的平均时钟周期数的是",
+      "title": "华科教材P17（5）类型2：性能指标含义",
+      "options": [
+        "MIPS",
+        "IPC",
+        "CPI",
+        "机器字长"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785856",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "MIPS",
+              "IPC",
+              "CPI",
+              "机器字长"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "华科教材P17（5）类型2：性能指标含义",
+        "content": "下列选项中，指执行每条指令所需要的平均时钟周期数的是",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1496791059685052416",
+        "description": "下列选项中，指执行每条指令所需要的平均时钟周期数的是",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785857",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，指每秒百万条指令的是",
+      "content": "下列选项中，指每秒百万条指令的是",
+      "title": "华科教材P17（5）类型3：性能指标含义",
+      "options": [
+        "IPC",
+        "CPI",
+        "MIPS",
+        "机器字长"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785857",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "IPC",
+              "CPI",
+              "MIPS",
+              "机器字长"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "华科教材P17（5）类型3：性能指标含义",
+        "content": "下列选项中，指每秒百万条指令的是",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1496791593453789184",
+        "description": "下列选项中，指每秒百万条指令的是",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785858",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，指CPU一次处理的数据位数，用二进制数的长度来衡量的是",
+      "content": "下列选项中，指CPU一次处理的数据位数，用二进制数的长度来衡量的是",
+      "title": "华科教材P17（5）类型4：性能指标含义",
+      "options": [
+        "IPC",
+        "CPI",
+        "机器字长",
+        "MIPS"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785858",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "IPC",
+              "CPI",
+              "机器字长",
+              "MIPS"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "华科教材P17（5）类型4：性能指标含义",
+        "content": "下列选项中，指CPU一次处理的数据位数，用二进制数的长度来衡量的是",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1496792117553045504",
+        "description": "下列选项中，指CPU一次处理的数据位数，用二进制数的长度来衡量的是",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785859",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列（ ）属于应用软件。",
+      "content": "下列（ ）属于应用软件。",
+      "title": "下列（ ）属于应用软件。",
+      "options": [
+        "WPS",
+        "Compiler",
+        "Linker",
+        "Operating System"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785859",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "WPS",
+              "Compiler",
+              "Linker",
+              "Operating System"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列（ ）属于应用软件。",
+        "content": "下列（ ）属于应用软件。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1497432200819163137",
+        "description": "下列（ ）属于应用软件。",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785860",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "执行最快的语言是（ ）。",
+      "content": "执行最快的语言是（ ）。",
+      "title": "执行最快的语言是（ ）。",
+      "options": [
+        "C语言",
+        "BASIC语言",
+        "汇编语言",
+        "机器语言"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785860",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "C语言",
+              "BASIC语言",
+              "汇编语言",
+              "机器语言"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "执行最快的语言是（ ）。",
+        "content": "执行最快的语言是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1497432200823357440",
+        "description": "执行最快的语言是（ ）。",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785861",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面缩写中被称为每秒百万条指令的是（ ）。",
+      "content": "下面缩写中被称为每秒百万条指令的是（ ）。",
+      "title": "下面缩写中被称为每秒百万条指令的是（ ）。  ",
+      "options": [
+        "CPI",
+        "IPC",
+        "MIPS",
+        "MFLOPS"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785861",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CPI",
+              "IPC",
+              "MIPS",
+              "MFLOPS"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面缩写中被称为每秒百万条指令的是（ ）。  ",
+        "content": "下面缩写中被称为每秒百万条指令的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1530220466504450051",
+        "description": "下面缩写中被称为每秒百万条指令的是（ ）。",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785862",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "主频为1GHz的CPU的时钟周期为（ ）。",
+      "content": "主频为1GHz的CPU的时钟周期为（ ）。",
+      "title": "主频为1GHz的CPU的时钟周期为（ ）。",
+      "options": [
+        "1ms",
+        "10μs",
+        "1ns",
+        "1μs"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785862",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1ms",
+              "10μs",
+              "1ns",
+              "1μs"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "主频为1GHz的CPU的时钟周期为（ ）。",
+        "content": "主频为1GHz的CPU的时钟周期为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1530220466508644353",
+        "description": "主频为1GHz的CPU的时钟周期为（ ）。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785863",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面哪些属于冯·诺依曼思想的内容（ ）。 I. 计算机硬件组成应为五大部分：控制器、运算器、存储器、输入和输出 II.存储程序,让程序来指挥计算机自动完成各种工作 III.计算机运算基础采用二进制",
+      "content": "下面哪些属于冯·诺依曼思想的内容（ ）。\n\nI. 计算机硬件组成应为五大部分：控制器、运算器、存储器、输入和输出\nII.存储程序,让程序来指挥计算机自动完成各种工作\nIII.计算机运算基础采用二进制",
+      "title": "下面哪些属于冯·诺依曼思想的内容（ ）。",
+      "options": [
+        "仅I、III",
+        "仅I、II",
+        "仅II、III",
+        "I、II、III"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785863",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "仅I、III\n\n",
+              "仅I、II\n\n",
+              "仅II、III\n\n",
+              "I、II、III\n\n"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面哪些属于冯·诺依曼思想的内容（ ）。",
+        "content": "下面哪些属于冯·诺依曼思想的内容（ ）。\n\nI. 计算机硬件组成应为五大部分：控制器、运算器、存储器、输入和输出\nII.存储程序,让程序来指挥计算机自动完成各种工作\nIII.计算机运算基础采用二进制\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1530220466508644355",
+        "description": "下面哪些属于冯·诺依曼思想的内容（ ）。\n\nI. 计算机硬件组成应为五大部分：控制器、运算器、存储器、输入和输出\nII.存储程序,让程序来指挥计算机自动完成各种工作\nIII.计算机运算基础采用二进制\n\n",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785864",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用来存放程序和数据的设备是（ ）。",
+      "content": "用来存放程序和数据的设备是（  ）。",
+      "title": "用来存放程序和数据的设备是（  ）。",
+      "options": [
+        "运算器",
+        "控制器",
+        "输入设备",
+        "存储器"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785864",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "运算器",
+              "控制器",
+              "输入设备",
+              "存储器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "用来存放程序和数据的设备是（  ）。",
+        "content": "用来存放程序和数据的设备是（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1530220466508644356",
+        "description": "用来存放程序和数据的设备是（  ）。",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2095151160705785865",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "主频为1MHz的CPU的时钟周期为（ ）。",
+      "content": "主频为1MHz的CPU的时钟周期为（ ）。",
+      "title": "主频为1MHz的CPU的时钟周期为（ ）。",
+      "options": [
+        "1ms",
+        "10μs",
+        "1ns",
+        "1μs"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2095151160705785865",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1ms",
+              "10μs",
+              "1ns",
+              "1μs"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "主频为1MHz的CPU的时钟周期为（ ）。",
+        "content": "主频为1MHz的CPU的时钟周期为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2095150104512933888",
+        "problemId": "1534014904590749696",
+        "description": "主频为1MHz的CPU的时钟周期为（ ）。",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

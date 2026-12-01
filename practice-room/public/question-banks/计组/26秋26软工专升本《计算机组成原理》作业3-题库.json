@@ -1,0 +1,919 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业3",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业3",
+  "problemSetId": "2101539789913477120",
+  "examId": "2103090341434212352",
+  "source": "https://pintia.cn/problem-sets/2101539789913477120",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:22.112Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 11,
+      "totalScore": 55
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 5,
+      "totalScore": 45
+    }
+  },
+  "questions": [
+    {
+      "id": "2101541216085889024",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设计算机字长 8位，设x = -10, [x]补 为 ( ) @[](2) A. F0H B. E6H C. FAH D. F6H",
+      "content": "设计算机字长 8位，设x = -10,  [x]补 为  (     )  @[](2)\n\n\nA. F0H\nB. E6H\nC. FAH\nD. F6H",
+      "title": "设计算机字长 8位，设x = -10,  [x]补 为  (     )  ",
+      "options": [
+        "F0H",
+        "E6H",
+        "FAH",
+        "F6H"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101541216085889024",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "F0H",
+              "E6H",
+              "FAH",
+              "F6H"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设计算机字长 8位，设x = -10,  [x]补 为  (     )  ",
+        "content": "\n设计算机字长 8位，设x = -10,  [x]补 为  (     )  @[](2)\n\n\nA. F0H\nB. E6H\nC. FAH\nD. F6H\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1232905727031554048",
+        "description": "\n设计算机字长 8位，设x = -10,  [x]补 为  (     )",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101541216085889025",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "十进制数-128的8位补码表示是（）。@[](2) A. 10000000B B. 10000001B C. 11111111B D. 11000000B",
+      "content": "十进制数-128的8位补码表示是（）。@[](2)\nA. 10000000B    \nB. 10000001B    \nC. 11111111B  \nD. 11000000B",
+      "title": "十进制数-128的8位补码表示是（）。",
+      "options": [
+        "10000000B",
+        "10000001B",
+        "11111111B",
+        "11000000B"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101541216085889025",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "10000000B",
+              "10000001B",
+              "11111111B",
+              "11000000B"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "十进制数-128的8位补码表示是（）。",
+        "content": "十进制数-128的8位补码表示是（）。@[](2)\nA. 10000000B    \nB. 10000001B    \nC. 11111111B  \nD. 11000000B\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1236886712962383872",
+        "description": "十进制数-128的8位补码表示是（）。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101541216090083329",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在机器中，（）的零的表示形式唯一",
+      "content": "在机器中，（）的零的表示形式唯一",
+      "title": "在机器中， ____ 的零的表示形式唯一",
+      "options": [
+        "原码",
+        "补码",
+        "反码",
+        "原码和反码"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101541216090083329",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码",
+              "补码",
+              "反码",
+              "原码和反码"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在机器中， ____ 的零的表示形式唯一",
+        "content": "在机器中，（）的零的表示形式唯一",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1712663354979352576",
+        "description": "在机器中，（）的零的表示形式唯一",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101541216090083330",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机中存储数据的基本单位为。",
+      "content": "计算机中存储数据的基本单位为。",
+      "title": "计算机中存储数据的基本单位为。",
+      "options": [
+        "比特（bit）",
+        "字节(Byte)",
+        "字 （Word）",
+        "以上都不对"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101541216090083330",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "比特（bit）",
+              "字节(Byte)",
+              "字 （Word）",
+              "以上都不对"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机中存储数据的基本单位为。",
+        "content": "计算机中存储数据的基本单位为。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1837398473549852672",
+        "description": "计算机中存储数据的基本单位为。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101541216090083331",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列数中最大的数是。",
+      "content": "下列数中最大的数是。",
+      "title": "下列数中最大的数是。",
+      "options": [
+        "（10010101）2",
+        "（227）8",
+        "（96）16",
+        "（143）10"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101541216090083331",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "（10010101）2",
+              "（227）8",
+              "（96）16",
+              "（143）10"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列数中最大的数是。",
+        "content": "下列数中最大的数是。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1837398473654710273",
+        "description": "下列数中最大的数是。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101541216090083332",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若采用双符号位补码运算，运算结果的符号位为10，则（ ）。",
+      "content": "若采用双符号位补码运算，运算结果的符号位为10，则（ ）。",
+      "title": "若采用双符号位补码运算，运算结果的符号位为10，则 ____ 。",
+      "options": [
+        "产生了负溢出（下溢）",
+        "产生了正溢出（上溢）",
+        "运算结果正确，为负数",
+        "运算结果正确，为正数"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101541216090083332",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "产生了负溢出（下溢）",
+              "产生了正溢出（上溢）",
+              "运算结果正确，为负数",
+              "运算结果正确，为正数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若采用双符号位补码运算，运算结果的符号位为10，则 ____ 。",
+        "content": "若采用双符号位补码运算，运算结果的符号位为10，则（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1837398473667293184",
+        "description": "若采用双符号位补码运算，运算结果的符号位为10，则（ ）。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101541216090083334",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设机器数采用补码形式（含l位符号位），若寄存器内容为9BH，则对应的十进制数为____。",
+      "content": "设机器数采用补码形式（含l位符号位），若寄存器内容为9BH，则对应的十进制数为____。",
+      "title": "设机器数采用补码形式（含l位符号位），若寄存器内容为9BH，则对应的十进制数为____。",
+      "options": [
+        "-27；",
+        "-97；",
+        "-101；",
+        "155。"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101541216090083334",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "-27；",
+              "-97；",
+              "-101；",
+              "155。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设机器数采用补码形式（含l位符号位），若寄存器内容为9BH，则对应的十进制数为____。",
+        "content": "设机器数采用补码形式（含l位符号位），若寄存器内容为9BH，则对应的十进制数为____。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1837398473671487489",
+        "description": "设机器数采用补码形式（含l位符号位），若寄存器内容为9BH，则对应的十进制数为____。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101541216090083335",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设寄存器内容为80H，若它对应的真值是 – 127，则该机器数是",
+      "content": "设寄存器内容为80H，若它对应的真值是 – 127，则该机器数是",
+      "title": "设寄存器内容为80H，若它对应的真值是 – 127，则该机器数是",
+      "options": [
+        "原码；",
+        "补码；",
+        "反码；",
+        "移码。"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101541216090083335",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码；",
+              "补码；",
+              "反码；",
+              "移码。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设寄存器内容为80H，若它对应的真值是 – 127，则该机器数是",
+        "content": "设寄存器内容为80H，若它对应的真值是 – 127，则该机器数是",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1837398473679876096",
+        "description": "设寄存器内容为80H，若它对应的真值是 – 127，则该机器数是",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101541216090083336",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在整数定点机中，下述第_____种说法是正确的¬。",
+      "content": "在整数定点机中，下述第_____种说法是正确的¬。",
+      "title": "在整数定点机中，下述第_____种说法是正确的¬。",
+      "options": [
+        "原码和反码不能表示 -1，补码可以表示 -1；",
+        "三种机器数均可表示 -1；",
+        "三种机器数均可表示 -1，且三种机器数的表示范围相同；",
+        "三种机器数均不可表示 -1。"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101541216090083336",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码和反码不能表示 -1，补码可以表示 -1；",
+              "三种机器数均可表示 -1；",
+              "三种机器数均可表示 -1，且三种机器数的表示范围相同；",
+              "三种机器数均不可表示 -1。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在整数定点机中，下述第_____种说法是正确的¬。",
+        "content": "在整数定点机中，下述第_____种说法是正确的¬。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1837398473696653313",
+        "description": "在整数定点机中，下述第_____种说法是正确的¬。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101542804154236928",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "补码10110110代表的是十进制负数 ____ 。",
+      "options": [
+        "\\-74",
+        "\\-54",
+        "\\-68",
+        "\\-48"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101542804154236928",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "\\-74",
+              "\\-54",
+              "\\-68",
+              "\\-48"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "补码10110110代表的是十进制负数 ____ 。",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1922635710435024896",
+        "description": "补码10110110代表的是十进制负数(  )。",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101542804154236929",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "定点数表示中，若字长为8位（含1位符号位），补码能表示的范围是（ ）。",
+      "content": "定点数表示中，若字长为8位（含1位符号位），补码能表示的范围是（ ）。",
+      "title": "定点数表示中，若字长为8位（含1位符号位），补码能表示的范围是 ____ 。",
+      "options": [
+        "-128 ~ +127",
+        "-127 ~ +127",
+        "-127 ~ +128",
+        "-128 ~ +128"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2101542804154236929",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "-128 ~ +127",
+              "-127 ~ +127",
+              "-127 ~ +128",
+              "-128 ~ +128"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "定点数表示中，若字长为8位（含1位符号位），补码能表示的范围是 ____ 。",
+        "content": "定点数表示中，若字长为8位（含1位符号位），补码能表示的范围是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1922647727292145664",
+        "description": "定点数表示中，若字长为8位（含1位符号位），补码能表示的范围是（ ）。",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101543378174099458",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "8613 的 4 位十六进制表示是什么？ <br>请以类似 0x0000 的形式作答，使用小写字母，不要有多余的空白字符。 添加填空按钮： <br> ![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png) 填空位置：________",
+      "content": "8613 的 4 位十六进制表示是什么？\n\n<br>请以类似 0x0000 的形式作答，使用小写字母，不要有多余的空白字符。\n\n添加填空按钮：\n\n<br>\n\n![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n\n填空位置：________",
+      "title": "8613 的 4 位十六进制表示是什么",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "description",
+          "index": 79
+        }
+      ],
+      "score": 5,
+      "apiData": {
+        "id": "2101543378174099458",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              5
+            ],
+            "blankLength": 6,
+            "blanks": [
+              {
+                "index": 20,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "8613 的 4 位十六进制表示是什么",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zxran",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1966433574771109888",
+        "description": "8613 的 4 位十六进制表示是什么？\n\n<br>请以类似 0x0000 的形式作答，使用小写字母，不要有多余的空白字符。\n\n添加填空按钮：\n\n<br>\n\n![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101543378174099459",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "0x8f4c 的十进制表示是什么？ 【 **正确答案: 36684**】 请回答一个十进制数，不要有多余的空白字符以及前导 0。 添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png) 填空位置：________",
+      "content": "0x8f4c 的十进制表示是什么？ \n\n 【 **正确答案: 36684**】\n\n请回答一个十进制数，不要有多余的空白字符以及前导 0。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n\n填空位置：________",
+      "title": "0x8f4c 的十进制表示是什么？",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "description",
+          "index": 77
+        }
+      ],
+      "score": 5,
+      "apiData": {
+        "id": "2101543378174099459",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              5
+            ],
+            "blankLength": 5,
+            "blanks": [
+              {
+                "index": 18,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "0x8f4c 的十进制表示是什么？",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zxran",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1966434533278629888",
+        "description": "0x8f4c 的十进制表示是什么？ \n\n 【 **正确答案: 36684**】\n\n请回答一个十进制数，不要有多余的空白字符以及前导 0。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101543378174099460",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "![image.png](~/f2aa73db-c1a2-479d-91fa-c54058da2bce.png \"image.png\") 添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)请以类似0x000000 的形式作答，使用小写字母，不要有多余的空白字符以及前导 0。 填空位置：________",
+      "content": "![image.png](~/f2aa73db-c1a2-479d-91fa-c54058da2bce.png \"image.png\")\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)请以类似0x000000 的形式作答，使用小写字母，不要有多余的空白字符以及前导 0。\n\n填空位置：________",
+      "title": "2进制转换为16进制",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        },
+        {
+          "url": "https://images.ptausercontent.com/f2aa73db-c1a2-479d-91fa-c54058da2bce.png",
+          "markdownPath": "~/f2aa73db-c1a2-479d-91fa-c54058da2bce.png",
+          "location": "description",
+          "index": 0
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "description",
+          "index": 77
+        }
+      ],
+      "score": 5,
+      "apiData": {
+        "id": "2101543378174099460",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              5
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 68,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "2进制转换为16进制",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zxran",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1966435043050143744",
+        "description": "![image.png](~/f2aa73db-c1a2-479d-91fa-c54058da2bce.png \"image.png\")\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)请以类似0x000000 的形式作答，使用小写字母，不要有多余的空白字符以及前导 0。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101543378174099456",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFFC7H和00000017H，则x、y的值分别是,(填十进制数);以及x-y的机器数是H.(填十六进制数,位数补齐) 填空位置：________、________、________",
+      "content": "假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFFC7H和00000017H，则x、y的值分别是,(填十进制数);以及x-y的机器数是H.(填十六进制数,位数补齐)\n\n填空位置：________、________、________",
+      "title": "华科教材P92(3.2.(4))类型9：假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFFC7H和00000017H",
+      "options": [],
+      "images": [],
+      "score": 15,
+      "apiData": {
+        "id": "2101543378174099456",
+        "label": "",
+        "score": 15,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              5,
+              5,
+              5
+            ],
+            "blankLength": 20,
+            "blanks": [
+              {
+                "index": 60,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 61,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 79,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "华科教材P92(3.2.(4))类型9：假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFFC7H和00000017H",
+        "content": "假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFFC7H和00000017H，则x、y的值分别是,(填十进制数);以及x-y的机器数是H.(填十六进制数,位数补齐)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1502527667845193728",
+        "description": "假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFFC7H和00000017H，则x、y的值分别是,(填十进制数);以及x-y的机器数是H.(填十六进制数,位数补齐)\n",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2101543378174099457",
+      "number": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFAB5H和000007DBH，则x、y的值分别是,(填十进制数);以及x-y的机器数是H.(填十六进制数,位数补齐) 填空位置：________、________、________",
+      "content": "假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFAB5H和000007DBH，则x、y的值分别是,(填十进制数);以及x-y的机器数是H.(填十六进制数,位数补齐)\n\n填空位置：________、________、________",
+      "title": "华科教材P92(3.2.(4))类型10：假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFAB5H和000007DBH",
+      "options": [],
+      "images": [],
+      "score": 15,
+      "apiData": {
+        "id": "2101543378174099457",
+        "label": "",
+        "score": 15,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              5,
+              5,
+              5
+            ],
+            "blankLength": 20,
+            "blanks": [
+              {
+                "index": 60,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 61,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 79,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "华科教材P92(3.2.(4))类型10：假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFAB5H和000007DBH",
+        "content": "假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFAB5H和000007DBH，则x、y的值分别是,(填十进制数);以及x-y的机器数是H.(填十六进制数,位数补齐)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2101539789913477120",
+        "problemId": "1502527956404920320",
+        "description": "假定带符号整数采用补码表示，若int型变量x和y的机器数分别是FFFFFAB5H和000007DBH，则x、y的值分别是,(填十进制数);以及x-y的机器数是H.(填十六进制数,位数补齐)\n",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

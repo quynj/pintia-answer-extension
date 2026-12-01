@@ -1,0 +1,2040 @@
+{
+  "title": "26秋-前端技术-第1章习题",
+  "problemSetName": "26秋-前端技术-第1章习题",
+  "problemSetId": "2097876212324364288",
+  "examId": "2097876776609849344",
+  "source": "https://pintia.cn/problem-sets/2097876212324364288",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:54.320Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 10,
+      "totalScore": 10
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 19,
+      "totalScore": 38
+    },
+    "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER": {
+      "total": 13,
+      "totalScore": 52
+    }
+  },
+  "questions": [
+    {
+      "id": "2097876212349530113",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "任何浏览器显示同一个网页的效果都完全一样。【考核知识点：1-2.4常用浏览器/1-2.5浏览器内核】",
+      "content": "任何浏览器显示同一个网页的效果都完全一样。【考核知识点：1-2.4常用浏览器/1-2.5浏览器内核】",
+      "title": "项目1【考核知识点：1-2.4常用浏览器/1-2.5浏览器内核】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530113",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.4常用浏览器/1-2.5浏览器内核】",
+        "content": "任何浏览器显示同一个网页的效果都完全一样。【考核知识点：1-2.4常用浏览器/1-2.5浏览器内核】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485365596160",
+        "description": "任何浏览器显示同一个网页的效果都完全一样。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530114",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Web标准提倡\"结构、表现、行为\"三层分离的开发方式。【考核知识点：1-1.5 Web标准】",
+      "content": "Web标准提倡\"结构、表现、行为\"三层分离的开发方式。【考核知识点：1-1.5 Web标准】",
+      "title": "项目1【考核知识点：1-1.5 Web标准】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530114",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.5 Web标准】",
+        "content": "Web标准提倡\"结构、表现、行为\"三层分离的开发方式。【考核知识点：1-1.5 Web标准】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485365596161",
+        "description": "Web标准提倡\"结构、表现、行为\"三层分离的开发方式。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530115",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "CSS主要用于控制网页的行为（交互）。【考核知识点：1-1.5 Web标准】",
+      "content": "CSS主要用于控制网页的行为（交互）。【考核知识点：1-1.5 Web标准】",
+      "title": "项目1【考核知识点：1-1.5 Web标准】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530115",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.5 Web标准】",
+        "content": "CSS主要用于控制网页的行为（交互）。【考核知识点：1-1.5 Web标准】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485365596162",
+        "description": "CSS主要用于控制网页的行为（交互）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530116",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "JavaScript既可以在浏览器中运行，也可以在服务器端运行。【考核知识点：1-2.3 JavaScript】",
+      "content": "JavaScript既可以在浏览器中运行，也可以在服务器端运行。【考核知识点：1-2.3 JavaScript】",
+      "title": "项目1【考核知识点：1-2.3 JavaScript】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530116",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.3 JavaScript】",
+        "content": "JavaScript既可以在浏览器中运行，也可以在服务器端运行。【考核知识点：1-2.3 JavaScript】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485365596163",
+        "description": "JavaScript既可以在浏览器中运行，也可以在服务器端运行。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530117",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "静态网页没有任何变化，永远显示固定内容。【考核知识点：1-1.4静态网页与动态网页】",
+      "content": "静态网页没有任何变化，永远显示固定内容。【考核知识点：1-1.4静态网页与动态网页】",
+      "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530117",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+        "content": "静态网页没有任何变化，永远显示固定内容。【考核知识点：1-1.4静态网页与动态网页】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485365596164",
+        "description": "静态网页没有任何变化，永远显示固定内容。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530118",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "网页中含有轮播图，所以该网页一定是动态网页。【考核知识点：1-1.4静态网页与动态网页】",
+      "content": "网页中含有轮播图，所以该网页一定是动态网页。【考核知识点：1-1.4静态网页与动态网页】",
+      "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530118",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+        "content": "网页中含有轮播图，所以该网页一定是动态网页。【考核知识点：1-1.4静态网页与动态网页】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485365596165",
+        "description": "网页中含有轮播图，所以该网页一定是动态网页。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530121",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "W3C是一个浏览器厂商。【考核知识点：1-1.3名词-W3C】",
+      "content": "W3C是一个浏览器厂商。【考核知识点：1-1.3名词-W3C】",
+      "title": "项目1【考核知识点：1-1.3名词-W3C】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530121",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.3名词-W3C】",
+        "content": "W3C是一个浏览器厂商。【考核知识点：1-1.3名词-W3C】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485369790464",
+        "description": "W3C是一个浏览器厂商。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530122",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "新版Edge浏览器使用的是Blink内核。【考核知识点：1-2.5浏览器内核】",
+      "content": "新版Edge浏览器使用的是Blink内核。【考核知识点：1-2.5浏览器内核】",
+      "title": "项目1【考核知识点：1-2.5浏览器内核】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530122",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.5浏览器内核】",
+        "content": "新版Edge浏览器使用的是Blink内核。【考核知识点：1-2.5浏览器内核】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485369790465",
+        "description": "新版Edge浏览器使用的是Blink内核。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530123",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Safari浏览器的默认内核是WebKit。【考核知识点：1-2.5浏览器内核】",
+      "content": "Safari浏览器的默认内核是WebKit。【考核知识点：1-2.5浏览器内核】",
+      "title": "项目1【考核知识点：1-2.5浏览器内核】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530123",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.5浏览器内核】",
+        "content": "Safari浏览器的默认内核是WebKit。【考核知识点：1-2.5浏览器内核】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485369790466",
+        "description": "Safari浏览器的默认内核是WebKit。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530125",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "HTTPS协议比HTTP协议多了一层加密，安全性更高。【考核知识点：1-1.3名词-HTTPS】",
+      "content": "HTTPS协议比HTTP协议多了一层加密，安全性更高。【考核知识点：1-1.3名词-HTTPS】",
+      "title": "项目1【考核知识点：1-1.3名词-HTTPS】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2097876212349530125",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.3名词-HTTPS】",
+        "content": "HTTPS协议比HTTP协议多了一层加密，安全性更高。【考核知识点：1-1.3名词-HTTPS】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096966485369790468",
+        "description": "HTTPS协议比HTTP协议多了一层加密，安全性更高。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530126",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "网页文件本质上是一个（）。【考核知识点：1-1.1网页的概念】",
+      "content": "网页文件本质上是一个（）。【考核知识点：1-1.1网页的概念】",
+      "title": "项目1【考核知识点：1-1.1网页的概念】",
+      "options": [
+        "二进制文件",
+        "纯文本文件",
+        "多媒体文件",
+        "压缩文件"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530126",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "二进制文件",
+              "纯文本文件",
+              "多媒体文件",
+              "压缩文件"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.1网页的概念】",
+        "content": "网页文件本质上是一个（）。【考核知识点：1-1.1网页的概念】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023892168704",
+        "description": "网页文件本质上是一个（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530127",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，不属于网页组成元素的是（）。【考核知识点：1-1.2网页的构成】",
+      "content": "下列选项中，不属于网页组成元素的是（）。【考核知识点：1-1.2网页的构成】",
+      "title": "项目1【考核知识点：1-1.2网页的构成】",
+      "options": [
+        "文字",
+        "图像",
+        "超链接",
+        "数据库表"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530127",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "文字",
+              "图像",
+              "超链接",
+              "数据库表"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.2网页的构成】",
+        "content": "下列选项中，不属于网页组成元素的是（）。【考核知识点：1-1.2网页的构成】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023896363008",
+        "description": "下列选项中，不属于网页组成元素的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530128",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "多个网页通过（）组织在一起，就形成了网站。【考核知识点：1-1.2网页的构成】",
+      "content": "多个网页通过（）组织在一起，就形成了网站。【考核知识点：1-1.2网页的构成】",
+      "title": "项目1【考核知识点：1-1.2网页的构成】",
+      "options": [
+        "数据库",
+        "超链接",
+        "服务器",
+        "浏览器"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530128",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据库",
+              "超链接",
+              "服务器",
+              "浏览器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.2网页的构成】",
+        "content": "多个网页通过（）组织在一起，就形成了网站。【考核知识点：1-1.2网页的构成】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023896363009",
+        "description": "多个网页通过（）组织在一起，就形成了网站。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530129",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列英文缩写中，表示\"万维网联盟\"的是（）。【考核知识点：1-1.3名词-W3C】",
+      "content": "下列英文缩写中，表示\"万维网联盟\"的是（）。【考核知识点：1-1.3名词-W3C】",
+      "title": "项目1【考核知识点：1-1.3名词-W3C】",
+      "options": [
+        "W3C",
+        "WWW",
+        "DNS",
+        "URL"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530129",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "W3C",
+              "WWW",
+              "DNS",
+              "URL"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.3名词-W3C】",
+        "content": "下列英文缩写中，表示\"万维网联盟\"的是（）。【考核知识点：1-1.3名词-W3C】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023900557312",
+        "description": "下列英文缩写中，表示\"万维网联盟\"的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530130",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "URL的中文名称是（）。【考核知识点：1-1.3名词-URL】",
+      "content": "URL的中文名称是（）。【考核知识点：1-1.3名词-URL】",
+      "title": "项目1【考核知识点：1-1.3名词-URL】",
+      "options": [
+        "统一资源定位符",
+        "统一资源识别符",
+        "统一资源分配符",
+        "通用网络协议"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530130",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "统一资源定位符",
+              "统一资源识别符",
+              "统一资源分配符",
+              "通用网络协议"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.3名词-URL】",
+        "content": "URL的中文名称是（）。【考核知识点：1-1.3名词-URL】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023900557313",
+        "description": "URL的中文名称是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530131",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "把域名（如www.baidu.com）解析成IP地址的服务是（）。【考核知识点：1-1.3名词-DNS】",
+      "content": "把域名（如www.baidu.com）解析成IP地址的服务是（）。【考核知识点：1-1.3名词-DNS】",
+      "title": "项目1【考核知识点：1-1.3名词-DNS】",
+      "options": [
+        "WWW",
+        "HTTP",
+        "DNS",
+        "HTML"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530131",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "WWW",
+              "HTTP",
+              "DNS",
+              "HTML"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.3名词-DNS】",
+        "content": "把域名（如www.baidu.com）解析成IP地址的服务是（）。【考核知识点：1-1.3名词-DNS】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023900557314",
+        "description": "把域名（如www.baidu.com）解析成IP地址的服务是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530132",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "浏览器和万维网服务器之间传输网页的协议是（）。【考核知识点：1-1.3名词-HTTP】",
+      "content": "浏览器和万维网服务器之间传输网页的协议是（）。【考核知识点：1-1.3名词-HTTP】",
+      "title": "项目1【考核知识点：1-1.3名词-HTTP】",
+      "options": [
+        "FTP",
+        "HTTP",
+        "SMTP",
+        "POP3"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530132",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "FTP",
+              "HTTP",
+              "SMTP",
+              "POP3"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.3名词-HTTP】",
+        "content": "浏览器和万维网服务器之间传输网页的协议是（）。【考核知识点：1-1.3名词-HTTP】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023900557315",
+        "description": "浏览器和万维网服务器之间传输网页的协议是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530133",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列关于Internet与WWW关系的描述，正确的是（）。【考核知识点：1-1.3名词-Internet与WWW】",
+      "content": "下列关于Internet与WWW关系的描述，正确的是（）。【考核知识点：1-1.3名词-Internet与WWW】",
+      "title": "项目1【考核知识点：1-1.3名词-Internet与WWW】",
+      "options": [
+        "Internet和WWW是同一个概念",
+        "WWW是Internet的别名",
+        "Internet是基础设施，WWW是建立在Internet之上的服务",
+        "WWW是独立于Internet之外的网络"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530133",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Internet和WWW是同一个概念",
+              "WWW是Internet的别名",
+              "Internet是基础设施，WWW是建立在Internet之上的服务",
+              "WWW是独立于Internet之外的网络"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.3名词-Internet与WWW】",
+        "content": "下列关于Internet与WWW关系的描述，正确的是（）。【考核知识点：1-1.3名词-Internet与WWW】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023900557316",
+        "description": "下列关于Internet与WWW关系的描述，正确的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530134",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Web标准中，负责网页\"结构\"的技术是（）。【考核知识点：1-1.5 Web标准】",
+      "content": "Web标准中，负责网页\"结构\"的技术是（）。【考核知识点：1-1.5 Web标准】",
+      "title": "项目1【考核知识点：1-1.5 Web标准】",
+      "options": [
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Java"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530134",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CSS",
+              "HTML",
+              "JavaScript",
+              "Java"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.5 Web标准】",
+        "content": "Web标准中，负责网页\"结构\"的技术是（）。【考核知识点：1-1.5 Web标准】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023900557317",
+        "description": "Web标准中，负责网页\"结构\"的技术是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530135",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Web标准中，CSS主要负责网页的（）。【考核知识点：1-1.5 Web标准】",
+      "content": "在Web标准中，CSS主要负责网页的（）。【考核知识点：1-1.5 Web标准】",
+      "title": "项目1【考核知识点：1-1.5 Web标准】",
+      "options": [
+        "结构",
+        "行为",
+        "表现",
+        "数据"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530135",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "结构",
+              "行为",
+              "表现",
+              "数据"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.5 Web标准】",
+        "content": "在Web标准中，CSS主要负责网页的（）。【考核知识点：1-1.5 Web标准】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751616",
+        "description": "在Web标准中，CSS主要负责网页的（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530136",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于静态网页的描述，正确的是（）。【考核知识点：1-1.4静态网页与动态网页】",
+      "content": "关于静态网页的描述，正确的是（）。【考核知识点：1-1.4静态网页与动态网页】",
+      "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+      "options": [
+        "网页内容固定，修改源文件才能改变",
+        "网页内容会随时间自动变化",
+        "静态网页必须连接数据库",
+        "静态网页使用JavaScript即可"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530136",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "网页内容固定，修改源文件才能改变",
+              "网页内容会随时间自动变化",
+              "静态网页必须连接数据库",
+              "静态网页使用JavaScript即可"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+        "content": "关于静态网页的描述，正确的是（）。【考核知识点：1-1.4静态网页与动态网页】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751617",
+        "description": "关于静态网页的描述，正确的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530137",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列关于动态网页的描述，正确的是（）。【考核知识点：1-1.4静态网页与动态网页】",
+      "content": "下列关于动态网页的描述，正确的是（）。【考核知识点：1-1.4静态网页与动态网页】",
+      "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+      "options": [
+        "网页中含有动画就是动态网页",
+        "动态网页只能在客户端运行",
+        "动态网页就是网页内容会动",
+        "动态网页能与服务器数据库进行实时数据交换"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530137",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "网页中含有动画就是动态网页",
+              "动态网页只能在客户端运行",
+              "动态网页就是网页内容会动",
+              "动态网页能与服务器数据库进行实时数据交换"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+        "content": "下列关于动态网页的描述，正确的是（）。【考核知识点：1-1.4静态网页与动态网页】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751618",
+        "description": "下列关于动态网页的描述，正确的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530138",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列哪个不是目前主流的浏览器？（）【考核知识点：1-2.4常用浏览器】",
+      "content": "下列哪个不是目前主流的浏览器？（）【考核知识点：1-2.4常用浏览器】",
+      "title": "项目1【考核知识点：1-2.4常用浏览器】",
+      "options": [
+        "Edge",
+        "Chrome",
+        "PowerPoint",
+        "Firefox"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530138",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Edge",
+              "Chrome",
+              "PowerPoint",
+              "Firefox"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.4常用浏览器】",
+        "content": "下列哪个不是目前主流的浏览器？（）【考核知识点：1-2.4常用浏览器】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751619",
+        "description": "下列哪个不是目前主流的浏览器？（）",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530139",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Chrome浏览器使用的渲染引擎是（）。【考核知识点：1-2.5浏览器内核】",
+      "content": "Chrome浏览器使用的渲染引擎是（）。【考核知识点：1-2.5浏览器内核】",
+      "title": "项目1【考核知识点：1-2.5浏览器内核】",
+      "options": [
+        "Trident",
+        "Gecko",
+        "WebKit",
+        "Blink"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530139",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Trident",
+              "Gecko",
+              "WebKit",
+              "Blink"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.5浏览器内核】",
+        "content": "Chrome浏览器使用的渲染引擎是（）。【考核知识点：1-2.5浏览器内核】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751620",
+        "description": "Chrome浏览器使用的渲染引擎是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530140",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Firefox浏览器使用的渲染引擎是（）。【考核知识点：1-2.5浏览器内核】",
+      "content": "Firefox浏览器使用的渲染引擎是（）。【考核知识点：1-2.5浏览器内核】",
+      "title": "项目1【考核知识点：1-2.5浏览器内核】",
+      "options": [
+        "Trident",
+        "Gecko",
+        "WebKit",
+        "Blink"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530140",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Trident",
+              "Gecko",
+              "WebKit",
+              "Blink"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.5浏览器内核】",
+        "content": "Firefox浏览器使用的渲染引擎是（）。【考核知识点：1-2.5浏览器内核】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751621",
+        "description": "Firefox浏览器使用的渲染引擎是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530141",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在HTML文件中输入\"!\"后按Tab键，VS Code会自动展开成（）。【考核知识点：1-3.3 Emmet-基础缩写】",
+      "content": "在HTML文件中输入\"!\"后按Tab键，VS Code会自动展开成（）。【考核知识点：1-3.3 Emmet-基础缩写】",
+      "title": "项目1【考核知识点：1-3.3 Emmet-基础缩写】",
+      "options": [
+        "一个div标签",
+        "HTML5文档基本骨架",
+        "一个空行",
+        "一段注释"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530141",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "一个div标签",
+              "HTML5文档基本骨架",
+              "一个空行",
+              "一段注释"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-3.3 Emmet-基础缩写】",
+        "content": "在HTML文件中输入\"!\"后按Tab键，VS Code会自动展开成（）。【考核知识点：1-3.3 Emmet-基础缩写】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751622",
+        "description": "在HTML文件中输入\"!\"后按Tab键，VS Code会自动展开成（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530142",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Emmet缩写中，表示\"子元素\"（嵌套）关系的符号是（）。【考核知识点：1-3.3 Emmet-语法符号】",
+      "content": "在Emmet缩写中，表示\"子元素\"（嵌套）关系的符号是（）。【考核知识点：1-3.3 Emmet-语法符号】",
+      "title": "项目1【考核知识点：1-3.3 Emmet-语法符号】",
+      "options": [
+        "+",
+        "*",
+        "\\>",
+        "\\#"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530142",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "+",
+              "*",
+              "\\>",
+              "\\#"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-3.3 Emmet-语法符号】",
+        "content": "在Emmet缩写中，表示\"子元素\"（嵌套）关系的符号是（）。【考核知识点：1-3.3 Emmet-语法符号】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751623",
+        "description": "在Emmet缩写中，表示\"子元素\"（嵌套）关系的符号是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530143",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，属于HTML标签语法的是（）。【考核知识点：1-2.1 HTML基础】",
+      "content": "下列选项中，属于HTML标签语法的是（）。【考核知识点：1-2.1 HTML基础】",
+      "title": "项目1【考核知识点：1-2.1 HTML基础】",
+      "options": [
+        "{body}",
+        "\\<body>",
+        "[body]",
+        "/body/"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530143",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "{body}",
+              "\\<body>",
+              "[body]",
+              "/body/"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.1 HTML基础】",
+        "content": "下列选项中，属于HTML标签语法的是（）。【考核知识点：1-2.1 HTML基础】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751624",
+        "description": "下列选项中，属于HTML标签语法的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530144",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "HTML网页文件常见的后缀名是（）。【考核知识点：1-2.1 HTML-文件扩展名】",
+      "content": "HTML网页文件常见的后缀名是（）。【考核知识点：1-2.1 HTML-文件扩展名】",
+      "title": "项目1【考核知识点：1-2.1 HTML-文件扩展名】",
+      "options": [
+        ".html或.htm",
+        ".doc或.docx",
+        ".txt",
+        ".exe"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2097876212349530144",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              ".html或.htm",
+              ".doc或.docx",
+              ".txt",
+              ".exe"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.1 HTML-文件扩展名】",
+        "content": "HTML网页文件常见的后缀名是（）。【考核知识点：1-2.1 HTML-文件扩展名】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096945023904751625",
+        "description": "HTML网页文件常见的后缀名是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530145",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于网页组成元素的有（）。【考核知识点：1-1.2网页的构成】",
+      "content": "下列属于网页组成元素的有（）。【考核知识点：1-1.2网页的构成】",
+      "title": "项目1【考核知识点：1-1.2网页的构成】",
+      "options": [
+        "文字",
+        "图像",
+        "超链接",
+        "数据库表"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530145",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "文字",
+              "图像",
+              "超链接",
+              "数据库表"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.2网页的构成】",
+        "content": "下列属于网页组成元素的有（）。【考核知识点：1-1.2网页的构成】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575903178752",
+        "description": "下列属于网页组成元素的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530146",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于\"网页相关名词\"的有（）。【考核知识点：1-1.3网页相关名词】",
+      "content": "下列属于\"网页相关名词\"的有（）。【考核知识点：1-1.3网页相关名词】",
+      "title": "项目1【考核知识点：1-1.3网页相关名词】",
+      "options": [
+        "Internet",
+        "WWW",
+        "URL",
+        "W3C"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530146",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "Internet",
+              "WWW",
+              "URL",
+              "W3C"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.3网页相关名词】",
+        "content": "下列属于\"网页相关名词\"的有（）。【考核知识点：1-1.3网页相关名词】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575911567360",
+        "description": "下列属于\"网页相关名词\"的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530147",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "Web标准的三个方面包括（）。【考核知识点：1-1.5 Web标准】",
+      "content": "Web标准的三个方面包括（）。【考核知识点：1-1.5 Web标准】",
+      "title": "项目1【考核知识点：1-1.5 Web标准】",
+      "options": [
+        "结构（HTML）",
+        "表现（CSS）",
+        "行为（JavaScript）",
+        "数据库（SQL）"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530147",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "结构（HTML）",
+              "表现（CSS）",
+              "行为（JavaScript）",
+              "数据库（SQL）"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.5 Web标准】",
+        "content": "Web标准的三个方面包括（）。【考核知识点：1-1.5 Web标准】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575911567361",
+        "description": "Web标准的三个方面包括（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530148",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于HTML文件后缀名的有（）。【考核知识点：1-2.1 HTML-文件扩展名】",
+      "content": "下列属于HTML文件后缀名的有（）。【考核知识点：1-2.1 HTML-文件扩展名】",
+      "title": "项目1【考核知识点：1-2.1 HTML-文件扩展名】",
+      "options": [
+        ".html",
+        ".htm",
+        ".txt",
+        ".exe"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530148",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              ".html",
+              ".htm",
+              ".txt",
+              ".exe"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.1 HTML-文件扩展名】",
+        "content": "下列属于HTML文件后缀名的有（）。【考核知识点：1-2.1 HTML-文件扩展名】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575911567362",
+        "description": "下列属于HTML文件后缀名的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530149",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于目前主流浏览器的有（）。【考核知识点：1-2.4常用浏览器】",
+      "content": "下列属于目前主流浏览器的有（）。【考核知识点：1-2.4常用浏览器】",
+      "title": "项目1【考核知识点：1-2.4常用浏览器】",
+      "options": [
+        "Chrome",
+        "Edge",
+        "Firefox",
+        "Safari"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530149",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "Chrome",
+              "Edge",
+              "Firefox",
+              "Safari"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.4常用浏览器】",
+        "content": "下列属于目前主流浏览器的有（）。【考核知识点：1-2.4常用浏览器】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575911567363",
+        "description": "下列属于目前主流浏览器的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530150",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于浏览器内核（渲染引擎）的有（）。【考核知识点：1-2.5浏览器内核】",
+      "content": "下列属于浏览器内核（渲染引擎）的有（）。【考核知识点：1-2.5浏览器内核】",
+      "title": "项目1【考核知识点：1-2.5浏览器内核】",
+      "options": [
+        "Trident",
+        "Gecko",
+        "WebKit",
+        "Blink"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530150",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "Trident",
+              "Gecko",
+              "WebKit",
+              "Blink"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.5浏览器内核】",
+        "content": "下列属于浏览器内核（渲染引擎）的有（）。【考核知识点：1-2.5浏览器内核】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575911567364",
+        "description": "下列属于浏览器内核（渲染引擎）的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530151",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "URL的主要组成部分包括（）。【考核知识点：1-1.3名词-URL】",
+      "content": "URL的主要组成部分包括（）。【考核知识点：1-1.3名词-URL】",
+      "title": "项目1【考核知识点：1-1.3名词-URL】",
+      "options": [
+        "协议",
+        "主机名",
+        "路径",
+        "CPU型号"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530151",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "协议",
+              "主机名",
+              "路径",
+              "CPU型号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.3名词-URL】",
+        "content": "URL的主要组成部分包括（）。【考核知识点：1-1.3名词-URL】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575911567365",
+        "description": "URL的主要组成部分包括（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530152",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列关于动态网页描述正确的有（）。【考核知识点：1-1.4静态网页与动态网页】",
+      "content": "下列关于动态网页描述正确的有（）。【考核知识点：1-1.4静态网页与动态网页】",
+      "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+      "options": [
+        "内容可随时间或用户操作变化",
+        "可与服务器数据库交换数据",
+        "通常需要后端语言（PHP/Java/Python等）支持",
+        "一定是.jsp文件"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530152",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "内容可随时间或用户操作变化",
+              "可与服务器数据库交换数据",
+              "通常需要后端语言（PHP/Java/Python等）支持",
+              "一定是.jsp文件"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+        "content": "下列关于动态网页描述正确的有（）。【考核知识点：1-1.4静态网页与动态网页】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575911567366",
+        "description": "下列关于动态网页描述正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530153",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列关于静态网页描述正确的有（）。【考核知识点：1-1.4静态网页与动态网页】",
+      "content": "下列关于静态网页描述正确的有（）。【考核知识点：1-1.4静态网页与动态网页】",
+      "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+      "options": [
+        "网页内容固定",
+        "修改源文件并重新发布才能更新",
+        "必须连接数据库",
+        "必须使用JavaScript"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530153",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "网页内容固定",
+              "修改源文件并重新发布才能更新",
+              "必须连接数据库",
+              "必须使用JavaScript"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.4静态网页与动态网页】",
+        "content": "下列关于静态网页描述正确的有（）。【考核知识点：1-1.4静态网页与动态网页】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575911567367",
+        "description": "下列关于静态网页描述正确的有（）。项目1",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530154",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "Emmet缩写中，下面符号描述正确的有（）。【考核知识点：1-3.3 Emmet-语法符号】",
+      "content": "Emmet缩写中，下面符号描述正确的有（）。【考核知识点：1-3.3 Emmet-语法符号】",
+      "title": "项目1【考核知识点：1-3.3 Emmet-语法符号】",
+      "options": [
+        "\\>表示子级（嵌套）",
+        "+表示兄弟（同级）",
+        "*3表示重复3个",
+        "#表示类名（class）"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530154",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "\\>表示子级（嵌套）",
+              "+表示兄弟（同级）",
+              "*3表示重复3个",
+              "#表示类名（class）"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-3.3 Emmet-语法符号】",
+        "content": "Emmet缩写中，下面符号描述正确的有（）。【考核知识点：1-3.3 Emmet-语法符号】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575915761664",
+        "description": "Emmet缩写中，下面符号描述正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530155",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于VS Code优势的有（）。【考核知识点：1-3.2 VS Code】",
+      "content": "下列属于VS Code优势的有（）。【考核知识点：1-3.2 VS Code】",
+      "title": "项目1【考核知识点：1-3.2 VS Code】",
+      "options": [
+        "跨平台（Windows/macOS/Linux）",
+        "丰富的插件扩展",
+        "内置Git支持",
+        "内置Emmet缩写"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530155",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "跨平台（Windows/macOS/Linux）",
+              "丰富的插件扩展",
+              "内置Git支持",
+              "内置Emmet缩写"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-3.2 VS Code】",
+        "content": "下列属于VS Code优势的有（）。【考核知识点：1-3.2 VS Code】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575915761665",
+        "description": "下列属于VS Code优势的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530156",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于Web标准与浏览器兼容性的描述，正确的有（）。【考核知识点：1-1.5 Web标准/1-2.5浏览器内核】",
+      "content": "关于Web标准与浏览器兼容性的描述，正确的有（）。【考核知识点：1-1.5 Web标准/1-2.5浏览器内核】",
+      "title": "项目1【考核知识点：1-1.5 Web标准/1-2.5浏览器内核】",
+      "options": [
+        "不同浏览器内核对同一段代码的解析可能不同",
+        "按照Web标准开发可提高多浏览器一致性",
+        "Web标准由W3C等组织制定",
+        "Web标准只针对HTML标签"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530156",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "不同浏览器内核对同一段代码的解析可能不同",
+              "按照Web标准开发可提高多浏览器一致性",
+              "Web标准由W3C等组织制定",
+              "Web标准只针对HTML标签"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-1.5 Web标准/1-2.5浏览器内核】",
+        "content": "关于Web标准与浏览器兼容性的描述，正确的有（）。【考核知识点：1-1.5 Web标准/1-2.5浏览器内核】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575915761666",
+        "description": "关于Web标准与浏览器兼容性的描述，正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2097876212349530157",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于JavaScript描述正确的有（）。【考核知识点：1-2.3 JavaScript】",
+      "content": "关于JavaScript描述正确的有（）。【考核知识点：1-2.3 JavaScript】",
+      "title": "项目1【考核知识点：1-2.3 JavaScript】",
+      "options": [
+        "是一种脚本语言",
+        "可在浏览器中直接运行",
+        "主要用于实现网页交互",
+        "与Java是同一种语言的不同版本"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2097876212349530157",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "是一种脚本语言",
+              "可在浏览器中直接运行",
+              "主要用于实现网页交互",
+              "与Java是同一种语言的不同版本"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目1【考核知识点：1-2.3 JavaScript】",
+        "content": "关于JavaScript描述正确的有（）。【考核知识点：1-2.3 JavaScript】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2097876212324364288",
+        "problemId": "2096968575915761667",
+        "description": "关于JavaScript描述正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

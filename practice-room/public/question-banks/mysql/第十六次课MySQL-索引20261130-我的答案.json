@@ -1,0 +1,163 @@
+{
+  "problemSetId": "2127001730391875584",
+  "answers": [
+    {
+      "problemId": "2127001730730610688",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610689",
+      "questionNumber": 2,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610690",
+      "questionNumber": 3,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610691",
+      "questionNumber": 4,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610692",
+      "questionNumber": 5,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610693",
+      "questionNumber": 6,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610694",
+      "questionNumber": 7,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610695",
+      "questionNumber": 8,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610696",
+      "questionNumber": 9,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610697",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610698",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610699",
+      "questionNumber": 3,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610700",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610701",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610702",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610703",
+      "questionNumber": 7,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610704",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "index",
+        "on",
+        "students"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127001730730610705",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "create",
+        "ix_cs",
+        "students(class,sdept)"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127002652677382144",
+      "questionNumber": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "alter",
+        "add",
+        "index",
+        "cname"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003113027309568",
+      "questionNumber": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "drop index",
+        ";",
+        "teachers",
+        "ix_tname"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    }
+  ]
+}

@@ -1,0 +1,1578 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业4",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业4",
+  "problemSetId": "2103814750050508800",
+  "examId": "2105201042768384000",
+  "source": "https://pintia.cn/problem-sets/2103814750050508800",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:20.848Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 27,
+      "totalScore": 81
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 3,
+      "totalScore": 19
+    }
+  },
+  "questions": [
+    {
+      "id": "2103815555000360960",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列对奇偶校验的描述中，正确的描述是___。 @[](2) A. 奇偶校验均可以检测到偶数个数据位出错，也可以定位出错 B. 奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位 C. 奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位 D. 奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位",
+      "content": "下列对奇偶校验的描述中，正确的描述是___。   @[](2)\n\nA. 奇偶校验均可以检测到偶数个数据位出错，也可以定位出错\nB. 奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位\nC. 奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位\nD. 奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位",
+      "title": "下列对奇偶校验的描述中，正确的描述是___。   ",
+      "options": [
+        "奇偶校验均可以检测到偶数个数据位出错，也可以定位出错",
+        "奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位",
+        "奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位",
+        "奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103815555000360960",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "奇偶校验均可以检测到偶数个数据位出错，也可以定位出错",
+              "奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位",
+              "奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位",
+              "奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列对奇偶校验的描述中，正确的描述是___。   ",
+        "content": "下列对奇偶校验的描述中，正确的描述是___。   @[](2)\n\nA. 奇偶校验均可以检测到偶数个数据位出错，也可以定位出错\nB. 奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位\nC. 奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位\nD. 奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "文世挺",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1264435670593921024",
+        "description": "下列对奇偶校验的描述中，正确的描述是___。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103815555000360961",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在定点二进制运算器中，减法运算一般通过( )来实现。",
+      "content": "在定点二进制运算器中，减法运算一般通过(       )来实现。",
+      "title": "在定点二进制运算器中，减法运算一般通过(       )来实现。",
+      "options": [
+        "原码运算的二进制减法器",
+        "补码运算的二进制减法器",
+        "反码运算的二进制加法器",
+        "补码运算的二进制加法器"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103815555000360961",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码运算的二进制减法器",
+              "补码运算的二进制减法器",
+              "反码运算的二进制加法器",
+              "补码运算的二进制加法器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在定点二进制运算器中，减法运算一般通过(       )来实现。",
+        "content": "在定点二进制运算器中，减法运算一般通过(       )来实现。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1389593046661033984",
+        "description": "在定点二进制运算器中，减法运算一般通过(       )来实现。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103815555000360962",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列关于补码机器数的描述中错误的是（ ）",
+      "content": "下列关于补码机器数的描述中错误的是（ ）",
+      "title": "下列关于补码机器数的描述中错误的是（ ）",
+      "options": [
+        "数的符号用0和1表示",
+        "加法和减法按模进行运算",
+        "数值“0”的表示唯一",
+        "不可能出现一个数的补码与其原码相同"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103815555000360962",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数的符号用0和1表示",
+              "加法和减法按模进行运算",
+              "数值“0”的表示唯一",
+              "不可能出现一个数的补码与其原码相同"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列关于补码机器数的描述中错误的是（ ）",
+        "content": "下列关于补码机器数的描述中错误的是（ ）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1389789283498684416",
+        "description": "下列关于补码机器数的描述中错误的是（ ）",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103815555000360963",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设计算机字长为 8位 ，两个十进制数 X = -97 ， Y = 63, [x]补 - [y]补 的结果为 （ ）",
+      "content": "设计算机字长为 8位 ，两个十进制数 X = -97 ，  Y = 63,  [x]补 - [y]补 的结果为 （      ）",
+      "title": "设计算机字长为 8位 ，两个十进制数 X = -97 ，  Y = 63,  [x]补 - [y]补 的结果为 （      ）",
+      "options": [
+        "01100000",
+        "11011110",
+        "负溢出",
+        "正溢出"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103815555000360963",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "01100000",
+              "11011110",
+              "负溢出",
+              "正溢出"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设计算机字长为 8位 ，两个十进制数 X = -97 ，  Y = 63,  [x]补 - [y]补 的结果为 （      ）",
+        "content": "设计算机字长为 8位 ，两个十进制数 X = -97 ，  Y = 63,  [x]补 - [y]补 的结果为 （      ）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1389789791215038464",
+        "description": "设计算机字长为 8位 ，两个十进制数 X = -97 ，  Y = 63,  [x]补 - [y]补 的结果为 （      ）",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103815555000360964",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若采用双符号位补码运算，运算结果的符号位为10，则（ ）。",
+      "content": "若采用双符号位补码运算，运算结果的符号位为10，则（ ）。",
+      "title": "若采用双符号位补码运算，运算结果的符号位为10，则 ____ 。",
+      "options": [
+        "产生了负溢出（下溢）",
+        "产生了正溢出（上溢）",
+        "运算结果正确，为负数",
+        "运算结果正确，为正数"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103815555000360964",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "产生了负溢出（下溢）",
+              "产生了正溢出（上溢）",
+              "运算结果正确，为负数",
+              "运算结果正确，为正数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若采用双符号位补码运算，运算结果的符号位为10，则 ____ 。",
+        "content": "若采用双符号位补码运算，运算结果的符号位为10，则（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1837398473667293184",
+        "description": "若采用双符号位补码运算，运算结果的符号位为10，则（ ）。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103815555000360965",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+      "content": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+      "title": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+      "options": [
+        "-127 ～ 127；",
+        "-128 ～ +128；",
+        "-128 ～ +127；",
+        "-128 ～ +128。"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103815555000360965",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "-127 ～ 127；",
+              "-128 ～ +128；",
+              "-128 ～ +127；",
+              "-128 ～ +128。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+        "content": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1837398473684070401",
+        "description": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103815555004555264",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当定点运算发生溢出时，应______ 。",
+      "content": "当定点运算发生溢出时，应______ 。",
+      "title": "当定点运算发生溢出时，应______ 。",
+      "options": [
+        "向左规格化；",
+        "向右规格化；",
+        "发出出错信息；",
+        "舍入处理。"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103815555004555264",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "向左规格化；",
+              "向右规格化；",
+              "发出出错信息；",
+              "舍入处理。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当定点运算发生溢出时，应______ 。",
+        "content": "当定点运算发生溢出时，应______ 。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1837398473688264705",
+        "description": "当定点运算发生溢出时，应______ 。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675600949248",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_____。 @[](2) A. 1FH、0 B. 20H、0 C. 1FH、1 D. 20H、1",
+      "content": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_____。\n@[](2)\n\nA. 1FH、0\nB. 20H、0\nC. 1FH、1\nD. 20H、1",
+      "title": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_",
+      "options": [
+        "1FH、0",
+        "20H、0",
+        "1FH、1",
+        "20H、1"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675600949248",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1FH、0",
+              "20H、0",
+              "1FH、1",
+              "20H、1"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_",
+        "content": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_____。\n@[](2)\n\nA. 1FH、0\nB. 20H、0\nC. 1FH、1\nD. 20H、1",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1289471394471657472",
+        "description": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_____。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675600949249",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下关于一位奇校验方法的描述中，正确的是（ ）。",
+      "content": "以下关于一位奇校验方法的描述中，正确的是（ ）。",
+      "title": "以下关于一位奇校验方法的描述中，正确的是（ ）。",
+      "options": [
+        "若所有的奇数位出错，可以检测出该错误",
+        "若所有的偶数位出错，可以检测出错误",
+        "若奇数个数出错，可以检测出该错误并修正",
+        "若奇数个数出错，可以检测出该错误但不能修正"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675600949249",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "若所有的奇数位出错，可以检测出该错误",
+              "若所有的偶数位出错，可以检测出错误",
+              "若奇数个数出错，可以检测出该错误并修正",
+              "若奇数个数出错，可以检测出该错误但不能修正"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下关于一位奇校验方法的描述中，正确的是（ ）。",
+        "content": "以下关于一位奇校验方法的描述中，正确的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1530222437164613632",
+        "description": "以下关于一位奇校验方法的描述中，正确的是（ ）。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143552",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列有关溢出正确的是（ ）。",
+      "content": "下列有关溢出正确的是（  ）。",
+      "title": "下列有关溢出正确的是（  ）。",
+      "options": [
+        "溢出只可能发生在同符号数相加时",
+        "溢出只可能发生在异符号数相加时",
+        "溢出既可以发生在同符号数相加时，也可以发生在异符号数相减时",
+        "溢出只可能发生在同符号相减时"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143552",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "溢出只可能发生在同符号数相加时",
+              "溢出只可能发生在异符号数相加时",
+              "溢出既可以发生在同符号数相加时，也可以发生在异符号数相减时",
+              "溢出只可能发生在同符号相减时"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列有关溢出正确的是（  ）。",
+        "content": "下列有关溢出正确的是（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1530223776523341827",
+        "description": "下列有关溢出正确的是（  ）。",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143553",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "已知x=-0.10111和y=-0.11000，用变形补码计算x+y，并判断溢出结果正确的是（ ）。",
+      "content": "已知x=-0.10111和y=-0.11000，用变形补码计算x+y，并判断溢出结果正确的是（  ）。",
+      "title": "已知x=-0.10111和y=-0.11000，用变形补码计算x+y，并判断溢出结果正确的是（  ）。",
+      "options": [
+        "10.10001，不溢出",
+        "10.10001，溢出",
+        "00.10001，不溢出",
+        "00.10001，溢出"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143553",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "10.10001，不溢出",
+              "10.10001，溢出",
+              "00.10001，不溢出",
+              "00.10001，溢出"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "已知x=-0.10111和y=-0.11000，用变形补码计算x+y，并判断溢出结果正确的是（  ）。",
+        "content": "已知x=-0.10111和y=-0.11000，用变形补码计算x+y，并判断溢出结果正确的是（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1530223968878313472",
+        "description": "已知x=-0.10111和y=-0.11000，用变形补码计算x+y，并判断溢出结果正确的是（  ）。",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143554",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+      "content": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+      "title": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+      "options": [
+        "运算结果为负，其绝对值超过机器所能表示的范围。",
+        "运算结果为正，其绝对值超过机器所能表示的范围。",
+        "运算结果小于机器所能表示的最小正数。",
+        "运算结果的最低有效位产生的错误。"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143554",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "运算结果为负，其绝对值超过机器所能表示的范围。",
+              "运算结果为正，其绝对值超过机器所能表示的范围。",
+              "运算结果小于机器所能表示的最小正数。",
+              "运算结果的最低有效位产生的错误。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+        "content": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1530223968890896384",
+        "description": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143555",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "如果x=103，y=-25，结果采用8位定点补码表示，下列会发生溢出的是（ ）。",
+      "content": "如果x=103，y=-25，结果采用8位定点补码表示，下列会发生溢出的是（ ）。",
+      "title": "如果x=103，y=-25，结果采用8位定点补码表示，下列会发生溢出的是（ ）。",
+      "options": [
+        "x+y",
+        "-x+y",
+        "x-y",
+        "-x-y"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143555",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "x+y",
+              "-x+y",
+              "x-y",
+              "-x-y"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "如果x=103，y=-25，结果采用8位定点补码表示，下列会发生溢出的是（ ）。",
+        "content": "如果x=103，y=-25，结果采用8位定点补码表示，下列会发生溢出的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1530224263033241600",
+        "description": "如果x=103，y=-25，结果采用8位定点补码表示，下列会发生溢出的是（ ）。",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143556",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若用双符号位，则发生正溢的特征是：双符号位为",
+      "content": "若用双符号位，则发生正溢的特征是：双符号位为",
+      "title": "若用双符号位，则发生正溢的特征是：双符号位为",
+      "options": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143556",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "00",
+              "01",
+              "10",
+              "11"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若用双符号位，则发生正溢的特征是：双符号位为",
+        "content": "若用双符号位，则发生正溢的特征是：双符号位为",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1712640279307059200",
+        "description": "若用双符号位，则发生正溢的特征是：双符号位为",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143557",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "补码加法运算是指",
+      "content": "补码加法运算是指",
+      "title": "补码加法运算是指",
+      "options": [
+        "操作数用补码表示，连同符号位一起相加",
+        "操作数用补码表示，根据符号位决定实际操作",
+        "将操作数转化为原码后再相加",
+        "取操作数绝对值直接相加，符号位单独处理"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143557",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "操作数用补码表示，连同符号位一起相加",
+              "操作数用补码表示，根据符号位决定实际操作",
+              "将操作数转化为原码后再相加",
+              "取操作数绝对值直接相加，符号位单独处理"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "补码加法运算是指",
+        "content": "补码加法运算是指",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1712640688675323904",
+        "description": "补码加法运算是指",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143558",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "定点数补码加法具有两个特点：一是符号位（）；二是相加后最高位的进位要舍去",
+      "content": "定点数补码加法具有两个特点：一是符号位（）；二是相加后最高位的进位要舍去",
+      "title": "定点数补码加法具有两个特点：一是符号位 ____ ；二是相加后最高位的进位要舍去",
+      "options": [
+        "与数值位分别进行运算",
+        "与数值为一起参与运算",
+        "要舍去",
+        "表示溢出"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143558",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "与数值位分别进行运算",
+              "与数值为一起参与运算",
+              "要舍去",
+              "表示溢出"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "定点数补码加法具有两个特点：一是符号位 ____ ；二是相加后最高位的进位要舍去",
+        "content": "定点数补码加法具有两个特点：一是符号位（）；二是相加后最高位的进位要舍去",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1712660474905968640",
+        "description": "定点数补码加法具有两个特点：一是符号位（）；二是相加后最高位的进位要舍去",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143559",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+      "content": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+      "title": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+      "options": [
+        "也可能产生溢出",
+        "会产生溢出",
+        "一定不会产生溢出",
+        "不一定会产生溢出"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143559",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "也可能产生溢出",
+              "会产生溢出",
+              "一定不会产生溢出",
+              "不一定会产生溢出"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+        "content": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1712662758863880192",
+        "description": "两个补码数相加只有在最高位相同时会有可能产生溢出，在最高位不同时",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143560",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机系统中采用补码运算的目的是为了",
+      "content": "计算机系统中采用补码运算的目的是为了",
+      "title": "计算机系统中采用补码运算的目的是为了",
+      "options": [
+        "与手工运算方式保持一致",
+        "提高运算速度",
+        "简化计算机的设计",
+        "提高运算的精度"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143560",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "与手工运算方式保持一致",
+              "提高运算速度",
+              "简化计算机的设计",
+              "提高运算的精度"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机系统中采用补码运算的目的是为了",
+        "content": "计算机系统中采用补码运算的目的是为了",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1712665512067960832",
+        "description": "计算机系统中采用补码运算的目的是为了",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143561",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在定点运算中，无论采用双符号还是单符号，必须有（），它一般用（）来实现。",
+      "content": "在定点运算中，无论采用双符号还是单符号，必须有（），它一般用（）来实现。",
+      "title": "在定点运算中，无论采用双符号还是单符号，必须有（），它一般用 ____ 来实现。",
+      "options": [
+        "译码电路，与非门",
+        "编码电路，或非门",
+        "溢出判断电路，异或门",
+        "移位电路，与或非门"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143561",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "译码电路，与非门",
+              "编码电路，或非门",
+              "溢出判断电路，异或门",
+              "移位电路，与或非门"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在定点运算中，无论采用双符号还是单符号，必须有（），它一般用 ____ 来实现。",
+        "content": "在定点运算中，无论采用双符号还是单符号，必须有（），它一般用（）来实现。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1712667095279296512",
+        "description": "在定点运算中，无论采用双符号还是单符号，必须有（），它一般用（）来实现。",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143562",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在定点数运算中产生溢出的原因是（）",
+      "content": "在定点数运算中产生溢出的原因是（）",
+      "title": "在定点数运算中产生溢出的原因是 ____",
+      "options": [
+        "运算过程中最高位产生了进位或借位",
+        "参加运算的操作数超过了机器的表示范围",
+        "运算的结果的操作数超过了机器的表示范围",
+        "寄存器的位数太少，不得不舍弃最低有效位"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143562",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "运算过程中最高位产生了进位或借位",
+              "参加运算的操作数超过了机器的表示范围",
+              "运算的结果的操作数超过了机器的表示范围",
+              "寄存器的位数太少，不得不舍弃最低有效位"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在定点数运算中产生溢出的原因是 ____",
+        "content": "在定点数运算中产生溢出的原因是（）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1712667633022631936",
+        "description": "在定点数运算中产生溢出的原因是（）",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143563",
+      "number": 21,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "浮点数的表示范围和精度取决于。",
+      "content": "浮点数的表示范围和精度取决于。",
+      "title": "浮点数的表示范围和精度取决于。",
+      "options": [
+        "阶码的位数和尾数的位数",
+        "阶码采用的机器码和尾数的位数",
+        "阶码采用的机器码和尾数采用的机器码",
+        "阶码的位数和尾数采用的机器码"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143563",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "阶码的位数和尾数的位数",
+              "阶码采用的机器码和尾数的位数",
+              "阶码采用的机器码和尾数采用的机器码",
+              "阶码的位数和尾数采用的机器码"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "浮点数的表示范围和精度取决于。",
+        "content": "浮点数的表示范围和精度取决于。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1837398473579212800",
+        "description": "浮点数的表示范围和精度取决于。",
+        "problemPoolIndex": 21,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143564",
+      "number": 22,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "假定下列字符码中有奇偶校验位，但没有数据错误，采用偶校验的字符码是。",
+      "content": "假定下列字符码中有奇偶校验位，但没有数据错误，采用偶校验的字符码是。",
+      "title": "假定下列字符码中有奇偶校验位，但没有数据错误，采用偶校验的字符码是。",
+      "options": [
+        "11001011",
+        "11010110",
+        "11000001",
+        "11001001"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143564",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "11001011",
+              "11010110",
+              "11000001",
+              "11001001"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "假定下列字符码中有奇偶校验位，但没有数据错误，采用偶校验的字符码是。",
+        "content": "假定下列字符码中有奇偶校验位，但没有数据错误，采用偶校验的字符码是。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1837398473646321665",
+        "description": "假定下列字符码中有奇偶校验位，但没有数据错误，采用偶校验的字符码是。",
+        "problemPoolIndex": 22,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103816675605143565",
+      "number": 23,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在整数定点机中，下述第_____种说法是正确的¬。",
+      "content": "在整数定点机中，下述第_____种说法是正确的¬。",
+      "title": "在整数定点机中，下述第_____种说法是正确的¬。",
+      "options": [
+        "原码和反码不能表示 -1，补码可以表示 -1；",
+        "三种机器数均可表示 -1；",
+        "三种机器数均可表示 -1，且三种机器数的表示范围相同；",
+        "三种机器数均不可表示 -1。"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103816675605143565",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码和反码不能表示 -1，补码可以表示 -1；",
+              "三种机器数均可表示 -1；",
+              "三种机器数均可表示 -1，且三种机器数的表示范围相同；",
+              "三种机器数均不可表示 -1。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在整数定点机中，下述第_____种说法是正确的¬。",
+        "content": "在整数定点机中，下述第_____种说法是正确的¬。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1837398473696653313",
+        "description": "在整数定点机中，下述第_____种说法是正确的¬。",
+        "problemPoolIndex": 23,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103823181658525696",
+      "number": 24,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下是一些关于编码表示特点的叙述: ①零的表示是唯一的。 ②符号位可以和数值部分一起参加运算。 ③和其真值的对应关系简单、直观。 ④减法可用加法来实现。 其中哪些选项是补码表示的特点? ______。 @[](2) A. 仅①和② B. 仅①和③ C. 仅①和②和③ D. 仅①和②和④",
+      "content": "以下是一些关于编码表示特点的叙述:\n①零的表示是唯一的。\n②符号位可以和数值部分一起参加运算。\n③和其真值的对应关系简单、直观。\n④减法可用加法来实现。\n其中哪些选项是补码表示的特点? ______。\n@[](2)\n\nA. 仅①和②\nB. 仅①和③\nC. 仅①和②和③\nD. 仅①和②和④",
+      "title": "以下是一些关于编码表示特点的叙述:",
+      "options": [
+        "仅①和②",
+        "仅①和③",
+        "仅①和②和③",
+        "仅①和②和④"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103823181658525696",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "仅①和②",
+              "仅①和③",
+              "仅①和②和③",
+              "仅①和②和④"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下是一些关于编码表示特点的叙述:",
+        "content": "以下是一些关于编码表示特点的叙述:\n①零的表示是唯一的。\n②符号位可以和数值部分一起参加运算。\n③和其真值的对应关系简单、直观。\n④减法可用加法来实现。\n其中哪些选项是补码表示的特点? ______。\n@[](2)\n\nA. 仅①和②\nB. 仅①和③\nC. 仅①和②和③\nD. 仅①和②和④",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1289116654881652736",
+        "description": "以下是一些关于编码表示特点的叙述:\n①零的表示是唯一的。\n②符号位可以和数值部分一起参加运算。\n③和其真值的对应关系简单、直观。\n④减法可用加法来实现。\n其中哪些选项是补码表示的特点? ______。",
+        "problemPoolIndex": 24,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103823181658525697",
+      "number": 25,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。 若要进行11 - 4的操作，可转换为11 + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。 @[](2) A. 0 1011 + 1 0100 = 1 1111； B. 0 1011 + 1 0100 = 0 0111； C. 0 1011 + 1 1100 = 0 0111； D. 0 1011 + 1 1011 = 0 0110",
+      "content": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。\n若要进行11 - 4的操作，可转换为11 + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。\n@[](2)\n\nA.  0 1011 + 1 0100 = 1 1111；\nB. 0 1011 + 1 0100 = 0 0111；\nC. 0 1011 + 1 1100 = 0 0111；\nD. 0 1011 + 1 1011 = 0 0110",
+      "title": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。",
+      "options": [
+        "0 1011 + 1 0100 = 1 1111；",
+        "0 1011 + 1 0100 = 0 0111；",
+        "0 1011 + 1 1100 = 0 0111；",
+        "0 1011 + 1 1011 = 0 0110"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103823181658525697",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              " 0 1011 + 1 0100 = 1 1111；",
+              "0 1011 + 1 0100 = 0 0111；",
+              "0 1011 + 1 1100 = 0 0111；",
+              "0 1011 + 1 1011 = 0 0110"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。",
+        "content": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。\n若要进行11 - 4的操作，可转换为11 + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。\n@[](2)\n\nA.  0 1011 + 1 0100 = 1 1111；\nB. 0 1011 + 1 0100 = 0 0111；\nC. 0 1011 + 1 1100 = 0 0111；\nD. 0 1011 + 1 1011 = 0 0110",
+        "type": "MULTIPLE_CHOICE",
+        "author": "杨红梅",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1302826581131612160",
+        "description": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。\n若要进行11 - 4的操作，可转换为11 + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。",
+        "problemPoolIndex": 25,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103823181658525698",
+      "number": 26,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。 若要进行-7 - 4的操作，可转换为(-7) + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。 @[](2) A. 1 0111 + 1 0100 = 1 1011； B. 1 1011 + 1 1100 = 1 0111； C. 1 1001 + 1 1100 = 1 0101； D. 0 1011 + 1 1011 = 0 0110",
+      "content": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。\n若要进行-7 - 4的操作，可转换为(-7) + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。\n@[](2)\n\nA. 1 0111 + 1 0100 = 1 1011；\nB. 1 1011 + 1 1100 = 1 0111；\nC.  1 1001 + 1 1100 = 1 0101；\nD. 0 1011 + 1 1011 = 0 0110",
+      "title": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。",
+      "options": [
+        "1 0111 + 1 0100 = 1 1011；",
+        "1 1011 + 1 1100 = 1 0111；",
+        "1 1001 + 1 1100 = 1 0101；",
+        "0 1011 + 1 1011 = 0 0110"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103823181658525698",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1 0111 + 1 0100 = 1 1011；",
+              "1 1011 + 1 1100 = 1 0111；",
+              " 1 1001 + 1 1100 = 1 0101；",
+              "0 1011 + 1 1011 = 0 0110"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。",
+        "content": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。\n若要进行-7 - 4的操作，可转换为(-7) + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。\n@[](2)\n\nA. 1 0111 + 1 0100 = 1 1011；\nB. 1 1011 + 1 1100 = 1 0111；\nC.  1 1001 + 1 1100 = 1 0101；\nD. 0 1011 + 1 1011 = 0 0110",
+        "type": "MULTIPLE_CHOICE",
+        "author": "杨红梅",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1302826799889731584",
+        "description": "若用5位0，1表示一个二进制数，其中1位即最高位为符号位，其余5位为数值位。\n若要进行-7 - 4的操作，可转换为(-7) + (-4)的操作，采用补码进行运算，下列运算式及结果正确的是________。",
+        "problemPoolIndex": 26,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103823181658525699",
+      "number": 27,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "32 位补码所能表示的整数范围是：",
+      "content": "32 位补码所能表示的整数范围是：",
+      "title": "32位补码所能表示的整数范围是",
+      "options": [
+        "$$-2^{32}$$ ~ $$2^{31}-1$$",
+        "$$-2^{31}$$ ~ $$2^{31}-1$$",
+        "$$-2^{32}$$ ~ $$2^{32}-1$$",
+        "$$-2^{31}$$ ~ $$2^{32}-1$$"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2103823181658525699",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "$$-2^{32}$$ ~ $$2^{31}-1$$",
+              "$$-2^{31}$$ ~ $$2^{31}-1$$",
+              "$$-2^{32}$$ ~ $$2^{32}-1$$",
+              "$$-2^{31}$$ ~ $$2^{32}-1$$"
+            ],
+            "maxDisplayChoicesPerLine": 2
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "32位补码所能表示的整数范围是",
+        "content": " 32 位补码所能表示的整数范围是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "考研真题",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1483726107403358208",
+        "description": " 32 位补码所能表示的整数范围是：",
+        "problemPoolIndex": 27,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103820707421806592",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "在 8 位的计算机上，整数 108 的补码为 ，整数 -108 的补码为 。 --- 注：请填8位二进制补码。 填空位置：________、________",
+      "content": "在 8 位的计算机上，整数 108 的补码为 ，整数 -108 的补码为 。\n\n---\n\n注：请填8位二进制补码。\n\n填空位置：________、________",
+      "title": "符号整数的补码(2空)",
+      "options": [],
+      "images": [],
+      "score": 6,
+      "apiData": {
+        "id": "2103820707421806592",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 23,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 37,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "符号整数的补码(2空)",
+        "content": "在 8 位的计算机上，整数 108 的补码为 ，整数 -108 的补码为 。\n\n---\n\n注：请填8位二进制补码。\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "李祥",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1088230575639822336",
+        "description": "在 8 位的计算机上，整数 108 的补码为 ，整数 -108 的补码为 。\n\n---\n\n注：请填8位二进制补码。\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "135",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103820707421806593",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "在 8 位的计算机上，补码 00000000 表示的符号整数为 ，补码 10000000 表示的符号整数为 。 --- 注：请填十进制整数。 填空位置：________、________",
+      "content": "在 8 位的计算机上，补码 00000000 表示的符号整数为 ，补码 10000000 表示的符号整数为 。\n\n---\n\n注：请填十进制整数。\n\n填空位置：________、________",
+      "title": "补码表示的符号整数(2空)",
+      "options": [],
+      "images": [],
+      "score": 7,
+      "apiData": {
+        "id": "2103820707421806593",
+        "label": "",
+        "score": 7,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              4
+            ],
+            "blankLength": 4,
+            "blanks": [
+              {
+                "index": 32,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 54,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "补码表示的符号整数(2空)",
+        "content": "在 8 位的计算机上，补码 00000000 表示的符号整数为 ，补码 10000000 表示的符号整数为 。\n\n---\n\n注：请填十进制整数。\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "李祥",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1088230815973441536",
+        "description": "在 8 位的计算机上，补码 00000000 表示的符号整数为 ，补码 10000000 表示的符号整数为 。\n\n---\n\n注：请填十进制整数。\n",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "135",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2103820707421806594",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "在 8 位的计算机上，整数 45 的补码为 ，整数 -45 的补码为 。 --- 注：请填8位二进制补码。 填空位置：________、________",
+      "content": "在 8 位的计算机上，整数 45 的补码为 ，整数 -45 的补码为 。\n\n---\n\n注：请填8位二进制补码。\n\n填空位置：________、________",
+      "title": "符号整数的补码(2空)",
+      "options": [],
+      "images": [],
+      "score": 6,
+      "apiData": {
+        "id": "2103820707421806594",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 22,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 35,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "符号整数的补码(2空)",
+        "content": "在 8 位的计算机上，整数 45 的补码为 ，整数 -45 的补码为 。\n\n---\n\n注：请填8位二进制补码。\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "李祥",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2103814750050508800",
+        "problemId": "1345849064343732224",
+        "description": "在 8 位的计算机上，整数 45 的补码为 ，整数 -45 的补码为 。\n\n---\n\n注：请填8位二进制补码。\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "135",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

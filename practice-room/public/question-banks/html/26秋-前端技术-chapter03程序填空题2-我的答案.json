@@ -1,0 +1,25 @@
+{
+  "problemSetId": "2112925347820392448",
+  "answers": [
+    {
+      "problemId": "2112925433119940608",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "602px",
+        "auto",
+        "line-height",
+        "2em",
+        "underline",
+        "center",
+        "bold",
+        "italic",
+        "14px",
+        "bestseller",
+        "em",
+        "em"
+      ],
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

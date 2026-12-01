@@ -1,0 +1,1037 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业8",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业8",
+  "problemSetId": "2114693947850129408",
+  "examId": "2115407615651188736",
+  "source": "https://pintia.cn/problem-sets/2114693947850129408",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:16.045Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 20,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2114694855392657408",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "如果一个被访问的存储单元，很快会再次被访问，这种局部性是（ ） @[](2) A. 时间局部性 B. 空间局部性 C. 数据局部性 D. 程序局部性",
+      "content": "如果一个被访问的存储单元，很快会再次被访问，这种局部性是（   ）   @[](2)\n\nA. 时间局部性\nB. 空间局部性\nC. 数据局部性\nD. 程序局部性",
+      "title": "如果一个被访问的存储单元，很快会再次被访问，这种局部性是（   ）   ",
+      "options": [
+        "时间局部性",
+        "空间局部性",
+        "数据局部性",
+        "程序局部性"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855392657408",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "时间局部性",
+              "空间局部性",
+              "数据局部性",
+              "程序局部性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "如果一个被访问的存储单元，很快会再次被访问，这种局部性是（   ）   ",
+        "content": "如果一个被访问的存储单元，很快会再次被访问，这种局部性是（   ）   @[](2)\n\nA. 时间局部性\nB. 空间局部性\nC. 数据局部性\nD. 程序局部性\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264723568861995008",
+        "description": "如果一个被访问的存储单元，很快会再次被访问，这种局部性是（   ）",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855392657409",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （ ）",
+      "content": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+      "title": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+      "options": [
+        "全相联映射方式下，将地址划分为主存块地址和块内偏移地址两部分",
+        "直接相联映射方式下，根据Cache大小将地址划分为标记（Tag）、索引(Index)和块内偏移地址三部分。其中Index指向Cache特定行位置",
+        "组相联映射方式下，根据Cache 分组数大小将地址划分为标记（Tag）、索引(Index)和块内偏移地址三部分。其中Index指向Cache特定组位置",
+        "K路组相联是指Cache被分成K组"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855392657409",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "全相联映射方式下，将地址划分为主存块地址和块内偏移地址两部分",
+              "直接相联映射方式下，根据Cache大小将地址划分为标记（Tag）、索引(Index)和块内偏移地址三部分。其中Index指向Cache特定行位置",
+              "组相联映射方式下，根据Cache 分组数大小将地址划分为标记（Tag）、索引(Index)和块内偏移地址三部分。其中Index指向Cache特定组位置",
+              "K路组相联是指Cache被分成K组"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+        "content": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264733438789115904",
+        "description": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855392657410",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "相联存储器是一种按内容访问的存储器,这里的\"内容\"是指 （ ） @[](2) A. 所访问的数据 B. 主存地址 C. 从主存地址中分离出的标记(Tag) D. 从主存地址中分离出来的索引(Index)",
+      "content": "相联存储器是一种按内容访问的存储器,这里的\"内容\"是指 （   ）   @[](2)\n\nA. 所访问的数据\nB. 主存地址\nC. 从主存地址中分离出的标记(Tag)\nD. 从主存地址中分离出来的索引(Index)",
+      "title": "相联存储器是一种按内容访问的存储器,这里的\"内容\"是指 （   ）   ",
+      "options": [
+        "所访问的数据",
+        "主存地址",
+        "从主存地址中分离出的标记(Tag)",
+        "从主存地址中分离出来的索引(Index)"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855392657410",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "所访问的数据",
+              "主存地址",
+              "从主存地址中分离出的标记(Tag)",
+              "从主存地址中分离出来的索引(Index)"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "相联存储器是一种按内容访问的存储器,这里的\"内容\"是指 （   ）   ",
+        "content": "相联存储器是一种按内容访问的存储器,这里的\"内容\"是指 （   ）   @[](2)\n\nA. 所访问的数据\nB. 主存地址\nC. 从主存地址中分离出的标记(Tag)\nD. 从主存地址中分离出来的索引(Index)\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264737833794756608",
+        "description": "相联存储器是一种按内容访问的存储器,这里的\"内容\"是指 （   ）",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855392657411",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列关于相联存储器的描述中，正确的是 （ ） @[](2) A. 在实现技术相同的情况下，容量较小的相联存储器，速度较快 B. 相联存储器结构简单，与静态存储器的访问方式基本相同 C. 为提高查找速度，相联存储器的存储体应采用动态存储单元 D. 访问相联存储器时既需要内容，也需要地址",
+      "content": "下列关于相联存储器的描述中，正确的是 （   ）   @[](2)\n\nA. 在实现技术相同的情况下，容量较小的相联存储器，速度较快\nB. 相联存储器结构简单，与静态存储器的访问方式基本相同\nC. 为提高查找速度，相联存储器的存储体应采用动态存储单元\nD. 访问相联存储器时既需要内容，也需要地址",
+      "title": "下列关于相联存储器的描述中，正确的是 （   ）   ",
+      "options": [
+        "在实现技术相同的情况下，容量较小的相联存储器，速度较快",
+        "相联存储器结构简单，与静态存储器的访问方式基本相同",
+        "为提高查找速度，相联存储器的存储体应采用动态存储单元",
+        "访问相联存储器时既需要内容，也需要地址"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855392657411",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "在实现技术相同的情况下，容量较小的相联存储器，速度较快",
+              "相联存储器结构简单，与静态存储器的访问方式基本相同",
+              "为提高查找速度，相联存储器的存储体应采用动态存储单元",
+              "访问相联存储器时既需要内容，也需要地址"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列关于相联存储器的描述中，正确的是 （   ）   ",
+        "content": "下列关于相联存储器的描述中，正确的是 （   ）   @[](2)\n\nA. 在实现技术相同的情况下，容量较小的相联存储器，速度较快\nB. 相联存储器结构简单，与静态存储器的访问方式基本相同\nC. 为提高查找速度，相联存储器的存储体应采用动态存储单元\nD. 访问相联存储器时既需要内容，也需要地址\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264738131913302016",
+        "description": "下列关于相联存储器的描述中，正确的是 （   ）",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855392657412",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在主存块应装入到的Cache组号是（ ）（组号从0开始编号） @[](2) A. 1 B. 2 C. 4 D. 6",
+      "content": "某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在主存块应装入到的Cache组号是（    ）（组号从0开始编号）   @[](2)\n\nA. 1\nB. 2\nC. 4\nD. 6",
+      "title": "某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855392657412",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1",
+              "2",
+              "4",
+              "6"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在",
+        "content": "\n某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在主存块应装入到的Cache组号是（    ）（组号从0开始编号）   @[](2)\n\nA. 1\nB. 2\nC. 4\nD. 6\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264738920744435712",
+        "description": "\n某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在主存块应装入到的Cache组号是（    ）（组号从0开始编号）",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855396851712",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某计算机的Cache共有8块，采用直接映射，每个主存块大小为32字节（按字节编址）。主存129号单元所在主存块应装入到的Cache块号是（ ）（块号从0开始编号） @[](2) A. 1 B. 2 C. 4 D. 6",
+      "content": "某计算机的Cache共有8块，采用直接映射，每个主存块大小为32字节（按字节编址）。主存129号单元所在主存块应装入到的Cache块号是（    ）（块号从0开始编号）   @[](2)\n\nA. 1\nB. 2\nC. 4\nD. 6",
+      "title": "某计算机的Cache共有8块，采用直接映射，每个主存块大小为32字节（按字节编址）。主存129号单元所在主存块应装入到的Cach",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855396851712",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1",
+              "2",
+              "4",
+              "6"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某计算机的Cache共有8块，采用直接映射，每个主存块大小为32字节（按字节编址）。主存129号单元所在主存块应装入到的Cach",
+        "content": "某计算机的Cache共有8块，采用直接映射，每个主存块大小为32字节（按字节编址）。主存129号单元所在主存块应装入到的Cache块号是（    ）（块号从0开始编号）   @[](2)\n\nA. 1\nB. 2\nC. 4\nD. 6\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264739117226606592",
+        "description": "某计算机的Cache共有8块，采用直接映射，每个主存块大小为32字节（按字节编址）。主存129号单元所在主存块应装入到的Cache块号是（    ）（块号从0开始编号）",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855396851715",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在程序的执行过程中，Cache与主存的地址映象是由（ ） @[](2) A. 程序员调度完成 B. 操作系统完成 C. 硬件自动完成 D. 由程序员和操作系统共同协调完成",
+      "content": "在程序的执行过程中，Cache与主存的地址映象是由（     ）   @[](2)\n\nA. 程序员调度完成\nB. 操作系统完成\nC. 硬件自动完成\nD. 由程序员和操作系统共同协调完成",
+      "title": "在程序的执行过程中，Cache与主存的地址映象是由（     ）   ",
+      "options": [
+        "程序员调度完成",
+        "操作系统完成",
+        "硬件自动完成",
+        "由程序员和操作系统共同协调完成"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855396851715",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序员调度完成",
+              "操作系统完成",
+              "硬件自动完成",
+              "由程序员和操作系统共同协调完成"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在程序的执行过程中，Cache与主存的地址映象是由（     ）   ",
+        "content": "在程序的执行过程中，Cache与主存的地址映象是由（     ）   @[](2)\n\nA. 程序员调度完成\nB. 操作系统完成\nC. 硬件自动完成\nD. 由程序员和操作系统共同协调完成\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264769923500294144",
+        "description": "在程序的执行过程中，Cache与主存的地址映象是由（     ）",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855396851716",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， 则 cache的命中率是（ ） @[](2) A. 15% B. 85% C. 95% D. 90%",
+      "content": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， 则 cache的命中率是（   ）   @[](2)\n\nA. 15%\nB. 85%\nC. 95%\nD. 90%",
+      "title": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， ",
+      "options": [
+        "15%",
+        "85%",
+        "95%",
+        "90%"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855396851716",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "15%",
+              "85%",
+              "95%",
+              "90%"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， ",
+        "content": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， 则 cache的命中率是（   ）   @[](2)\n\nA. 15%\nB. 85%\nC. 95%\nD. 90%\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264770239536914432",
+        "description": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， 则 cache的命中率是（   ）",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855396851717",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在 cache的地址映射中， 若主存中的任意一块均可映射到cache内的任意一行的位置上， 则这种方法称为（ ） @[](2) A. 直接映射 B. 组相联映射 C. 全相联映射 D. 混合映射",
+      "content": "在 cache的地址映射中， 若主存中的任意一块均可映射到cache内的任意一行的位置上， 则这种方法称为（   ）   @[](2)\n\nA. 直接映射\nB. 组相联映射\nC. 全相联映射\nD. 混合映射",
+      "title": "在 cache的地址映射中， 若主存中的任意一块均可映射到cache内的任意一行的位置上， 则这种方法称为（   ）   ",
+      "options": [
+        "直接映射",
+        "组相联映射",
+        "全相联映射",
+        "混合映射"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855396851717",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "直接映射",
+              "组相联映射",
+              "全相联映射",
+              "混合映射"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在 cache的地址映射中， 若主存中的任意一块均可映射到cache内的任意一行的位置上， 则这种方法称为（   ）   ",
+        "content": "在 cache的地址映射中， 若主存中的任意一块均可映射到cache内的任意一行的位置上， 则这种方法称为（   ）   @[](2)\n\nA. 直接映射\nB. 组相联映射\nC. 全相联映射\nD. 混合映射\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264770545406533632",
+        "description": "在 cache的地址映射中， 若主存中的任意一块均可映射到cache内的任意一行的位置上， 则这种方法称为（   ）",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855396851718",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在关于主存与cache地址映射方式的叙述中正确的是（ ） @[](2) A. 全相联映射方式适用于大容量cache B. 直接映射是一对一的映射关系，组相联映射是多对一的映射关系 C. 在Cache容量相等条件下，组相联方式的命中率比直接映射方式有更高的命中率 D. 在Cache容量相等条件下，直接映射方式的命中率比组相联方式有更高的命中率",
+      "content": "在关于主存与cache地址映射方式的叙述中正确的是（   ）   @[](2)\n\nA. 全相联映射方式适用于大容量cache\nB. 直接映射是一对一的映射关系，组相联映射是多对一的映射关系\nC. 在Cache容量相等条件下，组相联方式的命中率比直接映射方式有更高的命中率\nD. 在Cache容量相等条件下，直接映射方式的命中率比组相联方式有更高的命中率",
+      "title": "在关于主存与cache地址映射方式的叙述中正确的是（   ）   ",
+      "options": [
+        "全相联映射方式适用于大容量cache",
+        "直接映射是一对一的映射关系，组相联映射是多对一的映射关系",
+        "在Cache容量相等条件下，组相联方式的命中率比直接映射方式有更高的命中率",
+        "在Cache容量相等条件下，直接映射方式的命中率比组相联方式有更高的命中率"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855396851718",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "全相联映射方式适用于大容量cache",
+              "直接映射是一对一的映射关系，组相联映射是多对一的映射关系",
+              "在Cache容量相等条件下，组相联方式的命中率比直接映射方式有更高的命中率",
+              "在Cache容量相等条件下，直接映射方式的命中率比组相联方式有更高的命中率"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在关于主存与cache地址映射方式的叙述中正确的是（   ）   ",
+        "content": "在关于主存与cache地址映射方式的叙述中正确的是（   ）   @[](2)\n\nA. 全相联映射方式适用于大容量cache\nB. 直接映射是一对一的映射关系，组相联映射是多对一的映射关系\nC. 在Cache容量相等条件下，组相联方式的命中率比直接映射方式有更高的命中率\nD. 在Cache容量相等条件下，直接映射方式的命中率比组相联方式有更高的命中率\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264775267572072448",
+        "description": "在关于主存与cache地址映射方式的叙述中正确的是（   ）",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855396851720",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列关于CaChe的说法中，正确的是（ ） @[](2) A. 如果选用最优替换算法，则CaChe的命中率可以达到100％ B. CaChe本身速度加快，比提高CaChe的访问效率更有利于提升存储器的等效访问速度 C. 采用直接映像时，CaChe无需考虑替换问题 D. CaChe的容量与主存的容量差别越大越好",
+      "content": "下列关于CaChe的说法中，正确的是（   ）   @[](2)\n\nA. 如果选用最优替换算法，则CaChe的命中率可以达到100％\nB. CaChe本身速度加快，比提高CaChe的访问效率更有利于提升存储器的等效访问速度\nC. 采用直接映像时，CaChe无需考虑替换问题\nD. CaChe的容量与主存的容量差别越大越好",
+      "title": "下列关于CaChe的说法中，正确的是（   ）   ",
+      "options": [
+        "如果选用最优替换算法，则CaChe的命中率可以达到100％",
+        "CaChe本身速度加快，比提高CaChe的访问效率更有利于提升存储器的等效访问速度",
+        "采用直接映像时，CaChe无需考虑替换问题",
+        "CaChe的容量与主存的容量差别越大越好"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855396851720",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "如果选用最优替换算法，则CaChe的命中率可以达到100％",
+              "CaChe本身速度加快，比提高CaChe的访问效率更有利于提升存储器的等效访问速度",
+              "采用直接映像时，CaChe无需考虑替换问题",
+              "CaChe的容量与主存的容量差别越大越好"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列关于CaChe的说法中，正确的是（   ）   ",
+        "content": "下列关于CaChe的说法中，正确的是（   ）   @[](2)\n\nA. 如果选用最优替换算法，则CaChe的命中率可以达到100％\nB. CaChe本身速度加快，比提高CaChe的访问效率更有利于提升存储器的等效访问速度\nC. 采用直接映像时，CaChe无需考虑替换问题\nD. CaChe的容量与主存的容量差别越大越好\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1264775840207814656",
+        "description": "下列关于CaChe的说法中，正确的是（   ）",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855401046016",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "20.相联存储器是按_______进行寻址访问的存储器。 @[](2) A. 地址指定方式 B. 内容指定方式 C. 堆栈访问方式 D. 队列访问方式",
+      "content": "20.相联存储器是按_______进行寻址访问的存储器。\n@[](2)\n\nA. 地址指定方式\nB. 内容指定方式\nC. 堆栈访问方式\nD. 队列访问方式",
+      "title": "20.相联存储器是按_______进行寻址访问的存储器。   ",
+      "options": [
+        "地址指定方式",
+        "内容指定方式",
+        "堆栈访问方式",
+        "队列访问方式"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855401046016",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "地址指定方式",
+              "内容指定方式",
+              "堆栈访问方式",
+              "队列访问方式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "20.相联存储器是按_______进行寻址访问的存储器。   ",
+        "content": "20.相联存储器是按_______进行寻址访问的存储器。\n@[](2)\n\nA. 地址指定方式\nB. 内容指定方式\nC. 堆栈访问方式\nD. 队列访问方式",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1291265599942606848",
+        "description": "20.相联存储器是按_______进行寻址访问的存储器。",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855401046017",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "27.以下哪一种情况能很好地发挥Cache 的作用?。 @[](2) A. 程序中不含有过多的I/O操作 B. 程序的大小不超过实际的内存容量 C. 程序具有较好的访问局部性 D. 程序的指令间相关度不高",
+      "content": "27.以下哪一种情况能很好地发挥Cache 的作用?。\n@[](2)\n\nA. 程序中不含有过多的I/O操作\nB. 程序的大小不超过实际的内存容量\nC. 程序具有较好的访问局部性\nD. 程序的指令间相关度不高",
+      "title": "27.以下哪一种情况能很好地发挥Cache 的作用?。  ",
+      "options": [
+        "程序中不含有过多的I/O操作",
+        "程序的大小不超过实际的内存容量",
+        "程序具有较好的访问局部性",
+        "程序的指令间相关度不高"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855401046017",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序中不含有过多的I/O操作",
+              "程序的大小不超过实际的内存容量",
+              "程序具有较好的访问局部性",
+              "程序的指令间相关度不高"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "27.以下哪一种情况能很好地发挥Cache 的作用?。  ",
+        "content": "27.以下哪一种情况能很好地发挥Cache 的作用?。\n@[](2)\n\nA. 程序中不含有过多的I/O操作\nB. 程序的大小不超过实际的内存容量\nC. 程序具有较好的访问局部性\nD. 程序的指令间相关度不高",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1291268248092213248",
+        "description": "27.以下哪一种情况能很好地发挥Cache 的作用?。",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855401046019",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某计算机的 Cache 共有 32 块，采用 8路组相联映射方式（即每组8块）。每个主存块大小为 32B，按字节编址。主存 2229 号单元所在主存块应装入到的 Cache 组号是______。",
+      "content": "某计算机的 Cache 共有 32 块，采用 8路组相联映射方式（即每组8块）。每个主存块大小为 32B，按字节编址。主存 2229 号单元所在主存块应装入到的 Cache 组号是______。",
+      "title": "某计算机的 Cache 共有 32 块，采用 8路组相联映射方式（即每组8块）。每个主存块大小为 32B，按字节编址。主存 22",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "6"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855401046019",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "0",
+              "1",
+              "4",
+              "6"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某计算机的 Cache 共有 32 块，采用 8路组相联映射方式（即每组8块）。每个主存块大小为 32B，按字节编址。主存 22",
+        "content": "某计算机的 Cache 共有 32 块，采用 8路组相联映射方式（即每组8块）。每个主存块大小为 32B，按字节编址。主存 2229 号单元所在主存块应装入到的 Cache 组号是______。 \n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1389791735669157888",
+        "description": "某计算机的 Cache 共有 32 块，采用 8路组相联映射方式（即每组8块）。每个主存块大小为 32B，按字节编址。主存 2229 号单元所在主存块应装入到的 Cache 组号是______。 \n\n",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855401046021",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "高速缓存的地址映射方式不包括（ ）。",
+      "content": "高速缓存的地址映射方式不包括（   ）。",
+      "title": "高速缓存的地址映射方式不包括（   ）。  ",
+      "options": [
+        "半相联映射",
+        "全相联映射",
+        "直接相联映射",
+        "组相联映射"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855401046021",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "半相联映射",
+              "全相联映射",
+              "直接相联映射",
+              "组相联映射"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "高速缓存的地址映射方式不包括（   ）。  ",
+        "content": "高速缓存的地址映射方式不包括（   ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1530226536207585287",
+        "description": "高速缓存的地址映射方式不包括（   ）。",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114694855401046022",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在主存和CPU之间增加cache的目的是（ ）。",
+      "content": "在主存和CPU之间增加cache的目的是（ ）。",
+      "title": "在主存和CPU之间增加cache的目的是（ ）。",
+      "options": [
+        "增加内存容量",
+        "提高内存的可靠性",
+        "解决CPU与内存之间的速度匹配问题",
+        "增加内存容量，同时加快存取速度"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114694855401046022",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "增加内存容量",
+              "提高内存的可靠性",
+              "解决CPU与内存之间的速度匹配问题",
+              "增加内存容量，同时加快存取速度"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在主存和CPU之间增加cache的目的是（ ）。",
+        "content": "在主存和CPU之间增加cache的目的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "1530226536211779585",
+        "description": "在主存和CPU之间增加cache的目的是（ ）。",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114710649316941824",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某Cache容量为16KB，块大小为32B，采用4路组相联映射，主存按字节编址。则主存地址中的“组索引”位数是（ ）。",
+      "content": "某Cache容量为16KB，块大小为32B，采用4路组相联映射，主存按字节编址。则主存地址中的“组索引”位数是（ ）。",
+      "title": "某Cache容量为16KB，块大小为32B，采用4路组相联映射，主存按字节编址。则主存地址中的“组索引”位数是 ____ 。",
+      "options": [
+        "5位",
+        "6位",
+        "7位",
+        "8位"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114710649316941824",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "5位",
+              "6位",
+              "7位",
+              "8位"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某Cache容量为16KB，块大小为32B，采用4路组相联映射，主存按字节编址。则主存地址中的“组索引”位数是 ____ 。",
+        "content": "某Cache容量为16KB，块大小为32B，采用4路组相联映射，主存按字节编址。则主存地址中的“组索引”位数是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "2114710604018458624",
+        "description": "某Cache容量为16KB，块大小为32B，采用4路组相联映射，主存按字节编址。则主存地址中的“组索引”位数是（ ）。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114710649316941825",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在直接映射Cache中，主存块号与Cache行号的关系是（ ）。",
+      "content": "在直接映射Cache中，主存块号与Cache行号的关系是（ ）。",
+      "title": "在直接映射Cache中，主存块号与Cache行号的关系是 ____ 。",
+      "options": [
+        "Cache行号 = 主存块号 mod Cache行数",
+        "Cache行号 = 主存块号 div Cache行数",
+        "Cache行号 = 主存块号 mod 块大小",
+        "Cache行号 = 主存块号"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114710649316941825",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Cache行号 = 主存块号 mod Cache行数",
+              "Cache行号 = 主存块号 div Cache行数",
+              "Cache行号 = 主存块号 mod 块大小",
+              "Cache行号 = 主存块号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在直接映射Cache中，主存块号与Cache行号的关系是 ____ 。",
+        "content": "在直接映射Cache中，主存块号与Cache行号的关系是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "2114710604026847232",
+        "description": "在直接映射Cache中，主存块号与Cache行号的关系是（ ）。",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114710649316941826",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某 Cache 容量为 16KB，块大小为 32B，采用直接映射方式，主存按字节编址。则主存地址中“索引字段”的位数是（ ）。",
+      "content": "某 Cache 容量为 16KB，块大小为 32B，采用直接映射方式，主存按字节编址。则主存地址中“索引字段”的位数是（ ）。",
+      "title": "某 Cache 容量为 16KB，块大小为 32B，采用直接映射方式，主存按字节编址。则主存地址中“索引字段”的位数是 ____",
+      "options": [
+        "8 位",
+        "9 位",
+        "10 位",
+        "11 位"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114710649316941826",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "8 位",
+              "9 位",
+              "10 位",
+              "11 位"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某 Cache 容量为 16KB，块大小为 32B，采用直接映射方式，主存按字节编址。则主存地址中“索引字段”的位数是 ____",
+        "content": "某 Cache 容量为 16KB，块大小为 32B，采用直接映射方式，主存按字节编址。则主存地址中“索引字段”的位数是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "2114710604026847233",
+        "description": "某 Cache 容量为 16KB，块大小为 32B，采用直接映射方式，主存按字节编址。则主存地址中“索引字段”的位数是（ ）。",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2114710649316941827",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某计算机主存地址为 32 位，Cache 容量为 32KB，块大小为 64B，采用全相联映射。则主存地址中 Tag 字段的位数为（ ）。",
+      "content": "某计算机主存地址为 32 位，Cache 容量为 32KB，块大小为 64B，采用全相联映射。则主存地址中 Tag 字段的位数为（ ）。",
+      "title": "某计算机主存地址为 32 位，Cache 容量为 32KB，块大小为 64B，采用全相联映射。则主存地址中 Tag 字段的位数为",
+      "options": [
+        "24 位",
+        "25 位",
+        "26 位",
+        "27 位"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2114710649316941827",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "24 位",
+              "25 位",
+              "26 位",
+              "27 位"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某计算机主存地址为 32 位，Cache 容量为 32KB，块大小为 64B，采用全相联映射。则主存地址中 Tag 字段的位数为",
+        "content": "某计算机主存地址为 32 位，Cache 容量为 32KB，块大小为 64B，采用全相联映射。则主存地址中 Tag 字段的位数为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2114693947850129408",
+        "problemId": "2114710604031041536",
+        "description": "某计算机主存地址为 32 位，Cache 容量为 32KB，块大小为 64B，采用全相联映射。则主存地址中 Tag 字段的位数为（ ）。",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

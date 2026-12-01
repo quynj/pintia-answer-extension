@@ -1,0 +1,205 @@
+{
+  "title": "26秋-前端技术-chapter03程序填空题2",
+  "problemSetName": "26秋-前端技术-chapter03程序填空题2",
+  "problemSetId": "2112925347820392448",
+  "examId": "2113099941387407360",
+  "source": "https://pintia.cn/problem-sets/2112925347820392448",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:47.797Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK_FOR_PROGRAMMING": {
+      "total": 1,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2112925433119940608",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是\"网上花店\"热卖模块与页脚模块的完整代码。热卖容器宽602px水平居中；说明文字行高30px、首行缩进2字符，其中第二段开头的提醒语句用斜体语义标签并加下划线；\"品质保障\"部分文字水平居中且加粗；\"联系我们\"部分首行缩进2字符、斜体、字号14px。\\ 页面效果图为： ![chapter03-rendering2.png](~/e78c10cd-1c63-453f-a20d-247da1d9652a.png \"chapter03-rendering2.png\")\\ 答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <style> /* 热卖容器宽度、水平居中的margin取值 */ .bestseller {width: ; margin: 0 ;} /* 说明文字行高、首行缩进值 */ .bestseller .txt {: 30px;text-indent: ;} /* 给文字添加下划线的取值 */ .bestseller .txt em {font-style: normal; text-decoration: ;} /* 文字水平居中取值、加粗取值(不设数值) */ .shouhou { width: 602px; margin: 0 auto;text-align: ; font-weight: ;} /* 斜体取值（使用字体自带的斜体字形）、页脚字号 */ .contact { width: 602px;margin: 0 auto;text-indent: 2em;font-style: ;font-size: ; } </style> <!-- 热卖模块容器的类名（含义为\"畅销/热卖\"） --> <div class=\"\"> ![](<images/bestseller1.png>) <p class=\"txt\">不同的花有不同的花语，如玫瑰代表爱情……</p> <!-- 斜体语义标签 --> <p class=\"txt\"><>送花时要考虑当地的文化背景和花的寓意。</>不同地区对同一种花可能有不同的解读。</p> </div> <div class=\"shouhou\"> <p>品质保障 | 七天无理由退换货 | 特色服务体验 | 帮助中心</p> </div> <div class=\"contact\"> <p>全国订购热线：400-000-000</p> </div> ``` 上方是一段具有两个代码填空的程序代码，点击 **\\[复制内容\\]** 按钮（所见即所得），或选中全部代码后点击 **\\[生成评测代码\\]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\\ \\[生成评测代码\\]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\\ ***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）* 填空位置：________、________、________、________、________、________、________、________、________、________、________、________",
+      "content": "下面是\"网上花店\"热卖模块与页脚模块的完整代码。热卖容器宽602px水平居中；说明文字行高30px、首行缩进2字符，其中第二段开头的提醒语句用斜体语义标签并加下划线；\"品质保障\"部分文字水平居中且加粗；\"联系我们\"部分首行缩进2字符、斜体、字号14px。\\\n页面效果图为：\n\n![chapter03-rendering2.png](~/e78c10cd-1c63-453f-a20d-247da1d9652a.png \"chapter03-rendering2.png\")\\\n答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n/* 热卖容器宽度、水平居中的margin取值 */\n.bestseller {width: ; margin: 0 ;}\n/* 说明文字行高、首行缩进值 */\n.bestseller .txt {: 30px;text-indent: ;}\n/* 给文字添加下划线的取值 */\n.bestseller .txt em {font-style: normal; text-decoration: ;}\n/* 文字水平居中取值、加粗取值(不设数值) */\n.shouhou { width: 602px; margin: 0 auto;text-align: ; font-weight: ;}\n/* 斜体取值（使用字体自带的斜体字形）、页脚字号 */\n.contact { width: 602px;margin: 0 auto;text-indent: 2em;font-style: ;font-size: ; }\n</style>\n  \n<!-- 热卖模块容器的类名（含义为\"畅销/热卖\"） -->\n<div class=\"\">\n![](<images/bestseller1.png>)\n<p class=\"txt\">不同的花有不同的花语，如玫瑰代表爱情……</p>\n<!-- 斜体语义标签 -->\n<p class=\"txt\"><>送花时要考虑当地的文化背景和花的寓意。</>不同地区对同一种花可能有不同的解读。</p>\n</div>\n<div class=\"shouhou\">\n<p>品质保障 | 七天无理由退换货 | 特色服务体验 | 帮助中心</p>\n</div>\n<div class=\"contact\">\n<p>全国订购热线：400-000-000</p>\n</div>\n```\n\n上方是一段具有两个代码填空的程序代码，点击 **\\[复制内容\\]** 按钮（所见即所得），或选中全部代码后点击 **\\[生成评测代码\\]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\\\n \\[生成评测代码\\]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\\\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n\n填空位置：________、________、________、________、________、________、________、________、________、________、________、________",
+      "title": "chapter03程序填空题2-网上花店——热卖与页脚模块（12 空）",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/e78c10cd-1c63-453f-a20d-247da1d9652a.png",
+          "markdownPath": "~/e78c10cd-1c63-453f-a20d-247da1d9652a.png",
+          "location": "description",
+          "index": 138
+        },
+        {
+          "url": "https://pintia.cn/images/bestseller1.png",
+          "markdownPath": "images/bestseller1.png",
+          "location": "description",
+          "index": 781
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "description",
+          "index": 1190
+        }
+      ],
+      "score": 100,
+      "apiData": {
+        "id": "2112925433119940608",
+        "label": "",
+        "score": 100,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 11,
+            "scores": [
+              5,
+              5,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              10,
+              5,
+              5
+            ],
+            "cases": {
+              "chapter03_2": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 360,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 372,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 412,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 432,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 511,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 592,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 607,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 707,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 719,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 778,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 895,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 917,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter03程序填空题2-网上花店——热卖与页脚模块（12 空）",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112925347820392448",
+        "problemId": "2112922605185982464",
+        "description": "下面是\"网上花店\"热卖模块与页脚模块的完整代码。热卖容器宽602px水平居中；说明文字行高30px、首行缩进2字符，其中第二段开头的提醒语句用斜体语义标签并加下划线；\"品质保障\"部分文字水平居中且加粗；\"联系我们\"部分首行缩进2字符、斜体、字号14px。\\\n页面效果图为：\n\n![chapter03-rendering2.png](~/e78c10cd-1c63-453f-a20d-247da1d9652a.png \"chapter03-rendering2.png\")\\\n答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n/* 热卖容器宽度、水平居中的margin取值 */\n.bestseller {width: ; margin: 0 ;}\n/* 说明文字行高、首行缩进值 */\n.bestseller .txt {: 30px;text-indent: ;}\n/* 给文字添加下划线的取值 */\n.bestseller .txt em {font-style: normal; text-decoration: ;}\n/* 文字水平居中取值、加粗取值(不设数值) */\n.shouhou { width: 602px; margin: 0 auto;text-align: ; font-weight: ;}\n/* 斜体取值（使用字体自带的斜体字形）、页脚字号 */\n.contact { width: 602px;margin: 0 auto;text-indent: 2em;font-style: ;font-size: ; }\n</style>\n  \n<!-- 热卖模块容器的类名（含义为\"畅销/热卖\"） -->\n<div class=\"\">\n<img src=\"images/bestseller1.png\" alt=\"\">\n<p class=\"txt\">不同的花有不同的花语，如玫瑰代表爱情……</p>\n<!-- 斜体语义标签 -->\n<p class=\"txt\"><>送花时要考虑当地的文化背景和花的寓意。</>不同地区对同一种花可能有不同的解读。</p>\n</div>\n<div class=\"shouhou\">\n<p>品质保障 | 七天无理由退换货 | 特色服务体验 | 帮助中心</p>\n</div>\n<div class=\"contact\">\n<p>全国订购热线：400-000-000</p>\n</div>\n```\n\n上方是一段具有两个代码填空的程序代码，点击 **\\[复制内容\\]** 按钮（所见即所得），或选中全部代码后点击 **\\[生成评测代码\\]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\\\n \\[生成评测代码\\]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\\\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

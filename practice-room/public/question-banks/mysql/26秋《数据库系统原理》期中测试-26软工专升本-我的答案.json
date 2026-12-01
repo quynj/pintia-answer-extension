@@ -1,0 +1,250 @@
+{
+  "problemSetId": "2121877436559540224",
+  "answers": [
+    {
+      "problemId": "2121877436609871880",
+      "questionNumber": 5,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436609871874",
+      "questionNumber": 2,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436609871872",
+      "questionNumber": 1,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_WRONG_ANSWER"
+    },
+    {
+      "problemId": "2121877436609871876",
+      "questionNumber": 3,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436609871881",
+      "questionNumber": 6,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436609871883",
+      "questionNumber": 7,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436609871878",
+      "questionNumber": 4,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436614066180",
+      "questionNumber": 9,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436614066183",
+      "questionNumber": 10,
+      "type": "TRUE_OR_FALSE",
+      "answer": true,
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436614066177",
+      "questionNumber": 8,
+      "type": "TRUE_OR_FALSE",
+      "answer": false,
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436618260490",
+      "questionNumber": 11,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436614066186",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436618260487",
+      "questionNumber": 8,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436618260496",
+      "questionNumber": 13,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436614066188",
+      "questionNumber": 3,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436618260486",
+      "questionNumber": 7,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436618260482",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436618260488",
+      "questionNumber": 9,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_WRONG_ANSWER"
+    },
+    {
+      "problemId": "2121877436618260480",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436618260483",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436618260494",
+      "questionNumber": 12,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436614066185",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436618260489",
+      "questionNumber": 10,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436622454786",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "职工",
+        "岗位",
+        "技能等级",
+        "工资",
+        "m",
+        "m",
+        "n",
+        "奖惩日期"
+      ],
+      "problemStatus": "PROBLEM_WRONG_ANSWER"
+    },
+    {
+      "problemId": "2121877436622454789",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "alter table",
+        "add",
+        "readers(rno)",
+        "bno"
+      ],
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436622454790",
+      "questionNumber": 1,
+      "type": "SQL_PROGRAMMING",
+      "answer": "select\n    OrdNo,\n    Sid\nfrom orders where QTY >= 20 order by ordDate desc;",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436622454794",
+      "questionNumber": 2,
+      "type": "SQL_PROGRAMMING",
+      "answer": "select\n    GId,\n    count(*) 'Num'\nfrom student group by GId order by count(*) desc;",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436622454797",
+      "questionNumber": 3,
+      "type": "SQL_PROGRAMMING",
+      "answer": "select\n    sno, score\nfrom sc join course c on sc.cno = c.cno \nwhere c.cname like '%电子%' and score < 60;",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436622454798",
+      "questionNumber": 4,
+      "type": "SQL_PROGRAMMING",
+      "answer": "select \n    *\nfrom Student where major = (select major from Student where sname = '李勇');",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436626649089",
+      "questionNumber": 5,
+      "type": "SQL_PROGRAMMING",
+      "answer": "select \n    Eid, EName\nfrom employee e where Wno = 'A01' and Salary < any(\n    select Salary from employee where Wno = 'A02'\n)",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436626649093",
+      "questionNumber": 6,
+      "type": "SQL_PROGRAMMING",
+      "answer": "\ninsert recorder(cid,gid,quantity) values('C008','G001',3);\ninsert recorder(cid,gid,quantity) values('C008','G002',1);",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436626649094",
+      "questionNumber": 7,
+      "type": "SQL_PROGRAMMING",
+      "answer": "update student set dept = '数计学院' where pnum = '152221199710182012';",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121877436626649098",
+      "questionNumber": 8,
+      "type": "SQL_PROGRAMMING",
+      "answer": "select s.sno 'sno', sname, cno, score from \nstudents s left join sc on s.sno = sc.sno",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

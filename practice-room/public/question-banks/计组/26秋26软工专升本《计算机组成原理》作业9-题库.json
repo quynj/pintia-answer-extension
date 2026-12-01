@@ -1,0 +1,587 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业9",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业9",
+  "problemSetId": "2120122310250778624",
+  "examId": "2123036549216133120",
+  "source": "https://pintia.cn/problem-sets/2120122310250778624",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:11.402Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 10,
+      "totalScore": 50
+    },
+    "SUBJECTIVE": {
+      "total": 1,
+      "totalScore": 50
+    }
+  },
+  "questions": [
+    {
+      "id": "2120126269340016642",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当cpu访问cache时，如果数据在cache中，称为（ ）。",
+      "content": "当cpu访问cache时，如果数据在cache中，称为（  ）。",
+      "title": "当cpu访问cache时，如果数据在cache中，称为（  ）。",
+      "options": [
+        "数据命中",
+        "数据失踪",
+        "数据缺失",
+        "数据还原"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2120126269340016642",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据命中",
+              "数据失踪",
+              "数据缺失",
+              "数据还原"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当cpu访问cache时，如果数据在cache中，称为（  ）。",
+        "content": "当cpu访问cache时，如果数据在cache中，称为（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1534017373425184768",
+        "description": "当cpu访问cache时，如果数据在cache中，称为（  ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120126269340016641",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当cpu访问cache时，如果数据不在cache中，称为（ ）。",
+      "content": "当cpu访问cache时，如果数据不在cache中，称为（  ）。",
+      "title": "当cpu访问cache时，如果数据不在cache中，称为（  ）。",
+      "options": [
+        "数据命中",
+        "数据失踪",
+        "数据缺失",
+        "数据请求"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2120126269340016641",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据命中",
+              "数据失踪",
+              "数据缺失",
+              "数据请求"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当cpu访问cache时，如果数据不在cache中，称为（  ）。",
+        "content": "当cpu访问cache时，如果数据不在cache中，称为（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1530223991389143042",
+        "description": "当cpu访问cache时，如果数据不在cache中，称为（  ）。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120126269340016640",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在程序的执行过程中，Cache与主存的地址映象是由（ ） @[](2) A. 程序员调度完成 B. 操作系统完成 C. 硬件自动完成 D. 由程序员和操作系统共同协调完成",
+      "content": "在程序的执行过程中，Cache与主存的地址映象是由（     ）   @[](2)\n\nA. 程序员调度完成\nB. 操作系统完成\nC. 硬件自动完成\nD. 由程序员和操作系统共同协调完成",
+      "title": "在程序的执行过程中，Cache与主存的地址映象是由（     ）   ",
+      "options": [
+        "程序员调度完成",
+        "操作系统完成",
+        "硬件自动完成",
+        "由程序员和操作系统共同协调完成"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2120126269340016640",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序员调度完成",
+              "操作系统完成",
+              "硬件自动完成",
+              "由程序员和操作系统共同协调完成"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在程序的执行过程中，Cache与主存的地址映象是由（     ）   ",
+        "content": "在程序的执行过程中，Cache与主存的地址映象是由（     ）   @[](2)\n\nA. 程序员调度完成\nB. 操作系统完成\nC. 硬件自动完成\nD. 由程序员和操作系统共同协调完成\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1264769923500294144",
+        "description": "在程序的执行过程中，Cache与主存的地址映象是由（     ）",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120123735049265152",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在主存块应装入到的Cache组号是（ ）（组号从0开始编号） @[](2) A. 1 B. 2 C. 4 D. 6",
+      "content": "某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在主存块应装入到的Cache组号是（    ）（组号从0开始编号）   @[](2)\n\nA. 1\nB. 2\nC. 4\nD. 6",
+      "title": "某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "6"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2120123735049265152",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1",
+              "2",
+              "4",
+              "6"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在",
+        "content": "\n某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在主存块应装入到的Cache组号是（    ）（组号从0开始编号）   @[](2)\n\nA. 1\nB. 2\nC. 4\nD. 6\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1264738920744435712",
+        "description": "\n某计算机的Cache共有16块，采用2路组相联映射方式（即每组2块）。每个主存块大小为32字节，按字节编址。主存129号单元所在主存块应装入到的Cache组号是（    ）（组号从0开始编号）",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120123735053459456",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是( )。",
+      "content": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+      "title": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+      "options": [
+        "字扩展",
+        "位扩展",
+        "字位同时扩展",
+        "容量扩展"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2120123735053459456",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "字扩展",
+              "位扩展",
+              "字位同时扩展",
+              "容量扩展"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+        "content": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1530226536207585284",
+        "description": "当存储芯片的数据总线位宽小于CPU数据总线位宽时，采用的扩展方式最合适的是(  )。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120123735049265153",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下图为直接地址映射原理图. 图中A、B、C、D是地址映射中要用到的信息或功能部件。 ![E04EC6DC00B037A9FD6EECE2F1605AFF.jpg](~/bd78c5eb-88eb-499d-8b3e-289ad4e1b7c4.jpg) 下列关于A、B、C、D的描述中，正确的是（ ） @[](2) A. A为有效位，B为比较电路， C为与门，D为块内偏移地址 B. A为有效位，B为与门， C为比较电路，D为索引字段 C. A为标记位，B为与门， C为比较电路，D为块内偏移地址 D. A为有效位，B为比较电路， C为与门，D为索引字段",
+      "content": "下图为直接地址映射原理图. 图中A、B、C、D是地址映射中要用到的信息或功能部件。\n\n![E04EC6DC00B037A9FD6EECE2F1605AFF.jpg](~/bd78c5eb-88eb-499d-8b3e-289ad4e1b7c4.jpg)\n\n下列关于A、B、C、D的描述中，正确的是（  ）   @[](2)\n\nA. A为有效位，B为比较电路， C为与门，D为块内偏移地址\nB. A为有效位，B为与门， C为比较电路，D为索引字段\nC. A为标记位，B为与门， C为比较电路，D为块内偏移地址\nD. A为有效位，B为比较电路， C为与门，D为索引字段",
+      "title": "下图为直接地址映射原理图. 图中A、B、C、D是地址映射中要用到的信息或功能部件。",
+      "options": [
+        "A为有效位，B为比较电路， C为与门，D为块内偏移地址",
+        "A为有效位，B为与门， C为比较电路，D为索引字段",
+        "A为标记位，B为与门， C为比较电路，D为块内偏移地址",
+        "A为有效位，B为比较电路， C为与门，D为索引字段"
+      ],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/bd78c5eb-88eb-499d-8b3e-289ad4e1b7c4.jpg",
+          "markdownPath": "~/bd78c5eb-88eb-499d-8b3e-289ad4e1b7c4.jpg",
+          "location": "content",
+          "index": 44
+        },
+        {
+          "url": "https://images.ptausercontent.com/bd78c5eb-88eb-499d-8b3e-289ad4e1b7c4.jpg",
+          "markdownPath": "~/bd78c5eb-88eb-499d-8b3e-289ad4e1b7c4.jpg",
+          "location": "description",
+          "index": 44
+        }
+      ],
+      "score": 5,
+      "apiData": {
+        "id": "2120123735049265153",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "A为有效位，B为比较电路， C为与门，D为块内偏移地址",
+              "A为有效位，B为与门， C为比较电路，D为索引字段",
+              "A为标记位，B为与门， C为比较电路，D为块内偏移地址",
+              "A为有效位，B为比较电路， C为与门，D为索引字段"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下图为直接地址映射原理图. 图中A、B、C、D是地址映射中要用到的信息或功能部件。",
+        "content": "\n下图为直接地址映射原理图. 图中A、B、C、D是地址映射中要用到的信息或功能部件。\n\n![E04EC6DC00B037A9FD6EECE2F1605AFF.jpg](~/bd78c5eb-88eb-499d-8b3e-289ad4e1b7c4.jpg)\n\n下列关于A、B、C、D的描述中，正确的是（  ）   @[](2)\n\nA. A为有效位，B为比较电路， C为与门，D为块内偏移地址\nB. A为有效位，B为与门， C为比较电路，D为索引字段\nC. A为标记位，B为与门， C为比较电路，D为块内偏移地址\nD. A为有效位，B为比较电路， C为与门，D为索引字段\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1264739564301672448",
+        "description": "\n下图为直接地址映射原理图. 图中A、B、C、D是地址映射中要用到的信息或功能部件。\n\n![E04EC6DC00B037A9FD6EECE2F1605AFF.jpg](~/bd78c5eb-88eb-499d-8b3e-289ad4e1b7c4.jpg)\n\n下列关于A、B、C、D的描述中，正确的是（  ）",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120123735049265154",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， 则 cache的命中率是（ ） @[](2) A. 15% B. 85% C. 95% D. 90%",
+      "content": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， 则 cache的命中率是（   ）   @[](2)\n\nA. 15%\nB. 85%\nC. 95%\nD. 90%",
+      "title": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， ",
+      "options": [
+        "15%",
+        "85%",
+        "95%",
+        "90%"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2120123735049265154",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "15%",
+              "85%",
+              "95%",
+              "90%"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， ",
+        "content": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， 则 cache的命中率是（   ）   @[](2)\n\nA. 15%\nB. 85%\nC. 95%\nD. 90%\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1264770239536914432",
+        "description": "假设某计算机的存储系统由cache和主存组成。某程序执行过程中访存2000次 ，其中访问cache缺失(未命中） 100次 ， 则 cache的命中率是（   ）",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120123735049265155",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "31. 假定主存按字节编址，cache 共有64行，采用直接映射方式，主存块大小为32字节，所有编号都从0开始。问主存第2593号单元所在主存块对应的cache行号是_______。 @[](2) A. 1 B. 17 C. 34 D. 81",
+      "content": "31. 假定主存按字节编址，cache 共有64行，采用直接映射方式，主存块大小为32字节，所有编号都从0开始。问主存第2593号单元所在主存块对应的cache行号是_______。\n@[](2)\n\nA. 1\nB. 17\nC. 34\nD. 81",
+      "title": "31. 假定主存按字节编址，cache 共有64行，采用直接映射方式，主存块大小为32字节，所有编号都从0开始。问主存第2593",
+      "options": [
+        "1",
+        "17",
+        "34",
+        "81"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2120123735049265155",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1",
+              "17",
+              "34",
+              "81"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "31. 假定主存按字节编址，cache 共有64行，采用直接映射方式，主存块大小为32字节，所有编号都从0开始。问主存第2593",
+        "content": "31. 假定主存按字节编址，cache 共有64行，采用直接映射方式，主存块大小为32字节，所有编号都从0开始。问主存第2593号单元所在主存块对应的cache行号是_______。\n@[](2)\n\nA. 1\nB. 17\nC. 34\nD. 81",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1291268249698631680",
+        "description": "31. 假定主存按字节编址，cache 共有64行，采用直接映射方式，主存块大小为32字节，所有编号都从0开始。问主存第2593号单元所在主存块对应的cache行号是_______。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120123735049265156",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "32.假定主存按字节编址，cache共有64行，采用4路组相联映射方式，主存块大小为32字节，所有编号都从0开始。同主存第2593号单元所在主存块对应的cache组号是_______。 @[](2) A. 1 B. 17 C. 34 D. 81",
+      "content": "32.假定主存按字节编址，cache共有64行，采用4路组相联映射方式，主存块大小为32字节，所有编号都从0开始。同主存第2593号单元所在主存块对应的cache组号是_______。\n@[](2)\n\nA. 1\nB. 17\nC. 34\nD. 81",
+      "title": "32.假定主存按字节编址，cache共有64行，采用4路组相联映射方式，主存块大小为32字节，所有编号都从0开始。同主存第259",
+      "options": [
+        "1",
+        "17",
+        "34",
+        "81"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2120123735049265156",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1",
+              "17",
+              "34",
+              "81"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "32.假定主存按字节编址，cache共有64行，采用4路组相联映射方式，主存块大小为32字节，所有编号都从0开始。同主存第259",
+        "content": "32.假定主存按字节编址，cache共有64行，采用4路组相联映射方式，主存块大小为32字节，所有编号都从0开始。同主存第2593号单元所在主存块对应的cache组号是_______。\n@[](2)\n\nA. 1\nB. 17\nC. 34\nD. 81",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1291268250327777280",
+        "description": "32.假定主存按字节编址，cache共有64行，采用4路组相联映射方式，主存块大小为32字节，所有编号都从0开始。同主存第2593号单元所在主存块对应的cache组号是_______。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120123735049265157",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （ ）",
+      "content": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+      "title": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+      "options": [
+        "全相联映射方式下，将地址划分为主存块地址和块内偏移地址两部分",
+        "直接相联映射方式下，根据Cache大小将地址划分为标记（Tag）、索引(Index)和块内偏移地址三部分。其中Index指向Cache特定行位置",
+        "组相联映射方式下，根据Cache 分组数大小将地址划分为标记（Tag）、索引(Index)和块内偏移地址三部分。其中Index指向Cache特定组位置",
+        "K路组相联是指CACHE被分成K组"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2120123735049265157",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "全相联映射方式下，将地址划分为主存块地址和块内偏移地址两部分",
+              "直接相联映射方式下，根据Cache大小将地址划分为标记（Tag）、索引(Index)和块内偏移地址三部分。其中Index指向Cache特定行位置",
+              "组相联映射方式下，根据Cache 分组数大小将地址划分为标记（Tag）、索引(Index)和块内偏移地址三部分。其中Index指向Cache特定组位置",
+              "K路组相联是指CACHE被分成K组"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+        "content": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "1389791561903386624",
+        "description": "为实现 Cache地址映射，需要将来自CPU的物理地址根据映射方式进行不同划分，下列描述中错误的是 （     ）",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120125380541771776",
+      "number": 1,
+      "type": "SUBJECTIVE",
+      "prompt": "**某计算机字长32位，采用直接映射cache,主存容量4MB，cache数据存储体容量为4KB，字块长度为8个字。**\n\n（1）画出直接映射方式下主存地址划分情况。\n\n（2）设cache初始状态为空，若CPU顺序访问0-99号单元，并从中读出100个字，假设主存一次读一个字，并重复此顺序10次，请计算cache命中率。\n\n（3）如果cache的存取时间是20ns，主存访问时间是200ns，平均访问时间是多少。\n\n（4）cache-主存系统访问效率。",
+      "content": "**某计算机字长32位，采用直接映射cache,主存容量4MB，cache数据存储体容量为4KB，字块长度为8个字。**\n\n（1）画出直接映射方式下主存地址划分情况。\n\n（2）设cache初始状态为空，若CPU顺序访问0-99号单元，并从中读出100个字，假设主存一次读一个字，并重复此顺序10次，请计算cache命中率。\n\n（3）如果cache的存取时间是20ns，主存访问时间是200ns，平均访问时间是多少。\n\n（4）cache-主存系统访问效率。",
+      "hasStatement": true,
+      "title": "某计算机字长32位，采用直接映射cache,主存容量4MB，cache数据存储体容量为4KB，字块长度为8个字。",
+      "options": [],
+      "images": [],
+      "score": 50,
+      "apiData": {
+        "id": "2120125380541771776",
+        "label": "",
+        "score": 50,
+        "problemConfig": {
+          "subjectiveProblemConfig": {
+            "allowFileUpload": false
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某计算机字长32位，采用直接映射cache,主存容量4MB，cache数据存储体容量为4KB，字块长度为8个字。",
+        "content": "这是一个主观题模板。请在这里写题目描述。",
+        "type": "SUBJECTIVE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120122310250778624",
+        "problemId": "2120124744247332864",
+        "description": "**某计算机字长32位，采用直接映射cache,主存容量4MB，cache数据存储体容量为4KB，字块长度为8个字。**\n\n（1）画出直接映射方式下主存地址划分情况。\n\n（2）设cache初始状态为空，若CPU顺序访问0-99号单元，并从中读出100个字，假设主存一次读一个字，并重复此顺序10次，请计算cache命中率。\n\n（3）如果cache的存取时间是20ns，主存访问时间是200ns，平均访问时间是多少。\n\n（4）cache-主存系统访问效率。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false,
+        "number": 1,
+        "examLabel": "2-1"
+      }
+    }
+  ]
+}

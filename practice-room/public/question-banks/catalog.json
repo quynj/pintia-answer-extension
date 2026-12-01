@@ -1,7 +1,9 @@
 {
   "categories": [
     { "id": "database.mysql", "name": "MySQL" },
-    { "id": "language.java", "name": "Java" }
+    { "id": "language.java", "name": "Java" },
+    { "id": "web.frontend", "name": "前端技术" },
+    { "id": "computer.organization", "name": "计算机组成原理" }
   ],
   "banks": [
     {
@@ -63,6 +65,36 @@
       "categoryIds": ["database.mysql"],
       "questionBankUrl": "mysql/第十二次课MySQL-子查询-题库.json",
       "answerUrl": "mysql/第十二次课MySQL-子查询-我的答案.json"
+    },
+    {
+      "id": "mysql-2121945932462850048",
+      "categoryIds": ["database.mysql"],
+      "questionBankUrl": "mysql/第十四次课MySQL-多表操作-题库.json",
+      "answerUrl": "mysql/第十四次课MySQL-多表操作-我的答案.json"
+    },
+    {
+      "id": "mysql-2122233625847574528",
+      "categoryIds": ["database.mysql"],
+      "questionBankUrl": "mysql/第十五次课MySQL-视图20261123-题库.json",
+      "answerUrl": "mysql/第十五次课MySQL-视图20261123-我的答案.json"
+    },
+    {
+      "id": "mysql-2127001730391875584",
+      "categoryIds": ["database.mysql"],
+      "questionBankUrl": "mysql/第十六次课MySQL-索引20261130-题库.json",
+      "answerUrl": "mysql/第十六次课MySQL-索引20261130-我的答案.json"
+    },
+    {
+      "id": "mysql-2127003816206557184",
+      "categoryIds": ["database.mysql"],
+      "questionBankUrl": "mysql/第十七次课MySQL-事务20261130-题库.json",
+      "answerUrl": "mysql/第十七次课MySQL-事务20261130-我的答案.json"
+    },
+    {
+      "id": "mysql-2121877436559540224",
+      "categoryIds": ["database.mysql"],
+      "questionBankUrl": "mysql/26秋《数据库系统原理》期中测试-26软工专升本-题库.json",
+      "answerUrl": "mysql/26秋《数据库系统原理》期中测试-26软工专升本-我的答案.json"
     },
     {
       "id": "java-2102669809765126144",
@@ -131,10 +163,166 @@
       "answerUrl": "java/26秋《程序设计基础》作业7（Chap2.6数组）-我的答案.json"
     },
     {
+      "id": "java-2126223747121639424",
+      "categoryIds": ["language.java"],
+      "questionBankUrl": "java/26秋《程序设计基础》作业8（Chap3.1-3.2）--26软工（专升本）-题库.json",
+      "answerUrl": "java/26秋《程序设计基础》作业8（Chap3.1-3.2）--26软工（专升本）-我的答案.json"
+    },
+    {
       "id": "java-2121133349609480192",
       "categoryIds": ["language.java"],
       "questionBankUrl": "java/26秋《程序设计基础》编程练习5（数组）-题库.json",
       "answerUrl": "java/26秋《程序设计基础》编程练习5（数组）-我的答案.json"
+    },
+    {
+      "id": "java-2121147586558013440",
+      "categoryIds": ["language.java"],
+      "questionBankUrl": "java/26秋《程序设计基础》编程综合练习（选做）-题库.json",
+      "answerUrl": "java/26秋《程序设计基础》编程综合练习（选做）-我的答案.json"
+    },
+    {
+      "id": "html-2112023388838641664",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-2前端技术-第4章1-3习题-题库.json",
+      "answerUrl": "html/26秋-2前端技术-第4章1-3习题-我的答案.json"
+    },
+    {
+      "id": "html-2097891858395295744",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-chapter01实验-题库.json",
+      "answerUrl": "html/26秋-前端技术-chapter01实验-我的答案.json"
+    },
+    {
+      "id": "html-2112910527033298944",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-chapter03程序填空题1-题库.json",
+      "answerUrl": "html/26秋-前端技术-chapter03程序填空题1-我的答案.json"
+    },
+    {
+      "id": "html-2112925347820392448",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-chapter03程序填空题2-题库.json",
+      "answerUrl": "html/26秋-前端技术-chapter03程序填空题2-我的答案.json"
+    },
+    {
+      "id": "html-2120706273601363968",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-chapter04程序填空题-题库.json",
+      "answerUrl": "html/26秋-前端技术-chapter04程序填空题-我的答案.json"
+    },
+    {
+      "id": "html-2112930985065635840",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-chapter04程序填空题1-题库.json",
+      "answerUrl": "html/26秋-前端技术-chapter04程序填空题1-我的答案.json"
+    },
+    {
+      "id": "html-2113092839226273792",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-扩展案例-题库.json",
+      "answerUrl": "html/26秋-前端技术-扩展案例-我的答案.json"
+    },
+    {
+      "id": "html-2097876212324364288",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-第1章习题-题库.json",
+      "answerUrl": "html/26秋-前端技术-第1章习题-我的答案.json"
+    },
+    {
+      "id": "html-2102953537439588352",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-第2章习题-题库.json",
+      "answerUrl": "html/26秋-前端技术-第2章习题-我的答案.json"
+    },
+    {
+      "id": "html-2102956374441660416",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-第3章习题-题库.json",
+      "answerUrl": "html/26秋-前端技术-第3章习题-我的答案.json"
+    },
+    {
+      "id": "html-2112028653319323648",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-第4章4-6习题-题库.json",
+      "answerUrl": "html/26秋-前端技术-第4章4-6习题-我的答案.json"
+    },
+    {
+      "id": "html-2119078843525419008",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-第5章习题-题库.json",
+      "answerUrl": "html/26秋-前端技术-第5章习题-我的答案.json"
+    },
+    {
+      "id": "html-2119080236219047936",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-第5章程序填空题-题库.json",
+      "answerUrl": "html/26秋-前端技术-第5章程序填空题-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2120333741162184704",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本2班《计算机组成原理》期中试卷-题库.json",
+      "answerUrl": "计组/26秋26软工专升本2班《计算机组成原理》期中试卷-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2095150104512933888",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业1-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业1-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2098781678491594752",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业2-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业2-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2101539789913477120",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业3-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业3-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2103814750050508800",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业4-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业4-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2106746456667643904",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业5-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业5-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2109453542232268800",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业6-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业6-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2111094596674748416",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业7-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业7-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2114693947850129408",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业8-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业8-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2120122310250778624",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业9-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业9-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2123395482793861120",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业10-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业10-我的答案.json"
     }
   ]
 }

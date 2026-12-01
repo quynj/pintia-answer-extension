@@ -1,0 +1,208 @@
+{
+  "problemSetId": "2121147586558013440",
+  "answers": [
+    {
+      "problemId": "2121147774357958656",
+      "questionNumber": 1,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int x = sc.nextInt();\n        int y = sc.nextInt();\n        int x1 = sc.nextInt();\n        int y1 = sc.nextInt();\n        sc.close();\n        int mhdjl = (Math.abs(x-x1)+Math.abs(y-y1));\n        System.out.println(mhdjl);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121147774357958657",
+      "questionNumber": 2,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        double x = sc.nextDouble();\n        sc.close();\n        double y = 0;\n\n        if (x < 5) {\n            y = x + 5;\n        } else if (x >= 5 && x < 10) {\n            y = x * x + (0.3 * x);\n        } else if(x >= 10) {\n            y = 5 * x - 10;\n        }\n        \n        System.out.printf(\"y=%.3f\", y);\n            \n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121147774357958658",
+      "questionNumber": 3,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int limit = sc.nextInt();\n        int driveSpeed = sc.nextInt();\n        sc.close();\n        \n        int cxs = driveSpeed - limit;\n        if(cxs < 0) {\n            System.out.println(\"Congratulations, you are within the speed limit!\");\n            return;\n        }\n        int f = 100;\n        if(cxs > 0 && cxs < 21) {\n            f = 100;\n        }else if(cxs > 20 && cxs < 31){\n            f = 270;\n        }else if(cxs > 30) {\n            f = 500;\n        }\n\n        System.out.println(\"You are speeding and your fine is \"+f+\".\");\n        \n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121147851412606976",
+      "questionNumber": 4,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        sc.close();\n        \n        if(n % 4 == 0 && n % 100 != 0) {\n            System.out.println(\"yes\");\n        }else if(n % 400 ==0) {\n            System.out.println(\"yes\");\n        }else {\n            System.out.println(\"no\");\n        }\n        \n        \n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121147851412606977",
+      "questionNumber": 5,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int a = sc.nextInt();\n        int b = sc.nextInt();\n        System.out.println(a>b?a:b);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121147851412606978",
+      "questionNumber": 6,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int w = sc.nextInt();\n        sc.close();\n\n        \n        double p;\n        if(w > 0 && w <= 1) {\n            p = 3.5;\n        }else if(w > 1 && w <= 3){\n            p = 5.5;\n        }else if(w > 3 && w <= 10){\n            p = 8.5;\n        }else if(w > 10 && w <= 20){\n            p = 10.5;\n        }else if(w > 20){\n            System.out.print(\"The package cannot be shipped\");\n            return;\n        }else {\n            System.out.println(\"Invalid input\");\n            return;\n        }\n        System.out.println(p);\n\n        \n\n        \n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148178856652800",
+      "questionNumber": 7,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        sc.close();\n        int j = 0;\n        int o = 0;\n        for(int i = 1;i<=n;i++){ // 1-n闭区间\n            if(i % 3 == 0){ //能被3整除\n                if(i%2==0){ // 偶数\n                   o++; \n                }else { // 奇数\n                    j++;\n                }   \n            }\n        }\n        System.out.println(j+\",\"+o);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148178856652801",
+      "questionNumber": 8,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String[] args ){\n        Scanner sc = new Scanner(System.in);\n        int a = sc.nextInt();\n        int b = sc.nextInt();\n        int sum = 0;\n        for(int i = a; i <= b; i++){\n            if(i%2 != 0) {\n                sum += i;\n            }\n        }\n        System.out.printf(\"SUM = \"+ sum);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148178856652802",
+      "questionNumber": 9,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        String str = sc.next();\n        sc.close();\n        \n        switch(str) {\n            case \"星期一\":\n            case \"星期二\":\n                System.out.println(str+\"，慢跑5公里。\");\n                break;\n            case \"星期三\":\n            case \"星期四\":\n                System.out.println(str+\"，与同学金霞童子对打羽毛球1小时。\");\n                break;\n            case \"星期五\":\n            case \"星期六\":\n                System.out.println(str+\"，在校篮球队训练。\");\n                break;\n            case \"星期日\":\n                System.out.println(str+\"，休息。\");\n                break;\n            default:\n                System.out.println(\"对不起，输入错误！\");\n                break;\n        }\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148178856652803",
+      "questionNumber": 10,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        sc.close();\n        int num = 1;\n        for(int i = 0;i < n;i++) {\n            for(int j = 0;j < n-i;j++){ //控制列数\n                System.out.printf(\"%4s\",num);\n                num++;\n            }\n            System.out.println();\n        }\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148178856652804",
+      "questionNumber": 11,
+      "type": "PROGRAMMING",
+      "answer": "public class Main{\n    public static void main(String[] args){\n        int gw,sw,bw;\n        for(int i = 100;i<1000;i++){\n            bw = i/100;\n            sw = i/10%10;\n            gw = i%10;\n            if(i==bw*bw*bw+sw*sw*sw+gw*gw*gw) {\n                System.out.println(i);\n            }\n        }\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148178856652805",
+      "questionNumber": 12,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n =sc.nextInt();\n\n        if(n<1 || n>9) {\n            System.out.println(\"INPUT ERROR.\");\n            return;\n        }\n        sc.close();\n\n        \n        for(int i=1;i<=n;i++) {\n            for(int j=1;j<=i;j++){\n                if(j==i) {\n                    System.out.print(i+\"X\"+j+\"=\"+i*j);\n                }else{\n                    System.out.print(i+\"X\"+j+\"=\"+i*j+\"\\t\");\n                }\n            }\n            System.out.println();\n        }\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148178860847104",
+      "questionNumber": 13,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        sc.close();\n        long j_s = 0;\n        long o_s = 0;\n\n        for(int i = 1;i<=n;i++){\n            if(i%2==0) {\n                o_s += i;\n            }else {\n                j_s += i;\n            }\n        }\n        System.out.println(j_s);\n        System.out.println(o_s);\n        \n        \n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148200818012160",
+      "questionNumber": 14,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner; \npublic class Main{ \n    public static void main(String[] args){ \n        Scanner sc=new Scanner(System.in);\n        int v = sc.nextInt(); \n        int p = sc.nextInt();\n        if((v<=0 && p>0) || p <0){\n            System.out.println(\"invalid value\");\n            return; \n        } \n        double b;\n        if (v<1000){ \n            b=0.52; \n        }else{ \n            b=0.47; \n        } \n        double f =0;\n        if(p<=180){\n            f = p*b;\n        }else if(p<=280){ \n            f = p * (b + 0.05);\n        }else{\n            f= p * (b+0.30); \n        } \n        System.out.printf(\"%.2f%n\",f); \n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148200818012161",
+      "questionNumber": 15,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int x = sc.nextInt();\n        sc.close();\n        double zk = 0;\n        if(x < 2000) {\n            zk = 0.9;\n        }else if(x>=2000 && x < 4000){\n            zk = 0.8;\n        }else if(x>=4000 && x < 8000){\n            zk = 0.7;\n        }else if(x>=8000){\n            zk = 0.6;\n        }\n\n        System.out.println(\"该VIP顾客享受的折扣是：\"+zk);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148200822206464",
+      "questionNumber": 16,
+      "type": "PROGRAMMING",
+      "answer": "public class Main{\n    public static void main(String[] args){\n        int day = 0;\n        double line = 3000;\n        while(line > 5){\n            line = line /2;\n            day++;\n            \n        }\n\n        System.out.println(\"需要：\"+day+\" 天时间\");\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148200822206465",
+      "questionNumber": 17,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        sc.close();\n        \n        for(int i=1;i<=n;i++){\n            String line =\"\";\n            for(int j=1;j<=i;j++){\n                line += \"*\";\n            }\n            System.out.println(line);\n        }\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148200822206466",
+      "questionNumber": 18,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n\n        for(int i =0;i<n;i++){\n            int num = sc.nextInt();\n            if(isPrime(num)){\n                System.out.println(\"Yes\");\n            }else {\n                System.out.println(\"No\");\n            }\n        }\n        \n        sc.close();\n        \n    }\n\n    private static boolean isPrime(int num){\n        if(num<1) {\n            return false;\n        }\n        \n        for(int i = 2;i<num;i++){\n            if(num%i==0){\n                return false;\n            }\n        }\n\n        return true;\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148200822206467",
+      "questionNumber": 19,
+      "type": "PROGRAMMING",
+      "answer": "public class Main{\n    public static void main(String[] args){\n        int qw,bw,sw,gw;\n        String str = \"\";\n        for(int i = 1000;i<10000;i++){\n            qw = i/1000;\n            bw = i/100%10;\n            sw=  i/10%10;\n            gw = i%10;\n            if(qw+bw+sw+gw==10 && qw != 0 && bw != 0 && sw!=0&&gw!=0){\n                str = str + i +\" \";\n            }\n        }\n        System.out.println(str);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148200822206468",
+      "questionNumber": 20,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int m =sc.nextInt();\n        int x = m -15;\n        int childAge = m;\n        int fatherAge = 2*m;\n        System.out.println(x);\n        System.out.println(childAge+\" \"+fatherAge);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148200822206469",
+      "questionNumber": 21,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        sc.close();\n\n        int totalRow = 2 * n + 1;\n        for (int i = 0; i < totalRow; i++) {\n            int level = i <= n ? i : 2 * n - i;\n            String space = \" \".repeat(n - level);\n            String star = \"*\".repeat(2 * level + 1);\n            System.out.println(space + star);\n        }\n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148230303969280",
+      "questionNumber": 22,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main {\n\n    public static boolean isPerfect(int n) {\n        \n        if (n < 2) {\n            return false;\n        }\n        int sum = 0;\n        // 找除自身以外的因子\n        for (int i = 1; i < n; i++) {\n            if (n % i == 0) {\n                sum += i;\n            }\n        }\n        return sum == n;\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        sc.close();\n        boolean result = isPerfect(n);\n        if (result) {\n            System.out.println(n + \":Yes\");\n        } else {\n            System.out.println(n + \":No\");\n        }\n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148230303969281",
+      "questionNumber": 23,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main {\n    // 方法首部严格按照题目要求：public boolean inCircle(int x,int y,int r);\n    public boolean inCircle(int x, int y, int r) {\n        // 点在圆内：x² + y² < r² \n        long distSquare = (long)x * x + (long)y * y;\n        long rSquare = (long)r * r;\n        return distSquare < rSquare;\n    }\n\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int x = sc.nextInt();\n        int y = sc.nextInt();\n        int r = sc.nextInt();\n        sc.close();\n        Main obj = new Main();\n        boolean res = obj.inCircle(x, y, r);\n\n        if (res) {\n            System.out.println(\"yes\");\n        } else {\n            System.out.println(\"no\");\n        }\n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148230303969282",
+      "questionNumber": 24,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\nclass Tool {\n    public boolean isDaffodilf(int num) {\n        int hundred = num / 100;          // 百位\n        int ten = num / 10 % 10;          // 十位\n        int unit = num % 10;              // 个位\n\n        int sum = hundred*hundred*hundred + ten*ten*ten + unit*unit*unit;\n        return sum == num;\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Tool tool = new Tool();\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        sc.close();\n\n        if(n < 100 || n > 999){\n            System.out.println(\"error\");\n        }else{\n            boolean flag = tool.isDaffodilf(n);\n            if(flag){\n                System.out.println(\"yes\");\n            }else{\n                System.out.println(\"no\");\n            }\n        }\n\n        for(int i = 100; i <= 999; i++){\n            if(tool.isDaffodilf(i)){\n                System.out.println(i);\n            }\n        }\n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148230303969283",
+      "questionNumber": 25,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\nclass Tools {\n    public int getAvg(int chinese, int math, int science) {\n        return (chinese + math + science) / 3;\n    }\n\n    public void showAvg(int chinese, int math, int science) {\n        int avg = getAvg(chinese, math, science);\n        System.out.println(\"Your average score=\" + avg);\n    }\n}\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int yw = sc.nextInt();\n        int sx = sc.nextInt();\n        int kx = sc.nextInt();\n        sc.close();\n\n        Tools tools = new Tools();\n        tools.showAvg(yw, sx, kx);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148310910132225",
+      "questionNumber": 26,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        double sum = 0;\n        for (int i = 0; i < 10; i++) {\n            int num = sc.nextInt();\n            sum += num;\n        }\n        sc.close();\n        double avg = sum / 10;\n        // 保留2位小数输出\n        System.out.printf(\"%.2f\", avg);\n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148310910132226",
+      "questionNumber": 27,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        \n        int first = sc.nextInt();\n        int max = first;\n        int min = first;\n        int evenCount = 0;\n        double evenSum = 0;\n\n        if(first%2==0){\n            evenCount++;\n            evenSum += first;\n        }\n\n        for (int i = 0; i < 9; i++) {\n            int num = sc.nextInt();\n\n            // 更新最大值最小值\n            if (num > max) {\n                max = num;\n            }\n            if (num < min) {\n                min = num;\n            }\n\n            // 判断偶数\n            if (num % 2 == 0) {\n                evenCount++;\n                evenSum += num;\n            }\n        }\n        sc.close();\n\n        double evenAvg = 0;\n        if (evenCount > 0) {\n            evenAvg = evenSum / evenCount;\n        }\n\n        System.out.println(\"最大值是\"+max);\n        System.out.println(\"最小值是\"+min);\n        System.out.println(\"偶数的个数是\"+evenCount);\n        System.out.printf(\"偶数的平均值是%.1f\", evenAvg);\n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148310910132227",
+      "questionNumber": 28,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        // 1. 创建长度为5的double数组\n        double[] money = new double[5];\n        double sum = 0;\n\n        // 2. 循环输入5笔金额，累加总和\n        for (int i = 0; i < 5; i++) {\n            money[i] = sc.nextDouble();\n            sum += money[i];\n        }\n        sc.close();\n\n        // 3. 循环输出5笔消费金额\n        System.out.println(\"序号            金额\");\n        for (int i = 0; i < 5; i++) {\n            System.out.printf(\"%d            ¥ %.1f%n\", i + 1, money[i]);\n        }\n        System.out.println(\"----------------------\");\n        // 4. 输出总金额\n        System.out.printf(\"消费总金额：    ¥ %.0f%n\", sum);\n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121148310910132228",
+      "questionNumber": 29,
+      "type": "PROGRAMMING",
+      "answer": "public class Main {\n    public static void main(String[] args) {\n        int[][] yanghui = new int[10][];\n\n        for (int i = 0; i < 10; i++) {\n            yanghui[i] = new int[i + 1];\n            for (int j = 0; j <= i; j++) {\n                if (j == 0 || j == i) {\n                    yanghui[i][j] = 1;\n                } else {\n                    yanghui[i][j] = yanghui[i - 1][j - 1] + yanghui[i - 1][j];\n                }\n            }\n        }\n\n        // 在循环外面打印标题！\n        System.out.println(\"杨辉三角形\");\n\n        for (int i = 0; i < 10; i++) {\n            for (int j = 0; j < yanghui[i].length; j++) {\n                System.out.print(yanghui[i][j] + \"  \");\n            }\n            System.out.println();\n        }\n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

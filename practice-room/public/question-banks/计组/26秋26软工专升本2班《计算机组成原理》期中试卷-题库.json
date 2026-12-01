@@ -1,0 +1,1870 @@
+{
+  "title": "26秋26软工专升本2班《计算机组成原理》期中试卷",
+  "problemSetName": "26秋26软工专升本2班《计算机组成原理》期中试卷",
+  "problemSetId": "2120333741162184704",
+  "examId": "2120403663987986432",
+  "source": "https://pintia.cn/problem-sets/2120333741162184704",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:14.908Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 20,
+      "totalScore": 40
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 12,
+      "totalScore": 40
+    },
+    "SUBJECTIVE": {
+      "total": 2,
+      "totalScore": 20
+    }
+  },
+  "questions": [
+    {
+      "id": "2120333741195739146",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列有关溢出的说法中，正确的是（ ）。",
+      "content": "下列有关溢出的说法中，正确的是（ ）。",
+      "title": "下列有关溢出的说法中，正确的是 ____ 。",
+      "options": [
+        "两个异符号数相加一定不会溢出",
+        "两个同符号数相减一定不会溢出",
+        "两个同符号数相加可能溢出，两个异符号数相减也可能溢出",
+        "溢出只会出现在加法运算中"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739146",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "两个异符号数相加一定不会溢出",
+              "两个同符号数相减一定不会溢出",
+              "两个同符号数相加可能溢出，两个异符号数相减也可能溢出",
+              "溢出只会出现在加法运算中"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列有关溢出的说法中，正确的是 ____ 。",
+        "content": "下列有关溢出的说法中，正确的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931473334274",
+        "description": "下列有关溢出的说法中，正确的是（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739141",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某机器字长8位，采用补码形式（含1位符号位），则机器数所能表示的范围是（ ）。",
+      "content": "某机器字长8位，采用补码形式（含1位符号位），则机器数所能表示的范围是（ ）。",
+      "title": "某机器字长8位，采用补码形式（含1位符号位），则机器数所能表示的范围是 ____ 。",
+      "options": [
+        "−127∼+127",
+        "−128∼+127",
+        "−128∼+128",
+        "−127∼+128"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739141",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "−127∼+127",
+              "−128∼+127",
+              "−128∼+128",
+              "−127∼+128"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某机器字长8位，采用补码形式（含1位符号位），则机器数所能表示的范围是 ____ 。",
+        "content": "某机器字长8位，采用补码形式（含1位符号位），则机器数所能表示的范围是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931460751361",
+        "description": "某机器字长8位，采用补码形式（含1位符号位），则机器数所能表示的范围是（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739150",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "存取时间是指（ ）。",
+      "content": "存取时间是指（ ）。",
+      "title": "存取时间是指 ____ 。",
+      "options": [
+        "存储器从接收到读/写命令到完成操作所需的时间",
+        "连续两次读操作的最短间隔",
+        "连续两次写操作的最短间隔",
+        "存储器带宽的倒数"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739150",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "存储器从接收到读/写命令到完成操作所需的时间",
+              "连续两次读操作的最短间隔",
+              "连续两次写操作的最短间隔",
+              "存储器带宽的倒数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "存取时间是指 ____ 。",
+        "content": "存取时间是指（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931485917185",
+        "description": "存取时间是指（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739143",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若采用双符号位补码运算，运算结果的符号位为01，则（ ）。",
+      "content": "若采用双符号位补码运算，运算结果的符号位为01，则（ ）。",
+      "title": "若采用双符号位补码运算，运算结果的符号位为01，则 ____ 。",
+      "options": [
+        "产生了负溢出（下溢）",
+        "产生了正溢出（上溢）",
+        "运算结果正确，为负数",
+        "运算结果正确，为正数"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739143",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "产生了负溢出（下溢）",
+              "产生了正溢出（上溢）",
+              "运算结果正确，为负数",
+              "运算结果正确，为正数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若采用双符号位补码运算，运算结果的符号位为01，则 ____ 。",
+        "content": "若采用双符号位补码运算，运算结果的符号位为01，则（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931469139970",
+        "description": "若采用双符号位补码运算，运算结果的符号位为01，则（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739149",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列存储器中，按访问速度由快到慢排列正确的是（ ）。",
+      "content": "下列存储器中，按访问速度由快到慢排列正确的是（ ）。",
+      "title": "下列存储器中，按访问速度由快到慢排列正确的是 ____ 。",
+      "options": [
+        "寄存器→Cache→主存→辅存",
+        "Cache→寄存器→主存→辅存",
+        "主存→Cache→寄存器→辅存",
+        "寄存器→主存→Cache→辅存"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739149",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "寄存器→Cache→主存→辅存",
+              "Cache→寄存器→主存→辅存",
+              "主存→Cache→寄存器→辅存",
+              "寄存器→主存→Cache→辅存"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列存储器中，按访问速度由快到慢排列正确的是 ____ 。",
+        "content": "下列存储器中，按访问速度由快到慢排列正确的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931485917184",
+        "description": "下列存储器中，按访问速度由快到慢排列正确的是（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739137",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "一个完整的计算机硬件系统应该包括（ ）两大部分。",
+      "content": "一个完整的计算机硬件系统应该包括（ ）两大部分。",
+      "title": "一个完整的计算机硬件系统应该包括 ____ 两大部分。",
+      "options": [
+        "主机和外设",
+        "运算器和控制器",
+        "硬件和软件",
+        "CPU和内存"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739137",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "主机和外设",
+              "运算器和控制器",
+              "硬件和软件",
+              "CPU和内存"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个完整的计算机硬件系统应该包括 ____ 两大部分。",
+        "content": "一个完整的计算机硬件系统应该包括（ ）两大部分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931452362752",
+        "description": "一个完整的计算机硬件系统应该包括（ ）两大部分。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739136",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "控制器的核心功能部件有（ ）。",
+      "content": "控制器的核心功能部件有（ ）。",
+      "title": "控制器的核心功能部件有 ____ 。",
+      "options": [
+        "数据总线",
+        "ALU",
+        "程序计数器PC与指令寄存器IR",
+        "通用寄存器"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739136",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据总线",
+              "ALU",
+              "程序计数器PC与指令寄存器IR",
+              "通用寄存器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "控制器的核心功能部件有 ____ 。",
+        "content": "控制器的核心功能部件有（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931435585536",
+        "description": "控制器的核心功能部件有（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739139",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "提出“存储程序”思想并奠定现代计算机结构基础的科学家是（ ） 。",
+      "content": "提出“存储程序”思想并奠定现代计算机结构基础的科学家是（ ） 。",
+      "title": "提出“存储程序”思想并奠定现代计算机结构基础的科学家是 ____ 。",
+      "options": [
+        "摩尔",
+        "冯·诺依曼",
+        "香农",
+        "牛顿"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739139",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "摩尔",
+              "冯·诺依曼",
+              "香农",
+              "牛顿"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "提出“存储程序”思想并奠定现代计算机结构基础的科学家是 ____ 。",
+        "content": "提出“存储程序”思想并奠定现代计算机结构基础的科学家是（ ） 。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931456557056",
+        "description": "提出“存储程序”思想并奠定现代计算机结构基础的科学家是（ ） 。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739148",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "数据字长是指（ ） 。",
+      "content": "数据字长是指（ ） 。",
+      "title": "数据字长是指 ____ 。",
+      "options": [
+        "存储器地址线的二进制位数",
+        "计算机一次能处理的二进制数的位数",
+        "寄存器的数据位数",
+        "存放在一个存储单元中的二进制位数"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739148",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "存储器地址线的二进制位数",
+              "计算机一次能处理的二进制数的位数",
+              "寄存器的数据位数",
+              "存放在一个存储单元中的二进制位数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "数据字长是指 ____ 。",
+        "content": "数据字长是指（ ） 。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931481722880",
+        "description": "数据字长是指（ ） 。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739153",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下编码中，零的表示形式是唯一 的编码是______。 @[](2) A. 反码 B. 原码 C. 补码 D. 原码和补码",
+      "content": "以下编码中，零的表示形式是唯一 的编码是______。\n@[](2)\n\nA. 反码\nB. 原码\nC. 补码\nD. 原码和补码",
+      "title": "以下编码中，零的表示形式是唯一 的编码是______。",
+      "options": [
+        "反码",
+        "原码",
+        "补码",
+        "原码和补码"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739153",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "反码",
+              "原码",
+              "补码",
+              "原码和补码"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下编码中，零的表示形式是唯一 的编码是______。",
+        "content": "以下编码中，零的表示形式是唯一 的编码是______。\n@[](2)\n\nA. 反码\nB. 原码\nC. 补码\nD. 原码和补码",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "1289116653845659648",
+        "description": "以下编码中，零的表示形式是唯一 的编码是______。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739142",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若某数x的真值为−0.1010，在计算机中该数表示为1.0101，则该数采用的编码方法是（ ）。",
+      "content": "若某数x的真值为−0.1010，在计算机中该数表示为1.0101，则该数采用的编码方法是（ ）。",
+      "title": "若某数x的真值为−0.1010，在计算机中该数表示为1.0101，则该数采用的编码方法是 ____ 。",
+      "options": [
+        "原码",
+        "补码",
+        "反码",
+        "移码"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739142",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码",
+              "补码",
+              "反码",
+              "移码"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若某数x的真值为−0.1010，在计算机中该数表示为1.0101，则该数采用的编码方法是 ____ 。",
+        "content": "若某数x的真值为−0.1010，在计算机中该数表示为1.0101，则该数采用的编码方法是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931464945665",
+        "description": "若某数x的真值为−0.1010，在计算机中该数表示为1.0101，则该数采用的编码方法是（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739144",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设寄存器内容为10000000，若它等于-0，则该机器数是（ ） 。",
+      "content": "设寄存器内容为10000000，若它等于-0，则该机器数是（ ） 。",
+      "title": "设寄存器内容为10000000，若它等于-0，则该机器数是 ____ 。",
+      "options": [
+        "原码",
+        "补码",
+        "反码",
+        "移码"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739144",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码",
+              "补码",
+              "反码",
+              "移码"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设寄存器内容为10000000，若它等于-0，则该机器数是 ____ 。",
+        "content": "设寄存器内容为10000000，若它等于-0，则该机器数是（ ） 。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931473334272",
+        "description": "设寄存器内容为10000000，若它等于-0，则该机器数是（ ） 。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739138",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "系统总线中，用于传输地址信号的总线是（ ）。",
+      "content": "系统总线中，用于传输地址信号的总线是（ ）。",
+      "title": "系统总线中，用于传输地址信号的总线是 ____ 。",
+      "options": [
+        "数据总线",
+        "地址总线",
+        "控制总线",
+        "通信总线"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739138",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据总线",
+              "地址总线",
+              "控制总线",
+              "通信总线"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "系统总线中，用于传输地址信号的总线是 ____ 。",
+        "content": "系统总线中，用于传输地址信号的总线是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931452362753",
+        "description": "系统总线中，用于传输地址信号的总线是（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739152",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机硬件能直接执行的是。 @[](2) A. 高级语言 B. 汇编语言 C. 机器语言 D. 任何语言",
+      "content": "计算机硬件能直接执行的是。   @[](2)\n\nA. 高级语言\nB. 汇编语言\nC. 机器语言\nD. 任何语言",
+      "title": "计算机硬件能直接执行的是。   ",
+      "options": [
+        "高级语言",
+        "汇编语言",
+        "机器语言",
+        "任何语言"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739152",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "高级语言",
+              "汇编语言",
+              "机器语言",
+              "任何语言"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机硬件能直接执行的是。   ",
+        "content": "\n计算机硬件能直接执行的是。   @[](2)\n\nA. 高级语言\nB. 汇编语言\nC. 机器语言\nD. 任何语言\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "1263677545548955648",
+        "description": "\n计算机硬件能直接执行的是。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739155",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "一个带有使能端的2-4译码器（高电平有效使能，高电平有效输出），当使能信号E=1，输入A1A0=10时，输出Y3Y2Y1Y0为 ",
+      "options": [
+        "0000",
+        "0100",
+        "1011",
+        "0010"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739155",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "0000",
+              "0100",
+              "1011",
+              "0010"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个带有使能端的2-4译码器（高电平有效使能，高电平有效输出），当使能信号E=1，输入A1A0=10时，输出Y3Y2Y1Y0为 ",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2004186205585133568",
+        "description": "一个带有使能端的2-4译码器（高电平有效使能，高电平有效输出），当使能信号E=1，输入A1A0=10时，输出Y3Y2Y1Y0为（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739151",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用2K×8的存储芯片组成16KB存储器，需要这样的存储芯片数量为（ ）。",
+      "content": "用2K×8的存储芯片组成16KB存储器，需要这样的存储芯片数量为（ ）。",
+      "title": "用2K×8的存储芯片组成16KB存储器，需要这样的存储芯片数量为 ____ 。",
+      "options": [
+        "4片",
+        "8片",
+        "16片",
+        "2片"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739151",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "4片",
+              "8片",
+              "16片",
+              "2片"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "用2K×8的存储芯片组成16KB存储器，需要这样的存储芯片数量为 ____ 。",
+        "content": "用2K×8的存储芯片组成16KB存储器，需要这样的存储芯片数量为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931490111488",
+        "description": "用2K×8的存储芯片组成16KB存储器，需要这样的存储芯片数量为（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739154",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "存储器是计算机系统中的记忆设备,它主要用来（ ）。",
+      "content": "存储器是计算机系统中的记忆设备,它主要用来（  ）。",
+      "title": "存储器是计算机系统中的记忆设备,它主要用来 ____ 。",
+      "options": [
+        "存放数据",
+        "存放程序",
+        "存放数据和程序",
+        "存放微程序"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739154",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "存放数据",
+              "存放程序",
+              "存放数据和程序",
+              "存放微程序"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "存储器是计算机系统中的记忆设备,它主要用来 ____ 。",
+        "content": "存储器是计算机系统中的记忆设备,它主要用来（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "1853990981351206912",
+        "description": "存储器是计算机系统中的记忆设备,它主要用来（  ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739140",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，指每个时钟周期CPU能执行的指令条数的是（ ）。",
+      "content": "下列选项中，指每个时钟周期CPU能执行的指令条数的是（ ）。",
+      "title": "下列选项中，指每个时钟周期CPU能执行的指令条数的是 ____ 。",
+      "options": [
+        "MIPS",
+        "IPC",
+        "CPI",
+        "机器字长"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739140",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "MIPS",
+              "IPC",
+              "CPI",
+              "机器字长"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列选项中，指每个时钟周期CPU能执行的指令条数的是 ____ 。",
+        "content": "下列选项中，指每个时钟周期CPU能执行的指令条数的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931456557057",
+        "description": "下列选项中，指每个时钟周期CPU能执行的指令条数的是（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739145",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在定点二进制运算器中，加法运算一般通过（ ）来实现。 。",
+      "content": "在定点二进制运算器中，加法运算一般通过（ ）来实现。 。",
+      "title": "在定点二进制运算器中，加法运算一般通过 ____ 来实现。 。",
+      "options": [
+        "原码运算的二进制加法器",
+        "补码运算的二进制加法器",
+        "反码运算的二进制减法器",
+        "移码运算的二进制加法器"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739145",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码运算的二进制加法器",
+              "补码运算的二进制加法器",
+              "反码运算的二进制减法器",
+              "移码运算的二进制加法器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在定点二进制运算器中，加法运算一般通过 ____ 来实现。 。",
+        "content": "在定点二进制运算器中，加法运算一般通过（ ）来实现。 。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931473334273",
+        "description": "在定点二进制运算器中，加法运算一般通过（ ）来实现。 。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739147",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机系统中采用补码表示带符号整数的主要优点是（ ） 。",
+      "content": "计算机系统中采用补码表示带符号整数的主要优点是（ ） 。",
+      "title": "计算机系统中采用补码表示带符号整数的主要优点是 ____ 。",
+      "options": [
+        "可以表示更大的数值范围",
+        "可以把减法运算转化为加法运算，简化运算器设计",
+        "可以直接进行十进制运算",
+        "可以提高存储容量"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739147",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "可以表示更大的数值范围",
+              "可以把减法运算转化为加法运算，简化运算器设计",
+              "可以直接进行十进制运算",
+              "可以提高存储容量"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机系统中采用补码表示带符号整数的主要优点是 ____ 。",
+        "content": "计算机系统中采用补码表示带符号整数的主要优点是（ ） 。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113245931477528576",
+        "description": "计算机系统中采用补码表示带符号整数的主要优点是（ ） 。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741199933441",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "十六进制数2B5转换成二进制数是。 填空位置：________",
+      "content": "十六进制数2B5转换成二进制数是。\n\n填空位置：________",
+      "title": "十六进制数2B5转换成二进制数是（ ）。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 3,
+      "apiData": {
+        "id": "2120333741199933441",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3
+            ],
+            "blankLength": 12,
+            "blanks": [
+              {
+                "index": 16,
+                "multipleLine": false,
+                "length": 12,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "十六进制数2B5转换成二进制数是（ ）。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113265753087143936",
+        "description": "十六进制数2B5转换成二进制数是。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739163",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P。传统的奇校验位需要设置位校验位。 填空位置：________",
+      "content": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P。传统的奇校验位需要设置位校验位。\n\n填空位置：________",
+      "title": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P。传统的奇校验位需要设置",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 3,
+      "apiData": {
+        "id": "2120333741195739163",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3
+            ],
+            "blankLength": 1,
+            "blanks": [
+              {
+                "index": 47,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P。传统的奇校验位需要设置",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113250480510590976",
+        "description": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P。传统的奇校验位需要设置位校验位。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741199933445",
+      "number": 6,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "**某存储器容量为512K×16位，则地址线为根，数据线为根。** 填空位置：________、________",
+      "content": "**某存储器容量为512K×16位，则地址线为根，数据线为根。**\n\n填空位置：________、________",
+      "title": "某存储器容量为512K×16位，则地址线为________根，数据线为________根。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 6,
+      "apiData": {
+        "id": "2120333741199933445",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3
+            ],
+            "blankLength": 2,
+            "blanks": [
+              {
+                "index": 23,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 29,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某存储器容量为512K×16位，则地址线为________根，数据线为________根。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113274248968658944",
+        "description": "**某存储器容量为512K×16位，则地址线为根，数据线为根。**",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739158",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "ASCII码字符在计算机内通常占用个字节。 <br> 填空位置：________",
+      "content": "ASCII码字符在计算机内通常占用个字节。\n\n<br>\n\n填空位置：________",
+      "title": "ASCII码字符在计算机内通常占用________个字节。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739158",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 1,
+            "blanks": [
+              {
+                "index": 17,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "ASCII码字符在计算机内通常占用________个字节。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113251577195261952",
+        "description": "ASCII码字符在计算机内通常占用个字节。\n\n<br>",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739160",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "某计算机存储器按字节编址，主存地址空间大小为32MB，则存储器地址寄存器MAR的位数至少是位。 <br> 填空位置：________",
+      "content": "某计算机存储器按字节编址，主存地址空间大小为32MB，则存储器地址寄存器MAR的位数至少是位。\n\n<br>\n\n填空位置：________",
+      "title": "某计算机存储器按字节编址，主存地址空间大小为32MB，则存储器地址寄存器MAR的位数至少是________位。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739160",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 2,
+            "blanks": [
+              {
+                "index": 45,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某计算机存储器按字节编址，主存地址空间大小为32MB，则存储器地址寄存器MAR的位数至少是________位。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113252349324685312",
+        "description": "某计算机存储器按字节编址，主存地址空间大小为32MB，则存储器地址寄存器MAR的位数至少是位。\n\n<br>",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739156",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "主频为500MHz的CPU的时钟周期为ns。 填空位置：________",
+      "content": "主频为500MHz的CPU的时钟周期为ns。\n\n填空位置：________",
+      "title": "主频为500MHz的CPU的时钟周期为",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739156",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 1,
+            "blanks": [
+              {
+                "index": 19,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "主频为500MHz的CPU的时钟周期为",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113248405378686976",
+        "description": "主频为500MHz的CPU的时钟周期为ns。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741199933448",
+      "number": 8,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "若需要传送过去的8位数据信息（不含校验位）为BCH，则奇校验位为。 填空位置：________",
+      "content": "若需要传送过去的8位数据信息（不含校验位）为BCH，则奇校验位为。\n\n填空位置：________",
+      "title": "若需要传送过去的8位数据信息（不含校验位）为BCH，则奇校验位",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 3,
+      "apiData": {
+        "id": "2120333741199933448",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3
+            ],
+            "blankLength": 1,
+            "blanks": [
+              {
+                "index": 32,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若需要传送过去的8位数据信息（不含校验位）为BCH，则奇校验位",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113250616196329472",
+        "description": "若需要传送过去的8位数据信息（不含校验位）为BCH，则奇校验位为。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739161",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "\\-45的反码是，补码是（用八位二进制表示）。 填空位置：________、________",
+      "content": "\\-45的反码是，补码是（用八位二进制表示）。\n\n填空位置：________、________",
+      "title": "-45的反码是",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 6,
+      "apiData": {
+        "id": "2120333741195739161",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 8,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 12,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "-45的反码是",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113249427920646144",
+        "description": "\\-45的反码是，补码是（用八位二进制表示）。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741199933447",
+      "number": 7,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "假定用编号为0—3片16K×16位的存储芯片组成一个64K×16位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的16K空间，则编号为3的存储芯片在64K全局空间中的地址范围是0x**H～0x**H。 填空位置：________、________",
+      "content": "假定用编号为0—3片16K×16位的存储芯片组成一个64K×16位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的16K空间，则编号为3的存储芯片在64K全局空间中的地址范围是0x**H～0x**H。\n\n填空位置：________、________",
+      "title": "假定用编号为0—3片16K×16位的存储芯片组成一个64K×16位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的16K空间，则编号为3的存储芯片在",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 6,
+      "apiData": {
+        "id": "2120333741199933447",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3
+            ],
+            "blankLength": 9,
+            "blanks": [
+              {
+                "index": 96,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 104,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "假定用编号为0—3片16K×16位的存储芯片组成一个64K×16位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的16K空间，则编号为3的存储芯片在",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113593100290093056",
+        "description": "假定用编号为0—3片16K×16位的存储芯片组成一个64K×16位的存储器，从第0片到第3片依次使用64K存储空间中从低到高的16K空间，则编号为3的存储芯片在64K全局空间中的地址范围是0x**H～0x**H。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739159",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "我国的国家标准GB2312中，一个汉字机内码通常占用个字节。 <br> 填空位置：________",
+      "content": "我国的国家标准GB2312中，一个汉字机内码通常占用个字节。\n\n<br>\n\n填空位置：________",
+      "title": "我国的国家标准GB2312中，一个汉字机内码通常占用________个字节。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739159",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 1,
+            "blanks": [
+              {
+                "index": 26,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "我国的国家标准GB2312中，一个汉字机内码通常占用________个字节。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113251769629929472",
+        "description": "我国的国家标准GB2312中，一个汉字机内码通常占用个字节。\n\n<br>",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741199933443",
+      "number": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "若机器字长为8位，**\\[y\\]补​=01011001，那么\\[−y\\]补​=** 填空位置：________",
+      "content": "若机器字长为8位，**\\[y\\]补​=01011001，那么\\[−y\\]补​=**\n\n填空位置：________",
+      "title": "若机器字长为8位，[y]补​=1011001，那么[−y]补​=",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 3,
+      "apiData": {
+        "id": "2120333741199933443",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 41,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若机器字长为8位，[y]补​=1011001，那么[−y]补​=",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113275423004680192",
+        "description": "若机器字长为8位，**\\[y\\]补​=01011001，那么\\[−y\\]补​=**",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741195739157",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "通常我们所说的64位机，指的是这种计算机的CPU能够同时处理位二进制数据。 填空位置：________",
+      "content": "通常我们所说的64位机，指的是这种计算机的CPU能够同时处理位二进制数据。\n\n填空位置：________",
+      "title": "通常我们所说的64位机，指的是这种计算机的CPU能够同时处理________位二进制数据。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 2,
+      "apiData": {
+        "id": "2120333741195739157",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 2,
+            "blanks": [
+              {
+                "index": 30,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "通常我们所说的64位机，指的是这种计算机的CPU能够同时处理________位二进制数据。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "2113248765426130944",
+        "description": "通常我们所说的64位机，指的是这种计算机的CPU能够同时处理位二进制数据。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120333741199933451",
+      "number": 1,
+      "type": "SUBJECTIVE",
+      "prompt": "用双符号位补码运算方法求X+Y，并判断溢出。\n\nX=-0.0100，Y=0.1001",
+      "content": "用双符号位补码运算方法求X+Y，并判断溢出。\n\nX=-0.0100，Y=0.1001",
+      "hasStatement": true,
+      "title": "用双符号位补码运算方法求X+Y。",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2120333741199933451",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "subjectiveProblemConfig": {
+            "allowFileUpload": false
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "用双符号位补码运算方法求X+Y。",
+        "content": "这是一个主观题模板。请在这里写题目描述。",
+        "type": "SUBJECTIVE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "1862490937509998592",
+        "description": "用双符号位补码运算方法求X+Y，并判断溢出。\n\nX=-0.0100，Y=0.1001",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false,
+        "number": 1,
+        "examLabel": "R3-1"
+      }
+    },
+    {
+      "id": "2120333741199933452",
+      "number": 2,
+      "type": "SUBJECTIVE",
+      "prompt": "设计一个 8位可控加减法器，该电路应能根据控制信号 Sub 选择执行加法或减法运算。输入为两个8位补码数 X\\[7:0\\] 和 Y\\[7:0\\]，输出为运算结果 S\\[7:0\\] 、最终的进位Cout以及溢出信号OF。部分电路如下图所示：\n\n![image.png](~/ff2ca2a3-4bab-4b36-b84a-9670e659b4a3.png \"image.png\")<br>\n\n请完成以下问题： \n\n1\\. 该电路图中的a、b、c、d应该连接什么信号？\n\n2\\. 说明如何通过控制信号 Sub 实现补码加法和补码减法的切换，并解释如何通过 Sub 控制“取反加一”操作以实现 \\[X\\]补 - \\[Y\\]补 = \\[X\\]补 + \\[-Y\\]补。 \n\n3\\. 电路图中的黄色矩形框应该使用什么门电路？写出补码加减运算的溢出判断逻辑表达式，并说明其原理。",
+      "content": "设计一个 8位可控加减法器，该电路应能根据控制信号 Sub 选择执行加法或减法运算。输入为两个8位补码数 X\\[7:0\\] 和 Y\\[7:0\\]，输出为运算结果 S\\[7:0\\] 、最终的进位Cout以及溢出信号OF。部分电路如下图所示：\n\n![image.png](~/ff2ca2a3-4bab-4b36-b84a-9670e659b4a3.png \"image.png\")<br>\n\n请完成以下问题： \n\n1\\. 该电路图中的a、b、c、d应该连接什么信号？\n\n2\\. 说明如何通过控制信号 Sub 实现补码加法和补码减法的切换，并解释如何通过 Sub 控制“取反加一”操作以实现 \\[X\\]补 - \\[Y\\]补 = \\[X\\]补 + \\[-Y\\]补。 \n\n3\\. 电路图中的黄色矩形框应该使用什么门电路？写出补码加减运算的溢出判断逻辑表达式，并说明其原理。",
+      "hasStatement": true,
+      "title": "设计一个 8位可控加减法器，该电路应能根据控制信号 Sub 选择执行加法或减法运算。输入为两个8位补码数 X\\[7:0\\] 和 ",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/ff2ca2a3-4bab-4b36-b84a-9670e659b4a3.png",
+          "markdownPath": "~/ff2ca2a3-4bab-4b36-b84a-9670e659b4a3.png",
+          "location": "description",
+          "index": 121
+        }
+      ],
+      "score": 10,
+      "apiData": {
+        "id": "2120333741199933452",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "subjectiveProblemConfig": {
+            "allowFileUpload": false
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设计一个 8位可控加减法器，该电路应能根据控制信号 Sub 选择执行加法或减法运算。输入为两个8位补码数 X\\[7:0\\] 和 ",
+        "content": "这是一个主观题模板。请在这里写题目描述。",
+        "type": "SUBJECTIVE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120333741162184704",
+        "problemId": "1999478150566850560",
+        "description": "设计一个 8位可控加减法器，该电路应能根据控制信号 Sub 选择执行加法或减法运算。输入为两个8位补码数 X\\[7:0\\] 和 Y\\[7:0\\]，输出为运算结果 S\\[7:0\\] 、最终的进位Cout以及溢出信号OF。部分电路如下图所示：\n\n![image.png](~/ff2ca2a3-4bab-4b36-b84a-9670e659b4a3.png \"image.png\")<br>\n\n请完成以下问题： \n\n1\\. 该电路图中的a、b、c、d应该连接什么信号？\n\n2\\. 说明如何通过控制信号 Sub 实现补码加法和补码减法的切换，并解释如何通过 Sub 控制“取反加一”操作以实现 \\[X\\]补 - \\[Y\\]补 = \\[X\\]补 + \\[-Y\\]补。 \n\n3\\. 电路图中的黄色矩形框应该使用什么门电路？写出补码加减运算的溢出判断逻辑表达式，并说明其原理。 ",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false,
+        "number": 2,
+        "examLabel": "R3-2"
+      }
+    }
+  ]
+}

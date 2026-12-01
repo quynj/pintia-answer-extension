@@ -1,0 +1,136 @@
+{
+  "problemSetId": "2122233625847574528",
+  "answers": [
+    {
+      "problemId": "2122233626124734464",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122233626124734465",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2124494892951973888",
+      "questionNumber": 3,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2124494892956168192",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2124494892956168193",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122233626124734466",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "(sno,sname,cno,cname,score)",
+        "as",
+        "v_sc"
+      ],
+      "problemStatus": "PROBLEM_WRONG_ANSWER"
+    },
+    {
+      "problemId": "2122233626124734467",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "v_sc",
+        "score = 63",
+        "and"
+      ],
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122233626124734468",
+      "questionNumber": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "delete",
+        "v_students_ii",
+        "sno = '1701101'"
+      ],
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122233626124734469",
+      "questionNumber": 1,
+      "type": "SQL_PROGRAMMING",
+      "answer": "create view v2\nas\nselect g.StudentID, sum(credit) 'total_credit' from Grade g join Course c on\ng.CourseID  = c.CourseID where g.Grade >= 60 group by g.StudentID;",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122233626124734470",
+      "questionNumber": 2,
+      "type": "SQL_PROGRAMMING",
+      "answer": "create view ViewPractice(name, price, pdate)\nas\nselect product_name, sale_price, regist_date from Product p where sale_price <= 100 and regist_date = '20190920'\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122233626124734471",
+      "questionNumber": 3,
+      "type": "SQL_PROGRAMMING",
+      "answer": "create view view_goods(id,name,old_price,new_price)\nas\nselect id, name, price, (price * 0.5) from sh_goods ;",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122234490553999360",
+      "questionNumber": 4,
+      "type": "SQL_PROGRAMMING",
+      "answer": "create view view_goods_2\nas\nselect sh.id 'id',sh.name 'name' from sh_goods sh join sh_goods_attr_value sgav on\nsh.id = sgav.goods_id group by sh.id, sh.name having count(attr_value) > 1;",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122234490558193664",
+      "questionNumber": 5,
+      "type": "SQL_PROGRAMMING",
+      "answer": "create view vSup\nas\nselect * from supplier where City = '天津';",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122234490558193666",
+      "questionNumber": 6,
+      "type": "SQL_PROGRAMMING",
+      "answer": "create view view_goods(id,name,old_price,new_price)\nas\nselect product_id, product_name, sale_price, (sale_price * 0.5) from Product where \nsale_price > 100",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122234490558193667",
+      "questionNumber": 7,
+      "type": "SQL_PROGRAMMING",
+      "answer": "create view JSJView\nas\nselect `学号`,`姓名`,`课程号`,`课程名`,`成绩` from ViewALL where `专业` = '计算机科学';",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122234490558193668",
+      "questionNumber": 8,
+      "type": "SQL_PROGRAMMING",
+      "answer": "create view PerView(`专业名`,`修课人数`,`平均成绩`)\nas\nselect s.major,count(distinct sc.sno),round(avg(sc.grade),4) from Student s join SC sc on\ns.sno = sc.sno group by s.major",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2122234490558193669",
+      "questionNumber": 9,
+      "type": "SQL_PROGRAMMING",
+      "answer": "select `专业名`,`平均成绩` from PerView where `平均成绩` > 75;",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

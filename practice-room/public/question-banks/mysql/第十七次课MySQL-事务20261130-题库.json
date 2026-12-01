@@ -1,0 +1,758 @@
+{
+  "title": "第十七次课MySQL-事务20261130",
+  "problemSetName": "第十七次课MySQL-事务20261130",
+  "problemSetId": "2127003816206557184",
+  "examId": "2127306805924708352",
+  "source": "https://pintia.cn/problem-sets/2127003816206557184",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:16:57.322Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 7,
+      "totalScore": 14
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 7,
+      "totalScore": 16
+    }
+  },
+  "questions": [
+    {
+      "id": "2127003816558964736",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "事务的（ ）特性要求一个事务在执行时，不会受到其他事务的影响。",
+      "content": "事务的（ ）特性要求一个事务在执行时，不会受到其他事务的影响。",
+      "title": "事务的（ ）特性要求一个事务在执行时，不会受到其他事务的影响。",
+      "options": [
+        "原子性",
+        "一致性",
+        "隔离性",
+        "持久性"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964736",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原子性",
+              "一致性",
+              "隔离性",
+              "持久性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "事务的（ ）特性要求一个事务在执行时，不会受到其他事务的影响。",
+        "content": "事务的（ ）特性要求一个事务在执行时，不会受到其他事务的影响。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1441017301117288448",
+        "description": "事务的（ ）特性要求一个事务在执行时，不会受到其他事务的影响。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964737",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "为了防止一个事务在执行时被其他事务干扰，应采取的措施是：",
+      "content": "为了防止一个事务在执行时被其他事务干扰，应采取的措施是：",
+      "title": "为了防止一个事务在执行时被其他事务干扰，应采取的措施是：",
+      "options": [
+        "完整性控制",
+        "访问控制",
+        "安全性控制",
+        "并发控制"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964737",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "完整性控制",
+              "访问控制",
+              "安全性控制",
+              "并发控制"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "为了防止一个事务在执行时被其他事务干扰，应采取的措施是：",
+        "content": "为了防止一个事务在执行时被其他事务干扰，应采取的措施是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1442439958229372928",
+        "description": "为了防止一个事务在执行时被其他事务干扰，应采取的措施是：",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964738",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "事务一提交，其对数据库中数据的修改就是永久的，以后的操作或故障不会对事务的操作结果产生任何影响。这个特性是事务的：",
+      "content": "事务一提交，其对数据库中数据的修改就是永久的，以后的操作或故障不会对事务的操作结果产生任何影响。这个特性是事务的：",
+      "title": "事务一提交，其对数据库中数据的修改就是永久的，以后的操作或故障不会对事务的操作结果产生任何影响。这个特性是事务的",
+      "options": [
+        "原子性",
+        "一致性",
+        "隔离性",
+        "持久性"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964738",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原子性",
+              "一致性",
+              "隔离性",
+              "持久性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "事务一提交，其对数据库中数据的修改就是永久的，以后的操作或故障不会对事务的操作结果产生任何影响。这个特性是事务的",
+        "content": "事务一提交，其对数据库中数据的修改就是永久的，以后的操作或故障不会对事务的操作结果产生任何影响。这个特性是事务的：\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1584463195561406464",
+        "description": "事务一提交，其对数据库中数据的修改就是永久的，以后的操作或故障不会对事务的操作结果产生任何影响。这个特性是事务的：\n\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964739",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在多个事务并发执行时，如果事务Tl对数据项A的修改覆盖了事务T2对数据项A的修改，这种现象称为：",
+      "content": "在多个事务并发执行时，如果事务Tl对数据项A的修改覆盖了事务T2对数据项A的修改，这种现象称为：",
+      "title": "在多个事务并发执行时，如果事务Tl对数据项A的修改覆盖了事务T2对数据项A的修改，这种现象称为",
+      "options": [
+        "丢失修改",
+        "读“脏”数据",
+        "不可重复读",
+        "数据不一致"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964739",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "丢失修改",
+              "读“脏”数据",
+              "不可重复读",
+              "数据不一致"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在多个事务并发执行时，如果事务Tl对数据项A的修改覆盖了事务T2对数据项A的修改，这种现象称为",
+        "content": "在多个事务并发执行时，如果事务Tl对数据项A的修改覆盖了事务T2对数据项A的修改，这种现象称为：\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1584463794470273024",
+        "description": "在多个事务并发执行时，如果事务Tl对数据项A的修改覆盖了事务T2对数据项A的修改，这种现象称为：\n\n",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964740",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在多个事务并发执行时，如果并发控制措施不好，则可能会造成事务T1读了事务T2的“脏”数据。这里的“脏”数据是指：",
+      "content": "在多个事务并发执行时，如果并发控制措施不好，则可能会造成事务T1读了事务T2的“脏”数据。这里的“脏”数据是指：",
+      "title": "在多个事务并发执行时，如果并发控制措施不好，则可能会造成事务T1读了事务T2的“脏”数据。这里的“脏”数据是指",
+      "options": [
+        "T1回滚前的数据",
+        "T1回滚后的数据",
+        "T2回滚前的数据",
+        "T2回滚后的数据"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964740",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "T1回滚前的数据",
+              "T1回滚后的数据 ",
+              "T2回滚前的数据",
+              "T2回滚后的数据"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在多个事务并发执行时，如果并发控制措施不好，则可能会造成事务T1读了事务T2的“脏”数据。这里的“脏”数据是指",
+        "content": "在多个事务并发执行时，如果并发控制措施不好，则可能会造成事务T1读了事务T2的“脏”数据。这里的“脏”数据是指：\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1584464601794093056",
+        "description": "在多个事务并发执行时，如果并发控制措施不好，则可能会造成事务T1读了事务T2的“脏”数据。这里的“脏”数据是指：\n\n",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127004712902729728",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设有两个事务T1和T2，其并发操作序列如下表所示。则下面说法中正确的是（ ）。 | 步骤 | T1 | T2 | | ----- | ----- | ----- | | 1 | 读A=100 | | | 2 | | 读A=100 | | 3 | A=A+10 写回 | | | 4 | | A=A-10 写回 |",
+      "content": "设有两个事务T1和T2，其并发操作序列如下表所示。则下面说法中正确的是（　    ）。\n\n| 步骤 | T1 | T2 |\n| ----- | ----- | ----- |\n| 1 | 读A=100 |  |\n| 2 |  | 读A=100 |\n| 3 | A=A+10 写回 |  |\n| 4 |  | A=A-10 写回 |",
+      "title": "设有两个事务T1和T2，其并发操作序列如下表所示。则下面说法中正确的是 ____",
+      "options": [
+        "该操作序列不存在问题",
+        "该操作序列丢失更新",
+        "该操作序列不能重复读",
+        "该操作序列读出“脏”数据"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127004712902729728",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "该操作序列不存在问题",
+              "该操作序列丢失更新",
+              "该操作序列不能重复读",
+              "该操作序列读出“脏”数据"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设有两个事务T1和T2，其并发操作序列如下表所示。则下面说法中正确的是 ____",
+        "content": "设有两个事务T1和T2，其并发操作序列如下表所示。则下面说法中正确的是（　    ）。\n\n| 步骤 | T1 | T2 |\n| ----- | ----- | ----- |\n| 1 | 读A=100 |  |\n| 2 |  | 读A=100 |\n| 3 | A=A+10 写回 |  |\n| 4 |  | A=A-10 写回 |\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wyf",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1803337674771087360",
+        "description": "设有两个事务T1和T2，其并发操作序列如下表所示。则下面说法中正确的是（　    ）。\n\n| 步骤 | T1 | T2 |\n| ----- | ----- | ----- |\n| 1 | 读A=100 |  |\n| 2 |  | 读A=100 |\n| 3 | A=A+10 写回 |  |\n| 4 |  | A=A-10 写回 |\n",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "99",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127004712906924032",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "如果事务1将数据库中的A值从200改为300，事务2读A值为300，事务1又将刚才的操作撤销，A值恢复为200，那么事务2读取了“脏”数据。这种情况是由于数据库保护中的那方面不当而引起的（ ）。",
+      "content": "如果事务1将数据库中的A值从200改为300，事务2读A值为300，事务1又将刚才的操作撤销，A值恢复为200，那么事务2读取了“脏”数据。这种情况是由于数据库保护中的那方面不当而引起的（    ）。",
+      "title": "如果事务1将数据库中的A值从200改为300，事务2读A值为300，事务1又将刚才的操作撤销，A值恢复为200，那么事务2读取了",
+      "options": [
+        "并发控制",
+        "完整性约束",
+        "安全性控制",
+        "数据库的恢复"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127004712906924032",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "并发控制     ",
+              "完整性约束",
+              "安全性控制  ",
+              "数据库的恢复"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "如果事务1将数据库中的A值从200改为300，事务2读A值为300，事务1又将刚才的操作撤销，A值恢复为200，那么事务2读取了",
+        "content": "如果事务1将数据库中的A值从200改为300，事务2读A值为300，事务1又将刚才的操作撤销，A值恢复为200，那么事务2读取了“脏”数据。这种情况是由于数据库保护中的那方面不当而引起的（    ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wyf",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1803338968743043072",
+        "description": "如果事务1将数据库中的A值从200改为300，事务2读A值为300，事务1又将刚才的操作撤销，A值恢复为200，那么事务2读取了“脏”数据。这种情况是由于数据库保护中的那方面不当而引起的（    ）。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "99",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964741",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "一个事务可通过执行语句来取消其已完成的数据修改操作。 提示：关键词字母均需大写 填空位置：________",
+      "content": "一个事务可通过执行语句来取消其已完成的数据修改操作。\n\n\n提示：关键词字母均需大写\n\n填空位置：________",
+      "title": "事务的操作",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964741",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 9,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "事务的操作",
+        "content": "一个事务可通过执行语句来取消其已完成的数据修改操作。\n\n\n提示：关键词字母均需大写\n\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1584469220733628416",
+        "description": "一个事务可通过执行语句来取消其已完成的数据修改操作。\n\n\n提示：关键词字母均需大写\n\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964742",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "事务应对要读取的数据加锁，对要修改的数据加锁。 填空位置：________、________",
+      "content": "事务应对要读取的数据加锁，对要修改的数据加锁。\n\n填空位置：________、________",
+      "title": "事务中锁的使用",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964742",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              1,
+              1
+            ],
+            "blankLength": 6,
+            "blanks": [
+              {
+                "index": 11,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 21,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "事务中锁的使用",
+        "content": "事务应对要读取的数据加锁，对要修改的数据加锁。\n\n\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1584469966971617280",
+        "description": "事务应对要读取的数据加锁，对要修改的数据加锁。\n\n\n",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964743",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "在数据库环境下，进行并发控制的主要方式是锁。 填空位置：________",
+      "content": "在数据库环境下，进行并发控制的主要方式是锁。\n\n填空位置：________",
+      "title": "并发控制的主要方式",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964743",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 2,
+            "blanks": [
+              {
+                "index": 20,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "并发控制的主要方式",
+        "content": "在数据库环境下，进行并发控制的主要方式是锁。\n\n\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1584475445529554944",
+        "description": "在数据库环境下，进行并发控制的主要方式是锁。\n\n\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964744",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "每个事务都是完整不可分割的最小单元是事务的性 填空位置：________",
+      "content": "每个事务都是完整不可分割的最小单元是事务的性\n\n填空位置：________",
+      "title": "每个事务都是完整不可分割的最小单元是事务的",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964744",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 4,
+            "blanks": [
+              {
+                "index": 21,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "每个事务都是完整不可分割的最小单元是事务的",
+        "content": "每个事务都是完整不可分割的最小单元是事务的性",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1732375000358809600",
+        "description": "每个事务都是完整不可分割的最小单元是事务的性",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964745",
+      "number": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "MySQL中，显式开启事务的语句是 TRANSACTION 填空位置：________",
+      "content": "MySQL中，显式开启事务的语句是 TRANSACTION\n\n填空位置：________",
+      "title": "MySQL中，显式开启事务的语句是",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964745",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 11,
+            "blanks": [
+              {
+                "index": 17,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "MySQL中，显式开启事务的语句是",
+        "content": "MySQL中，显式开启事务的语句是 TRANSACTION",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1732375325329289216",
+        "description": "MySQL中，显式开启事务的语句是 TRANSACTION",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964746",
+      "number": 6,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "MySQL中通过语句提交事务 填空位置：________",
+      "content": "MySQL中通过语句提交事务\n\n填空位置：________",
+      "title": "MySQL中通过 语句提交事务",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2127003816558964746",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 13,
+            "blanks": [
+              {
+                "index": 8,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "MySQL中通过 语句提交事务",
+        "content": "MySQL中通过语句提交事务",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1732375642947162112",
+        "description": "MySQL中通过语句提交事务",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2127003816558964747",
+      "number": 7,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "MySQL中事务的4个特性分别是、、隔离性、持久性 填空位置：________、________",
+      "content": "MySQL中事务的4个特性分别是、、隔离性、持久性\n\n填空位置：________、________",
+      "title": "MySQL中事务的4个特性分别是",
+      "options": [],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2127003816558964747",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2
+            ],
+            "blankLength": 6,
+            "blanks": [
+              {
+                "index": 16,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 17,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "MySQL中事务的4个特性分别是",
+        "content": "MySQL中事务的4个特性分别是、、隔离性、持久性",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2127003816206557184",
+        "problemId": "1732376029863280640",
+        "description": "MySQL中事务的4个特性分别是、、隔离性、持久性",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

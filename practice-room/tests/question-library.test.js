@@ -71,6 +71,50 @@ test('loads platform banks and paired answers from a JSON catalog', async () => 
   assert.equal(notices.at(-1)?.isError, false)
 })
 
+test('shows each platform bank as soon as it loads, without waiting for slower banks', async () => {
+  const library = useQuestionLibrary(() => {})
+  const resources = new Map([
+    ['https://example.test/catalog.json', {
+      banks: [
+        { id: 'slow', questionBankUrl: 'slow.json', answerUrl: 'slow-answers.json' },
+        { id: 'fast', questionBankUrl: 'fast.json', answerUrl: 'fast-answers.json' }
+      ]
+    }],
+    ['https://example.test/slow.json', {
+      title: '慢题库',
+      questions: [{ id: 'slow-q', type: 'SUBJECTIVE', content: '题目' }]
+    }],
+    ['https://example.test/slow-answers.json', { problemSetId: null, answers: [] }],
+    ['https://example.test/fast.json', {
+      title: '快题库',
+      questions: [{ id: 'fast-q', type: 'SUBJECTIVE', content: '题目' }]
+    }],
+    ['https://example.test/fast-answers.json', { problemSetId: null, answers: [] }]
+  ])
+  let releaseSlowBank
+  const slowBankGate = new Promise((resolve) => {
+    releaseSlowBank = resolve
+  })
+  const fetcher = async (url) => {
+    if (url === 'https://example.test/slow.json') await slowBankGate
+    return new Response(JSON.stringify(resources.get(url)), { status: 200 })
+  }
+
+  const loading = library.loadPlatformBanks('https://example.test/catalog.json', fetcher)
+  for (let attempt = 0; attempt < 20 && library.bankEntries.value.length === 0; attempt += 1) {
+    await new Promise((resolve) => setImmediate(resolve))
+  }
+
+  assert.deepEqual(library.bankEntries.value.map((entry) => entry.bank.title), ['快题库'])
+  assert.equal(library.isPlatformBankLoading.value, true)
+
+  releaseSlowBank()
+  await loading
+
+  assert.deepEqual(library.bankEntries.value.map((entry) => entry.bank.title), ['慢题库', '快题库'])
+  assert.equal(library.isPlatformBankLoading.value, false)
+})
+
 test('reports individual platform bank failures without discarding valid banks', async () => {
   const notices = []
   const library = useQuestionLibrary((message, isError = false) => notices.push({ message, isError }))

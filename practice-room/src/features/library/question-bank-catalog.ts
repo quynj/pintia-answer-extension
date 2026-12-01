@@ -126,7 +126,8 @@ async function fetchJson(url: string, fetcher: typeof fetch): Promise<unknown> {
 
 export async function loadQuestionBankCatalog(
   catalogUrl: string,
-  fetcher: typeof fetch = fetch
+  fetcher: typeof fetch = fetch,
+  onBankLoaded?: (bank: PlatformQuestionBank, index: number) => void
 ): Promise<{ banks: PlatformQuestionBank[]; failures: string[] }> {
   const catalog = await fetchJson(catalogUrl, fetcher)
   if (!isRecord(catalog) || !Array.isArray(catalog.banks)) {
@@ -135,8 +136,9 @@ export async function loadQuestionBankCatalog(
 
   const categories = parseCatalogCategories(catalog.categories)
   const categoriesById = new Map(categories.map((category) => [category.id, category]))
-  const banks: PlatformQuestionBank[] = []
-  const failures: string[] = []
+  const records: Array<{ index: number; record: CatalogRecord }> = []
+  const bankResults: Array<PlatformQuestionBank | undefined> = new Array(catalog.banks.length)
+  const failures: Array<string | undefined> = new Array(catalog.banks.length)
   const seenIds = new Set<string>()
   for (const [index, value] of catalog.banks.entries()) {
     let id = `第 ${index + 1} 项`
@@ -145,18 +147,42 @@ export async function loadQuestionBankCatalog(
       id = record.id
       if (seenIds.has(record.id)) throw new Error(`目录中题库 id 重复：${record.id}。`)
       seenIds.add(record.id)
+      records.push({ index, record })
+    } catch (error) {
+      failures[index] = `${id}：${error instanceof Error ? error.message : '载入失败。'}`
+    }
+  }
 
+  async function loadBank(index: number, record: CatalogRecord): Promise<void> {
+    let loadedBank: PlatformQuestionBank
+    try {
       const [questionBankJson, answerJson] = await Promise.all([
         fetchJson(record.questionBankUrl, fetcher),
         fetchJson(record.answerUrl, fetcher)
       ])
       const bank = parseQuestionBank(questionBankJson)
       const answers = parseAnswerFile(answerJson, bank.problemSetId)
-      banks.push({ id: record.id, bank, answers, categories: record.categories })
+      loadedBank = { id: record.id, bank, answers, categories: record.categories }
     } catch (error) {
-      failures.push(`${id}：${error instanceof Error ? error.message : '载入失败。'}`)
+      failures[index] = `${record.id}：${error instanceof Error ? error.message : '载入失败。'}`
+      return
     }
+
+    bankResults[index] = loadedBank
+    onBankLoaded?.(loadedBank, index)
   }
 
-  return { banks, failures }
+  let nextRecordIndex = 0
+  const workerCount = Math.min(6, records.length)
+  await Promise.all(Array.from({ length: workerCount }, async () => {
+    while (nextRecordIndex < records.length) {
+      const { index, record } = records[nextRecordIndex++]
+      await loadBank(index, record)
+    }
+  }))
+
+  return {
+    banks: bankResults.filter((bank): bank is PlatformQuestionBank => bank !== undefined),
+    failures: failures.filter((failure): failure is string => failure !== undefined)
+  }
 }

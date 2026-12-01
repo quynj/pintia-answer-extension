@@ -111,33 +111,41 @@ export function useQuestionLibrary(setNotice: SetNotice) {
 
   async function loadPlatformBanks(catalogUrl: string, fetcher: typeof fetch = fetch): Promise<void> {
     isPlatformBankLoading.value = true
+    const addedKeys = new Set<string>()
+    const catalogOrder = new Map<string, number>()
     try {
-      const { banks, failures } = await loadQuestionBankCatalog(catalogUrl, fetcher)
-      const existingKeys = new Set(
-        bankEntries.value.filter((entry) => entry.isPlatformBank).map((entry) => entry.key)
-      )
-      const newEntries: BankEntry[] = banks
-        .filter((entry) => !existingKeys.has(`platform-${entry.id}`))
-        .map((entry) => ({
-          key: `platform-${entry.id}`,
-          bank: entry.bank,
-          bankFileName: '平台题库',
-          answerFileName: '平台配套答案',
-          answers: entry.answers,
-          categories: entry.categories,
-          isMerged: false,
-          isPlatformBank: true,
-          session: null
-        }))
+      const { failures } = await loadQuestionBankCatalog(catalogUrl, fetcher, (platformBank, index) => {
+        const key = `platform-${platformBank.id}`
+        catalogOrder.set(key, index)
 
-      bankEntries.value = [
-        ...bankEntries.value.filter((entry) => entry.isPlatformBank),
-        ...newEntries,
-        ...bankEntries.value.filter((entry) => !entry.isPlatformBank)
-      ]
+        const platformEntries = bankEntries.value.filter((entry) => entry.isPlatformBank)
+        if (!platformEntries.some((entry) => entry.key === key)) {
+          addedKeys.add(key)
+          platformEntries.push({
+            key,
+            bank: platformBank.bank,
+            bankFileName: '平台题库',
+            answerFileName: '平台配套答案',
+            answers: platformBank.answers,
+            categories: platformBank.categories,
+            isMerged: false,
+            isPlatformBank: true,
+            session: null
+          })
+        }
+
+        platformEntries.sort((left, right) =>
+          (catalogOrder.get(left.key) ?? Number.MAX_SAFE_INTEGER)
+          - (catalogOrder.get(right.key) ?? Number.MAX_SAFE_INTEGER)
+        )
+        bankEntries.value = [
+          ...platformEntries,
+          ...bankEntries.value.filter((entry) => !entry.isPlatformBank)
+        ]
+      })
 
       const messages = [
-        newEntries.length ? `已载入本平台题库 ${newEntries.length} 份，配套答案按题目 ID 关联。` : '',
+        addedKeys.size ? `已载入本平台题库 ${addedKeys.size} 份，配套答案按题目 ID 关联。` : '',
         failures.length ? `部分平台题库载入失败：${failures.join('；')}` : ''
       ].filter(Boolean)
       if (messages.length > 0) setNotice(messages.join(' '), failures.length > 0)

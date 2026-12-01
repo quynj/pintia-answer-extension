@@ -2,6 +2,7 @@ import { answerRunner } from '../answer/answer-runner';
 import { questionTypes } from '../question-types';
 import { createAssistantLog } from './assistant-log';
 import { createReviewExportPanel } from './review-export-panel';
+import { PintiaApiError } from '../../shared/pintia-api-error';
 import { createProgressCheckPanel } from './progress-check-panel';
 import assistantPanelTemplate from './assistant-panel.template.html';
 import { promptBuilder } from '../../shared/prompt-builder';
@@ -303,7 +304,13 @@ function isProblemSet(value: unknown): value is PintiaProblemSet {
       chrome.runtime.sendMessage(message, (response: unknown) => {
         if (chrome.runtime.lastError) reject(new Error(chrome.runtime.lastError.message));
         else if (!isRecord(response)) reject(new Error('后台返回了无效响应。'));
-        else if (typeof response.error === 'string') reject(new Error(response.error));
+        else if (typeof response.error === 'string') {
+          if (typeof response.errorCode === 'string') {
+            reject(new PintiaApiError(response.errorCode, response.error));
+          } else {
+            reject(new Error(response.error));
+          }
+        }
         else resolve(response);
       });
     });
@@ -379,7 +386,7 @@ function isProblemSet(value: unknown): value is PintiaProblemSet {
     const list = requiredElement(panel, '[data-review-sets]');
     const setId = String(problemSetId);
     const existingSet = state.reviewProblemSets?.find((set) => String(set.id) === setId);
-    const currentSet = {
+    const currentSet: PintiaProblemSet = {
       ...existingSet,
       id: setId,
       name: problemSet.name || existingSet?.name || `当前题目集（${setId}）`,
@@ -407,9 +414,13 @@ function isProblemSet(value: unknown): value is PintiaProblemSet {
     checkbox.checked = !checkbox.disabled;
     const label = checkbox.closest('label');
     if (!label) throw new Error('题目集选项缺少标签。');
+    label.dataset.owner = typeof currentSet.ownerNickname === 'string' && currentSet.ownerNickname.trim()
+      ? currentSet.ownerNickname.trim()
+      : '未知作者';
     requiredElement<HTMLSpanElement>(label, 'span').textContent =
       `${currentSet.name || '当前题目集'}${currentSet.examId ? '（当前）' : '（缺少考试 ID）'}`;
     requiredElement(panel, '[data-review-count]').textContent = '已识别并勾选当前题目集';
+    reviewExportPanel.updateOwnerFilter(panel);
     reviewExportPanel.updateReviewDelayVisibility(panel);
   }
 
@@ -902,7 +913,17 @@ function isProblemSet(value: unknown): value is PintiaProblemSet {
         return;
       }
       if (target.matches('[data-review-set]')) {
+        reviewExportPanel.updateVisibleSelectionControl(panel);
         reviewExportPanel.updateReviewDelayVisibility(panel);
+        return;
+      }
+      if (target.matches('[data-review-owner-filter]')) {
+        reviewExportPanel.applyOwnerFilter(panel);
+        return;
+      }
+      if (target.matches('[data-review-select-visible]')) {
+        if (!(target instanceof HTMLInputElement)) return;
+        reviewExportPanel.selectVisibleProblemSets(panel, target.checked);
         return;
       }
       if (target.matches('[data-language]')) {

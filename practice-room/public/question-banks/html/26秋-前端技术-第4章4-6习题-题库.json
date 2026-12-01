@@ -1,0 +1,1940 @@
+{
+  "title": "26秋-前端技术-第4章4-6习题",
+  "problemSetName": "26秋-前端技术-第4章4-6习题",
+  "problemSetId": "2112028653319323648",
+  "examId": "2115721618567979008",
+  "source": "https://pintia.cn/problem-sets/2112028653319323648",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:50.312Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 10,
+      "totalScore": 10
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 15,
+      "totalScore": 45
+    },
+    "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER": {
+      "total": 15,
+      "totalScore": 45
+    }
+  },
+  "questions": [
+    {
+      "id": "2112028653348683789",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "定义多个边偏移属性时，如果同时设置left和right属性的值，则以right属性的值为准。【考核知识点：4-6.4绝对定位】",
+      "content": "定义多个边偏移属性时，如果同时设置left和right属性的值，则以right属性的值为准。【考核知识点：4-6.4绝对定位】",
+      "title": "项目4【考核知识点：4-6.4绝对定位】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683789",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.4绝对定位】",
+        "content": "定义多个边偏移属性时，如果同时设置left和right属性的值，则以right属性的值为准。【考核知识点：4-6.4绝对定位】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760803221507",
+        "description": "定义多个边偏移属性时，如果同时设置left和right属性的值，则以right属性的值为准。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683780",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "如果希望嵌套块元素的外边距不合并，可以为父级< div>标签定义1px的上边框或上内边距。【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "content": "如果希望嵌套块元素的外边距不合并，可以为父级<  div>标签定义1px的上边框或上内边距。【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "title": "项目4【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683780",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.4块元素垂直外边距的合并】",
+        "content": "如果希望嵌套块元素的外边距不合并，可以为父级<  div>标签定义1px的上边框或上内边距。【考核知识点：4-4.4块元素垂直外边距的合并】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760799027200",
+        "description": "如果希望嵌套块元素的外边距不合并，可以为父级<  div>标签定义1px的上边框或上内边距。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683786",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "静态定位是元素的默认定位模式，在静态定位模式下，无法通过边偏移属性（top、bottom、left或right）改变元素的位置。【考核知识点：4-6.2静态定位】",
+      "content": "静态定位是元素的默认定位模式，在静态定位模式下，无法通过边偏移属性（top、bottom、left或right）改变元素的位置。【考核知识点：4-6.2静态定位】",
+      "title": "项目4【考核知识点：4-6.2静态定位】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683786",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.2静态定位】",
+        "content": "静态定位是元素的默认定位模式，在静态定位模式下，无法通过边偏移属性（top、bottom、left或right）改变元素的位置。【考核知识点：4-6.2静态定位】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760803221504",
+        "description": "静态定位是元素的默认定位模式，在静态定位模式下，无法通过边偏移属性（top、bottom、left或right）改变元素的位置。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683790",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "z-index属性仅对定位元素生效。【考核知识点：4-6.6z-index属性】",
+      "content": "z-index属性仅对定位元素生效。【考核知识点：4-6.6z-index属性】",
+      "title": "项目4【考核知识点：4-6.6z-index属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683790",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.6z-index属性】",
+        "content": "z-index属性仅对定位元素生效。【考核知识点：4-6.6z-index属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760803221508",
+        "description": "z-index属性仅对定位元素生效。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683788",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "如果仅为元素设置绝对定位模式而不设置边偏移属性，元素的位置不变，但该元素不再占用标准文档流中的空间，会与位置上移的元素重叠。【考核知识点：4-6.4绝对定位】",
+      "content": "如果仅为元素设置绝对定位模式而不设置边偏移属性，元素的位置不变，但该元素不再占用标准文档流中的空间，会与位置上移的元素重叠。【考核知识点：4-6.4绝对定位】",
+      "title": "项目4【考核知识点：4-6.4绝对定位】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683788",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.4绝对定位】",
+        "content": "如果仅为元素设置绝对定位模式而不设置边偏移属性，元素的位置不变，但该元素不再占用标准文档流中的空间，会与位置上移的元素重叠。【考核知识点：4-6.4绝对定位】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760803221506",
+        "description": "如果仅为元素设置绝对定位模式而不设置边偏移属性，元素的位置不变，但该元素不再占用标准文档流中的空间，会与位置上移的元素重叠。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683782",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "使用空标签清除浮动时，需要对该空标签应用clear:left;样式。【考核知识点：4-5.2清除浮动】",
+      "content": "使用空标签清除浮动时，需要对该空标签应用clear:left;样式。【考核知识点：4-5.2清除浮动】",
+      "title": "项目4【考核知识点：4-5.2清除浮动】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683782",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.2清除浮动】",
+        "content": "使用空标签清除浮动时，需要对该空标签应用clear:left;样式。【考核知识点：4-5.2清除浮动】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760799027202",
+        "description": "使用空标签清除浮动时，需要对该空标签应用clear:left;样式。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683779",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "两个上下相邻的块元素之间的垂直间距等于上方元素的margin-bottom与下方元素的margin-top之和。【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "content": "两个上下相邻的块元素之间的垂直间距等于上方元素的margin-bottom与下方元素的margin-top之和。【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "title": "项目4【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683779",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.4块元素垂直外边距的合并】",
+        "content": "两个上下相邻的块元素之间的垂直间距等于上方元素的margin-bottom与下方元素的margin-top之和。【考核知识点：4-4.4块元素垂直外边距的合并】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760794832898",
+        "description": "两个上下相邻的块元素之间的垂直间距等于上方元素的margin-bottom与下方元素的margin-top之和。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683787",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "为元素设置相对定位后，可以通过边偏移属性改变该元素的位置，但该元素在标准文档流中的位置仍然保留。【考核知识点：4-6.3相对定位】",
+      "content": "为元素设置相对定位后，可以通过边偏移属性改变该元素的位置，但该元素在标准文档流中的位置仍然保留。【考核知识点：4-6.3相对定位】",
+      "title": "项目4【考核知识点：4-6.3相对定位】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683787",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.3相对定位】",
+        "content": "为元素设置相对定位后，可以通过边偏移属性改变该元素的位置，但该元素在标准文档流中的位置仍然保留。【考核知识点：4-6.3相对定位】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760803221505",
+        "description": "为元素设置相对定位后，可以通过边偏移属性改变该元素的位置，但该元素在标准文档流中的位置仍然保留。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683781",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "float属性的默认值是none，表示标签不浮动。【考核知识点：4-5.1元素的浮动属性】",
+      "content": "float属性的默认值是none，表示标签不浮动。【考核知识点：4-5.1元素的浮动属性】",
+      "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683781",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+        "content": "float属性的默认值是none，表示标签不浮动。【考核知识点：4-5.1元素的浮动属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760799027201",
+        "description": "float属性的默认值是none，表示标签不浮动。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683776",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在< span>与< /span>之间可以包含文本、各种行内元素以及块元素。【考核知识点：4-4.2span标签】",
+      "content": "在<  span>与<  /span>之间可以包含文本、各种行内元素以及块元素。【考核知识点：4-4.2span标签】",
+      "title": "项目4【考核知识点：4-4.2span标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2112028653348683776",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.2span标签】",
+        "content": "在<  span>与<  /span>之间可以包含文本、各种行内元素以及块元素。【考核知识点：4-4.2span标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112026760790638592",
+        "description": "在<  span>与<  /span>之间可以包含文本、各种行内元素以及块元素。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683793",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "网页中特殊的行内元素（也称为行内块元素）是（ ）。【考核知识点：4-4.1元素的类型】",
+      "content": "网页中特殊的行内元素（也称为行内块元素）是（    ）。【考核知识点：4-4.1元素的类型】",
+      "title": "项目4【考核知识点：4-4.1元素的类型】",
+      "options": [
+        "< img/>和< input/>",
+        "< div>和< p>",
+        "< span>和< strong>",
+        "< a>和< em>"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683793",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "<  img/>和<  input/>",
+              "<  div>和<  p>",
+              "<  span>和<  strong>",
+              "<  a>和<  em>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.1元素的类型】",
+        "content": "网页中特殊的行内元素（也称为行内块元素）是（    ）。【考核知识点：4-4.1元素的类型】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911892852737",
+        "description": "网页中特殊的行内元素（也称为行内块元素）是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683792",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于行内元素的特点，下列说法正确的是（ ）。【考核知识点：4-4.1元素的类型】",
+      "content": "关于行内元素的特点，下列说法正确的是（    ）。【考核知识点：4-4.1元素的类型】",
+      "title": "项目4【考核知识点：4-4.1元素的类型】",
+      "options": [
+        "每个行内元素都会独占一行",
+        "行内元素可以设置宽度和高度",
+        "行内元素不会独占一行，通常与其他行内元素显示在同一行中",
+        "行内元素一般用于网页布局和网页结构的搭建"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683792",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "每个行内元素都会独占一行",
+              "行内元素可以设置宽度和高度",
+              "行内元素不会独占一行，通常与其他行内元素显示在同一行中",
+              "行内元素一般用于网页布局和网页结构的搭建"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.1元素的类型】",
+        "content": "关于行内元素的特点，下列说法正确的是（    ）。【考核知识点：4-4.1元素的类型】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911892852736",
+        "description": "关于行内元素的特点，下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683798",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于元素的浮动，下列说法正确的是（ ）。【考核知识点：4-5.1元素的浮动属性】",
+      "content": "关于元素的浮动，下列说法正确的是（    ）。【考核知识点：4-5.1元素的浮动属性】",
+      "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+      "options": [
+        "浮动指设置了浮动属性的标签脱离标准文档流的控制，移动到其父标签中指定位置的过程",
+        "浮动元素不会脱离标准文档流",
+        "float属性的默认值是left",
+        "浮动元素不会对相邻元素产生影响"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683798",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "浮动指设置了浮动属性的标签脱离标准文档流的控制，移动到其父标签中指定位置的过程",
+              "浮动元素不会脱离标准文档流",
+              "float属性的默认值是left",
+              "浮动元素不会对相邻元素产生影响"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+        "content": "关于元素的浮动，下列说法正确的是（    ）。【考核知识点：4-5.1元素的浮动属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911897047041",
+        "description": "关于元素的浮动，下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683800",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "使用after伪对象清除浮动的示例代码如下： .father:after{display:block;clear:both;content:\"\";visibility:hidden;height:0;} 使用该方法时，下列必须书写的样式是（ ）。【考核知识点：4-5.2清除浮动】",
+      "content": "使用after伪对象清除浮动的示例代码如下：\n.father:after{display:block;clear:both;content:\"\";visibility:hidden;height:0;}\n使用该方法时，下列必须书写的样式是（    ）。【考核知识点：4-5.2清除浮动】",
+      "title": "项目4【考核知识点：4-5.2清除浮动】",
+      "options": [
+        "必须设置float:left",
+        "必须设置overflow:hidden",
+        "必须设置position:relative",
+        "必须设置content属性，且属性值可以为空"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683800",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "必须设置float:left",
+              "必须设置overflow:hidden",
+              "必须设置position:relative",
+              "必须设置content属性，且属性值可以为空"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.2清除浮动】",
+        "content": "使用after伪对象清除浮动的示例代码如下：\n.father:after{display:block;clear:both;content:\"\";visibility:hidden;height:0;}\n使用该方法时，下列必须书写的样式是（    ）。【考核知识点：4-5.2清除浮动】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911897047043",
+        "description": "使用after伪对象清除浮动的示例代码如下：\\\n.father:after{display:block;clear:both;content:\"\";visibility:hidden;height:0;}\\\n使用该方法时，下列必须书写的样式是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683807",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于z-index属性，下列说法正确的是（ ）。【考核知识点：4-6.6z-index属性】",
+      "content": "关于z-index属性，下列说法正确的是（    ）。【考核知识点：4-6.6z-index属性】",
+      "title": "项目4【考核知识点：4-6.6z-index属性】",
+      "options": [
+        "z-index对所有元素都生效",
+        "z-index仅对定位元素生效",
+        "z-index的值越大，元素越靠下",
+        "z-index只能设置为负数"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683807",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "z-index对所有元素都生效",
+              "z-index仅对定位元素生效",
+              "z-index的值越大，元素越靠下",
+              "z-index只能设置为负数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.6z-index属性】",
+        "content": "关于z-index属性，下列说法正确的是（    ）。【考核知识点：4-6.6z-index属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911905435649",
+        "description": "关于z-index属性，下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683791",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列HTML标签中，属于块元素的是（ ）。【考核知识点：4-4.1元素的类型】",
+      "content": "下列HTML标签中，属于块元素的是（    ）。【考核知识点：4-4.1元素的类型】",
+      "title": "项目4【考核知识点：4-4.1元素的类型】",
+      "options": [
+        "< div>",
+        "< a>",
+        "< span>",
+        "< em>"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683791",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "<  div>",
+              "<  a>",
+              "<  span>",
+              "<  em>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.1元素的类型】",
+        "content": "下列HTML标签中，属于块元素的是（    ）。【考核知识点：4-4.1元素的类型】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911884464128",
+        "description": "下列HTML标签中，属于块元素的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683799",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：p{clear:left;}该声明的作用是（ ）。【考核知识点：4-5.1元素的浮动属性】",
+      "content": "有代码如下：p{clear:left;}该声明的作用是（    ）。【考核知识点：4-5.1元素的浮动属性】",
+      "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+      "options": [
+        "使p元素向左浮动",
+        "清除p元素左侧的浮动影响",
+        "清除p元素两侧的浮动影响",
+        "使p元素向左对齐"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683799",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "使p元素向左浮动",
+              "清除p元素左侧的浮动影响",
+              "清除p元素两侧的浮动影响",
+              "使p元素向左对齐"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+        "content": "有代码如下：p{clear:left;}该声明的作用是（    ）。【考核知识点：4-5.1元素的浮动属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911897047042",
+        "description": "有代码如下：p{clear:left;}该声明的作用是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683795",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：span{width:180px;height:175px;display:inline-block;}这样设置的目的是（ ）。【考核知识点：4-4.3元素的转换】",
+      "content": "有代码如下：span{width:180px;height:175px;display:inline-block;}这样设置的目的是（    ）。【考核知识点：4-4.3元素的转换】",
+      "title": "项目4【考核知识点：4-4.3元素的转换】",
+      "options": [
+        "将span转换为块元素并独占一行",
+        "将span隐藏",
+        "将span转换为行内块元素，使其可以设置宽度和高度且不独占一行",
+        "清除span的默认样式"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683795",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "将span转换为块元素并独占一行",
+              "将span隐藏",
+              "将span转换为行内块元素，使其可以设置宽度和高度且不独占一行",
+              "清除span的默认样式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.3元素的转换】",
+        "content": "有代码如下：span{width:180px;height:175px;display:inline-block;}这样设置的目的是（    ）。【考核知识点：4-4.3元素的转换】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911892852739",
+        "description": "有代码如下：span{width:180px;height:175px;display:inline-block;}这样设置的目的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683801",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "为浮动元素的父元素添加下列哪个样式也可以清除浮动？【考核知识点：4-5.2清除浮动】",
+      "content": "为浮动元素的父元素添加下列哪个样式也可以清除浮动？【考核知识点：4-5.2清除浮动】",
+      "title": "项目4【考核知识点：4-5.2清除浮动】",
+      "options": [
+        "overflow:visible;",
+        "overflow:hidden;",
+        "float:none;",
+        "clear:both;（设置在父元素自身上）"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683801",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "overflow:visible;",
+              "overflow:hidden;",
+              "float:none;",
+              "clear:both;（设置在父元素自身上）"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.2清除浮动】",
+        "content": "为浮动元素的父元素添加下列哪个样式也可以清除浮动？【考核知识点：4-5.2清除浮动】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911897047044",
+        "description": "为浮动元素的父元素添加下列哪个样式也可以清除浮动？",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683797",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列float属性值中，表示“标签不浮动”的是（ ）。【考核知识点：4-5.1元素的浮动属性】",
+      "content": "下列float属性值中，表示“标签不浮动”的是（    ）。【考核知识点：4-5.1元素的浮动属性】",
+      "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+      "options": [
+        "none",
+        "right",
+        "left",
+        "both"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683797",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "none",
+              "right",
+              "left",
+              "both"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+        "content": "下列float属性值中，表示“标签不浮动”的是（    ）。【考核知识点：4-5.1元素的浮动属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911897047040",
+        "description": "下列float属性值中，表示“标签不浮动”的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683802",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列overflow属性值中，表示“溢出内容会被修剪，且浏览器会始终显示滚动条”的是（ ）。【考核知识点：4-5.3overflow属性】",
+      "content": "下列overflow属性值中，表示“溢出内容会被修剪，且浏览器会始终显示滚动条”的是（    ）。【考核知识点：4-5.3overflow属性】",
+      "title": "项目4【考核知识点：4-5.3overflow属性】",
+      "options": [
+        "visible",
+        "hidden",
+        "auto",
+        "scroll"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683802",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "visible",
+              "hidden",
+              "auto",
+              "scroll"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.3overflow属性】",
+        "content": "下列overflow属性值中，表示“溢出内容会被修剪，且浏览器会始终显示滚动条”的是（    ）。【考核知识点：4-5.3overflow属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911901241344",
+        "description": "下列overflow属性值中，表示“溢出内容会被修剪，且浏览器会始终显示滚动条”的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683804",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于相对定位，下列说法正确的是（ ）。【考核知识点：4-6.3相对定位】",
+      "content": "关于相对定位，下列说法正确的是（    ）。【考核知识点：4-6.3相对定位】",
+      "title": "项目4【考核知识点：4-6.3相对定位】",
+      "options": [
+        "可以通过边偏移属性改变该元素的位置，但这个元素在标准文档流中的位置仍然保留",
+        "元素在标准文档流中的位置不再保留",
+        "相对定位是相对于浏览器窗口进行定位",
+        "相对定位模式下无法使用边偏移属性"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683804",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "可以通过边偏移属性改变该元素的位置，但这个元素在标准文档流中的位置仍然保留",
+              "元素在标准文档流中的位置不再保留",
+              "相对定位是相对于浏览器窗口进行定位",
+              "相对定位模式下无法使用边偏移属性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.3相对定位】",
+        "content": "关于相对定位，下列说法正确的是（    ）。【考核知识点：4-6.3相对定位】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911901241346",
+        "description": "关于相对定位，下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683806",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：.fixed-box{position:fixed;right:20px;bottom:20px;}下列关于该元素的说法正确的是（ ）。【考核知识点：4-6.5固定定位】",
+      "content": "有代码如下：.fixed-box{position:fixed;right:20px;bottom:20px;}下列关于该元素的说法正确的是（    ）。【考核知识点：4-6.5固定定位】",
+      "title": "项目4【考核知识点：4-6.5固定定位】",
+      "options": [
+        "该元素随页面滚动而移动",
+        "该元素仍占用标准文档流中的空间",
+        "该元素相对于其父元素定位",
+        "该元素固定在当前浏览器窗口中，不随页面滚动"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683806",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "该元素随页面滚动而移动",
+              "该元素仍占用标准文档流中的空间",
+              "该元素相对于其父元素定位",
+              "该元素固定在当前浏览器窗口中，不随页面滚动"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.5固定定位】",
+        "content": "有代码如下：.fixed-box{position:fixed;right:20px;bottom:20px;}下列关于该元素的说法正确的是（    ）。【考核知识点：4-6.5固定定位】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911905435648",
+        "description": "有代码如下：.fixed-box{position:fixed;right:20px;bottom:20px;}下列关于该元素的说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683794",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "有代码如下：span{display:none;}该声明的作用是（ ）。【考核知识点：4-4.3元素的转换】",
+      "content": "有代码如下：span{display:none;}该声明的作用是（    ）。【考核知识点：4-4.3元素的转换】",
+      "title": "项目4【考核知识点：4-4.3元素的转换】",
+      "options": [
+        "将span转换为块元素",
+        "将span的边框隐藏",
+        "将span转换为行内块元素",
+        "将span隐藏，不显示也不占用页面空间"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683794",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "将span转换为块元素",
+              "将span的边框隐藏",
+              "将span转换为行内块元素",
+              "将span隐藏，不显示也不占用页面空间"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.3元素的转换】",
+        "content": "有代码如下：span{display:none;}该声明的作用是（    ）。【考核知识点：4-4.3元素的转换】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911892852738",
+        "description": "有代码如下：span{display:none;}该声明的作用是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683796",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "两个上下相邻的块元素，上方元素的margin-bottom为30px，下方元素的margin-top为50px，两者之间的实际垂直间距是（ ）。【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "content": "两个上下相邻的块元素，上方元素的margin-bottom为30px，下方元素的margin-top为50px，两者之间的实际垂直间距是（    ）。【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "title": "项目4【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "options": [
+        "80px",
+        "50px",
+        "30px",
+        "20px"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683796",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "80px",
+              "50px",
+              "30px",
+              "20px"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.4块元素垂直外边距的合并】",
+        "content": "两个上下相邻的块元素，上方元素的margin-bottom为30px，下方元素的margin-top为50px，两者之间的实际垂直间距是（    ）。【考核知识点：4-4.4块元素垂直外边距的合并】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112025911892852740",
+        "description": "两个上下相邻的块元素，上方元素的margin-bottom为30px，下方元素的margin-top为50px，两者之间的实际垂直间距是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683808",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "网页中常见的块元素有（ ）。【考核知识点：4-4.1元素的类型】",
+      "content": "网页中常见的块元素有（   ）。【考核知识点：4-4.1元素的类型】",
+      "title": "项目4【考核知识点：4-4.1元素的类型】",
+      "options": [
+        "< h1>～< h6>",
+        "< p>",
+        "< div>",
+        "< ul>、< ol>、< li>"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683808",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "<  h1>～<  h6>",
+              "<  p>",
+              "<  div>",
+              "<  ul>、<  ol>、<  li>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.1元素的类型】",
+        "content": "网页中常见的块元素有（   ）。【考核知识点：4-4.1元素的类型】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689769136128",
+        "description": "网页中常见的块元素有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683820",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于静态定位，下列说法正确的有（ ）。【考核知识点：4-6.2静态定位】",
+      "content": "关于静态定位，下列说法正确的有（   ）。【考核知识点：4-6.2静态定位】",
+      "title": "项目4【考核知识点：4-6.2静态定位】",
+      "options": [
+        "静态定位必须通过position:static显式设置才能生效",
+        "任何元素在默认状态下都会以静态定位来确定自己的位置",
+        "静态定位模式下可以通过top、left等边偏移属性改变元素的位置",
+        "静态位置指各元素在HTML标准文档流中默认的位置"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683820",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "静态定位必须通过position:static显式设置才能生效",
+              "任何元素在默认状态下都会以静态定位来确定自己的位置",
+              "静态定位模式下可以通过top、left等边偏移属性改变元素的位置",
+              "静态位置指各元素在HTML标准文档流中默认的位置"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.2静态定位】",
+        "content": "关于静态定位，下列说法正确的有（   ）。【考核知识点：4-6.2静态定位】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689790107649",
+        "description": "关于静态定位，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683819",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "常用的边偏移属性有（ ）。【考核知识点：4-6.1元素的定位属性】",
+      "content": "常用的边偏移属性有（   ）。【考核知识点：4-6.1元素的定位属性】",
+      "title": "项目4【考核知识点：4-6.1元素的定位属性】",
+      "options": [
+        "top：顶端偏移量",
+        "bottom：底部偏移量",
+        "left：左侧偏移量",
+        "right：右侧偏移量"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683819",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "top：顶端偏移量",
+              "bottom：底部偏移量",
+              "left：左侧偏移量",
+              "right：右侧偏移量"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.1元素的定位属性】",
+        "content": "常用的边偏移属性有（   ）。【考核知识点：4-6.1元素的定位属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689790107648",
+        "description": "常用的边偏移属性有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683822",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于固定定位，下列说法正确的有（ ）。【考核知识点：4-6.5固定定位】",
+      "content": "关于固定定位，下列说法正确的有（   ）。【考核知识点：4-6.5固定定位】",
+      "title": "项目4【考核知识点：4-6.5固定定位】",
+      "options": [
+        "设置固定定位模式的元素不再占用标准文档流的空间",
+        "固定定位是相对于当前浏览器窗口进行的定位",
+        "设置固定定位模式的元素是一个块元素，即使行内元素使用fixed定位，也将转换成块元素",
+        "如果只指定了fixed定位模式，并没有设置偏移量，则元素会固定在其原始位置"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683822",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "设置固定定位模式的元素不再占用标准文档流的空间",
+              "固定定位是相对于当前浏览器窗口进行的定位",
+              "设置固定定位模式的元素是一个块元素，即使行内元素使用fixed定位，也将转换成块元素",
+              "如果只指定了fixed定位模式，并没有设置偏移量，则元素会固定在其原始位置"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.5固定定位】",
+        "content": "关于固定定位，下列说法正确的有（   ）。【考核知识点：4-6.5固定定位】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689790107651",
+        "description": "关于固定定位，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683809",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于行内元素，下列说法正确的有（ ）。【考核知识点：4-4.1元素的类型】",
+      "content": "关于行内元素，下列说法正确的有（   ）。【考核知识点：4-4.1元素的类型】",
+      "title": "项目4【考核知识点：4-4.1元素的类型】",
+      "options": [
+        "行内元素不会独占一行",
+        "行内元素可以设置宽度、高度和对齐方式",
+        "一个行内元素通常会与其他行内元素显示在同一行中",
+        "行内元素一般只用于控制页面中文本的样式"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683809",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "行内元素不会独占一行",
+              "行内元素可以设置宽度、高度和对齐方式",
+              "一个行内元素通常会与其他行内元素显示在同一行中",
+              "行内元素一般只用于控制页面中文本的样式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.1元素的类型】",
+        "content": "关于行内元素，下列说法正确的有（   ）。【考核知识点：4-4.1元素的类型】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689781719040",
+        "description": "关于行内元素，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683811",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于display属性的取值，下列说法正确的有（ ）。【考核知识点：4-4.3元素的转换】",
+      "content": "关于display属性的取值，下列说法正确的有（   ）。【考核知识点：4-4.3元素的转换】",
+      "title": "项目4【考核知识点：4-4.3元素的转换】",
+      "options": [
+        "inline：此元素将显示为行内元素",
+        "block：此元素将显示为块元素",
+        "inline-block：此元素将显示为行内块元素，可以对其设置宽度、高度和对齐方式，但不会独占一行",
+        "hidden：此元素将被隐藏，不显示，也不占用页面空间"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683811",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "inline：此元素将显示为行内元素",
+              "block：此元素将显示为块元素",
+              "inline-block：此元素将显示为行内块元素，可以对其设置宽度、高度和对齐方式，但不会独占一行",
+              "hidden：此元素将被隐藏，不显示，也不占用页面空间"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.3元素的转换】",
+        "content": "关于display属性的取值，下列说法正确的有（   ）。【考核知识点：4-4.3元素的转换】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689781719042",
+        "description": "关于display属性的取值，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683818",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于position属性的常用值，下列说法正确的有（ ）。【考核知识点：4-6.1元素的定位属性】",
+      "content": "关于position属性的常用值，下列说法正确的有（   ）。【考核知识点：4-6.1元素的定位属性】",
+      "title": "项目4【考核知识点：4-6.1元素的定位属性】",
+      "options": [
+        "static：静态定位（默认定位模式）",
+        "relative：相对定位，相对于标准文档流的位置进行定位",
+        "absolute：绝对定位，相对于上一个已经定位的祖先元素进行定位",
+        "fixed：固定定位，相对于浏览器窗口进行定位"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683818",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "static：静态定位（默认定位模式）",
+              "relative：相对定位，相对于标准文档流的位置进行定位",
+              "absolute：绝对定位，相对于上一个已经定位的祖先元素进行定位",
+              "fixed：固定定位，相对于浏览器窗口进行定位"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.1元素的定位属性】",
+        "content": "关于position属性的常用值，下列说法正确的有（   ）。【考核知识点：4-6.1元素的定位属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689785913348",
+        "description": "关于position属性的常用值，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683815",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "有代码如下：p{clear:both;}关于该声明，下列说法正确的有（ ）。【考核知识点：4-5.1元素的浮动属性】",
+      "content": "有代码如下：p{clear:both;}关于该声明，下列说法正确的有（   ）。【考核知识点：4-5.1元素的浮动属性】",
+      "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+      "options": [
+        "该声明用于清除浮动",
+        "该声明使p元素向两侧浮动",
+        "clear属性的基本语法格式为“选择器{clear:属性值;}”",
+        "该声明使p元素两端对齐"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683815",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "该声明用于清除浮动",
+              "该声明使p元素向两侧浮动",
+              "clear属性的基本语法格式为“选择器{clear:属性值;}”",
+              "该声明使p元素两端对齐"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+        "content": "有代码如下：p{clear:both;}关于该声明，下列说法正确的有（   ）。【考核知识点：4-5.1元素的浮动属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689785913345",
+        "description": "有代码如下：p{clear:both;}关于该声明，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683814",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于float属性，下列说法正确的有（ ）。【考核知识点：4-5.1元素的浮动属性】",
+      "content": "关于float属性，下列说法正确的有（   ）。【考核知识点：4-5.1元素的浮动属性】",
+      "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+      "options": [
+        "float属性的常用值有left、right和none",
+        "float属性的默认值为none",
+        "float:center可以让元素居中浮动",
+        "设置了浮动属性的标签会脱离标准文档流的控制"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683814",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "float属性的常用值有left、right和none",
+              "float属性的默认值为none",
+              "float:center可以让元素居中浮动",
+              "设置了浮动属性的标签会脱离标准文档流的控制"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.1元素的浮动属性】",
+        "content": "关于float属性，下列说法正确的有（   ）。【考核知识点：4-5.1元素的浮动属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689785913344",
+        "description": "关于float属性，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683816",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "使用after伪对象清除浮动的示例代码如下： .father:after{display:block;clear:both;content:\"\";visibility:hidden;height:0;}关于该方法，下列说法正确的有（ ）。【考核知识点：4-5.2清除浮动】",
+      "content": "使用after伪对象清除浮动的示例代码如下：\n.father:after{display:block;clear:both;content:\"\";visibility:hidden;height:0;}关于该方法，下列说法正确的有（   ）。【考核知识点：4-5.2清除浮动】",
+      "title": "项目4【考核知识点：4-5.2清除浮动】",
+      "options": [
+        "必须在伪对象中设置content属性，属性值可以为空",
+        "必须设置height:100px，否则父元素高度不足",
+        "必须为需要清除浮动的元素伪对象设置height:0;样式，否则该元素会比其实际高度高出若干像素",
+        "其原理与使用空标签清除浮动类似，是利用伪类在元素内部增加一个类似于空标签的效果"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683816",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "必须在伪对象中设置content属性，属性值可以为空",
+              "必须设置height:100px，否则父元素高度不足",
+              "必须为需要清除浮动的元素伪对象设置height:0;样式，否则该元素会比其实际高度高出若干像素",
+              "其原理与使用空标签清除浮动类似，是利用伪类在元素内部增加一个类似于空标签的效果"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.2清除浮动】",
+        "content": "使用after伪对象清除浮动的示例代码如下：\n.father:after{display:block;clear:both;content:\"\";visibility:hidden;height:0;}关于该方法，下列说法正确的有（   ）。【考核知识点：4-5.2清除浮动】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689785913346",
+        "description": "使用after伪对象清除浮动的示例代码如下：\\\n.father:after{display:block;clear:both;content:\"\";visibility:hidden;height:0;}关于该方法，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683821",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "有代码如下：.child02{position:absolute;left:150px;top:100px;}若该元素的祖先元素均未定位，则该元素（ ）。【考核知识点：4-6.4绝对定位】",
+      "content": "有代码如下：.child02{position:absolute;left:150px;top:100px;}若该元素的祖先元素均未定位，则该元素（   ）。【考核知识点：4-6.4绝对定位】",
+      "title": "项目4【考核知识点：4-6.4绝对定位】",
+      "options": [
+        "会依据body元素（也可以看作浏览器窗口）进行定位",
+        "会相对于非body元素进行定位",
+        "不再占用标准文档流中的空间",
+        "会相对于标准文档流中的原位置进行定位"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683821",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "会依据body元素（也可以看作浏览器窗口）进行定位",
+              "会相对于非body元素进行定位",
+              "不再占用标准文档流中的空间",
+              "会相对于标准文档流中的原位置进行定位"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-6.4绝对定位】",
+        "content": "有代码如下：.child02{position:absolute;left:150px;top:100px;}若该元素的祖先元素均未定位，则该元素（   ）。【考核知识点：4-6.4绝对定位】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689790107650",
+        "description": "有代码如下：.child02{position:absolute;left:150px;top:100px;}若该元素的祖先元素均未定位，则该元素（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683813",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于块元素垂直外边距的合并，下列说法正确的有（ ）。【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "content": "关于块元素垂直外边距的合并，下列说法正确的有（   ）。【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "title": "项目4【考核知识点：4-4.4块元素垂直外边距的合并】",
+      "options": [
+        "上下相邻的两个块元素之间的垂直间距取margin-bottom与margin-top中的较大者",
+        "嵌套块元素的上外边距一定会发生合并",
+        "若父级块元素没有上内边距和边框，则父级块元素的上外边距会与子级块元素的上外边距发生合并",
+        "为父级< div>标签定义1px的上边框或上内边距，可以避免外边距合并"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683813",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "上下相邻的两个块元素之间的垂直间距取margin-bottom与margin-top中的较大者",
+              "嵌套块元素的上外边距一定会发生合并",
+              "若父级块元素没有上内边距和边框，则父级块元素的上外边距会与子级块元素的上外边距发生合并",
+              "为父级<  div>标签定义1px的上边框或上内边距，可以避免外边距合并"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.4块元素垂直外边距的合并】",
+        "content": "关于块元素垂直外边距的合并，下列说法正确的有（   ）。【考核知识点：4-4.4块元素垂直外边距的合并】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689781719044",
+        "description": "关于块元素垂直外边距的合并，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683812",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "有代码如下：span{width:180px;height:175px;display:inline-block;}下列说法正确的有（ ）。【考核知识点：4-4.3元素的转换】",
+      "content": "有代码如下：span{width:180px;height:175px;display:inline-block;}下列说法正确的有（   ）。【考核知识点：4-4.3元素的转换】",
+      "title": "项目4【考核知识点：4-4.3元素的转换】",
+      "options": [
+        "span将独占一行显示",
+        "span可以设置宽度和高度",
+        "span被隐藏，不占用页面空间",
+        "span不会独占一行，可与其他行内元素排列在同一行"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683812",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "span将独占一行显示",
+              "span可以设置宽度和高度",
+              "span被隐藏，不占用页面空间",
+              "span不会独占一行，可与其他行内元素排列在同一行"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.3元素的转换】",
+        "content": "有代码如下：span{width:180px;height:175px;display:inline-block;}下列说法正确的有（   ）。【考核知识点：4-4.3元素的转换】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689781719043",
+        "description": "有代码如下：span{width:180px;height:175px;display:inline-block;}下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683817",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于overflow属性的取值，下列说法正确的有（ ）。【考核知识点：4-5.3overflow属性】",
+      "content": "关于overflow属性的取值，下列说法正确的有（   ）。【考核知识点：4-5.3overflow属性】",
+      "title": "项目4【考核知识点：4-5.3overflow属性】",
+      "options": [
+        "visible：内容不会被修剪，溢出部分会呈现在元素框之外（默认值）",
+        "hidden：溢出内容会被修剪，并且被修剪的内容是不可见的",
+        "auto：在需要时产生滚动条，即自适应所要显示的内容",
+        "both：溢出内容会被修剪，且浏览器会始终显示滚动条"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683817",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "visible：内容不会被修剪，溢出部分会呈现在元素框之外（默认值）",
+              "hidden：溢出内容会被修剪，并且被修剪的内容是不可见的",
+              "auto：在需要时产生滚动条，即自适应所要显示的内容",
+              "both：溢出内容会被修剪，且浏览器会始终显示滚动条"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-5.3overflow属性】",
+        "content": "关于overflow属性的取值，下列说法正确的有（   ）。【考核知识点：4-5.3overflow属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689785913347",
+        "description": "关于overflow属性的取值，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2112028653348683810",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于< img/>标签和< input/>标签，下列说法正确的有（ ）。【考核知识点：4-4.1元素的类型】",
+      "content": "关于<  img/>标签和<  input/>标签，下列说法正确的有（   ）。【考核知识点：4-4.1元素的类型】",
+      "title": "项目4【考核知识点：4-4.1元素的类型】",
+      "options": [
+        "它们是最典型的块元素",
+        "它们是特殊的行内元素，也称为行内块元素",
+        "它们可以设置宽度、高度和对齐方式",
+        "它们不能设置宽度和高度"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2112028653348683810",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "它们是最典型的块元素",
+              "它们是特殊的行内元素，也称为行内块元素",
+              "它们可以设置宽度、高度和对齐方式",
+              "它们不能设置宽度和高度"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目4【考核知识点：4-4.1元素的类型】",
+        "content": "关于<  img/>标签和<  input/>标签，下列说法正确的有（   ）。【考核知识点：4-4.1元素的类型】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112028653319323648",
+        "problemId": "2112024689781719041",
+        "description": "关于<  img/>标签和<  input/>标签，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

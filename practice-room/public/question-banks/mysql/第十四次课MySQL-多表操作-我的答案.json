@@ -1,0 +1,75 @@
+{
+  "problemSetId": "2121945932462850048",
+  "answers": [
+    {
+      "problemId": "2121945932668571648",
+      "questionNumber": 1,
+      "type": "SQL_PROGRAMMING",
+      "answer": "delete from sc where CId in (select CId from course where CName = '数据库');",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121945932668571649",
+      "questionNumber": 2,
+      "type": "SQL_PROGRAMMING",
+      "answer": "update sc set grade = grade + grade * 0.05 where grade < 75 and\n sno in (select sno from stu where sex = 0); ",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121945932668571650",
+      "questionNumber": 3,
+      "type": "SQL_PROGRAMMING",
+      "answer": "insert into stu  select * from student where dept =  '数计学院'",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121948189770153984",
+      "questionNumber": 4,
+      "type": "SQL_PROGRAMMING",
+      "answer": "-- update employee  set Salary = Salary + Salary*0.05\n--     where eEid in (\n--     select e.Eid from employee e join warehouse w on e.Wno = w.Wno where w.City = '宁波'\n-- );\n\n\nupdate employee e join warehouse w on e.Wno = w.Wno \nset  Salary = Salary + Salary*0.05\nwhere w.City = '宁波'\n\n\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121948189770153986",
+      "questionNumber": 5,
+      "type": "SQL_PROGRAMMING",
+      "answer": "\n\nupdate orders set QTY = QTY + QTY*0.4 \nwhere Pid in (select Pid from product where PName like '%螺母%')",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121948189770153987",
+      "questionNumber": 6,
+      "type": "SQL_PROGRAMMING",
+      "answer": "\n\ndelete from product where Pid not in(select Pid from orders group by Pid)",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121948189770153988",
+      "questionNumber": 7,
+      "type": "SQL_PROGRAMMING",
+      "answer": "\n\ndelete from employee where Eid not in (select Eid from orders group by Eid)",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121948189770153989",
+      "questionNumber": 8,
+      "type": "SQL_PROGRAMMING",
+      "answer": "\ndelete from supplier where Sid not in (select Sid from orders group by Sid)",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121948189770153991",
+      "questionNumber": 9,
+      "type": "SQL_PROGRAMMING",
+      "answer": "\n\nupdate grade set TId = (select TId from teacher where TName = '李丽青') \nwhere GId = '08'",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2121948189770153992",
+      "questionNumber": 10,
+      "type": "SQL_PROGRAMMING",
+      "answer": "\n\n-- delete from teacher where TId not in(\n--     select TId from grade where TId is not null\n--     union\n--     select TId from information where TId is not null\n-- )\n\nDELETE FROM teacher\nWHERE NOT EXISTS (SELECT 1 FROM grade g WHERE g.TId = teacher.TId)\n  AND NOT EXISTS (SELECT 1 FROM information i WHERE i.TId = teacher.TId);\n\n\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

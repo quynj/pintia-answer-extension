@@ -1,0 +1,199 @@
+{
+  "title": "26秋-前端技术-chapter04程序填空题1",
+  "problemSetName": "26秋-前端技术-chapter04程序填空题1",
+  "problemSetId": "2112930985065635840",
+  "examId": "2113095544649523200",
+  "source": "https://pintia.cn/problem-sets/2112930985065635840",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:46.658Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK_FOR_PROGRAMMING": {
+      "total": 1,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2112931033375629312",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是\"爱家居\"夏日生活模块的完整代码。大盒子id为exhibition，宽1200px、水平居中，背景为径向渐变——椭圆形、圆心在中心、从白色渐变到#d6e4ed；标题盒子summer宽636px高150px水平居中，背景图shenghuo.png不平铺且水平垂直都居中；图片容器pic宽1000px高360px水平居中；其中每张图片左边距45px。 页面效果图为： ![chapter04-rendering1.png](~/8ed5fd95-a74f-422d-93fb-856ed47b9206.png \"chapter04-rendering1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。<br> 样例程序： ```c++ <style> /* 径向渐变的形状关键字、圆心位置关键字、实现水平居中的margin取值 */ #exhibition { width: 1200px; background-image: radial-gradient( center, #fff, #d6e4ed); margin: 50px ; } /背景图不平铺的取值 */ .summer { width: 636px; height: 150px; margin: 0px auto; background: url(../images/shenghuo.png) center center; } /* 图片容器的宽度值 */ #exhibition .pic { width: ; height: 360px; margin: 0 auto; } /* 每张图片左边距的方向词 */ #exhibition .pic img { margin-: 45px; } </style> <!-- 夏日生活大盒子 --> <div =\"exhibition\"> <!-- 标题盒子 --> <h3 class=\"\"></h3> <!-- 图片容器 --> <div class=\"\"> <!--嵌入图像 --> < src=\"images/img1.jpg\"> < src=\"images/img2.jpg\"> < src=\"images/img3.jpg\"> </div> </div> ``` 上方是一段具有两个代码填空的程序代码，点击 **\\[复制内容\\]** 按钮（所见即所得），或选中全部代码后点击 **\\[生成评测代码\\]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\\ \\[生成评测代码\\]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\\ ***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）* 填空位置：________、________、________、________、________、________、________、________、________、________、________、________",
+      "content": "下面是\"爱家居\"夏日生活模块的完整代码。大盒子id为exhibition，宽1200px、水平居中，背景为径向渐变——椭圆形、圆心在中心、从白色渐变到#d6e4ed；标题盒子summer宽636px高150px水平居中，背景图shenghuo.png不平铺且水平垂直都居中；图片容器pic宽1000px高360px水平居中；其中每张图片左边距45px。\r\n页面效果图为：\n\n![chapter04-rendering1.png](~/8ed5fd95-a74f-422d-93fb-856ed47b9206.png \"chapter04-rendering1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。<br>\n\n样例程序：\n\n```c++\n<style>\n/* 径向渐变的形状关键字、圆心位置关键字、实现水平居中的margin取值 */\n#exhibition { width: 1200px; background-image: radial-gradient(  center, #fff, #d6e4ed); margin: 50px ; }\n/背景图不平铺的取值 */\n.summer { width: 636px; height: 150px; margin: 0px auto; background: url(../images/shenghuo.png)  center center; }\n/* 图片容器的宽度值 */\n#exhibition .pic { width: ; height: 360px; margin: 0 auto; }\n/* 每张图片左边距的方向词 */\n#exhibition .pic img { margin-: 45px; }\n</style>\n\n<!-- 夏日生活大盒子 -->\n<div =\"exhibition\">\n<!-- 标题盒子 -->\n<h3 class=\"\"></h3>\n<!-- 图片容器 -->\n<div class=\"\">\n<!--嵌入图像 -->\n< src=\"images/img1.jpg\">\n< src=\"images/img2.jpg\">\n< src=\"images/img3.jpg\">\n</div>\n</div>\n```\n\n上方是一段具有两个代码填空的程序代码，点击 **\\[复制内容\\]** 按钮（所见即所得），或选中全部代码后点击 **\\[生成评测代码\\]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\\\n \\[生成评测代码\\]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\\\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n\n填空位置：________、________、________、________、________、________、________、________、________、________、________、________",
+      "title": "chapter04程序填空题1-爱家居——夏日生活模块（12 空）",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/8ed5fd95-a74f-422d-93fb-856ed47b9206.png",
+          "markdownPath": "~/8ed5fd95-a74f-422d-93fb-856ed47b9206.png",
+          "location": "description",
+          "index": 187
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "description",
+          "index": 1116
+        }
+      ],
+      "score": 100,
+      "apiData": {
+        "id": "2112931033375629312",
+        "label": "",
+        "score": 100,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 9,
+            "scores": [
+              10,
+              10,
+              10,
+              5,
+              10,
+              10,
+              10,
+              10,
+              10,
+              5,
+              5,
+              5
+            ],
+            "cases": {
+              "chapter04_1": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 468,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 469,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 507,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 622,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 681,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 764,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 806,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 846,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 880,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 897,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 922,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 947,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter04程序填空题1-爱家居——夏日生活模块（12 空）",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2112930985065635840",
+        "problemId": "2112929781820485632",
+        "description": "下面是\"爱家居\"夏日生活模块的完整代码。大盒子id为exhibition，宽1200px、水平居中，背景为径向渐变——椭圆形、圆心在中心、从白色渐变到#d6e4ed；标题盒子summer宽636px高150px水平居中，背景图shenghuo.png不平铺且水平垂直都居中；图片容器pic宽1000px高360px水平居中；其中每张图片左边距45px。\r\n页面效果图为：\n\n![chapter04-rendering1.png](~/8ed5fd95-a74f-422d-93fb-856ed47b9206.png \"chapter04-rendering1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。<br>\n\n样例程序：\n\n```c++\n<style>\n/* 径向渐变的形状关键字、圆心位置关键字、实现水平居中的margin取值 */\n#exhibition { width: 1200px; background-image: radial-gradient(  center, #fff, #d6e4ed); margin: 50px ; }\n/背景图不平铺的取值 */\n.summer { width: 636px; height: 150px; margin: 0px auto; background: url(../images/shenghuo.png)  center center; }\n/* 图片容器的宽度值 */\n#exhibition .pic { width: ; height: 360px; margin: 0 auto; }\n/* 每张图片左边距的方向词 */\n#exhibition .pic img { margin-: 45px; }\n</style>\n\n<!-- 夏日生活大盒子 -->\n<div =\"exhibition\">\n<!-- 标题盒子 -->\n<h3 class=\"\"></h3>\n<!-- 图片容器 -->\n<div class=\"\">\n<!--嵌入图像 -->\n< src=\"images/img1.jpg\">\n< src=\"images/img2.jpg\">\n< src=\"images/img3.jpg\">\n</div>\n</div>\n```\n\n上方是一段具有两个代码填空的程序代码，点击 **\\[复制内容\\]** 按钮（所见即所得），或选中全部代码后点击 **\\[生成评测代码\\]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\\\n \\[生成评测代码\\]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\\\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

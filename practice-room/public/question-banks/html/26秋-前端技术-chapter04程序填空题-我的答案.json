@@ -1,0 +1,43 @@
+{
+  "problemSetId": "2120706273601363968",
+  "answers": [
+    {
+      "problemId": "2120706273618141184",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "1200px",
+        "auto",
+        "overflow",
+        "float",
+        "left",
+        "font-weight",
+        "border-bottom",
+        "",
+        "news",
+        "one"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2120706273618141185",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "width",
+        "margin",
+        "overflow",
+        "hidden",
+        "30px",
+        "float",
+        "right",
+        "30px",
+        "line-height",
+        "div",
+        "search",
+        "输入商品名称"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    }
+  ]
+}

@@ -1,0 +1,1323 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业5",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业5",
+  "problemSetId": "2106746456667643904",
+  "examId": "2108781842213670912",
+  "source": "https://pintia.cn/problem-sets/2106746456667643904",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:19.578Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 14,
+      "totalScore": 42
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 8,
+      "totalScore": 58
+    }
+  },
+  "questions": [
+    {
+      "id": "2106748298986315776",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若在一个8位整数加/减运算器中完成x–y的运算，假定变量x和y的机器数用补码表示为[x]补=F5H，[y]补=7EH，则x–y的值及相应的溢出标志OF分别是 @[](2) A. 119、0 B. 119、1 C. 115、0 D. 115、1",
+      "content": "若在一个8位整数加/减运算器中完成x–y的运算，假定变量x和y的机器数用补码表示为[x]补=F5H，[y]补=7EH，则x–y的值及相应的溢出标志OF分别是   @[](2)\n\nA. 119、0\nB. 119、1\nC. 115、0\nD. 115、1",
+      "title": "若在一个8位整数加/减运算器中完成x–y的运算，假定变量x和y的机器数用补码表示为[x]补=F5H，[y]补=7EH，则x–y的",
+      "options": [
+        "119、0",
+        "119、1",
+        "115、0",
+        "115、1"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315776",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "119、0",
+              "119、1",
+              "115、0",
+              "115、1"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若在一个8位整数加/减运算器中完成x–y的运算，假定变量x和y的机器数用补码表示为[x]补=F5H，[y]补=7EH，则x–y的",
+        "content": "若在一个8位整数加/减运算器中完成x–y的运算，假定变量x和y的机器数用补码表示为[x]补=F5H，[y]补=7EH，则x–y的值及相应的溢出标志OF分别是   @[](2)\n\nA. 119、0\nB. 119、1\nC. 115、0\nD. 115、1\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1182584437957480448",
+        "description": "若在一个8位整数加/减运算器中完成x–y的运算，假定变量x和y的机器数用补码表示为[x]补=F5H，[y]补=7EH，则x–y的值及相应的溢出标志OF分别是",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315778",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列对奇偶校验的描述中，正确的描述是___。 @[](2) A. 奇偶校验均可以检测到偶数个数据位出错，也可以定位出错 B. 奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位 C. 奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位 D. 奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位",
+      "content": "下列对奇偶校验的描述中，正确的描述是___。   @[](2)\n\nA. 奇偶校验均可以检测到偶数个数据位出错，也可以定位出错\nB. 奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位\nC. 奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位\nD. 奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位",
+      "title": "下列对奇偶校验的描述中，正确的描述是___。   ",
+      "options": [
+        "奇偶校验均可以检测到偶数个数据位出错，也可以定位出错",
+        "奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位",
+        "奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位",
+        "奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315778",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "奇偶校验均可以检测到偶数个数据位出错，也可以定位出错",
+              "奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位",
+              "奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位",
+              "奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列对奇偶校验的描述中，正确的描述是___。   ",
+        "content": "下列对奇偶校验的描述中，正确的描述是___。   @[](2)\n\nA. 奇偶校验均可以检测到偶数个数据位出错，也可以定位出错\nB. 奇偶校验均不能检测到偶数个数据位出错，也无法定位出错位\nC. 奇偶校验均可以检测到奇数个数据位出错，还可以定位出错位\nD. 奇偶校验均不能检测到奇数个数据位出错，也无法定位出错位\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "文世挺",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1264435670593921024",
+        "description": "下列对奇偶校验的描述中，正确的描述是___。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315779",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某计算机字长为8位，其CPU中有一个8位加法器。已知带符号整数x=-69, y=-38,现要在该加法器中完成x+y的运算，则该加法器的两个输人端信息和输人的低位进位信息分别为_____。 @[](2) A. 1011 1011、1101 1010、0 B. 1011 1011、1101 1010、1 C. 1011 1011、0010 0101、0 D. 1011 1011、0010 0101、1",
+      "content": "某计算机字长为8位，其CPU中有一个8位加法器。已知带符号整数x=-69, y=-38,现要在该加法器中完成x+y的运算，则该加法器的两个输人端信息和输人的低位进位信息分别为_____。\n@[](2)\n\nA. 1011 1011、1101 1010、0\nB. 1011 1011、1101 1010、1\nC. 1011 1011、0010 0101、0\nD. 1011 1011、0010 0101、1",
+      "title": "某计算机字长为8位，其CPU中有一个8位加法器。已知带符号整数x=-69, y=-38,现要在该加法器中完成x+y的运算，则该加",
+      "options": [
+        "1011 1011、1101 1010、0",
+        "1011 1011、1101 1010、1",
+        "1011 1011、0010 0101、0",
+        "1011 1011、0010 0101、1"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315779",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1011 1011、1101 1010、0",
+              "1011 1011、1101 1010、1",
+              "1011 1011、0010 0101、0",
+              "1011 1011、0010 0101、1"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某计算机字长为8位，其CPU中有一个8位加法器。已知带符号整数x=-69, y=-38,现要在该加法器中完成x+y的运算，则该加",
+        "content": "某计算机字长为8位，其CPU中有一个8位加法器。已知带符号整数x=-69, y=-38,现要在该加法器中完成x+y的运算，则该加法器的两个输人端信息和输人的低位进位信息分别为_____。\n@[](2)\n\nA. 1011 1011、1101 1010、0\nB. 1011 1011、1101 1010、1\nC. 1011 1011、0010 0101、0\nD. 1011 1011、0010 0101、1",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1289471393381138432",
+        "description": "某计算机字长为8位，其CPU中有一个8位加法器。已知带符号整数x=-69, y=-38,现要在该加法器中完成x+y的运算，则该加法器的两个输人端信息和输人的低位进位信息分别为_____。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315780",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_____。 @[](2) A. 1FH、0 B. 20H、0 C. 1FH、1 D. 20H、1",
+      "content": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_____。\n@[](2)\n\nA. 1FH、0\nB. 20H、0\nC. 1FH、1\nD. 20H、1",
+      "title": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_",
+      "options": [
+        "1FH、0",
+        "20H、0",
+        "1FH、1",
+        "20H、1"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315780",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1FH、0",
+              "20H、0",
+              "1FH、1",
+              "20H、1"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_",
+        "content": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_____。\n@[](2)\n\nA. 1FH、0\nB. 20H、0\nC. 1FH、1\nD. 20H、1",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1289471394471657472",
+        "description": "某8位计算机中，假定x和y是两个带符号整数变量，用补码表示，x=63,y=-31,则x+y的机器数及其相应的溢出标志OF分别是_____。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315781",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "奇偶校验的编码规则是增加（ ）位校验码。",
+      "content": "奇偶校验的编码规则是增加（ ）位校验码。",
+      "title": "奇偶校验的编码规则是增加（ ）位校验码。",
+      "options": [
+        "2",
+        "1",
+        "4",
+        "3"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315781",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "2",
+              "1",
+              "4",
+              "3"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "奇偶校验的编码规则是增加（ ）位校验码。",
+        "content": "奇偶校验的编码规则是增加（ ）位校验码。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1530222437173002240",
+        "description": "奇偶校验的编码规则是增加（ ）位校验码。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315782",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列有关溢出正确的是（ ）。",
+      "content": "下列有关溢出正确的是（  ）。",
+      "title": "下列有关溢出正确的是（  ）。",
+      "options": [
+        "溢出只可能发生在同符号数相加时",
+        "溢出只可能发生在异符号数相加时",
+        "溢出既可以发生在同符号数相加时，也可以发生在异符号数相减时",
+        "溢出只可能发生在同符号相减时"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315782",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "溢出只可能发生在同符号数相加时",
+              "溢出只可能发生在异符号数相加时",
+              "溢出既可以发生在同符号数相加时，也可以发生在异符号数相减时",
+              "溢出只可能发生在同符号相减时"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列有关溢出正确的是（  ）。",
+        "content": "下列有关溢出正确的是（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1530223776523341827",
+        "description": "下列有关溢出正确的是（  ）。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315783",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+      "content": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+      "title": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+      "options": [
+        "运算结果为负，其绝对值超过机器所能表示的范围。",
+        "运算结果为正，其绝对值超过机器所能表示的范围。",
+        "运算结果小于机器所能表示的最小正数。",
+        "运算结果的最低有效位产生的错误。"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315783",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "运算结果为负，其绝对值超过机器所能表示的范围。",
+              "运算结果为正，其绝对值超过机器所能表示的范围。",
+              "运算结果小于机器所能表示的最小正数。",
+              "运算结果的最低有效位产生的错误。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+        "content": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1530223968890896384",
+        "description": "计算机做运算时经常会发生溢出，那么负溢指的是（）。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315784",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "全加器FA包括的输入和输出的个数分别为（ ）。",
+      "content": "全加器FA包括的输入和输出的个数分别为（ ）。",
+      "title": "全加器FA包括的输入和输出的个数分别为（ ）。",
+      "options": [
+        "3个，1个",
+        "2个，2个",
+        "3个，2个",
+        "3个，3个"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315784",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "3个，1个",
+              "2个，2个",
+              "3个，2个",
+              "3个，3个"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "全加器FA包括的输入和输出的个数分别为（ ）。",
+        "content": "全加器FA包括的输入和输出的个数分别为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1530223991389143040",
+        "description": "全加器FA包括的输入和输出的个数分别为（ ）。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315785",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "运算器的核心部件是（ ）。",
+      "content": "运算器的核心部件是（ ）。",
+      "title": "运算器的核心部件是（ ）。",
+      "options": [
+        "算术逻辑单元",
+        "多路选择器",
+        "通用寄存器",
+        "输出三态门"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315785",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "算术逻辑单元",
+              "多路选择器",
+              "通用寄存器",
+              "输出三态门"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "运算器的核心部件是（ ）。",
+        "content": "运算器的核心部件是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1530223991389143043",
+        "description": "运算器的核心部件是（ ）。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315786",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "溢出检测常用与检测的门电路是（ ）。",
+      "content": "溢出检测常用与检测的门电路是（   ）。",
+      "title": "溢出检测常用与检测的门电路是（   ）。",
+      "options": [
+        "或门电路",
+        "与非门电路",
+        "异或门电路",
+        "非门电路"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315786",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "或门电路",
+              "与非门电路",
+              "异或门电路",
+              "非门电路"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "溢出检测常用与检测的门电路是（   ）。",
+        "content": "溢出检测常用与检测的门电路是（   ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1530224238123257856",
+        "description": "溢出检测常用与检测的门电路是（   ）。",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315787",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若用双符号位，则发生正溢的特征是：双符号位为",
+      "content": "若用双符号位，则发生正溢的特征是：双符号位为",
+      "title": "若用双符号位，则发生正溢的特征是：双符号位为",
+      "options": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315787",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "00",
+              "01",
+              "10",
+              "11"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若用双符号位，则发生正溢的特征是：双符号位为",
+        "content": "若用双符号位，则发生正溢的特征是：双符号位为",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1712640279307059200",
+        "description": "若用双符号位，则发生正溢的特征是：双符号位为",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315788",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在定点数运算中产生溢出的原因是（）",
+      "content": "在定点数运算中产生溢出的原因是（）",
+      "title": "在定点数运算中产生溢出的原因是 ____",
+      "options": [
+        "运算过程中最高位产生了进位或借位",
+        "参加运算的操作数超过了机器的表示范围",
+        "运算的结果的操作数超过了机器的表示范围",
+        "寄存器的位数太少，不得不舍弃最低有效位"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315788",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "运算过程中最高位产生了进位或借位",
+              "参加运算的操作数超过了机器的表示范围",
+              "运算的结果的操作数超过了机器的表示范围",
+              "寄存器的位数太少，不得不舍弃最低有效位"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在定点数运算中产生溢出的原因是 ____",
+        "content": "在定点数运算中产生溢出的原因是（）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1712667633022631936",
+        "description": "在定点数运算中产生溢出的原因是（）",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315789",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下溢指的是（）",
+      "content": "下溢指的是（）",
+      "title": "下溢指的是 ____",
+      "options": [
+        "运算结果的绝对值小于机器所能表示的最小绝对值",
+        "运算的结果小于机器所能表示的最小负数",
+        "运算的结果小于机器所能表示的最小正数",
+        "运算结果的最低有效位产生的错误"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315789",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "运算结果的绝对值小于机器所能表示的最小绝对值",
+              "运算的结果小于机器所能表示的最小负数",
+              "运算的结果小于机器所能表示的最小正数",
+              "运算结果的最低有效位产生的错误"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下溢指的是 ____",
+        "content": "下溢指的是（）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1712668046350303232",
+        "description": "下溢指的是（）",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106748298986315790",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当定点运算发生溢出时，应______ 。",
+      "content": "当定点运算发生溢出时，应______ 。",
+      "title": "当定点运算发生溢出时，应______ 。",
+      "options": [
+        "向左规格化；",
+        "向右规格化；",
+        "发出出错信息；",
+        "舍入处理。"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2106748298986315790",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "向左规格化；",
+              "向右规格化；",
+              "发出出错信息；",
+              "舍入处理。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当定点运算发生溢出时，应______ 。",
+        "content": "当定点运算发生溢出时，应______ 。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1837398473688264705",
+        "description": "当定点运算发生溢出时，应______ 。",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106749468085641216",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果P'，回答下列问题： （1）传统的偶校验位需要设置@@[](1)位。（填阿拉伯数字） （2）一般采用@@[](2)电路得到校验位。 （3）若校验位P'=@@[](1)，则表示无错。（填阿拉伯数字） （4）若需要传送过去的8位数据信息（不含校验位）为**FD**H，则校验位P=@@[](2)。（填阿拉伯数字） （5）若目标结点接收到的偶校验码为**1EC**H，则接收结果P'=@@[](2)。（填阿拉伯数字）",
+      "content": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果P'，回答下列问题：\n\n（1）传统的偶校验位需要设置@@[](1)位。（填阿拉伯数字）\n\n（2）一般采用@@[](2)电路得到校验位。\n\n（3）若校验位P'=@@[](1)，则表示无错。（填阿拉伯数字）\n\n（4）若需要传送过去的8位数据信息（不含校验位）为**FD**H，则校验位P=@@[](2)。（填阿拉伯数字）\n\n（5）若目标结点接收到的偶校验码为**1EC**H，则接收结果P'=@@[](2)。（填阿拉伯数字）",
+      "title": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果P'，回答下列问",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2106749468085641216",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "blankLength": 4,
+            "blanks": [
+              {
+                "index": 82,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 101,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 121,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 177,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 222,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果P'，回答下列问",
+        "content": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果P'，回答下列问题：\n\n（1）传统的偶校验位需要设置@@[](1)位。（填阿拉伯数字）\n\n（2）一般采用@@[](2)电路得到校验位。\n\n（3）若校验位P'=@@[](1)，则表示无错。（填阿拉伯数字）\n\n（4）若需要传送过去的8位数据信息（不含校验位）为**FD**H，则校验位P=@@[](2)。（填阿拉伯数字）\n\n（5）若目标结点接收到的偶校验码为**1EC**H，则接收结果P'=@@[](2)。（填阿拉伯数字）\n\n\n\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1235461679928868864",
+        "description": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果P'，回答下列问题：\n\n（1）传统的偶校验位需要设置位。（填阿拉伯数字）\n\n（2）一般采用电路得到校验位。\n\n（3）若校验位P'=，则表示无错。（填阿拉伯数字）\n\n（4）若需要传送过去的8位数据信息（不含校验位）为**FD**H，则校验位P=。（填阿拉伯数字）\n\n（5）若目标结点接收到的偶校验码为**1EC**H，则接收结果P'=。（填阿拉伯数字）\n\n\n\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106749468085641217",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题： （1）传统的偶校验位需要设置位。（填数字） （2）一般采用电路得到校验位。（填文字） （3）若需要传送过去的8位数据信息（不含校验位）为BCH，则校验位P=。（填数字） （4）若目标结点接收到的校验编码为1ECH，则接收结果F=。（填数字） 填空位置：________、________、________、________",
+      "content": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题：\n\n（1）传统的偶校验位需要设置位。（填数字）\n\n（2）一般采用电路得到校验位。（填文字）\n\n（3）若需要传送过去的8位数据信息（不含校验位）为BCH，则校验位P=。（填数字）\n\n（4）若目标结点接收到的校验编码为1ECH，则接收结果F=。（填数字）\n\n填空位置：________、________、________、________",
+      "title": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题",
+      "options": [],
+      "images": [],
+      "score": 8,
+      "apiData": {
+        "id": "2106749468085641217",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "blankLength": 4,
+            "blanks": [
+              {
+                "index": 81,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 97,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 147,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 184,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题",
+        "content": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题：\n\n（1）传统的偶校验位需要设置位。（填数字）\n\n（2）一般采用电路得到校验位。（填文字）\n\n（3）若需要传送过去的8位数据信息（不含校验位）为BCH，则校验位P=。（填数字）\n\n（4）若目标结点接收到的校验编码为1ECH，则接收结果F=。（填数字）\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1389164540982554624",
+        "description": "某通信数据传输采用偶校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题：\n\n（1）传统的偶校验位需要设置位。（填数字）\n\n（2）一般采用电路得到校验位。（填文字）\n\n（3）若需要传送过去的8位数据信息（不含校验位）为BCH，则校验位P=。（填数字）\n\n（4）若目标结点接收到的校验编码为1ECH，则接收结果F=。（填数字）\n",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106749468085641218",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题： （1）传统的奇校验位需要设置位。（填数字） （2）一般采用电路得到校验位。（填文字） （3）若需要传送过去的8位数据信息（不含校验位）为BCH，则校验位P=。（填数字） （4）若目标结点接收到的校验编码为1EDH，则接收结果F=。（填数字） 填空位置：________、________、________、________",
+      "content": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题：\n\n（1）传统的奇校验位需要设置位。（填数字）\n\n\n\n（2）一般采用电路得到校验位。（填文字）\n\n\n\n（3）若需要传送过去的8位数据信息（不含校验位）为BCH，则校验位P=。（填数字）\n\n\n\n（4）若目标结点接收到的校验编码为1EDH，则接收结果F=。（填数字）\n\n填空位置：________、________、________、________",
+      "title": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题",
+      "options": [],
+      "images": [],
+      "score": 8,
+      "apiData": {
+        "id": "2106749468085641218",
+        "label": "",
+        "score": 8,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "blankLength": 4,
+            "blanks": [
+              {
+                "index": 81,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 99,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 151,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 190,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题",
+        "content": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题：\n\n（1）传统的奇校验位需要设置位。（填数字）\n\n\n\n（2）一般采用电路得到校验位。（填文字）\n\n\n\n（3）若需要传送过去的8位数据信息（不含校验位）为BCH，则校验位P=。（填数字）\n\n\n\n（4）若目标结点接收到的校验编码为1EDH，则接收结果F=。（填数字）\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1389164812614049792",
+        "description": "某通信数据传输采用奇校验码方式，需要发送8位数据位以及若干位的校验位P，在目标结点（接收端）分析可以得到接收结果F，回答下列问题：\n\n（1）传统的奇校验位需要设置位。（填数字）\n\n\n\n（2）一般采用电路得到校验位。（填文字）\n\n\n\n（3）若需要传送过去的8位数据信息（不含校验位）为BCH，则校验位P=。（填数字）\n\n\n\n（4）若目标结点接收到的校验编码为1EDH，则接收结果F=。（填数字）\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106749468085641219",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "若机器字长为8位， （1）[x]原=11001100，那么[x]补=(填写二进制数）； （2）[y]补=10110100，那么[-y]补=(填写二进制数）； （3）z= -0x7B,那么[z]补=0x（填写十六进制数） 填空位置：________、________、________",
+      "content": "若机器字长为8位，\n\n（1）[x]原=11001100，那么[x]补=(填写二进制数）；\n\n（2）[y]补=10110100，那么[-y]补=(填写二进制数）；\n\n（3）z= -0x7B,那么[z]补=0x（填写十六进制数）\n\n填空位置：________、________、________",
+      "title": "若机器字长为8位，",
+      "options": [],
+      "images": [],
+      "score": 6,
+      "apiData": {
+        "id": "2106749468085641219",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 35,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 71,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 103,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若机器字长为8位，",
+        "content": "若机器字长为8位，\n\n（1）[x]原=11001100，那么[x]补=(填写二进制数）；\n\n（2）[y]补=10110100，那么[-y]补=(填写二进制数）；\n\n（3）z= -0x7B,那么[z]补=0x（填写十六进制数）\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1389165119146369024",
+        "description": "若机器字长为8位，\n\n（1）[x]原=11001100，那么[x]补=(填写二进制数）；\n\n（2）[y]补=10110100，那么[-y]补=(填写二进制数）；\n\n（3）z= -0x7B,那么[z]补=0x（填写十六进制数）\n",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106749468085641220",
+      "number": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "若机器字长为8位， （1）[x]原=11101100，那么[x]补=(填写二进制数）； （2）[y]补=10110110，那么[-y]补=(填写二进制数）； （3）z= -0x7E,那么[z]补=0x（填写十六进制数） 填空位置：________、________、________",
+      "content": "若机器字长为8位，\n\n（1）[x]原=11101100，那么[x]补=(填写二进制数）；\n\n（2）[y]补=10110110，那么[-y]补=(填写二进制数）；\n\n（3）z= -0x7E,那么[z]补=0x（填写十六进制数）\n\n填空位置：________、________、________",
+      "title": "若机器字长为8位，",
+      "options": [],
+      "images": [],
+      "score": 6,
+      "apiData": {
+        "id": "2106749468085641220",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 35,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 71,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 103,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若机器字长为8位，",
+        "content": "若机器字长为8位，\n\n（1）[x]原=11101100，那么[x]补=(填写二进制数）；\n\n（2）[y]补=10110110，那么[-y]补=(填写二进制数）；\n\n（3）z= -0x7E,那么[z]补=0x（填写十六进制数）",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1389165699071832064",
+        "description": "若机器字长为8位，\n\n（1）[x]原=11101100，那么[x]补=(填写二进制数）；\n\n（2）[y]补=10110110，那么[-y]补=(填写二进制数）；\n\n（3）z= -0x7E,那么[z]补=0x（填写十六进制数）",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2106749468085641221",
+      "number": 6,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "如图所示，为一位全家器的电路图，图中表格给出了每一种xi；yi；低进位C_i的输入情况以及对应的输出端Si以及C_i+1的值，请你根据如图所示表格或电路图，使用与门、或门、异或门补足图中公式，图中填空选择对应A，B，C选项即可（A：与门； B：或门； C：异或门） 图一： ![image.png](~/593eceac-257c-4677-929e-f697c51c5ce9.png \"image.png\")表格一： ![image.png](~/9b5c6630-cc7b-45fd-9e14-50afe4dda97a.png \"image.png\") 请完成公式：![image.png](~/776625fc-6f59-4679-8979-d45597979d60.png \"image.png\")①： ②： ③： 填空位置：________",
+      "content": "如图所示，为一位全家器的电路图，图中表格给出了每一种xi；yi；低进位C_i的输入情况以及对应的输出端Si以及C_i+1的值，请你根据如图所示表格或电路图，使用与门、或门、异或门补足图中公式，图中填空选择对应A，B，C选项即可（A：与门； B：或门； C：异或门）\n\n图一：\n\n![image.png](~/593eceac-257c-4677-929e-f697c51c5ce9.png \"image.png\")表格一：\n\n![image.png](~/9b5c6630-cc7b-45fd-9e14-50afe4dda97a.png \"image.png\")\n\n请完成公式：![image.png](~/776625fc-6f59-4679-8979-d45597979d60.png \"image.png\")①：\n\n②：\n\n③：\n\n填空位置：________",
+      "title": "加法器设计",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        },
+        {
+          "url": "https://images.ptausercontent.com/593eceac-257c-4677-929e-f697c51c5ce9.png",
+          "markdownPath": "~/593eceac-257c-4677-929e-f697c51c5ce9.png",
+          "location": "description",
+          "index": 139
+        },
+        {
+          "url": "https://images.ptausercontent.com/9b5c6630-cc7b-45fd-9e14-50afe4dda97a.png",
+          "markdownPath": "~/9b5c6630-cc7b-45fd-9e14-50afe4dda97a.png",
+          "location": "description",
+          "index": 213
+        },
+        {
+          "url": "https://images.ptausercontent.com/776625fc-6f59-4679-8979-d45597979d60.png",
+          "markdownPath": "~/776625fc-6f59-4679-8979-d45597979d60.png",
+          "location": "description",
+          "index": 289
+        }
+      ],
+      "score": 15,
+      "apiData": {
+        "id": "2106749468085641221",
+        "label": "",
+        "score": 15,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              5,
+              5,
+              5
+            ],
+            "blankLength": 1,
+            "blanks": [
+              {
+                "index": 359,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 363,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 367,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "加法器设计",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zxran",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1985982266428227584",
+        "description": "如图所示，为一位全家器的电路图，图中表格给出了每一种xi；yi；低进位C_i的输入情况以及对应的输出端Si以及C_i+1的值，请你根据如图所示表格或电路图，使用与门、或门、异或门补足图中公式，图中填空选择对应A，B，C选项即可（A：与门； B：或门； C：异或门）\n\n图一：\n\n![image.png](~/593eceac-257c-4677-929e-f697c51c5ce9.png \"image.png\")表格一：\n\n![image.png](~/9b5c6630-cc7b-45fd-9e14-50afe4dda97a.png \"image.png\")\n\n请完成公式：![image.png](~/776625fc-6f59-4679-8979-d45597979d60.png \"image.png\")①：\n\n②：\n\n③：",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2107107395338309632",
+      "number": 7,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "设机器字长为16位，定点表示时，数据位15位，符号位1位，定点原码表示时能表示的最小负数为 @@[](3) （填写十机制数，要带符号，且符号与数字间不能有空格）。",
+      "content": "设机器字长为16位，定点表示时，数据位15位，符号位1位，定点原码表示时能表示的最小负数为  @@[](3) （填写十机制数，要带符号，且符号与数字间不能有空格）。",
+      "title": "设机器字长为16位，定点表示时，数据位15位，符号位1位，定点原码表示时能表示的最小负数为  @ （填写十机制数，要带符号，且符",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2107107395338309632",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3
+            ],
+            "blankLength": 6,
+            "blanks": [
+              {
+                "index": 47,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设机器字长为16位，定点表示时，数据位15位，符号位1位，定点原码表示时能表示的最小负数为  @ （填写十机制数，要带符号，且符",
+        "content": "设机器字长为16位，定点表示时，数据位15位，符号位1位，定点原码表示时能表示的最小负数为  @@[](3) （填写十机制数，要带符号，且符号与数字间不能有空格）。\n\n\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "文世挺",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1264448194420760576",
+        "description": "设机器字长为16位，定点表示时，数据位15位，符号位1位，定点原码表示时能表示的最小负数为   （填写十机制数，要带符号，且符号与数字间不能有空格）。\n\n\n",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2107107395338309633",
+      "number": 8,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "![image.png](~/f2aa73db-c1a2-479d-91fa-c54058da2bce.png \"image.png\") 添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)请以类似0x000000 的形式作答，使用小写字母，不要有多余的空白字符以及前导 0。 填空位置：________",
+      "content": "![image.png](~/f2aa73db-c1a2-479d-91fa-c54058da2bce.png \"image.png\")\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)请以类似0x000000 的形式作答，使用小写字母，不要有多余的空白字符以及前导 0。\n\n填空位置：________",
+      "title": "2进制转换为16进制",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        },
+        {
+          "url": "https://images.ptausercontent.com/f2aa73db-c1a2-479d-91fa-c54058da2bce.png",
+          "markdownPath": "~/f2aa73db-c1a2-479d-91fa-c54058da2bce.png",
+          "location": "description",
+          "index": 0
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "description",
+          "index": 77
+        }
+      ],
+      "score": 2,
+      "apiData": {
+        "id": "2107107395338309633",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 68,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "2进制转换为16进制",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zxran",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2106746456667643904",
+        "problemId": "1966435043050143744",
+        "description": "![image.png](~/f2aa73db-c1a2-479d-91fa-c54058da2bce.png \"image.png\")\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)请以类似0x000000 的形式作答，使用小写字母，不要有多余的空白字符以及前导 0。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

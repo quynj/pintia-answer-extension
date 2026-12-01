@@ -1,0 +1,1368 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业10",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业10",
+  "problemSetId": "2123395482793861120",
+  "examId": "2125778849784180736",
+  "source": "https://pintia.cn/problem-sets/2123395482793861120",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:09.139Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 21,
+      "totalScore": 84
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 4,
+      "totalScore": 16
+    }
+  },
+  "questions": [
+    {
+      "id": "2123395894098821121",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "指令寄存器的位数取决于______。 @[](2) A. 存储器的容量 B. 机器字长 C. 存储字长 D. 指令字长",
+      "content": "指令寄存器的位数取决于______。   @[](2)\n\nA. 存储器的容量\nB. 机器字长\nC. 存储字长\nD. 指令字长",
+      "title": "指令寄存器的位数取决于______。   ",
+      "options": [
+        "存储器的容量",
+        "机器字长",
+        "存储字长",
+        "指令字长"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123395894098821121",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "存储器的容量",
+              "机器字长",
+              "存储字长",
+              "指令字长"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "指令寄存器的位数取决于______。   ",
+        "content": "指令寄存器的位数取决于______。   @[](2)\n\nA. 存储器的容量\nB. 机器字长\nC. 存储字长\nD. 指令字长\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "wensht",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1264721458166587392",
+        "description": "指令寄存器的位数取决于______。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123395894098821122",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "CPU中控制器的功能是_____。 @[](2) A. 产生时序信号 B. 控制从主存取出一条指令 C. 完成指令操作码译码 D. 完成指令操作码译码，并产生操作控制信号",
+      "content": "CPU中控制器的功能是_____。\n@[](2)\n\nA. 产生时序信号\nB. 控制从主存取出一条指令\nC. 完成指令操作码译码\nD. 完成指令操作码译码，并产生操作控制信号",
+      "title": "CPU中控制器的功能是_____。   ",
+      "options": [
+        "产生时序信号",
+        "控制从主存取出一条指令",
+        "完成指令操作码译码",
+        "完成指令操作码译码，并产生操作控制信号"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123395894098821122",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "产生时序信号",
+              "控制从主存取出一条指令",
+              "完成指令操作码译码",
+              "完成指令操作码译码，并产生操作控制信号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "CPU中控制器的功能是_____。   ",
+        "content": "CPU中控制器的功能是_____。\n@[](2)\n\nA. 产生时序信号\nB. 控制从主存取出一条指令\nC. 完成指令操作码译码\nD. 完成指令操作码译码，并产生操作控制信号",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1291258226629083136",
+        "description": "CPU中控制器的功能是_____。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123395894098821123",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列有关CPU中部分部件的功能的描述中，错误的是______。 @[](2) A. 控制单元用于对指令操作码译码并生成控制信号 B. PC称为程序计数器，用于存放将要执行的指令的地址 C. 通过将PC按当前指令长度增量，可实现指令的按序执行 D. IR称为指令寄存器，用来存放当前指令的操作码",
+      "content": "下列有关CPU中部分部件的功能的描述中，错误的是______。\n@[](2)\n\nA. 控制单元用于对指令操作码译码并生成控制信号\nB. PC称为程序计数器，用于存放将要执行的指令的地址\nC. 通过将PC按当前指令长度增量，可实现指令的按序执行\nD. IR称为指令寄存器，用来存放当前指令的操作码",
+      "title": "下列有关CPU中部分部件的功能的描述中，错误的是______。   ",
+      "options": [
+        "控制单元用于对指令操作码译码并生成控制信号",
+        "PC称为程序计数器，用于存放将要执行的指令的地址",
+        "通过将PC按当前指令长度增量，可实现指令的按序执行",
+        "IR称为指令寄存器，用来存放当前指令的操作码"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123395894098821123",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "控制单元用于对指令操作码译码并生成控制信号",
+              "PC称为程序计数器，用于存放将要执行的指令的地址",
+              "通过将PC按当前指令长度增量，可实现指令的按序执行",
+              "IR称为指令寄存器，用来存放当前指令的操作码"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列有关CPU中部分部件的功能的描述中，错误的是______。   ",
+        "content": "下列有关CPU中部分部件的功能的描述中，错误的是______。\n@[](2)\n\nA. 控制单元用于对指令操作码译码并生成控制信号\nB. PC称为程序计数器，用于存放将要执行的指令的地址\nC. 通过将PC按当前指令长度增量，可实现指令的按序执行\nD. IR称为指令寄存器，用来存放当前指令的操作码",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1291258228378107904",
+        "description": "下列有关CPU中部分部件的功能的描述中，错误的是______。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123395894098821124",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "执行完当前指令后，PC中存放的是后继指令的地址，因此PC的位数和______的位数相同。 @[](2) A. 指令寄存器IR B. 指令译码器ID C. 存储器地址寄存器MAR D. 程序状态字寄存器PSWR",
+      "content": "执行完当前指令后，PC中存放的是后继指令的地址，因此PC的位数和______的位数相同。\n@[](2)\n\nA. 指令寄存器IR\nB. 指令译码器ID\nC. 存储器地址寄存器MAR\nD. 程序状态字寄存器PSWR",
+      "title": "执行完当前指令后，PC中存放的是后继指令的地址，因此PC的位数和______的位数相同。   ",
+      "options": [
+        "指令寄存器IR",
+        "指令译码器ID",
+        "存储器地址寄存器MAR",
+        "程序状态字寄存器PSWR"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123395894098821124",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "指令寄存器IR",
+              "指令译码器ID",
+              "存储器地址寄存器MAR",
+              "程序状态字寄存器PSWR"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "执行完当前指令后，PC中存放的是后继指令的地址，因此PC的位数和______的位数相同。   ",
+        "content": "执行完当前指令后，PC中存放的是后继指令的地址，因此PC的位数和______的位数相同。\n@[](2)\n\nA. 指令寄存器IR\nB. 指令译码器ID\nC. 存储器地址寄存器MAR\nD. 程序状态字寄存器PSWR",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1291258228927561728",
+        "description": "执行完当前指令后，PC中存放的是后继指令的地址，因此PC的位数和______的位数相同。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123395894098821125",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列有关程序计数器PC的叙述中，错误的是_____ @[](2) A. 每条指令执行后，PC的值都会被改变 B. 指令顺序执行时，PC的值总是自动加1 C. CALL指令执行后，PC的值一定是被调用过程的入口地址 D. 无条件转移指令执行后，PC的值一定是转移目标地址",
+      "content": "下列有关程序计数器PC的叙述中，错误的是_____\n@[](2)\n\nA. 每条指令执行后，PC的值都会被改变\nB. 指令顺序执行时，PC的值总是自动加1\nC. CALL指令执行后，PC的值一定是被调用过程的入口地址\nD. 无条件转移指令执行后，PC的值一定是转移目标地址",
+      "title": "下列有关程序计数器PC的叙述中，错误的是_____   ",
+      "options": [
+        "每条指令执行后，PC的值都会被改变",
+        "指令顺序执行时，PC的值总是自动加1",
+        "CALL指令执行后，PC的值一定是被调用过程的入口地址",
+        "无条件转移指令执行后，PC的值一定是转移目标地址"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123395894098821125",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "每条指令执行后，PC的值都会被改变",
+              "指令顺序执行时，PC的值总是自动加1",
+              "CALL指令执行后，PC的值一定是被调用过程的入口地址",
+              "无条件转移指令执行后，PC的值一定是转移目标地址"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列有关程序计数器PC的叙述中，错误的是_____   ",
+        "content": "下列有关程序计数器PC的叙述中，错误的是_____\n@[](2)\n\nA. 每条指令执行后，PC的值都会被改变\nB. 指令顺序执行时，PC的值总是自动加1\nC. CALL指令执行后，PC的值一定是被调用过程的入口地址\nD. 无条件转移指令执行后，PC的值一定是转移目标地址",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1291258229468626944",
+        "description": "下列有关程序计数器PC的叙述中，错误的是_____",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123395894098821126",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "CPU取出一条指令并执行所用的时间被称为_______. @[](2) A. 时钟周期 B. CPU周期限 C. 机器周期 D. 指令周期",
+      "content": "CPU取出一条指令并执行所用的时间被称为_______.\n@[](2)\n\nA. 时钟周期\nB. CPU周期限\nC. 机器周期\nD. 指令周期",
+      "title": "CPU取出一条指令并执行所用的时间被称为_______.    ",
+      "options": [
+        "时钟周期",
+        "CPU周期限",
+        "机器周期",
+        "指令周期"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123395894098821126",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "时钟周期",
+              "CPU周期限",
+              "机器周期",
+              "指令周期"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "CPU取出一条指令并执行所用的时间被称为_______.    ",
+        "content": "CPU取出一条指令并执行所用的时间被称为_______.\n@[](2)\n\nA. 时钟周期\nB. CPU周期限\nC. 机器周期\nD. 指令周期",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1291258229992914944",
+        "description": "CPU取出一条指令并执行所用的时间被称为_______.",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123395894098821127",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "通常情况下，下列______部件不包含在中央处理器芯片中。 @[](2) A. ALU B. 控制器 C. 通用寄存器 D. DRAM",
+      "content": "通常情况下，下列______部件不包含在中央处理器芯片中。  \n@[](2)\n\nA. ALU\nB. 控制器\nC. 通用寄存器\nD. DRAM",
+      "title": "通常情况下，下列______部件不包含在中央处理器芯片中。",
+      "options": [
+        "ALU",
+        "控制器",
+        "通用寄存器",
+        "DRAM"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123395894098821127",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "ALU",
+              "控制器",
+              "通用寄存器",
+              "DRAM"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "通常情况下，下列______部件不包含在中央处理器芯片中。",
+        "content": "通常情况下，下列______部件不包含在中央处理器芯片中。  \n@[](2)\n\nA. ALU\nB. 控制器\nC. 通用寄存器\nD. DRAM",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1291258421215150080",
+        "description": "通常情况下，下列______部件不包含在中央处理器芯片中。  ",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123395894103015424",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列有关指令周期的叙述中，错误的是_______。 @[](2) A. 指令周期的第一个阶段一定是取指令阶段 B. 乘法指令和加法指令的指令周期总是一样长 C. 一个指令周期由若干个机器周期或时钟周期组成 D. 相对于RISC，CISC风格处理器的指令周期更长",
+      "content": "下列有关指令周期的叙述中，错误的是_______。\n@[](2)\n\nA. 指令周期的第一个阶段一定是取指令阶段\nB. 乘法指令和加法指令的指令周期总是一样长\nC. 一个指令周期由若干个机器周期或时钟周期组成\nD. 相对于RISC，CISC风格处理器的指令周期更长",
+      "title": "下列有关指令周期的叙述中，错误的是_______。",
+      "options": [
+        "指令周期的第一个阶段一定是取指令阶段",
+        "乘法指令和加法指令的指令周期总是一样长",
+        "一个指令周期由若干个机器周期或时钟周期组成",
+        "相对于RISC，CISC风格处理器的指令周期更长"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123395894103015424",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "指令周期的第一个阶段一定是取指令阶段",
+              "乘法指令和加法指令的指令周期总是一样长",
+              "一个指令周期由若干个机器周期或时钟周期组成",
+              "相对于RISC，CISC风格处理器的指令周期更长"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列有关指令周期的叙述中，错误的是_______。",
+        "content": "下列有关指令周期的叙述中，错误的是_______。\n@[](2)\n\nA. 指令周期的第一个阶段一定是取指令阶段\nB. 乘法指令和加法指令的指令周期总是一样长\nC. 一个指令周期由若干个机器周期或时钟周期组成\nD. 相对于RISC，CISC风格处理器的指令周期更长",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1291260892436430848",
+        "description": "下列有关指令周期的叙述中，错误的是_______。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123395894103015425",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列有关数据通路的叙述中，错误的是_______。 @[](2) A. 数据通路由若干操作元件和状态元件连接而成 B. 数据通路的功能由控制部件送出的控制信号决定 C. ALU属于操作元件，用于执行各类算术和逻辑运算 D. 通用寄存器属于状态元件，但不包含在数据通路中",
+      "content": "下列有关数据通路的叙述中，错误的是_______。\n@[](2)\n\nA. 数据通路由若干操作元件和状态元件连接而成\nB. 数据通路的功能由控制部件送出的控制信号决定\nC. ALU属于操作元件，用于执行各类算术和逻辑运算\nD. 通用寄存器属于状态元件，但不包含在数据通路中",
+      "title": "下列有关数据通路的叙述中，错误的是_______。",
+      "options": [
+        "数据通路由若干操作元件和状态元件连接而成",
+        "数据通路的功能由控制部件送出的控制信号决定",
+        "ALU属于操作元件，用于执行各类算术和逻辑运算",
+        "通用寄存器属于状态元件，但不包含在数据通路中"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123395894103015425",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据通路由若干操作元件和状态元件连接而成",
+              "数据通路的功能由控制部件送出的控制信号决定",
+              "ALU属于操作元件，用于执行各类算术和逻辑运算",
+              "通用寄存器属于状态元件，但不包含在数据通路中"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列有关数据通路的叙述中，错误的是_______。",
+        "content": "下列有关数据通路的叙述中，错误的是_______。\n@[](2)\n\nA. 数据通路由若干操作元件和状态元件连接而成\nB. 数据通路的功能由控制部件送出的控制信号决定\nC. ALU属于操作元件，用于执行各类算术和逻辑运算\nD. 通用寄存器属于状态元件，但不包含在数据通路中",
+        "type": "MULTIPLE_CHOICE",
+        "author": "袁春风等",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1291261031733460992",
+        "description": "下列有关数据通路的叙述中，错误的是_______。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1292648189249650688",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123396128213360644",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "同步控制是（ ）。",
+      "content": "同步控制是（ ）。",
+      "title": "同步控制是（ ）。",
+      "options": [
+        "只适用于外围设备控制的方式",
+        "所有指令执行时间都相同的方式",
+        "由统一时序信号控制的方式",
+        "只适用于CPU控制的方式"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123396128213360644",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "只适用于外围设备控制的方式",
+              "所有指令执行时间都相同的方式",
+              "由统一时序信号控制的方式",
+              "只适用于CPU控制的方式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "同步控制是（ ）。",
+        "content": "同步控制是（ ）。\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1389794717278236672",
+        "description": "同步控制是（ ）。\n\n",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123396128213360645",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "CPU从主存中读取一条指令字的最短时间称为（ ）",
+      "content": "CPU从主存中读取一条指令字的最短时间称为（  ）",
+      "title": "CPU从主存中读取一条指令字的最短时间称为（  ）",
+      "options": [
+        "机器周期",
+        "时钟周期",
+        "指令周期",
+        "寻址周期"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123396128213360645",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "机器周期",
+              "时钟周期",
+              "指令周期",
+              "寻址周期"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "CPU从主存中读取一条指令字的最短时间称为（  ）",
+        "content": "CPU从主存中读取一条指令字的最短时间称为（  ）",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1389794855736406016",
+        "description": "CPU从主存中读取一条指令字的最短时间称为（  ）",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123396128213360646",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在计算机的硬件系统中，运算器和控制器合称为（ ）。",
+      "content": "在计算机的硬件系统中，运算器和控制器合称为（ ）。",
+      "title": "在计算机的硬件系统中，运算器和控制器合称为（ ）。",
+      "options": [
+        "CPU",
+        "主机",
+        "寄存器",
+        "外设"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123396128213360646",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CPU",
+              "主机",
+              "寄存器",
+              "外设"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在计算机的硬件系统中，运算器和控制器合称为（ ）。",
+        "content": "在计算机的硬件系统中，运算器和控制器合称为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1530366743305224192",
+        "description": "在计算机的硬件系统中，运算器和控制器合称为（ ）。",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123396128213360647",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若想要访问存储器的某个单元，需要将该单元地址赋给下面哪个寄存器（ ）。",
+      "content": "若想要访问存储器的某个单元，需要将该单元地址赋给下面哪个寄存器（ ）。",
+      "title": "若想要访问存储器的某个单元，需要将该单元地址赋给下面哪个寄存器（ ）。",
+      "options": [
+        "PC",
+        "IR",
+        "MAR",
+        "MDR"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123396128213360647",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "PC",
+              "IR",
+              "MAR",
+              "MDR"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若想要访问存储器的某个单元，需要将该单元地址赋给下面哪个寄存器（ ）。",
+        "content": "若想要访问存储器的某个单元，需要将该单元地址赋给下面哪个寄存器（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1530366743309418496",
+        "description": "若想要访问存储器的某个单元，需要将该单元地址赋给下面哪个寄存器（ ）。",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123396128213360648",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列哪一个计算机硬件系统的功能是产生指令执行过程所需要的所有控制信号，并控制相关功能部件执行相应操作（ ）。",
+      "content": "下列哪一个计算机硬件系统的功能是产生指令执行过程所需要的所有控制信号，并控制相关功能部件执行相应操作（  ）。",
+      "title": "下列哪一个计算机硬件系统的功能是产生指令执行过程所需要的所有控制信号，并控制相关功能部件执行相应操作（  ）。",
+      "options": [
+        "运算器",
+        "控制器",
+        "存储器",
+        "输入输出设备"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123396128213360648",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "运算器",
+              "控制器",
+              "存储器",
+              "输入输出设备"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列哪一个计算机硬件系统的功能是产生指令执行过程所需要的所有控制信号，并控制相关功能部件执行相应操作（  ）。",
+        "content": "下列哪一个计算机硬件系统的功能是产生指令执行过程所需要的所有控制信号，并控制相关功能部件执行相应操作（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1530366743313612800",
+        "description": "下列哪一个计算机硬件系统的功能是产生指令执行过程所需要的所有控制信号，并控制相关功能部件执行相应操作（  ）。",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123396445637214208",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Logisim的RAM组件中，若地址线宽度设置为8位，数据线宽度设置为8位，则该RAM的存储容量为：",
+      "content": "在Logisim的RAM组件中，若地址线宽度设置为8位，数据线宽度设置为8位，则该RAM的存储容量为：",
+      "title": "在Logisim的RAM组件中，若地址线宽度设置为8位，数据线宽度设置为8位，则该RAM的存储容量为：",
+      "options": [
+        "64字节",
+        "128字节",
+        "256字节",
+        "512字节"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123396445637214208",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "64字节",
+              "128字节",
+              "256字节",
+              "512字节"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Logisim的RAM组件中，若地址线宽度设置为8位，数据线宽度设置为8位，则该RAM的存储容量为：",
+        "content": "在Logisim的RAM组件中，若地址线宽度设置为8位，数据线宽度设置为8位，则该RAM的存储容量为：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "1982781278373707776",
+        "description": "在Logisim的RAM组件中，若地址线宽度设置为8位，数据线宽度设置为8位，则该RAM的存储容量为：",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123419006009901056",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "指令周期通常可划分为四个阶段，其正确顺序是（ ）。",
+      "content": "指令周期通常可划分为四个阶段，其正确顺序是（ ）。",
+      "title": "指令周期通常可划分为四个阶段，其正确顺序是 ____ 。",
+      "options": [
+        "取指→译码→执行→写回",
+        "取指→执行→译码→写回",
+        "译码→取指→执行→写回",
+        "取指→译码→写回→执行"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123419006009901056",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "取指→译码→执行→写回",
+              "取指→执行→译码→写回",
+              "译码→取指→执行→写回",
+              "取指→译码→写回→执行"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "指令周期通常可划分为四个阶段，其正确顺序是 ____ 。",
+        "content": "指令周期通常可划分为四个阶段，其正确顺序是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123418960111632384",
+        "description": "指令周期通常可划分为四个阶段，其正确顺序是（ ）。",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123419006009901057",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在指令的“译码”阶段，主要完成的工作是（ ）。",
+      "content": "在指令的“译码”阶段，主要完成的工作是（ ）。",
+      "title": "在指令的“译码”阶段，主要完成的工作是 ____ 。",
+      "options": [
+        "从主存读取指令到IR",
+        "对IR中的操作码进行译码，产生相应的控制信号",
+        "将运算结果写回寄存器堆",
+        "计算下一条指令的地址"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123419006009901057",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "从主存读取指令到IR",
+              "对IR中的操作码进行译码，产生相应的控制信号",
+              "将运算结果写回寄存器堆",
+              "计算下一条指令的地址"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在指令的“译码”阶段，主要完成的工作是 ____ 。",
+        "content": "在指令的“译码”阶段，主要完成的工作是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123418960120020992",
+        "description": "在指令的“译码”阶段，主要完成的工作是（ ）。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123419006009901058",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "指令寄存器（IR）中存放的是（ ）。",
+      "content": "指令寄存器（IR）中存放的是（ ）。",
+      "title": "指令寄存器（IR）中存放的是 ____ 。",
+      "options": [
+        "下一条指令的地址",
+        "当前正在执行的指令",
+        "操作数的地址",
+        "程序状态字"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123419006009901058",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "下一条指令的地址",
+              "当前正在执行的指令",
+              "操作数的地址",
+              "程序状态字"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "指令寄存器（IR）中存放的是 ____ 。",
+        "content": "指令寄存器（IR）中存放的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123418960120020993",
+        "description": "指令寄存器（IR）中存放的是（ ）。",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123419006009901059",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "数据通路是指（ ）。",
+      "content": "数据通路是指（ ）。",
+      "title": "数据通路是指 ____ 。",
+      "options": [
+        "指令在CPU内部流动的路径",
+        "数据在功能部件之间传送的路径及其控制部件",
+        "主存与I/O设备之间的数据通道",
+        "控制器内部的控制信号线集合"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123419006009901059",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "指令在CPU内部流动的路径",
+              "数据在功能部件之间传送的路径及其控制部件",
+              "主存与I/O设备之间的数据通道",
+              "控制器内部的控制信号线集合"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "数据通路是指 ____ 。",
+        "content": "数据通路是指（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123418960120020994",
+        "description": "数据通路是指（ ）。",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123419006009901060",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在指令“写回”阶段，可能发生的操作是（ ）。",
+      "content": "在指令“写回”阶段，可能发生的操作是（ ）。",
+      "title": "在指令“写回”阶段，可能发生的操作是 ____ 。",
+      "options": [
+        "从主存取指令",
+        "对指令操作码进行译码",
+        "将ALU运算结果或访存结果写入寄存器堆",
+        "形成下一条指令地址"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123419006009901060",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "从主存取指令",
+              "对指令操作码进行译码",
+              "将ALU运算结果或访存结果写入寄存器堆",
+              "形成下一条指令地址"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在指令“写回”阶段，可能发生的操作是 ____ 。",
+        "content": "在指令“写回”阶段，可能发生的操作是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123418960120020995",
+        "description": "在指令“写回”阶段，可能发生的操作是（ ）。",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123419006009901061",
+      "number": 21,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在CPU中，用于暂存从主存读出的数据或向主存写入数据的寄存器通常是（ ）。",
+      "content": "在CPU中，用于暂存从主存读出的数据或向主存写入数据的寄存器通常是（ ）。",
+      "title": "在CPU中，用于暂存从主存读出的数据或向主存写入数据的寄存器通常是 ____ 。",
+      "options": [
+        "程序计数器PC",
+        "指令寄存器IR",
+        "存储器数据寄存器MDR",
+        "状态寄存器PSW"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2123419006009901061",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序计数器PC",
+              "指令寄存器IR",
+              "存储器数据寄存器MDR",
+              "状态寄存器PSW"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在CPU中，用于暂存从主存读出的数据或向主存写入数据的寄存器通常是 ____ 。",
+        "content": "在CPU中，用于暂存从主存读出的数据或向主存写入数据的寄存器通常是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123418960124215296",
+        "description": "在CPU中，用于暂存从主存读出的数据或向主存写入数据的寄存器通常是（ ）。",
+        "problemPoolIndex": 21,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123421586233548800",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "CPU上电复位后，开始周而复始地完成和 两项基本工作，这是程序得以执行的基础。 填空位置：________、________",
+      "content": "CPU上电复位后，开始周而复始地完成和 两项基本工作，这是程序得以执行的基础。\n\n填空位置：________、________",
+      "title": "CPU上电复位后，开始周而复始地完成 __________ 和 __________ 两项基本工作，这是程序得以执行的基础。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 2,
+      "apiData": {
+        "id": "2123421586233548800",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              1,
+              1
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 18,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 20,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "CPU上电复位后，开始周而复始地完成 __________ 和 __________ 两项基本工作，这是程序得以执行的基础。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123421543882518528",
+        "description": "CPU上电复位后，开始周而复始地完成和 两项基本工作，这是程序得以执行的基础。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123421977015652352",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "CPU从主存取出一条指令并执行该指令的全部时间称为**，它通常包含若干个** ，而后者又包含若干个 。 填空位置：________、________、________",
+      "content": "CPU从主存取出一条指令并执行该指令的全部时间称为**，它通常包含若干个** ，而后者又包含若干个 。\n\n填空位置：________、________、________",
+      "title": "CPU从主存取出一条指令并执行该指令的全部时间称为",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 6,
+      "apiData": {
+        "id": "2123421977015652352",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2,
+              2
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 25,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 38,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 50,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "CPU从主存取出一条指令并执行该指令的全部时间称为",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123421945101320192",
+        "description": "CPU从主存取出一条指令并执行该指令的全部时间称为**，它通常包含若干个** ，而后者又包含若干个 。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123422374589661184",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "在指令周期的“取指”阶段，CPU根据的值从主存读出指令并送入。 填空位置：________、________",
+      "content": "在指令周期的“取指”阶段，CPU根据的值从主存读出指令并送入。\n\n填空位置：________、________",
+      "title": "在指令周期的“取指”阶段，CPU根据 __________ 的值从主存读出指令并送入 __________。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 4,
+      "apiData": {
+        "id": "2123422374589661184",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2
+            ],
+            "blankLength": 13,
+            "blanks": [
+              {
+                "index": 18,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 30,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在指令周期的“取指”阶段，CPU根据 __________ 的值从主存读出指令并送入 __________。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123422345355235328",
+        "description": "在指令周期的“取指”阶段，CPU根据的值从主存读出指令并送入。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2123422818930032640",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "数据通路是指数据在CPU内部各功能部件之间传送的路径，其核心组成包括**(如ALU、寄存器堆）以及**。 填空位置：________、________",
+      "content": "数据通路是指数据在CPU内部各功能部件之间传送的路径，其核心组成包括**(如ALU、寄存器堆）以及**。\n\n填空位置：________、________",
+      "title": "数据通路是指数据在CPU内部各功能部件之间传送的路径，其核心组成包括 __________（如ALU、寄存器堆）以及 __________。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 4,
+      "apiData": {
+        "id": "2123422818930032640",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              2,
+              2
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 34,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 51,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "数据通路是指数据在CPU内部各功能部件之间传送的路径，其核心组成包括 __________（如ALU、寄存器堆）以及 __________。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2123395482793861120",
+        "problemId": "2123422708263251968",
+        "description": "数据通路是指数据在CPU内部各功能部件之间传送的路径，其核心组成包括**(如ALU、寄存器堆）以及**。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

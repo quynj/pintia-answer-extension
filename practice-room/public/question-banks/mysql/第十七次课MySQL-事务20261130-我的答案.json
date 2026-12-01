@@ -1,0 +1,119 @@
+{
+  "problemSetId": "2127003816206557184",
+  "answers": [
+    {
+      "problemId": "2127003816558964736",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964737",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964738",
+      "questionNumber": 3,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964739",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964740",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127004712902729728",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127004712906924032",
+      "questionNumber": 7,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964741",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "ROLLBACK"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964742",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "共享",
+        "排他"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964743",
+      "questionNumber": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "加"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964744",
+      "questionNumber": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "原子"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964745",
+      "questionNumber": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "START"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964746",
+      "questionNumber": 6,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "COMMIT"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2127003816558964747",
+      "questionNumber": 7,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "原子性",
+        "一致性"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    }
+  ]
+}

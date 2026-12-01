@@ -1,0 +1,2825 @@
+{
+  "title": "26秋-前端技术-第2章习题",
+  "problemSetName": "26秋-前端技术-第2章习题",
+  "problemSetId": "2102953537439588352",
+  "examId": "2102966374887182336",
+  "source": "https://pintia.cn/problem-sets/2102953537439588352",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:55.617Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 20,
+      "totalScore": 20
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 20,
+      "totalScore": 40
+    },
+    "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER": {
+      "total": 20,
+      "totalScore": 40
+    }
+  },
+  "questions": [
+    {
+      "id": "2102953537473142784",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "HTML文档中，< !doctype>声明既可以大写也可以小写，对整个文档格式没有什么影响。【考核知识点：2-1.1 HTML文档基本格式】",
+      "content": "HTML文档中，< !doctype>声明既可以大写也可以小写，对整个文档格式没有什么影响。【考核知识点：2-1.1 HTML文档基本格式】",
+      "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142784",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+        "content": "HTML文档中，< !doctype>声明既可以大写也可以小写，对整个文档格式没有什么影响。【考核知识点：2-1.1 HTML文档基本格式】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417461071872",
+        "description": "HTML文档中，< !doctype>声明既可以大写也可以小写，对整个文档格式没有什么影响。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142785",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< body>标签位于< !DOCTYPE>之后，也被称为根标签。【考核知识点：2-1.1 HTML文档基本格式】",
+      "content": "< body>标签位于< !DOCTYPE>之后，也被称为根标签。【考核知识点：2-1.1 HTML文档基本格式】",
+      "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142785",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+        "content": "< body>标签位于< !DOCTYPE>之后，也被称为根标签。【考核知识点：2-1.1 HTML文档基本格式】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417469460480",
+        "description": "< body>标签位于< !DOCTYPE>之后，也被称为根标签。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142786",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "双标签由开始标签和结束标签两部分组成，也称作体标签。【考核知识点：2-1.2 HTML标签分类】",
+      "content": "双标签由开始标签和结束标签两部分组成，也称作体标签。【考核知识点：2-1.2 HTML标签分类】",
+      "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142786",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+        "content": "双标签由开始标签和结束标签两部分组成，也称作体标签。【考核知识点：2-1.2 HTML标签分类】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417469460481",
+        "description": "双标签由开始标签和结束标签两部分组成，也称作体标签。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142788",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "HTML注释标签中的内容会显示在网页上，只是字号比较小。【考核知识点：2-1.2 HTML标签分类】",
+      "content": "HTML注释标签中的内容会显示在网页上，只是字号比较小。【考核知识点：2-1.2 HTML标签分类】",
+      "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142788",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+        "content": "HTML注释标签中的内容会显示在网页上，只是字号比较小。【考核知识点：2-1.2 HTML标签分类】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417473654785",
+        "description": "HTML注释标签中的内容会显示在网页上，只是字号比较小。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142789",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "HTML标签的属性以“键值对”的形式出现，其中“属性”是键，“属性值”是值。【考核知识点：2-1.3 HTML标签的属性】",
+      "content": "HTML标签的属性以“键值对”的形式出现，其中“属性”是键，“属性值”是值。【考核知识点：2-1.3 HTML标签的属性】",
+      "title": "项目2【考核知识点：2-1.3 HTML标签的属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142789",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.3 HTML标签的属性】",
+        "content": "HTML标签的属性以“键值对”的形式出现，其中“属性”是键，“属性值”是值。【考核知识点：2-1.3 HTML标签的属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417473654786",
+        "description": "HTML标签的属性以“键值对”的形式出现，其中“属性”是键，“属性值”是值。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142790",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "一个标签只能拥有一个属性，不能同时设置多个属性。【考核知识点：2-1.3 HTML标签的属性】",
+      "content": "一个标签只能拥有一个属性，不能同时设置多个属性。【考核知识点：2-1.3 HTML标签的属性】",
+      "title": "项目2【考核知识点：2-1.3 HTML标签的属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142790",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.3 HTML标签的属性】",
+        "content": "一个标签只能拥有一个属性，不能同时设置多个属性。【考核知识点：2-1.3 HTML标签的属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417473654787",
+        "description": "一个标签只能拥有一个属性，不能同时设置多个属性。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142791",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在嵌套关系中，外层的标签称为父标签，里面的标签称为子标签，父标签只能是双标签。【考核知识点：2-1.4 HTML标签的关系】",
+      "content": "在嵌套关系中，外层的标签称为父标签，里面的标签称为子标签，父标签只能是双标签。【考核知识点：2-1.4 HTML标签的关系】",
+      "title": "项目2【考核知识点：2-1.4 HTML标签的关系】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142791",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.4 HTML标签的关系】",
+        "content": "在嵌套关系中，外层的标签称为父标签，里面的标签称为子标签，父标签只能是双标签。【考核知识点：2-1.4 HTML标签的关系】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417477849088",
+        "description": "在嵌套关系中，外层的标签称为父标签，里面的标签称为子标签，父标签只能是双标签。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142793",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "一个HTML文档中只能含有一个< title>标签。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "content": "一个HTML文档中只能含有一个< title>标签。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142793",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "content": "一个HTML文档中只能含有一个< title>标签。【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417477849090",
+        "description": "一个HTML文档中只能含有一个< title>标签。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142794",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< meta>标签中定义的信息会直接显示在网页的正文中。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "content": "< meta>标签中定义的信息会直接显示在网页的正文中。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142794",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "content": "< meta>标签中定义的信息会直接显示在网页的正文中。【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417477849091",
+        "description": "< meta>标签中定义的信息会直接显示在网页的正文中。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142796",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "使用< p>标签定义段落时，段落中的文本会根据浏览器窗口的大小自动换行。【考核知识点：2-2.1页面格式化标签】",
+      "content": "使用< p>标签定义段落时，段落中的文本会根据浏览器窗口的大小自动换行。【考核知识点：2-2.1页面格式化标签】",
+      "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142796",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+        "content": "使用< p>标签定义段落时，段落中的文本会根据浏览器窗口的大小自动换行。【考核知识点：2-2.1页面格式化标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417482043392",
+        "description": "使用< p>标签定义段落时，段落中的文本会根据浏览器窗口的大小自动换行。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142798",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< strong>标签表示“重要”的语义，比< b>标签更符合HTML的推荐用法。【考核知识点：2-2.2文本格式化标签】",
+      "content": "< strong>标签表示“重要”的语义，比< b>标签更符合HTML的推荐用法。【考核知识点：2-2.2文本格式化标签】",
+      "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142798",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+        "content": "< strong>标签表示“重要”的语义，比< b>标签更符合HTML的推荐用法。【考核知识点：2-2.2文本格式化标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417482043394",
+        "description": "< strong>标签表示“重要”的语义，比< b>标签更符合HTML的推荐用法。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142799",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< em>标签可以将文字显示为斜体，< del>标签可以为文字加删除线。【考核知识点：2-2.2文本格式化标签】",
+      "content": "< em>标签可以将文字显示为斜体，< del>标签可以为文字加删除线。【考核知识点：2-2.2文本格式化标签】",
+      "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142799",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+        "content": "< em>标签可以将文字显示为斜体，< del>标签可以为文字加删除线。【考核知识点：2-2.2文本格式化标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417482043395",
+        "description": "< em>标签可以将文字显示为斜体，< del>标签可以为文字加删除线。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142800",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "给文字加下画线时，HTML推荐使用< u>标签。【考核知识点：2-2.2文本格式化标签】",
+      "content": "给文字加下画线时，HTML推荐使用< u>标签。【考核知识点：2-2.2文本格式化标签】",
+      "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142800",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+        "content": "给文字加下画线时，HTML推荐使用< u>标签。【考核知识点：2-2.2文本格式化标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417482043396",
+        "description": "给文字加下画线时，HTML推荐使用< u>标签。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142801",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "因为在HTML中“< ”和“>”是标签的定界符，所以要在网页上显示它们必须使用\\&lt;和\\&gt;。【考核知识点：2-2.3特殊字符】",
+      "content": "因为在HTML中“< ”和“>”是标签的定界符，所以要在网页上显示它们必须使用\\&lt;和\\&gt;。【考核知识点：2-2.3特殊字符】",
+      "title": "项目2【考核知识点：2-2.3特殊字符】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142801",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.3特殊字符】",
+        "content": "因为在HTML中“< ”和“>”是标签的定界符，所以要在网页上显示它们必须使用\\&lt;和\\&gt;。【考核知识点：2-2.3特殊字符】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417482043397",
+        "description": "因为在HTML中“< ”和“>”是标签的定界符，所以要在网页上显示它们必须使用&amp;lt;和&amp;gt;。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142802",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< div>标签具有明确的语义，作用与标题标签相同。【考核知识点：2-2.4 div标签（知识拓展）】",
+      "content": "< div>标签具有明确的语义，作用与标题标签相同。【考核知识点：2-2.4 div标签（知识拓展）】",
+      "title": "项目2【考核知识点：2-2.4 div标签（知识拓展）】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142802",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.4 div标签（知识拓展）】",
+        "content": "< div>标签具有明确的语义，作用与标题标签相同。【考核知识点：2-2.4 div标签（知识拓展）】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417482043398",
+        "description": "< div>标签具有明确的语义，作用与标题标签相同。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142803",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "GIF格式只能处理256种颜色，因此在网页制作中常用于Logo、小图标和其他色彩相对单一的图像。【考核知识点：2-3.1常用图像格式】",
+      "content": "GIF格式只能处理256种颜色，因此在网页制作中常用于Logo、小图标和其他色彩相对单一的图像。【考核知识点：2-3.1常用图像格式】",
+      "title": "项目2【考核知识点：2-3.1常用图像]",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142803",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.1常用图像]",
+        "content": "GIF格式只能处理256种颜色，因此在网页制作中常用于Logo、小图标和其他色彩相对单一的图像。【考核知识点：2-3.1常用图像格式】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417486237696",
+        "description": "GIF格式只能处理256种颜色，因此在网页制作中常用于Logo、小图标和其他色彩相对单一的图像。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142804",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "JPEG是一种无损压缩的图像格式，反复修改图像也不会造成图像数据丢失。【考核知识点：2-3.1常用图像格式】",
+      "content": "JPEG是一种无损压缩的图像格式，反复修改图像也不会造成图像数据丢失。【考核知识点：2-3.1常用图像格式】",
+      "title": "项目2【【考核知识点：2-3.1常用图像格式】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142804",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【【考核知识点：2-3.1常用图像格式】",
+        "content": "JPEG是一种无损压缩的图像格式，反复修改图像也不会造成图像数据丢失。【考核知识点：2-3.1常用图像格式】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417486237697",
+        "description": "JPEG是一种无损压缩的图像格式，反复修改图像也不会造成图像数据丢失。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 21,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142806",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "为< img/>标签同时设置width和height属性，且设置的比例与原图比例不一致时，显示的图像会按比例自动缩放而不会变形。【考核知识点：2-3.2图像标签】",
+      "content": "为< img/>标签同时设置width和height属性，且设置的比例与原图比例不一致时，显示的图像会按比例自动缩放而不会变形。【考核知识点：2-3.2图像标签】",
+      "title": "项目2【考核知识点：2-3.2图像标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142806",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.2图像标签】",
+        "content": "为< img/>标签同时设置width和height属性，且设置的比例与原图比例不一致时，显示的图像会按比例自动缩放而不会变形。【考核知识点：2-3.2图像标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417486237699",
+        "description": "为< img/>标签同时设置width和height属性，且设置的比例与原图比例不一致时，显示的图像会按比例自动缩放而不会变形。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 23,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142807",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "alt属性用于设置鼠标指针悬停时图像的提示文本。【考核知识点：2-3.2图像标签】",
+      "content": "alt属性用于设置鼠标指针悬停时图像的提示文本。【考核知识点：2-3.2图像标签】",
+      "title": "项目2【考核知识点：2-3.2图像标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142807",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.2图像标签】",
+        "content": "alt属性用于设置鼠标指针悬停时图像的提示文本。【考核知识点：2-3.2图像标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417486237700",
+        "description": "alt属性用于设置鼠标指针悬停时图像的提示文本。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 24,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142808",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "相对路径就是相对于当前文档的路径，书写时必须以盘符开头。【考核知识点：2-3.3路径】",
+      "content": "相对路径就是相对于当前文档的路径，书写时必须以盘符开头。【考核知识点：2-3.3路径】",
+      "title": "项目2【考核知识点：2-3.3路径】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2102953537473142808",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.3路径】",
+        "content": "相对路径就是相对于当前文档的路径，书写时必须以盘符开头。【考核知识点：2-3.3路径】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099704417486237701",
+        "description": "相对路径就是相对于当前文档的路径，书写时必须以盘符开头。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 25,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142810",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在HTML5文档中，用于向浏览器说明当前文档使用哪种HTML标准规范的标签是（）。【考核知识点：2-1.1 HTML文档基本格式】",
+      "content": "在HTML5文档中，用于向浏览器说明当前文档使用哪种HTML标准规范的标签是（）。【考核知识点：2-1.1 HTML文档基本格式】",
+      "title": "项目2【考核知识点：2-1.1 HTML文档",
+      "options": [
+        "< html>",
+        "< !DOCTYPE>",
+        "< head>",
+        "< body>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142810",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< html>",
+              "< !DOCTYPE>",
+              "< head>",
+              "< body>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.1 HTML文档",
+        "content": "在HTML5文档中，用于向浏览器说明当前文档使用哪种HTML标准规范的标签是（）。【考核知识点：2-1.1 HTML文档基本格式】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940321972224",
+        "description": "在HTML5文档中，用于向浏览器说明当前文档使用哪种HTML标准规范的标签是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142812",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列关于< head>标签的说法，正确的是（）。【考核知识点：2-1.1 HTML文档基本格式】",
+      "content": "下列关于< head>标签的说法，正确的是（）。【考核知识点：2-1.1 HTML文档基本格式】",
+      "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+      "options": [
+        "< head>标签中的内容会直接显示在网页正文中",
+        "< head>标签嵌套在< body>标签内部",
+        "一个HTML文档中可以包含多个< head>标签",
+        "< head>标签用于定义文档头部信息，可容纳< title>、< meta>等子标签"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142812",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< head>标签中的内容会直接显示在网页正文中",
+              "< head>标签嵌套在< body>标签内部",
+              "一个HTML文档中可以包含多个< head>标签",
+              "< head>标签用于定义文档头部信息，可容纳< title>、< meta>等子标签"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+        "content": "下列关于< head>标签的说法，正确的是（）。【考核知识点：2-1.1 HTML文档基本格式】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940330360832",
+        "description": "下列关于< head>标签的说法，正确的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142813",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列HTML标签中，属于单标签的是（）。【考核知识点：2-1.2 HTML标签分类】",
+      "content": "下列HTML标签中，属于单标签的是（）。【考核知识点：2-1.2 HTML标签分类】",
+      "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+      "options": [
+        "< hr/>",
+        "< div>",
+        "< p>",
+        "< h1>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142813",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< hr/>",
+              "< div>",
+              "< p>",
+              "< h1>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+        "content": "下列HTML标签中，属于单标签的是（）。【考核知识点：2-1.2 HTML标签分类】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940330360833",
+        "description": "下列HTML标签中，属于单标签的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142814",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列HTML注释标签的写法，正确的是（）。【考核知识点：2-1.2 HTML标签分类】",
+      "content": "下列HTML注释标签的写法，正确的是（）。【考核知识点：2-1.2 HTML标签分类】",
+      "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+      "options": [
+        "//注释内容",
+        "/*注释内容*/",
+        "< !--注释内容-->",
+        "#注释内容"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142814",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "//注释内容",
+              "/*注释内容*/",
+              "< !--注释内容-->",
+              "#注释内容"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+        "content": "下列HTML注释标签的写法，正确的是（）。【考核知识点：2-1.2 HTML标签分类】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940330360834",
+        "description": "下列HTML注释标签的写法，正确的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142816",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列标签之间的关系属于嵌套关系的是（）。【考核知识点：2-1.4 HTML标签的关系】",
+      "content": "下列标签之间的关系属于嵌套关系的是（）。【考核知识点：2-1.4 HTML标签的关系】",
+      "title": "项目2【考核知识点：2-1.4 HTML标签的关系】",
+      "options": [
+        "< div>与它内部的< p>",
+        "同一父标签下的两个< div>",
+        "< head>与< body>",
+        "< h1>与< h2>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142816",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< div>与它内部的< p>",
+              "同一父标签下的两个< div>",
+              "< head>与< body>",
+              "< h1>与< h2>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.4 HTML标签的关系】",
+        "content": "下列标签之间的关系属于嵌套关系的是（）。【考核知识点：2-1.4 HTML标签的关系】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940330360836",
+        "description": "下列标签之间的关系属于嵌套关系的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142817",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "能够把内容显示在浏览器窗口标题栏中的标签是（）。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "content": "能够把内容显示在浏览器窗口标题栏中的标签是（）。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "options": [
+        "< title>",
+        "< meta>",
+        "< h1>",
+        "< header>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142817",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< title>",
+              "< meta>",
+              "< h1>",
+              "< header>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "content": "能够把内容显示在浏览器窗口标题栏中的标签是（）。【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940334555136",
+        "description": "能够把内容显示在浏览器窗口标题栏中的标签是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142819",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "HTML提供的标题标签共有（）个等级。【考核知识点：2-2.1页面格式化标签】",
+      "content": "HTML提供的标题标签共有（）个等级。【考核知识点：2-2.1页面格式化标签】",
+      "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+      "options": [
+        "4",
+        "5",
+        "7",
+        "6"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142819",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "4",
+              "5",
+              "7",
+              "6"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+        "content": "HTML提供的标题标签共有（）个等级。【考核知识点：2-2.1页面格式化标签】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940334555138",
+        "description": "HTML提供的标题标签共有（）个等级。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142821",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在网页中，为了让文字有条理地显示、把内容分成若干段落，应使用的标签是（）。【考核知识点：2-2.1页面格式化标签】",
+      "content": "在网页中，为了让文字有条理地显示、把内容分成若干段落，应使用的标签是（）。【考核知识点：2-2.1页面格式化标签】",
+      "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+      "options": [
+        "< br/>",
+        "< hr/>",
+        "< p>",
+        "< ins>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142821",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< br/>",
+              "< hr/>",
+              "< p>",
+              "< ins>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+        "content": "在网页中，为了让文字有条理地显示、把内容分成若干段落，应使用的标签是（）。【考核知识点：2-2.1页面格式化标签】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940334555140",
+        "description": "在网页中，为了让文字有条理地显示、把内容分成若干段落，应使用的标签是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142824",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列标签中，用于给文字加删除线且被HTML推荐使用的是（）。【考核知识点：2-2.2文本格式化标签】",
+      "content": "下列标签中，用于给文字加删除线且被HTML推荐使用的是（）。【考核知识点：2-2.2文本格式化标签】",
+      "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+      "options": [
+        "< s>",
+        "< del>",
+        "< strong>",
+        "< em>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142824",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< s>",
+              "< del>",
+              "< strong>",
+              "< em>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+        "content": "下列标签中，用于给文字加删除线且被HTML推荐使用的是（）。【考核知识点：2-2.2文本格式化标签】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940338749441",
+        "description": "下列标签中，用于给文字加删除线且被HTML推荐使用的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142825",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "< ins>标签可以为文本设置（）效果。【考核知识点：2-2.2文本格式化标签】",
+      "content": "< ins>标签可以为文本设置（）效果。【考核知识点：2-2.2文本格式化标签】",
+      "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+      "options": [
+        "粗体",
+        "下画线",
+        "斜体",
+        "删除线"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142825",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "粗体",
+              "下画线",
+              "斜体",
+              "删除线"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+        "content": "< ins>标签可以为文本设置（）效果。【考核知识点：2-2.2文本格式化标签】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940338749442",
+        "description": "< ins>标签可以为文本设置（）效果。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142826",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "要在网页上显示版权符号©，应使用的字符实体是（）。【考核知识点：2-2.3特殊字符】",
+      "content": "要在网页上显示版权符号©，应使用的字符实体是（）。【考核知识点：2-2.3特殊字符】",
+      "title": "项目2【考核知识点：2-2.3特殊字符】",
+      "options": [
+        "\\&amp;",
+        "\\&reg;",
+        "\\&yen;",
+        "\\&copy;"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142826",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "\\&amp;",
+              "\\&reg;",
+              "\\&yen;",
+              "\\&copy;"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.3特殊字符】",
+        "content": "要在网页上显示版权符号©，应使用的字符实体是（）。【考核知识点：2-2.3特殊字符】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940342943744",
+        "description": "要在网页上显示版权符号©，应使用的字符实体是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142828",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于< div>标签，下列说法错误的是（）。【考核知识点：2-2.4 div标签（知识拓展）】",
+      "content": "关于< div>标签，下列说法错误的是（）。【考核知识点：2-2.4 div标签（知识拓展）】",
+      "title": "项目2【考核知识点：2-2.4 div标签（知识拓展）】",
+      "options": [
+        "div标签中不能再嵌套另一个div标签",
+        "div标签可以理解为一个容器，用于网页的规划和布局",
+        "div是division的缩写，译为“分割”",
+        "div标签中可以容纳段落、标题、表格、图像等网页元素"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142828",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "div标签中不能再嵌套另一个div标签",
+              "div标签可以理解为一个容器，用于网页的规划和布局",
+              "div是division的缩写，译为“分割”",
+              "div标签中可以容纳段落、标题、表格、图像等网页元素"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.4 div标签（知识拓展）】",
+        "content": "关于< div>标签，下列说法错误的是（）。【考核知识点：2-2.4 div标签（知识拓展）】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940342943746",
+        "description": "关于< div>标签，下列说法错误的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142829",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列关于GIF格式的说法，正确的是（）。【考核知识点：2-3.1常用图像格式】",
+      "content": "下列关于GIF格式的说法，正确的是（）。【考核知识点：2-3.1常用图像格式】",
+      "title": "项目2【考核知识点：2-3.1常用图像格式】",
+      "options": [
+        "GIF是一种有损压缩的图像格式",
+        "GIF最突出的特点是支持动画",
+        "GIF可以处理超过256种颜色",
+        "GIF不能实现透明效果"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142829",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "GIF是一种有损压缩的图像格式",
+              "GIF最突出的特点是支持动画",
+              "GIF可以处理超过256种颜色",
+              "GIF不能实现透明效果"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.1常用图像格式】",
+        "content": "下列关于GIF格式的说法，正确的是（）。【考核知识点：2-3.1常用图像格式】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940347138048",
+        "description": "下列关于GIF格式的说法，正确的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142830",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列关于PNG格式的说法，正确的是（）。【考核知识点：2-3.1常用图像格式】",
+      "content": "下列关于PNG格式的说法，正确的是（）。【考核知识点：2-3.1常用图像格式】",
+      "title": "项目2【考核知识点：2-3.1常用图像格式】",
+      "options": [
+        "真彩色PNG中的PNG-32支持半透明图像效果",
+        "PNG格式支持动画",
+        "PNG格式不支持透明通道",
+        "PNG格式是一种有损压缩格式"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142830",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "真彩色PNG中的PNG-32支持半透明图像效果",
+              "PNG格式支持动画",
+              "PNG格式不支持透明通道",
+              "PNG格式是一种有损压缩格式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.1常用图像格式】",
+        "content": "下列关于PNG格式的说法，正确的是（）。【考核知识点：2-3.1常用图像格式】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940347138049",
+        "description": "下列关于PNG格式的说法，正确的是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 21,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142831",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "特别为照片设计、采用有损压缩的图像格式是（）。【考核知识点：2-3.1常用图像格式】",
+      "content": "特别为照片设计、采用有损压缩的图像格式是（）。【考核知识点：2-3.1常用图像格式】",
+      "title": "项目2【考核知识点：2-3.1常用图像格式】",
+      "options": [
+        "JPEG",
+        "PNG-8",
+        "GIF",
+        "WebP无损模式"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142831",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "JPEG",
+              "PNG-8",
+              "GIF",
+              "WebP无损模式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.1常用图像格式】",
+        "content": "特别为照片设计、采用有损压缩的图像格式是（）。【考核知识点：2-3.1常用图像格式】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940347138050",
+        "description": "特别为照片设计、采用有损压缩的图像格式是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 22,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142832",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "< img/>标签中用于指定图像路径的必备属性是（）。【考核知识点：2-3.2图像标签】",
+      "content": "< img/>标签中用于指定图像路径的必备属性是（）。【考核知识点：2-3.2图像标签】",
+      "title": "项目2【考核知识点：2-3.2图像标签】",
+      "options": [
+        "src",
+        "title",
+        "alt",
+        "width"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142832",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "src",
+              "title",
+              "alt",
+              "width"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.2图像标签】",
+        "content": "< img/>标签中用于指定图像路径的必备属性是（）。【考核知识点：2-3.2图像标签】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940347138051",
+        "description": "< img/>标签中用于指定图像路径的必备属性是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 23,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142833",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当图像无法正常显示时，用于告诉用户该图像信息的属性是（）。【考核知识点：2-3.2图像标签】",
+      "content": "当图像无法正常显示时，用于告诉用户该图像信息的属性是（）。【考核知识点：2-3.2图像标签】",
+      "title": "项目2【考核知识点：2-3.2图像标签】",
+      "options": [
+        "src",
+        "title",
+        "alt",
+        "height"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142833",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "src",
+              "title",
+              "alt",
+              "height"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.2图像标签】",
+        "content": "当图像无法正常显示时，用于告诉用户该图像信息的属性是（）。【考核知识点：2-3.2图像标签】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940347138052",
+        "description": "当图像无法正常显示时，用于告诉用户该图像信息的属性是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 24,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142834",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "鼠标指针悬停在图像上时显示提示文本，应使用的属性是（）。【考核知识点：2-3.2图像标签】",
+      "content": "鼠标指针悬停在图像上时显示提示文本，应使用的属性是（）。【考核知识点：2-3.2图像标签】",
+      "title": "项目2【考核知识点：2-3.2图像标签】",
+      "options": [
+        "alt",
+        "src",
+        "width",
+        "title"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142834",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "alt",
+              "src",
+              "width",
+              "title"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.2图像标签】",
+        "content": "鼠标指针悬停在图像上时显示提示文本，应使用的属性是（）。【考核知识点：2-3.2图像标签】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940347138053",
+        "description": "鼠标指针悬停在图像上时显示提示文本，应使用的属性是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 25,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142835",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "图像与HTML文档位于同一文件夹时，正确的相对路径写法是（）。【考核知识点：2-3.3路径】",
+      "content": "图像与HTML文档位于同一文件夹时，正确的相对路径写法是（）。【考核知识点：2-3.3路径】",
+      "title": "项目2【考核知识点：2-3.3路径】",
+      "options": [
+        "< img src=\"images/logo.gif\"/>",
+        "< img src=\"logo.gif\"/>",
+        "< img src=\"../logo.gif\"/>",
+        "< img src=\"D:\\chapter02\\logo.gif\"/>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142835",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< img src=\"images/logo.gif\"/>",
+              "< img src=\"logo.gif\"/>",
+              "< img src=\"../logo.gif\"/>",
+              "< img src=\"D:\\chapter02\\logo.gif\"/>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.3路径】",
+        "content": "图像与HTML文档位于同一文件夹时，正确的相对路径写法是（）。【考核知识点：2-3.3路径】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940351332352",
+        "description": "图像与HTML文档位于同一文件夹时，正确的相对路径写法是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 26,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142836",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "图像位于HTML文档的上一级文件夹时，正确的相对路径写法是（）。【考核知识点：2-3.3路径】",
+      "content": "图像位于HTML文档的上一级文件夹时，正确的相对路径写法是（）。【考核知识点：2-3.3路径】",
+      "title": "项目2【考核知识点：2-3.3路径】",
+      "options": [
+        "< img src=\"logo.gif\"/>",
+        "< img src=\"images/logo.gif\"/>",
+        "< img src=\"../logo.gif\"/>",
+        "< img src=\"D:\\logo.gif\"/>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142836",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": true,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< img src=\"logo.gif\"/>",
+              "< img src=\"images/logo.gif\"/>",
+              "< img src=\"../logo.gif\"/>",
+              "< img src=\"D:\\logo.gif\"/>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.3路径】",
+        "content": "图像位于HTML文档的上一级文件夹时，正确的相对路径写法是（）。【考核知识点：2-3.3路径】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099701940351332353",
+        "description": "图像位于HTML文档的上一级文件夹时，正确的相对路径写法是（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 27,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142837",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列关于< !DOCTYPE>的说法，正确的有（）。【考核知识点：2-1.1 HTML文档基本格式】",
+      "content": "下列关于< !DOCTYPE>的说法，正确的有（）。【考核知识点：2-1.1 HTML文档基本格式】",
+      "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+      "options": [
+        "用于向浏览器说明当前文档使用哪种HTML标准规范",
+        "位于文档的最前面",
+        "必须写成大写形式，否则文档无法被浏览器识别",
+        "只有使用了< !DOCTYPE>声明，浏览器才会将该文档识别为有效的HTML文档"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142837",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "用于向浏览器说明当前文档使用哪种HTML标准规范",
+              "位于文档的最前面",
+              "必须写成大写形式，否则文档无法被浏览器识别",
+              "只有使用了< !DOCTYPE>声明，浏览器才会将该文档识别为有效的HTML文档"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+        "content": "\n下列关于< !DOCTYPE>的说法，正确的有（）。【考核知识点：2-1.1 HTML文档基本格式】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164579262464",
+        "description": "下列关于< !DOCTYPE>的说法，正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142838",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "HTML5文档基本格式中包含的标签有（）。【考核知识点：2-1.1 HTML文档基本格式】",
+      "content": "HTML5文档基本格式中包含的标签有（）。【考核知识点：2-1.1 HTML文档基本格式】",
+      "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+      "options": [
+        "< !DOCTYPE>",
+        "< body>",
+        "< head>",
+        "< html>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142838",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "< !DOCTYPE>",
+              "< body>",
+              "< head>",
+              "< html>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.1 HTML文档基本格式】",
+        "content": "HTML5文档基本格式中包含的标签有（）。【考核知识点：2-1.1 HTML文档基本格式】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164587651072",
+        "description": "HTML5文档基本格式中包含的标签有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142839",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列标签中，属于单标签的有（）。【考核知识点：2-1.2 HTML标签分类】",
+      "content": "下列标签中，属于单标签的有（）。【考核知识点：2-1.2 HTML标签分类】",
+      "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+      "options": [
+        "< hr/>",
+        "< img/>",
+        "< p>",
+        "< br/>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142839",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "< hr/>",
+              "< img/>",
+              "< p>",
+              "< br/>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+        "content": "下列标签中，属于单标签的有（）。【考核知识点：2-1.2 HTML标签分类】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164587651073",
+        "description": "下列标签中，属于单标签的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142840",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于HTML标签的分类，下列说法正确的有（）。【考核知识点：2-1.2 HTML标签分类】",
+      "content": "关于HTML标签的分类，下列说法正确的有（）。【考核知识点：2-1.2 HTML标签分类】",
+      "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+      "options": [
+        "注释标签的写法是“< !--注释内容-->”",
+        "双标签也称为体标签，由开始和结束两个标签符号组成",
+        "单标签也称为空标签，用一个标签符号即可完整地描述某个功能",
+        "单标签必须成对出现才能生效"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142840",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "注释标签的写法是“< !--注释内容-->”",
+              "双标签也称为体标签，由开始和结束两个标签符号组成",
+              "单标签也称为空标签，用一个标签符号即可完整地描述某个功能",
+              "单标签必须成对出现才能生效"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.2 HTML标签分类】",
+        "content": "关于HTML标签的分类，下列说法正确的有（）。【考核知识点：2-1.2 HTML标签分类】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164591845376",
+        "description": "关于HTML标签的分类，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142841",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于HTML标签的属性，下列说法正确的有（）。【考核知识点：2-1.3 HTML标签的属性】",
+      "content": "关于HTML标签的属性，下列说法正确的有（）。【考核知识点：2-1.3 HTML标签的属性】",
+      "title": "项目2【考核知识点：2-1.3 HTML标签的属性】",
+      "options": [
+        "属性值一般要用英文双引号括起来",
+        "一个标签可以同时拥有多个属性",
+        "属性以“键值对”的形式出现",
+        "属性必须写在结束标签中才有效"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142841",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "属性值一般要用英文双引号括起来",
+              "一个标签可以同时拥有多个属性",
+              "属性以“键值对”的形式出现",
+              "属性必须写在结束标签中才有效"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.3 HTML标签的属性】",
+        "content": "关于HTML标签的属性，下列说法正确的有（）。【考核知识点：2-1.3 HTML标签的属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164591845377",
+        "description": "关于HTML标签的属性，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142842",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列标签之间属于并列关系的有（）。【考核知识点：2-1.4 HTML标签的关系】",
+      "content": "下列标签之间属于并列关系的有（）。【考核知识点：2-1.4 HTML标签的关系】",
+      "title": "项目2【考核知识点：2-1.4 HTML标签的关系】",
+      "options": [
+        "< head>与< body>",
+        "同一父标签下的两个< div>",
+        "< html>与它内部的< head>",
+        "< div>与它内部的< p>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142842",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "< head>与< body>",
+              "同一父标签下的两个< div>",
+              "< html>与它内部的< head>",
+              "< div>与它内部的< p>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.4 HTML标签的关系】",
+        "content": "下列标签之间属于并列关系的有（）。【考核知识点：2-1.4 HTML标签的关系】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164591845378",
+        "description": "下列标签之间属于并列关系的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142843",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于标签之间的关系，下列说法正确的有（）。【考核知识点：2-1.4 HTML标签的关系】",
+      "content": "关于标签之间的关系，下列说法正确的有（）。【考核知识点：2-1.4 HTML标签的关系】",
+      "title": "项目2【考核知识点：2-1.4 HTML标签的关系】",
+      "options": [
+        "单标签不能拥有并列关系",
+        "父标签只能是双标签",
+        "< html>标签和< head>标签是嵌套关系",
+        "嵌套关系也称为包含关系"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142843",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "单标签不能拥有并列关系",
+              "父标签只能是双标签",
+              "< html>标签和< head>标签是嵌套关系",
+              "嵌套关系也称为包含关系"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.4 HTML标签的关系】",
+        "content": "关于标签之间的关系，下列说法正确的有（）。【考核知识点：2-1.4 HTML标签的关系】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164591845379",
+        "description": "关于标签之间的关系，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142844",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列标签中，属于HTML文档头部相关标签的有（）。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "content": "下列标签中，属于HTML文档头部相关标签的有（）。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "options": [
+        "< title>",
+        "< style>",
+        "< meta>",
+        "< link>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142844",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "< title>",
+              "< style>",
+              "< meta>",
+              "< link>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "content": "下列标签中，属于HTML文档头部相关标签的有（）。【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164591845380",
+        "description": "下列标签中，属于HTML文档头部相关标签的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142845",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "利用< meta>标签可以实现的功能有（）。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "content": "利用< meta>标签可以实现的功能有（）。【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+      "options": [
+        "在网页正文中显示作者姓名",
+        "设置网页的字符集",
+        "设置网页关键词，供搜索引擎使用",
+        "设置页面自动刷新与跳转"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142845",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "在网页正文中显示作者姓名",
+              "设置网页的字符集",
+              "设置网页关键词，供搜索引擎使用",
+              "设置页面自动刷新与跳转"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "content": "利用< meta>标签可以实现的功能有（）。【考核知识点：2-1.5 HTML文档头部相关标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164591845381",
+        "description": "利用< meta>标签可以实现的功能有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142846",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于标题标签，下列说法正确的有（）。【考核知识点：2-2.1页面格式化标签】",
+      "content": "关于标题标签，下列说法正确的有（）。【考核知识点：2-2.1页面格式化标签】",
+      "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+      "options": [
+        "< h1>标签常常被用在网站的Logo部分",
+        "一个页面中可以使用任意多个< h1>标签",
+        "禁止仅为了给文字加粗或更改大小而使用标题标签",
+        "HTML5提供了6个等级的标题，重要性依次递减"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142846",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "< h1>标签常常被用在网站的Logo部分",
+              "一个页面中可以使用任意多个< h1>标签",
+              "禁止仅为了给文字加粗或更改大小而使用标题标签",
+              "HTML5提供了6个等级的标题，重要性依次递减"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+        "content": "关于标题标签，下列说法正确的有（）。【考核知识点：2-2.1页面格式化标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164591845382",
+        "description": "关于标题标签，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142847",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于< br/>标签，下列说法正确的有（）。【考核知识点：2-2.1页面格式化标签】",
+      "content": "关于< br/>标签，下列说法正确的有（）。【考核知识点：2-2.1页面格式化标签】",
+      "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+      "options": [
+        "在源代码中按Enter键不能起到换行作用",
+        "它属于单标签",
+        "可以取代< p>、< h2>等结构标签来划分结构",
+        "用于实现强制换行效果"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142847",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "在源代码中按Enter键不能起到换行作用",
+              "它属于单标签",
+              "可以取代< p>、< h2>等结构标签来划分结构",
+              "用于实现强制换行效果"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.1页面格式化标签】",
+        "content": "关于< br/>标签，下列说法正确的有（）。【考核知识点：2-2.1页面格式化标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164596039680",
+        "description": "关于< br/>标签，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142848",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列标签中，能够为文字加上删除线的有（）。【考核知识点：2-2.2文本格式化标签】",
+      "content": "下列标签中，能够为文字加上删除线的有（）。【考核知识点：2-2.2文本格式化标签】",
+      "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+      "options": [
+        "< s>",
+        "< em>",
+        "< del>",
+        "< ins>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142848",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "< s>",
+              "< em>",
+              "< del>",
+              "< ins>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+        "content": "下列标签中，能够为文字加上删除线的有（）。【考核知识点：2-2.2文本格式化标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164596039681",
+        "description": "下列标签中，能够为文字加上删除线的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142849",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列标签中，属于HTML推荐使用的语义化标签有（）。【考核知识点：2-2.2文本格式化标签】",
+      "content": "下列标签中，属于HTML推荐使用的语义化标签有（）。【考核知识点：2-2.2文本格式化标签】",
+      "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+      "options": [
+        "< b>",
+        "< strong>",
+        "< em>",
+        "< i>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142849",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "< b>",
+              "< strong>",
+              "< em>",
+              "< i>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.2文本格式化标签】",
+        "content": "下列标签中，属于HTML推荐使用的语义化标签有（）。【考核知识点：2-2.2文本格式化标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164596039682",
+        "description": "下列标签中，属于HTML推荐使用的语义化标签有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142850",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列字符实体与显示效果对应正确的有（）。【考核知识点：2-2.3特殊字符】",
+      "content": "下列字符实体与显示效果对应正确的有（）。【考核知识点：2-2.3特殊字符】",
+      "title": "项目2【考核知识点：2-2.3特殊字符】",
+      "options": [
+        "\\&nbsp;显示空格",
+        "\\&yen;显示“￥”",
+        "\\&copy;显示“©”",
+        "\\&lt;显示大于号"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142850",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "\\&nbsp;显示空格",
+              "\\&yen;显示“￥”",
+              "\\&copy;显示“©”",
+              "\\&lt;显示大于号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.3特殊字符】",
+        "content": "下列字符实体与显示效果对应正确的有（）。【考核知识点：2-2.3特殊字符】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164596039683",
+        "description": "下列字符实体与显示效果对应正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142851",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于< div>标签，下列说法正确的有（）。【考核知识点：2-2.4 div标签（知识拓展）】",
+      "content": "关于< div>标签，下列说法正确的有（）。【考核知识点：2-2.4 div标签（知识拓展）】",
+      "title": "项目2【考核知识点：2-2.4 div标签（知识拓展）】",
+      "options": [
+        "div标签中可以嵌套多层div标签",
+        "div标签具有明确的语义，作用等同于标题标签",
+        "div是division的缩写，译为“分割”",
+        "div标签可以作为容器容纳段落、标题、表格、图像等元素"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142851",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "div标签中可以嵌套多层div标签",
+              "div标签具有明确的语义，作用等同于标题标签",
+              "div是division的缩写，译为“分割”",
+              "div标签可以作为容器容纳段落、标题、表格、图像等元素"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-2.4 div标签（知识拓展）】",
+        "content": "关于< div>标签，下列说法正确的有（）。【考核知识点：2-2.4 div标签（知识拓展）】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164596039684",
+        "description": "关于< div>标签，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142852",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于WebP格式，下列说法正确的有（）。【考核知识点：2-3.1常用图像格式】",
+      "content": "关于WebP格式，下列说法正确的有（）。【考核知识点：2-3.1常用图像格式】",
+      "title": "项目2【考核知识点：2-3.1常用图像格式】",
+      "options": [
+        "WebP是一种由谷歌公司开发的图像格式",
+        "WebP支持有损和无损两种压缩方式",
+        "在无损压缩模式下，WebP处理具有透明通道的图像时压缩效率优于PNG",
+        "WebP格式不支持透明通道"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142852",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "WebP是一种由谷歌公司开发的图像格式",
+              "WebP支持有损和无损两种压缩方式",
+              "在无损压缩模式下，WebP处理具有透明通道的图像时压缩效率优于PNG",
+              "WebP格式不支持透明通道"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.1常用图像格式】",
+        "content": "关于WebP格式，下列说法正确的有（）。【考核知识点：2-3.1常用图像格式】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164596039685",
+        "description": "关于WebP格式，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142853",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "< img/>标签可以使用的属性包括（）。【考核知识点：2-3.2图像标签】",
+      "content": "< img/>标签可以使用的属性包括（）。【考核知识点：2-3.2图像标签】",
+      "title": "项目2【考核知识点：2-3.2图像标签】",
+      "options": [
+        "src",
+        "title",
+        "alt",
+        "width"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142853",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "src",
+              "title",
+              "alt",
+              "width"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.2图像标签】",
+        "content": "< img/>标签可以使用的属性包括（）。【考核知识点：2-3.2图像标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164596039686",
+        "description": "< img/>标签可以使用的属性包括（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142854",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于< img/>标签的alt属性，下列说法正确的有（）。【考核知识点：2-3.2图像标签】",
+      "content": "关于< img/>标签的alt属性，下列说法正确的有（）。【考核知识点：2-3.2图像标签】",
+      "title": "项目2【考核知识点：2-3.2图像标签】",
+      "options": [
+        "有助于视障用户通过屏幕阅读器了解图像信息",
+        "鼠标指针悬停在图像上时显示该文本",
+        "用于设置图像的替换文本",
+        "图像因加载错误等原因无法显示时会显示该文本"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142854",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "有助于视障用户通过屏幕阅读器了解图像信息",
+              "鼠标指针悬停在图像上时显示该文本",
+              "用于设置图像的替换文本",
+              "图像因加载错误等原因无法显示时会显示该文本"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.2图像标签】",
+        "content": "关于< img/>标签的alt属性，下列说法正确的有（）。【考核知识点：2-3.2图像标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164596039687",
+        "description": "关于< img/>标签的alt属性，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142855",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于图像的width和height属性，下列说法正确的有（）。【考核知识点：2-3.2图像标签】",
+      "content": "关于图像的width和height属性，下列说法正确的有（）。【考核知识点：2-3.2图像标签】",
+      "title": "项目2【考核知识点：2-3.2图像标签】",
+      "options": [
+        "不设置宽高时，图像会按照原始尺寸显示",
+        "必须同时设置width和height，否则图像无法显示",
+        "通常只设置其中一个，另一个会依据已设置的属性值等比例调整",
+        "同时设置两个属性且比例与原图不一致时，图像会变形"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142855",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "不设置宽高时，图像会按照原始尺寸显示",
+              "必须同时设置width和height，否则图像无法显示",
+              "通常只设置其中一个，另一个会依据已设置的属性值等比例调整",
+              "同时设置两个属性且比例与原图不一致时，图像会变形"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2【考核知识点：2-3.2图像标签】",
+        "content": "关于图像的width和height属性，下列说法正确的有（）。【考核知识点：2-3.2图像标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164600233984",
+        "description": "关于图像的width和height属性，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2102953537473142856",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于绝对路径和相对路径，下列说法正确的有（）。【考核知识点：2-3.3路径】",
+      "content": "关于绝对路径和相对路径，下列说法正确的有（）。【考核知识点：2-3.3路径】",
+      "title": "项目2考核知识点：2-3.3路径】",
+      "options": [
+        "相对路径以当前HTML文档为起点，通过层级关系描述目标图像的位置",
+        "相对路径必须以盘符或完整网址开头",
+        "“http://www.zcool.com.cn/images/logo.gif”属于绝对路径",
+        "绝对路径是网页上的文档或目录在硬盘分区中的真正路径，带盘符"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2102953537473142856",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "相对路径以当前HTML文档为起点，通过层级关系描述目标图像的位置",
+              "相对路径必须以盘符或完整网址开头",
+              "“http://www.zcool.com.cn/images/logo.gif”属于绝对路径",
+              "绝对路径是网页上的文档或目录在硬盘分区中的真正路径，带盘符"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目2考核知识点：2-3.3路径】",
+        "content": "关于绝对路径和相对路径，下列说法正确的有（）。【考核知识点：2-3.3路径】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2102953537439588352",
+        "problemId": "2099707164600233985",
+        "description": "关于绝对路径和相对路径，下列说法正确的有（）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

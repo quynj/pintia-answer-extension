@@ -1,0 +1,2206 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业2",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业2",
+  "problemSetId": "2098781678491594752",
+  "examId": "2100099705872470016",
+  "source": "https://pintia.cn/problem-sets/2098781678491594752",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:06:23.304Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 38,
+      "totalScore": 76
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 4,
+      "totalScore": 24
+    }
+  },
+  "questions": [
+    {
+      "id": "2098782667885965313",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当-1 < x < 0时， [x]补= @[](2) A. 1-x B. x C. 2+x D. 2-$$2^{-n}$$+x",
+      "content": "当-1 < x < 0时， [x]补=         @[](2)\n\nA. 1-x\nB. x\nC. 2+x\nD. 2-$$2^{-n}$$+x",
+      "title": "当-1 < x < 0时， [x]补=         ",
+      "options": [
+        "1-x",
+        "x",
+        "2+x",
+        "2-$$2^{-n}$$+x"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965313",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1-x",
+              "x",
+              "2+x",
+              "2-$$2^{-n}$$+x"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当-1 < x < 0时， [x]补=         ",
+        "content": "当-1 < x < 0时， [x]补=         @[](2)\n\nA. 1-x\nB. x\nC. 2+x\nD. 2-$$2^{-n}$$+x\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "文世挺",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1264421740962209792",
+        "description": "当-1 < x < 0时， [x]补=",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965315",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设寄存器位数为8位，机器数采用补码形式（含1位符号位）。若寄存器内容为9DH，则该真值的十进制为（ ）。",
+      "content": "设寄存器位数为8位，机器数采用补码形式（含1位符号位）。若寄存器内容为9DH，则该真值的十进制为（ ）。",
+      "title": "唐朔飞习题P152（51）类型2：设寄存器位数为8位，机器数采用补码形式（含1位符号位）。若寄存器内容为9DH，则该真值的十进制为（ ）。",
+      "options": [
+        "-87",
+        "169",
+        "157",
+        "-99"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965315",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "-87",
+              "169",
+              "157",
+              "-99"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "唐朔飞习题P152（51）类型2：设寄存器位数为8位，机器数采用补码形式（含1位符号位）。若寄存器内容为9DH，则该真值的十进制为（ ）。",
+        "content": "设寄存器位数为8位，机器数采用补码形式（含1位符号位）。若寄存器内容为9DH，则该真值的十进制为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1499642163460444160",
+        "description": "设寄存器位数为8位，机器数采用补码形式（含1位符号位）。若寄存器内容为9DH，则该真值的十进制为（ ）。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965316",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某机器字长4位，采用补码形式（含1位符号位），则机器数所能表示的范围是。",
+      "content": "某机器字长4位，采用补码形式（含1位符号位），则机器数所能表示的范围是。",
+      "title": "唐朔飞习题P148（8）类型2：某机器字长4位，采用补码形式（含1位符号位），则机器数所能表示的范围是。",
+      "options": [
+        "-8~+7",
+        "-16~+15",
+        "-8~+8",
+        "-16~+16"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965316",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "-8~+7",
+              "-16~+15",
+              "-8~+8",
+              "-16~+16"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "唐朔飞习题P148（8）类型2：某机器字长4位，采用补码形式（含1位符号位），则机器数所能表示的范围是。",
+        "content": "某机器字长4位，采用补码形式（含1位符号位），则机器数所能表示的范围是。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1499642350930665473",
+        "description": "某机器字长4位，采用补码形式（含1位符号位），则机器数所能表示的范围是。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965317",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "x为定点小数，[x]补=1.0000……00，它代表的真值是（ ）。",
+      "content": "x为定点小数，[x]补=1.0000……00，它代表的真值是（  ）。",
+      "title": "唐朔飞习题P149（15）类型1：x为定点小数，[x]补=1.0000……00，它代表的真值是（  ）。",
+      "options": [
+        "-0",
+        "-1",
+        "+1",
+        "+0"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965317",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "-0",
+              "-1",
+              "+1",
+              "+0"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "唐朔飞习题P149（15）类型1：x为定点小数，[x]补=1.0000……00，它代表的真值是（  ）。",
+        "content": "x为定点小数，[x]补=1.0000……00，它代表的真值是（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1499656198517596161",
+        "description": "x为定点小数，[x]补=1.0000……00，它代表的真值是（  ）。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965318",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设某计算机的字长为8位，若[x]补=10011111，则x的真值为（）。",
+      "content": "设某计算机的字长为8位，若[x]补=10011111，则x的真值为（）。",
+      "title": "设某计算机的字长为8位，若[x]补=10011111，则x的真值为（）。",
+      "options": [
+        "-31",
+        "-235",
+        "-169",
+        "-97"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965318",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "-31",
+              "-235",
+              "-169",
+              "-97"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设某计算机的字长为8位，若[x]补=10011111，则x的真值为（）。",
+        "content": "设某计算机的字长为8位，若[x]补=10011111，则x的真值为（）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1530222437168807938",
+        "description": "设某计算机的字长为8位，若[x]补=10011111，则x的真值为（）。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965319",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "机器字长为8位，如果y=-5，则-[y]补的二进制数等于（ ）。",
+      "content": "机器字长为8位，如果y=-5，则-[y]补的二进制数等于（  ）。",
+      "title": "机器字长为8位，如果y=-5，则-[y]补的二进制数等于（  ）。",
+      "options": [
+        "0000 0101",
+        "1111 1011",
+        "0111 1011",
+        "0111 1010"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965319",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "0000 0101\n\n\n",
+              "1111 1011\n\n",
+              "0111 1011\n\n",
+              "0111 1010"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "机器字长为8位，如果y=-5，则-[y]补的二进制数等于（  ）。",
+        "content": "机器字长为8位，如果y=-5，则-[y]补的二进制数等于（  ）。\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1530380172812341248",
+        "description": "机器字长为8位，如果y=-5，则-[y]补的二进制数等于（  ）。\n\n",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965321",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数采用的编码方法是（）码",
+      "content": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数采用的编码方法是（）码",
+      "title": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数采用的编码方法是 ____ 码",
+      "options": [
+        "原",
+        "补",
+        "反",
+        "移"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965321",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原",
+              "补",
+              "反",
+              "移"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数采用的编码方法是 ____ 码",
+        "content": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数采用的编码方法是（）码",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张红杰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1712665917376126976",
+        "description": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数采用的编码方法是（）码",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965322",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "8位定点原码整数10100011 的真值为。",
+      "content": "8位定点原码整数10100011 的真值为。",
+      "title": "8位定点原码整数10100011 的真值为。",
+      "options": [
+        "+0100011",
+        "-0100011",
+        "+1011101",
+        "-1011101"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965322",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "+0100011",
+              "-0100011",
+              "+1011101",
+              "-1011101"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "8位定点原码整数10100011 的真值为。",
+        "content": "8位定点原码整数10100011 的真值为。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1837398473520492544",
+        "description": "8位定点原码整数10100011 的真值为。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965323",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数所用的机器码为。",
+      "content": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数所用的机器码为。",
+      "title": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数所用的机器码为。",
+      "options": [
+        "原码",
+        "补码",
+        "反码",
+        "移码"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965323",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码",
+              "补码",
+              "反码",
+              "移码"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数所用的机器码为。",
+        "content": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数所用的机器码为。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1837398473537269760",
+        "description": "若某数x的真值为-0.1010，在计算机中该数表示为1.0110，则该数所用的机器码为。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965324",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若某数x的真值为-0.1010，在计算机中该数表示为1.0101，则该数所用的机器码为。",
+      "content": "若某数x的真值为-0.1010，在计算机中该数表示为1.0101，则该数所用的机器码为。",
+      "title": "若某数x的真值为-0.1010，在计算机中该数表示为1.0101，则该数所用的机器码为。",
+      "options": [
+        "原码",
+        "补码",
+        "反码",
+        "移码"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965324",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码",
+              "补码",
+              "反码",
+              "移码"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若某数x的真值为-0.1010，在计算机中该数表示为1.0101，则该数所用的机器码为。",
+        "content": "若某数x的真值为-0.1010，在计算机中该数表示为1.0101，则该数所用的机器码为。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1837398473558241280",
+        "description": "若某数x的真值为-0.1010，在计算机中该数表示为1.0101，则该数所用的机器码为。",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965325",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设X= —0.1011，则[X]补为。",
+      "content": "设X= —0.1011，则[X]补为。",
+      "title": "设X= —0.1011，则[X]补为。",
+      "options": [
+        "1.1011",
+        "1.0100",
+        "1.0101",
+        "1.1001"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965325",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1.1011",
+              "1.0100",
+              "1.0101",
+              "1.1001"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设X= —0.1011，则[X]补为。",
+        "content": "设X= —0.1011，则[X]补为。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1837398473654710272",
+        "description": "设X= —0.1011，则[X]补为。",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965326",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若十进制数为37.25，则相应的二进制数是。",
+      "content": "若十进制数为37.25，则相应的二进制数是。",
+      "title": "若十进制数为37.25，则相应的二进制数是。",
+      "options": [
+        "100110.01",
+        "110101.01",
+        "100101.1",
+        "100101.01"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965326",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "100110.01",
+              "110101.01",
+              "100101.1",
+              "100101.01"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若十进制数为37.25，则相应的二进制数是。",
+        "content": "若十进制数为37.25，则相应的二进制数是。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1837398473658904577",
+        "description": "若十进制数为37.25，则相应的二进制数是。",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965327",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若[x]反=1.1011，则x=（ ）。",
+      "content": "若[x]反=1.1011，则x=（  ）。",
+      "title": "若[x]反=1.1011，则x= ____ 。",
+      "options": [
+        "-0.0101",
+        "-0.0100",
+        "0.1011",
+        "-0.1011"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965327",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "-0.0101",
+              "-0.0100",
+              "0.1011",
+              "-0.1011"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若[x]反=1.1011，则x= ____ 。",
+        "content": "若[x]反=1.1011，则x=（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1837398473663098880",
+        "description": "若[x]反=1.1011，则x=（  ）。",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667885965328",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某机器字长16位，含一位数符，用补码表示，则定点小数所能表示的最小正数是。",
+      "content": "某机器字长16位，含一位数符，用补码表示，则定点小数所能表示的最小正数是。",
+      "title": "某机器字长16位，含一位数符，用补码表示，则定点小数所能表示的最小正数是。",
+      "options": [
+        "2^-15",
+        "2^16",
+        "2^-1",
+        "1-2^-15"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667885965328",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "2^-15",
+              "2^16",
+              "2^-1",
+              "1-2^-15"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某机器字长16位，含一位数符，用补码表示，则定点小数所能表示的最小正数是。",
+        "content": "某机器字长16位，含一位数符，用补码表示，则定点小数所能表示的最小正数是。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1837398473663098881",
+        "description": "某机器字长16位，含一位数符，用补码表示，则定点小数所能表示的最小正数是。",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667890159616",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+      "content": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+      "title": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+      "options": [
+        "-127 ～ 127；",
+        "-128 ～ +128；",
+        "-128 ～ +127；",
+        "-128 ～ +128。"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667890159616",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "-127 ～ 127；",
+              "-128 ～ +128；",
+              "-128 ～ +127；",
+              "-128 ～ +128。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+        "content": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1837398473684070401",
+        "description": "某机字长8位，采用补码形式（其中1位为符号位），则机器数所能表示的范围是______。",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098782667890159618",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "设寄存器内容为10000000，若它等于 -0，则为_____。",
+      "content": "设寄存器内容为10000000，若它等于 -0，则为_____。",
+      "title": "设寄存器内容为10000000，若它等于 -0，则为_____。",
+      "options": [
+        "原码；",
+        "补码；",
+        "反码；",
+        "移码。"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098782667890159618",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "原码；",
+              "补码；",
+              "反码；",
+              "移码。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设寄存器内容为10000000，若它等于 -0，则为_____。",
+        "content": "设寄存器内容为10000000，若它等于 -0，则为_____。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邹俊颖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1837398473696653312",
+        "description": "设寄存器内容为10000000，若它等于 -0，则为_____。",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098791141764165632",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "十进制-10的补码为（）。",
+      "content": "十进制-10的补码为（）。",
+      "title": "十进制-10的补码为（）。",
+      "options": [
+        "00001010",
+        "00000110",
+        "10001010",
+        "11110110"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098791141764165632",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "00001010",
+              "00000110",
+              "10001010",
+              "11110110"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "十进制-10的补码为（）。",
+        "content": "十进制-10的补码为（）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张本群",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1458592598691270656",
+        "description": "十进制-10的补码为（）。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "163",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098791141764165633",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "二进制1011.0101转为八进制是【 】。",
+      "content": "二进制1011.0101转为八进制是【      】。",
+      "title": "二进制1011.0101转为八进制是【 】。",
+      "options": [
+        "12.34",
+        "13.24",
+        "51.21",
+        "51.11"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098791141764165633",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "12.34",
+              "13.24",
+              "51.21",
+              "51.11"
+            ],
+            "maxDisplayChoicesPerLine": 2
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "二进制1011.0101转为八进制是【 】。",
+        "content": "二进制1011.0101转为八进制是【      】。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "导论课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1627971837328175104",
+        "description": "二进制1011.0101转为八进制是【      】。",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "210",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201098555392",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "计算机配置的内存容量为1GB，其中的1GB是指________",
+      "content": "计算机配置的内存容量为1GB，其中的1GB是指________",
+      "title": "计算机配置的内存容量为1GB，其中的1GB是指________",
+      "options": [
+        "1024M二进制位",
+        "1024M字节",
+        "1000M字节",
+        "1024×1024比特"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201098555392",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              " 1024M二进制位",
+              "1024M字节",
+              "1000M字节",
+              "1024×1024比特"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "计算机配置的内存容量为1GB，其中的1GB是指________",
+        "content": "计算机配置的内存容量为1GB，其中的1GB是指________",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207473598464",
+        "description": "计算机配置的内存容量为1GB，其中的1GB是指________",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201098555393",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在计算机内部，数据加工、处理和传送的数据对象形式是________",
+      "content": "在计算机内部，数据加工、处理和传送的数据对象形式是________",
+      "title": "在计算机内部，数据加工、处理和传送的数据对象形式是________",
+      "options": [
+        "八进制",
+        "十六进制",
+        "十进制",
+        "二进制"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201098555393",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "八进制",
+              "十六进制",
+              "十进制",
+              "二进制"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在计算机内部，数据加工、处理和传送的数据对象形式是________",
+        "content": "在计算机内部，数据加工、处理和传送的数据对象形式是________",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207477792769",
+        "description": "在计算机内部，数据加工、处理和传送的数据对象形式是________",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749696",
+      "number": 21,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在衡量计算机的主要性能指标中，字长是________",
+      "content": "在衡量计算机的主要性能指标中，字长是________",
+      "title": "在衡量计算机的主要性能指标中，字长是________",
+      "options": [
+        "计算机运算部件一次能够处理的二进制数据位数",
+        "8位二进制长度",
+        "计算机的总线数目",
+        "存储系统的容量"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749696",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "计算机运算部件一次能够处理的二进制数据位数",
+              "8位二进制长度",
+              "计算机的总线数目",
+              "存储系统的容量"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在衡量计算机的主要性能指标中，字长是________",
+        "content": "在衡量计算机的主要性能指标中，字长是________",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207511347201",
+        "description": "在衡量计算机的主要性能指标中，字长是________",
+        "problemPoolIndex": 21,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749697",
+      "number": 22,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "一个字节(BYTE)占_______个二进制位",
+      "content": "一个字节(BYTE)占_______个二进制位",
+      "title": "一个字节(BYTE)占_______个二进制位",
+      "options": [
+        "8",
+        "1",
+        "2",
+        "4"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749697",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "8",
+              "1",
+              "2",
+              "4"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个字节(BYTE)占_______个二进制位",
+        "content": "一个字节(BYTE)占_______个二进制位",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207515541504",
+        "description": "一个字节(BYTE)占_______个二进制位",
+        "problemPoolIndex": 22,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749698",
+      "number": 23,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "存储器的容量的单位为______",
+      "content": "存储器的容量的单位为______",
+      "title": "存储器的容量的单位为______",
+      "options": [
+        "厘米",
+        "bit",
+        "位",
+        "字节"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749698",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "厘米",
+              "bit",
+              "位",
+              "字节"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "存储器的容量的单位为______",
+        "content": "存储器的容量的单位为______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207519735809",
+        "description": "存储器的容量的单位为______",
+        "problemPoolIndex": 23,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749699",
+      "number": 24,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "表示存储器的容量时，MB的准确含义是______",
+      "content": "表示存储器的容量时，MB的准确含义是______",
+      "title": "表示存储器的容量时，MB的准确含义是______",
+      "options": [
+        "1000字节",
+        "1024K字节",
+        "1024字节",
+        "1米"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749699",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1000字节",
+              "1024K字节",
+              "1024字节",
+              "1米"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "表示存储器的容量时，MB的准确含义是______",
+        "content": "表示存储器的容量时，MB的准确含义是______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207519735810",
+        "description": "表示存储器的容量时，MB的准确含义是______",
+        "problemPoolIndex": 24,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749700",
+      "number": 25,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "通常我们所说的32位机，指的是这种计算机的CPU______",
+      "content": "通常我们所说的32位机，指的是这种计算机的CPU______",
+      "title": "通常我们所说的32位机，指的是这种计算机的CPU______",
+      "options": [
+        "是由32个运算器组成的",
+        "一共有32个运算器和控制器",
+        "能够同时处理32位二进制数据",
+        "包含有32个寄存器"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749700",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "是由32个运算器组成的",
+              "一共有32个运算器和控制器",
+              "能够同时处理32位二进制数据",
+              "包含有32个寄存器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "通常我们所说的32位机，指的是这种计算机的CPU______",
+        "content": "通常我们所说的32位机，指的是这种计算机的CPU______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207523930112",
+        "description": "通常我们所说的32位机，指的是这种计算机的CPU______",
+        "problemPoolIndex": 25,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749701",
+      "number": 26,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "十六进制数10AC转换成二进制数是______",
+      "content": "十六进制数10AC转换成二进制数是______",
+      "title": "十六进制数10AC转换成二进制数是______",
+      "options": [
+        "1000010101100",
+        "1101110101110",
+        "1010010101001",
+        "1011010101100"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749701",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1000010101100",
+              "1101110101110",
+              "1010010101001",
+              "1011010101100"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "十六进制数10AC转换成二进制数是______",
+        "content": "十六进制数10AC转换成二进制数是______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207557484545",
+        "description": "十六进制数10AC转换成二进制数是______",
+        "problemPoolIndex": 26,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749702",
+      "number": 27,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "十进制小数0.5625转换成二进制小数是______",
+      "content": "十进制小数0.5625转换成二进制小数是______",
+      "title": "十进制小数0.5625转换成二进制小数是______",
+      "options": [
+        "0.1011",
+        "1.0011",
+        "0.0111",
+        "0.1001"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749702",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "0.1011",
+              "1.0011",
+              "0.0111",
+              "0.1001"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "十进制小数0.5625转换成二进制小数是______",
+        "content": "十进制小数0.5625转换成二进制小数是______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207561678850",
+        "description": "十进制小数0.5625转换成二进制小数是______",
+        "problemPoolIndex": 27,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749703",
+      "number": 28,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "二进制数111010.11转换成十六进制数是______",
+      "content": "二进制数111010.11转换成十六进制数是______",
+      "title": "二进制数111010.11转换成十六进制数是______",
+      "options": [
+        "3AC",
+        "3A.C",
+        "3A3",
+        "3A.3"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749703",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "3AC",
+              "3A.C",
+              "3A3",
+              "3A.3"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "二进制数111010.11转换成十六进制数是______",
+        "content": "二进制数111010.11转换成十六进制数是______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207578456065",
+        "description": "二进制数111010.11转换成十六进制数是______",
+        "problemPoolIndex": 28,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749704",
+      "number": 29,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "二进制数10111转换成十进制数是______",
+      "content": "二进制数10111转换成十进制数是______",
+      "title": "二进制数10111转换成十进制数是______",
+      "options": [
+        "32",
+        "46",
+        "53",
+        "23"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749704",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "32",
+              "46",
+              "53",
+              "23"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "二进制数10111转换成十进制数是______",
+        "content": "二进制数10111转换成十进制数是______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207582650368",
+        "description": "二进制数10111转换成十进制数是______",
+        "problemPoolIndex": 29,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749705",
+      "number": 30,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "二进制数10011010.1011转换成八进制数是______",
+      "content": "二进制数10011010.1011转换成八进制数是______",
+      "title": "二进制数10011010.1011转换成八进制数是______",
+      "options": [
+        "232.54",
+        "232.13",
+        "232.51",
+        "232.52"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749705",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "232.54",
+              "232.13",
+              "232.51",
+              "232.52"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "二进制数10011010.1011转换成八进制数是______",
+        "content": "二进制数10011010.1011转换成八进制数是______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207582650370",
+        "description": "二进制数10011010.1011转换成八进制数是______",
+        "problemPoolIndex": 30,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749706",
+      "number": 31,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "与十进制数93等值的二进制数是______",
+      "content": "与十进制数93等值的二进制数是______",
+      "title": "与十进制数93等值的二进制数是______",
+      "options": [
+        "1101011",
+        "1011101",
+        "1111001",
+        "1011100"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749706",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1101011",
+              "1011101",
+              "1111001",
+              "1011100"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "与十进制数93等值的二进制数是______",
+        "content": "与十进制数93等值的二进制数是______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207591038976",
+        "description": "与十进制数93等值的二进制数是______",
+        "problemPoolIndex": 31,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749707",
+      "number": 32,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "与十进制数56等值的二进制数是______",
+      "content": "与十进制数56等值的二进制数是______",
+      "title": "与十进制数56等值的二进制数是______",
+      "options": [
+        "110110",
+        "101111",
+        "111000",
+        "111001"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749707",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "110110",
+              "101111",
+              "111000",
+              "111001"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "与十进制数56等值的二进制数是______",
+        "content": "与十进制数56等值的二进制数是______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207591038977",
+        "description": "与十进制数56等值的二进制数是______",
+        "problemPoolIndex": 32,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098792201102749708",
+      "number": 33,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列哪个不是计算机采用二进制的主要原因______",
+      "content": "下列哪个不是计算机采用二进制的主要原因______",
+      "title": "下列哪个不是计算机采用二进制的主要原因______",
+      "options": [
+        "与逻辑量相吻合",
+        "容易被人类理解",
+        "运算规则简单",
+        "容易被物理器件实现"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098792201102749708",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "与逻辑量相吻合",
+              "容易被人类理解",
+              "运算规则简单",
+              "容易被物理器件实现"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列哪个不是计算机采用二进制的主要原因______",
+        "content": "下列哪个不是计算机采用二进制的主要原因______",
+        "type": "MULTIPLE_CHOICE",
+        "author": "吴呈瑜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1839312207599427585",
+        "description": "下列哪个不是计算机采用二进制的主要原因______",
+        "problemPoolIndex": 33,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1122161897200893952",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098798201662795776",
+      "number": 34,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "二进制数11001011等于十进制的（ ）。",
+      "content": "二进制数11001011等于十进制的（  ）。",
+      "title": "二进制数11001011等于十进制的 ____ 。",
+      "options": [
+        "395",
+        "203",
+        "204",
+        "394"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098798201662795776",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "395",
+              "203",
+              "204",
+              "394"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "二进制数11001011等于十进制的 ____ 。",
+        "content": "二进制数11001011等于十进制的（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1866476033944473600",
+        "description": "二进制数11001011等于十进制的（  ）。",
+        "problemPoolIndex": 34,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098798201662795777",
+      "number": 35,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "这是一个单选题的样例。答案为C，分值为2分。",
+      "content": "这是一个单选题的样例。答案为C，分值为2分。",
+      "title": "十进制数-127的8位补码表示是",
+      "options": [
+        "10000000B",
+        "10000011B",
+        "10000001B",
+        "11000001B"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2098798201662795777",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "10000000B",
+              "10000011B",
+              "10000001B",
+              "11000001B"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "十进制数-127的8位补码表示是",
+        "content": "这是一个单选题的样例。答案为C，分值为2分。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "2004172725704888320",
+        "description": "十进制数-127的8位补码表示是（   ）。",
+        "problemPoolIndex": 35,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2099109172847505408",
+      "number": 36,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面缩写中被称为每秒百万条指令的是（ ）。",
+      "content": "下面缩写中被称为每秒百万条指令的是（ ）。",
+      "title": "下面缩写中被称为每秒百万条指令的是（ ）。  ",
+      "options": [
+        "CPI",
+        "IPC",
+        "MIPS",
+        "MFLOPS"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2099109172847505408",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CPI",
+              "IPC",
+              "MIPS",
+              "MFLOPS"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面缩写中被称为每秒百万条指令的是（ ）。  ",
+        "content": "下面缩写中被称为每秒百万条指令的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1530220466504450051",
+        "description": "下面缩写中被称为每秒百万条指令的是（ ）。",
+        "problemPoolIndex": 36,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2099109172847505409",
+      "number": 37,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中可以引起程序执行速度越来越快的是（ ）。",
+      "content": "下列选项中可以引起程序执行速度越来越快的是（  ）。",
+      "title": "下列选项中可以引起程序执行速度越来越快的是（  ）。",
+      "options": [
+        "时钟频率越来越低",
+        "CPI越来越小",
+        "程序指令条数越来越多",
+        "IPC越来越小"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2099109172847505409",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "时钟频率越来越低",
+              "CPI越来越小",
+              "程序指令条数越来越多",
+              "IPC越来越小"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列选项中可以引起程序执行速度越来越快的是（  ）。",
+        "content": "下列选项中可以引起程序执行速度越来越快的是（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1530220466508644352",
+        "description": "下列选项中可以引起程序执行速度越来越快的是（  ）。",
+        "problemPoolIndex": 37,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2099109172847505410",
+      "number": 38,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "主频为1MHz的CPU的时钟周期为（ ）。",
+      "content": "主频为1MHz的CPU的时钟周期为（ ）。",
+      "title": "主频为1MHz的CPU的时钟周期为（ ）。",
+      "options": [
+        "1ms",
+        "10μs",
+        "1ns",
+        "1μs"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2099109172847505410",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "1ms",
+              "10μs",
+              "1ns",
+              "1μs"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "主频为1MHz的CPU的时钟周期为（ ）。",
+        "content": "主频为1MHz的CPU的时钟周期为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1534014904590749696",
+        "description": "主频为1MHz的CPU的时钟周期为（ ）。",
+        "problemPoolIndex": 38,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098796983087394816",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "十进制106的原码是@@[](1)，反码是@@[](1)，补码是@@[](1)。 （用八位表示）",
+      "content": "十进制106的原码是@@[](1)，反码是@@[](1)，补码是@@[](1)。 （用八位表示）",
+      "title": "十进制106的原码是，反码是，补码是。 （用八位表示）",
+      "options": [],
+      "images": [],
+      "score": 9,
+      "apiData": {
+        "id": "2098796983087394816",
+        "label": "",
+        "score": 9,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 10,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 14,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 18,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "十进制106的原码是，反码是，补码是。 （用八位表示）",
+        "content": "十进制106的原码是@@[](1)，反码是@@[](1)，补码是@@[](1)。 （用八位表示）\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "陈春晖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1314458748325584896",
+        "description": "十进制106的原码是，反码是，补码是。 （用八位表示）\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098796983087394817",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "-78的原码是@@[](1)，反码是@@[](1)，补码是@@[](1)。 （用八位表示）",
+      "content": "-78的原码是@@[](1)，反码是@@[](1)，补码是@@[](1)。 （用八位表示）",
+      "title": "-78的原码是，反码是，补码是。 （用八位表示）",
+      "options": [],
+      "images": [],
+      "score": 9,
+      "apiData": {
+        "id": "2098796983087394817",
+        "label": "",
+        "score": 9,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 7,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 11,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 15,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "-78的原码是，反码是，补码是。 （用八位表示）",
+        "content": "-78的原码是@@[](1)，反码是@@[](1)，补码是@@[](1)。 （用八位表示）",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "陈春晖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1314459954204762112",
+        "description": "-78的原码是，反码是，补码是。 （用八位表示）",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098797018864873472",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "十进制19.625的二进制是@@[](1)。（整数部分用八位二进制表示）",
+      "content": "十进制19.625的二进制是@@[](1)。（整数部分用八位二进制表示）",
+      "title": "十进制19.625的二进制是。（整数部分用八位二进制表示）",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2098797018864873472",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3
+            ],
+            "blankLength": 12,
+            "blanks": [
+              {
+                "index": 14,
+                "multipleLine": false,
+                "length": 12,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "十进制19.625的二进制是。（整数部分用八位二进制表示）",
+        "content": "十进制19.625的二进制是@@[](1)。（整数部分用八位二进制表示） \n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "陈春晖",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "1314456698409836544",
+        "description": "十进制19.625的二进制是。（整数部分用八位二进制表示） \n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2098797732840206336",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "(1011010110101001011110)2的十六进制表示是 填空位置：________",
+      "content": "(1011010110101001011110)2的十六进制表示是\n\n填空位置：________",
+      "title": "(1011010110101001011110)2的十六进制表示是",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 3,
+      "apiData": {
+        "id": "2098797732840206336",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3
+            ],
+            "blankLength": 8,
+            "blanks": [
+              {
+                "index": 33,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "(1011010110101001011110)2的十六进制表示是",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2098781678491594752",
+        "problemId": "2098789726467518464",
+        "description": "(1011010110101001011110)2的十六进制表示是",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

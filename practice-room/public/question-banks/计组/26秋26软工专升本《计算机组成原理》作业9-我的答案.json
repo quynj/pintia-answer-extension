@@ -1,0 +1,82 @@
+{
+  "problemSetId": "2120122310250778624",
+  "answers": [
+    {
+      "problemId": "2120126269340016642",
+      "questionNumber": 1,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120126269340016641",
+      "questionNumber": 2,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120126269340016640",
+      "questionNumber": 3,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120123735049265152",
+      "questionNumber": 4,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120123735053459456",
+      "questionNumber": 5,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120123735049265153",
+      "questionNumber": 6,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120123735049265154",
+      "questionNumber": 7,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "C",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120123735049265155",
+      "questionNumber": 8,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "B",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120123735049265156",
+      "questionNumber": 9,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "A",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120123735049265157",
+      "questionNumber": 10,
+      "type": "MULTIPLE_CHOICE",
+      "answer": "D",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2120125380541771776",
+      "questionNumber": 1,
+      "type": "SUBJECTIVE",
+      "answer": "1）字长32位=4B，块长8个字=32B，块内偏移5位；Cache容量4KB，行数=4KB/32B=128行，索引7位；主存4MB，地址22位；标记=22-7-5=10位。地址划分：标记Tag(10位) + 索引Index(7位) + 块内偏移(5位)。\n\n2）每块8个字，0\\~99共100个字；第一次访问：不命中次数=⌈100/8⌉=13次；后续9次全部命中；总访问1000次，总不命中13次；命中率=(1000-13)/1000=98.7%。\n\n3）平均访问时间Ta=H×Tc+(1-H)×(Tc+Tm)=0.987×20 + 0.013×(20+200)=22.66ns。\n\n4）访问效率e=Tc/Ta=20/22.66≈88.26%。",
+      "problemStatus": "PROBLEM_SUBMITTED"
+    }
+  ]
+}

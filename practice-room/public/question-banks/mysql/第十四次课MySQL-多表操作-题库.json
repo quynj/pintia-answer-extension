@@ -1,0 +1,900 @@
+{
+  "title": "第十四次课MySQL-多表操作",
+  "problemSetName": "第十四次课MySQL-多表操作",
+  "problemSetId": "2121945932462850048",
+  "examId": "2122226225177092096",
+  "source": "https://pintia.cn/problem-sets/2121945932462850048",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:17:21.711Z",
+  "summaries": {
+    "SQL_PROGRAMMING": {
+      "total": 10,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2121945932668571648",
+      "number": 1,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，查询删除所有选修了\"数据库\"课程的选课记录。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.学生表：student\n######  表结构\n![student-1.png](~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png)\n######  表数据\n![student-2.png](~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png)\n##### 2.课程表：course\n######  表结构\n![course-1.png](~/1cece186-1ba6-4c0d-9542-9f84279fe164.png)\n######  表数据\n![course-2.png](~/6f7c9fc0-e3ae-4544-b971-bcff6e76471b.png)\n##### 3.选课表：sc\n######  表结构\n![sc-1.png](~/5053c0e1-61b9-4a7e-a906-32d4ffac3223.png)\n######  表数据\n![sc-2.png](~/16ba66d5-0702-4fad-87f6-dea6f3abd027.png)",
+      "content": "本题目要求编写SQL语句，查询删除所有选修了\"数据库\"课程的选课记录。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.学生表：student\n######  表结构\n![student-1.png](~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png)\n######  表数据\n![student-2.png](~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png)\n##### 2.课程表：course\n######  表结构\n![course-1.png](~/1cece186-1ba6-4c0d-9542-9f84279fe164.png)\n######  表数据\n![course-2.png](~/6f7c9fc0-e3ae-4544-b971-bcff6e76471b.png)\n##### 3.选课表：sc\n######  表结构\n![sc-1.png](~/5053c0e1-61b9-4a7e-a906-32d4ffac3223.png)\n######  表数据\n![sc-2.png](~/16ba66d5-0702-4fad-87f6-dea6f3abd027.png)",
+      "hasStatement": true,
+      "title": "88.删除所有选修了\"数据库\"课程的选课记录",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/83dc7b69-e20f-4437-9153-044b5dcc1c41.png",
+          "markdownPath": "~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png",
+          "location": "content",
+          "index": 315
+        },
+        {
+          "url": "https://images.ptausercontent.com/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png",
+          "markdownPath": "~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png",
+          "location": "content",
+          "index": 388
+        },
+        {
+          "url": "https://images.ptausercontent.com/1cece186-1ba6-4c0d-9542-9f84279fe164.png",
+          "markdownPath": "~/1cece186-1ba6-4c0d-9542-9f84279fe164.png",
+          "location": "content",
+          "index": 480
+        },
+        {
+          "url": "https://images.ptausercontent.com/6f7c9fc0-e3ae-4544-b971-bcff6e76471b.png",
+          "markdownPath": "~/6f7c9fc0-e3ae-4544-b971-bcff6e76471b.png",
+          "location": "content",
+          "index": 552
+        },
+        {
+          "url": "https://images.ptausercontent.com/5053c0e1-61b9-4a7e-a906-32d4ffac3223.png",
+          "markdownPath": "~/5053c0e1-61b9-4a7e-a906-32d4ffac3223.png",
+          "location": "content",
+          "index": 639
+        },
+        {
+          "url": "https://images.ptausercontent.com/16ba66d5-0702-4fad-87f6-dea6f3abd027.png",
+          "markdownPath": "~/16ba66d5-0702-4fad-87f6-dea6f3abd027.png",
+          "location": "content",
+          "index": 707
+        },
+        {
+          "url": "https://images.ptausercontent.com/83dc7b69-e20f-4437-9153-044b5dcc1c41.png",
+          "markdownPath": "~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png",
+          "location": "description",
+          "index": 315
+        },
+        {
+          "url": "https://images.ptausercontent.com/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png",
+          "markdownPath": "~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png",
+          "location": "description",
+          "index": 388
+        },
+        {
+          "url": "https://images.ptausercontent.com/1cece186-1ba6-4c0d-9542-9f84279fe164.png",
+          "markdownPath": "~/1cece186-1ba6-4c0d-9542-9f84279fe164.png",
+          "location": "description",
+          "index": 480
+        },
+        {
+          "url": "https://images.ptausercontent.com/6f7c9fc0-e3ae-4544-b971-bcff6e76471b.png",
+          "markdownPath": "~/6f7c9fc0-e3ae-4544-b971-bcff6e76471b.png",
+          "location": "description",
+          "index": 552
+        },
+        {
+          "url": "https://images.ptausercontent.com/5053c0e1-61b9-4a7e-a906-32d4ffac3223.png",
+          "markdownPath": "~/5053c0e1-61b9-4a7e-a906-32d4ffac3223.png",
+          "location": "description",
+          "index": 639
+        },
+        {
+          "url": "https://images.ptausercontent.com/16ba66d5-0702-4fad-87f6-dea6f3abd027.png",
+          "markdownPath": "~/16ba66d5-0702-4fad-87f6-dea6f3abd027.png",
+          "location": "description",
+          "index": 707
+        }
+      ],
+      "score": 10,
+      "apiData": {
+        "id": "2121945932668571648",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `course`  (\n  `CId` char(4),\n  `PCId` char(4),\n  `DId` char(2),\n  `CName` char(20),\n  `CCredit` int(11),\n  `CHour` int(11),\n  `CAttr` char(6),\n  `CNum` int(11)\n);\nCREATE TABLE `sc`  (\n  `SCId` int(11),\n  `CId` char(4),\n  `SId` char(9),\n  `SCTerm` char(12),\n   `SCScore1` float,\n  `SCScore2` float,\n  `SCScore3` float,\n  `SCScore` float\n);",
+            "cases": {
+              "test": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `sc`  (\n  `SCId` int(11),\n  `CId` char(4),\n  `SId` char(9),\n  `SCTerm` char(12),\n   `SCScore1` float,\n  `SCScore2` float,\n  `SCScore3` float,\n  `SCScore` float\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "DELETE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "88.删除所有选修了\"数据库\"课程的选课记录",
+        "content": "本题目要求编写SQL语句，查询删除所有选修了\"数据库\"课程的选课记录。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.学生表：student\n######  表结构\n![student-1.png](~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png)\n######  表数据\n![student-2.png](~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png)\n##### 2.课程表：course\n######  表结构\n![course-1.png](~/1cece186-1ba6-4c0d-9542-9f84279fe164.png)\n######  表数据\n![course-2.png](~/6f7c9fc0-e3ae-4544-b971-bcff6e76471b.png)\n##### 3.选课表：sc\n######  表结构\n![sc-1.png](~/5053c0e1-61b9-4a7e-a906-32d4ffac3223.png)\n######  表数据\n![sc-2.png](~/16ba66d5-0702-4fad-87f6-dea6f3abd027.png)",
+        "type": "SQL_PROGRAMMING",
+        "author": "宋光慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1619594556721426432",
+        "description": "本题目要求编写SQL语句，查询删除所有选修了\"数据库\"课程的选课记录。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.学生表：student\n######  表结构\n![student-1.png](~/83dc7b69-e20f-4437-9153-044b5dcc1c41.png)\n######  表数据\n![student-2.png](~/f3303887-0bd5-4f59-b9c3-dd36cccb788a.png)\n##### 2.课程表：course\n######  表结构\n![course-1.png](~/1cece186-1ba6-4c0d-9542-9f84279fe164.png)\n######  表数据\n![course-2.png](~/6f7c9fc0-e3ae-4544-b971-bcff6e76471b.png)\n##### 3.选课表：sc\n######  表结构\n![sc-1.png](~/5053c0e1-61b9-4a7e-a906-32d4ffac3223.png)\n######  表数据\n![sc-2.png](~/16ba66d5-0702-4fad-87f6-dea6f3abd027.png)",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false,
+        "number": 1,
+        "examLabel": "10-1"
+      }
+    },
+    {
+      "id": "2121945932668571649",
+      "number": 2,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写UPDATE语句，\n把所有低于７５分的女生成绩提高5%;\n\n\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\n\nCREATE TABLE `stu` (\n  `sno` char(4) NOT NULL,\n  `sname` char(8) NOT NULL,\n  `sex` tinyint(1) DEFAULT NULL,\n  `mno` char(2) DEFAULT NULL,\n  `birdate` datetime DEFAULT NULL,\n  `memo` text,\n  PRIMARY KEY (`sno`)\n);\nCREATE TABLE `sc` (\n  `sno` char(4) NOT NULL,\n  `cno` char(4) NOT NULL,\n  `grade` decimal(6,1) DEFAULT NULL,\n  PRIMARY KEY (`sno`,`cno`),\n  CONSTRAINT `fk_sc_sno` FOREIGN KEY (`sno`) REFERENCES `stu` (`sno`)\n)\n\n\n```\n\n### 表样例\n\n请在这里给出上述表结构对应的表样例。例如\n\n``` stu```表：\n\n\n![stu.JPG](~/d1009ca4-e96f-4400-81b7-aee761cf0861.JPG)\n\n\n``` sc```表：\n\n\n![sc.JPG](~/7c9724c4-82b9-4073-be6b-5a921d90c20a.JPG)\n\n### 输出样例:\n\n例如：\n修改女生成绩后的```sc```表如下：\n\n![u2b.JPG](~/507ca0d9-bb8b-497f-ba38-e9130b99471f.JPG)",
+      "content": "本题目要求编写UPDATE语句，\n把所有低于７５分的女生成绩提高5%;\n\n\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\n\nCREATE TABLE `stu` (\n  `sno` char(4) NOT NULL,\n  `sname` char(8) NOT NULL,\n  `sex` tinyint(1) DEFAULT NULL,\n  `mno` char(2) DEFAULT NULL,\n  `birdate` datetime DEFAULT NULL,\n  `memo` text,\n  PRIMARY KEY (`sno`)\n);\nCREATE TABLE `sc` (\n  `sno` char(4) NOT NULL,\n  `cno` char(4) NOT NULL,\n  `grade` decimal(6,1) DEFAULT NULL,\n  PRIMARY KEY (`sno`,`cno`),\n  CONSTRAINT `fk_sc_sno` FOREIGN KEY (`sno`) REFERENCES `stu` (`sno`)\n)\n\n\n```\n\n### 表样例\n\n请在这里给出上述表结构对应的表样例。例如\n\n``` stu```表：\n\n\n![stu.JPG](~/d1009ca4-e96f-4400-81b7-aee761cf0861.JPG)\n\n\n``` sc```表：\n\n\n![sc.JPG](~/7c9724c4-82b9-4073-be6b-5a921d90c20a.JPG)\n\n### 输出样例:\n\n例如：\n修改女生成绩后的```sc```表如下：\n\n![u2b.JPG](~/507ca0d9-bb8b-497f-ba38-e9130b99471f.JPG)",
+      "hasStatement": true,
+      "title": "修改女生成绩",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/d1009ca4-e96f-4400-81b7-aee761cf0861.JPG",
+          "markdownPath": "~/d1009ca4-e96f-4400-81b7-aee761cf0861.JPG",
+          "location": "content",
+          "index": 552
+        },
+        {
+          "url": "https://images.ptausercontent.com/7c9724c4-82b9-4073-be6b-5a921d90c20a.JPG",
+          "markdownPath": "~/7c9724c4-82b9-4073-be6b-5a921d90c20a.JPG",
+          "location": "content",
+          "index": 623
+        },
+        {
+          "url": "https://images.ptausercontent.com/507ca0d9-bb8b-497f-ba38-e9130b99471f.JPG",
+          "markdownPath": "~/507ca0d9-bb8b-497f-ba38-e9130b99471f.JPG",
+          "location": "content",
+          "index": 715
+        },
+        {
+          "url": "https://images.ptausercontent.com/d1009ca4-e96f-4400-81b7-aee761cf0861.JPG",
+          "markdownPath": "~/d1009ca4-e96f-4400-81b7-aee761cf0861.JPG",
+          "location": "description",
+          "index": 552
+        },
+        {
+          "url": "https://images.ptausercontent.com/7c9724c4-82b9-4073-be6b-5a921d90c20a.JPG",
+          "markdownPath": "~/7c9724c4-82b9-4073-be6b-5a921d90c20a.JPG",
+          "location": "description",
+          "index": 623
+        },
+        {
+          "url": "https://images.ptausercontent.com/507ca0d9-bb8b-497f-ba38-e9130b99471f.JPG",
+          "markdownPath": "~/507ca0d9-bb8b-497f-ba38-e9130b99471f.JPG",
+          "location": "description",
+          "index": 715
+        }
+      ],
+      "score": 10,
+      "apiData": {
+        "id": "2121945932668571649",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `stu` (\n  `sno` char(4) NOT NULL,\n  `sname` char(8) NOT NULL,\n  `sex` tinyint(1) DEFAULT NULL,\n  `mno` char(2) DEFAULT NULL,\n  `birdate` datetime DEFAULT NULL,\n  `memo` text,\n  PRIMARY KEY (`sno`)\n);\nCREATE TABLE `sc` (\n  `sno` char(4) NOT NULL,\n  `cno` char(4) NOT NULL,\n  `grade` decimal(6,1) DEFAULT NULL,\n  PRIMARY KEY (`sno`,`cno`),\n  CONSTRAINT `fk_sc_sno` FOREIGN KEY (`sno`) REFERENCES `stu` (`sno`)\n)\n",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `sc2` (\n  `sno` char(4) NOT NULL,\n  `cno` char(4) NOT NULL,\n  `grade` decimal(6,1) DEFAULT NULL,\n  PRIMARY KEY (`sno`,`cno`)\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "UPDATE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "修改女生成绩",
+        "content": "本题目要求编写UPDATE语句，\n把所有低于７５分的女生成绩提高5%;\n\n\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\n\nCREATE TABLE `stu` (\n  `sno` char(4) NOT NULL,\n  `sname` char(8) NOT NULL,\n  `sex` tinyint(1) DEFAULT NULL,\n  `mno` char(2) DEFAULT NULL,\n  `birdate` datetime DEFAULT NULL,\n  `memo` text,\n  PRIMARY KEY (`sno`)\n);\nCREATE TABLE `sc` (\n  `sno` char(4) NOT NULL,\n  `cno` char(4) NOT NULL,\n  `grade` decimal(6,1) DEFAULT NULL,\n  PRIMARY KEY (`sno`,`cno`),\n  CONSTRAINT `fk_sc_sno` FOREIGN KEY (`sno`) REFERENCES `stu` (`sno`)\n)\n\n\n```\n\n### 表样例\n\n请在这里给出上述表结构对应的表样例。例如\n\n``` stu```表：\n\n\n![stu.JPG](~/d1009ca4-e96f-4400-81b7-aee761cf0861.JPG)\n\n\n``` sc```表：\n\n\n![sc.JPG](~/7c9724c4-82b9-4073-be6b-5a921d90c20a.JPG)\n\n### 输出样例:\n\n例如：\n修改女生成绩后的```sc```表如下：\n\n![u2b.JPG](~/507ca0d9-bb8b-497f-ba38-e9130b99471f.JPG)\n\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "张庆",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1237400362353565696",
+        "description": "本题目要求编写UPDATE语句，\n把所有低于７５分的女生成绩提高5%;\n\n\n\n### 表结构:\n\n请在这里写定义表结构的SQL语句。例如：\n\n```\n\nCREATE TABLE `stu` (\n  `sno` char(4) NOT NULL,\n  `sname` char(8) NOT NULL,\n  `sex` tinyint(1) DEFAULT NULL,\n  `mno` char(2) DEFAULT NULL,\n  `birdate` datetime DEFAULT NULL,\n  `memo` text,\n  PRIMARY KEY (`sno`)\n);\nCREATE TABLE `sc` (\n  `sno` char(4) NOT NULL,\n  `cno` char(4) NOT NULL,\n  `grade` decimal(6,1) DEFAULT NULL,\n  PRIMARY KEY (`sno`,`cno`),\n  CONSTRAINT `fk_sc_sno` FOREIGN KEY (`sno`) REFERENCES `stu` (`sno`)\n)\n\n\n```\n\n### 表样例\n\n请在这里给出上述表结构对应的表样例。例如\n\n``` stu```表：\n\n\n![stu.JPG](~/d1009ca4-e96f-4400-81b7-aee761cf0861.JPG)\n\n\n``` sc```表：\n\n\n![sc.JPG](~/7c9724c4-82b9-4073-be6b-5a921d90c20a.JPG)\n\n### 输出样例:\n\n例如：\n修改女生成绩后的```sc```表如下：\n\n![u2b.JPG](~/507ca0d9-bb8b-497f-ba38-e9130b99471f.JPG)\n\n\n",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "46",
+        "hideFromExaminee": false,
+        "number": 2,
+        "examLabel": "10-2"
+      }
+    },
+    {
+      "id": "2121945932668571650",
+      "number": 3,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "### 题干:\n将student表中的数计学院的学生信息插入到stu表中。<br>\n提示：请使用INSERT语句作答，stu数据表已存在，结构同student一样。\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE student (<br>\n  sno varchar(6) NOT NULL ,<br>\n  sname varchar(10) ,<br>\n  sex char(2) ,<br>\n  nation char(2) ,<br>\n  pnum char(18) ,<br>\n  birth date ,<br>\n  phone char(11) ,<br>\n  dept varchar(20) ,<br>\n  PRIMARY KEY (sno)<br>\n) ;\n\n### 表样例\n上述表结构对应的表样例：\n\n```student```表：\n\n![student.png](~/214c212b-d599-4d1b-9c4e-d60f9bb3031d.png)\n\n### 输出样例:\n输出样例：\n\n```stu```表：\n\n![3-3.png](~/d0fe9800-fdc2-43b9-bc3f-e06bffa9c0c8.png)",
+      "content": "### 题干:\n将student表中的数计学院的学生信息插入到stu表中。<br>\n提示：请使用INSERT语句作答，stu数据表已存在，结构同student一样。\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE student (<br>\n  sno varchar(6) NOT NULL ,<br>\n  sname varchar(10) ,<br>\n  sex char(2) ,<br>\n  nation char(2) ,<br>\n  pnum char(18) ,<br>\n  birth date ,<br>\n  phone char(11) ,<br>\n  dept varchar(20) ,<br>\n  PRIMARY KEY (sno)<br>\n) ;\n\n### 表样例\n上述表结构对应的表样例：\n\n```student```表：\n\n![student.png](~/214c212b-d599-4d1b-9c4e-d60f9bb3031d.png)\n\n### 输出样例:\n输出样例：\n\n```stu```表：\n\n![3-3.png](~/d0fe9800-fdc2-43b9-bc3f-e06bffa9c0c8.png)",
+      "hasStatement": true,
+      "title": "将student表中的数计学院的学生信息插入到stu表中。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/214c212b-d599-4d1b-9c4e-d60f9bb3031d.png",
+          "markdownPath": "~/214c212b-d599-4d1b-9c4e-d60f9bb3031d.png",
+          "location": "content",
+          "index": 398
+        },
+        {
+          "url": "https://images.ptausercontent.com/d0fe9800-fdc2-43b9-bc3f-e06bffa9c0c8.png",
+          "markdownPath": "~/d0fe9800-fdc2-43b9-bc3f-e06bffa9c0c8.png",
+          "location": "content",
+          "index": 488
+        },
+        {
+          "url": "https://images.ptausercontent.com/214c212b-d599-4d1b-9c4e-d60f9bb3031d.png",
+          "markdownPath": "~/214c212b-d599-4d1b-9c4e-d60f9bb3031d.png",
+          "location": "description",
+          "index": 398
+        },
+        {
+          "url": "https://images.ptausercontent.com/d0fe9800-fdc2-43b9-bc3f-e06bffa9c0c8.png",
+          "markdownPath": "~/d0fe9800-fdc2-43b9-bc3f-e06bffa9c0c8.png",
+          "location": "description",
+          "index": 488
+        }
+      ],
+      "score": 10,
+      "apiData": {
+        "id": "2121945932668571650",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE student (\n  sno varchar(6) NOT NULL ,\n  sname varchar(10) ,\n  sex char(2) ,\n  nation char(2) ,\n  pnum char(18) ,\n  birth date ,\n  phone char(11) ,\n  dept varchar(20) ,\n  PRIMARY KEY (sno)\n) ;\nCREATE TABLE stu (\n  sno varchar(6) NOT NULL ,\n  sname varchar(10) ,\n  sex char(2) ,\n  nation char(2) ,\n  pnum char(18) ,\n  birth date ,\n  phone char(11) ,\n  dept varchar(20) ,\n  PRIMARY KEY (sno)\n) ;\n",
+            "cases": {
+              "3-3": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE stu (\n  sno varchar(6) NOT NULL ,\n  sname varchar(10) ,\n  sex char(2) ,\n  nation char(2) ,\n  pnum char(18) ,\n  birth date ,\n  phone char(11) ,\n  dept varchar(20) ,\n  PRIMARY KEY (sno)\n) ;\n",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "INSERT"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "将student表中的数计学院的学生信息插入到stu表中。",
+        "content": "### 题干:\n将student表中的数计学院的学生信息插入到stu表中。<br>\n提示：请使用INSERT语句作答，stu数据表已存在，结构同student一样。\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE student (<br>\n  sno varchar(6) NOT NULL ,<br>\n  sname varchar(10) ,<br>\n  sex char(2) ,<br>\n  nation char(2) ,<br>\n  pnum char(18) ,<br>\n  birth date ,<br>\n  phone char(11) ,<br>\n  dept varchar(20) ,<br>\n  PRIMARY KEY (sno)<br>\n) ;\n\n### 表样例\n上述表结构对应的表样例：\n\n```student```表：\n\n![student.png](~/214c212b-d599-4d1b-9c4e-d60f9bb3031d.png)\n\n### 输出样例:\n输出样例：\n\n```stu```表：\n\n![3-3.png](~/d0fe9800-fdc2-43b9-bc3f-e06bffa9c0c8.png)\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "白彦辉",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1325474043865022464",
+        "description": "### 题干:\n将student表中的数计学院的学生信息插入到stu表中。<br>\n提示：请使用INSERT语句作答，stu数据表已存在，结构同student一样。\n\n### 表结构:\n\n定义表结构的SQL语句如下：<br>\nCREATE TABLE student (<br>\n  sno varchar(6) NOT NULL ,<br>\n  sname varchar(10) ,<br>\n  sex char(2) ,<br>\n  nation char(2) ,<br>\n  pnum char(18) ,<br>\n  birth date ,<br>\n  phone char(11) ,<br>\n  dept varchar(20) ,<br>\n  PRIMARY KEY (sno)<br>\n) ;\n\n### 表样例\n上述表结构对应的表样例：\n\n```student```表：\n\n![student.png](~/214c212b-d599-4d1b-9c4e-d60f9bb3031d.png)\n\n### 输出样例:\n输出样例：\n\n```stu```表：\n\n![3-3.png](~/d0fe9800-fdc2-43b9-bc3f-e06bffa9c0c8.png)\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "975756327607476224",
+        "hideFromExaminee": false,
+        "number": 3,
+        "examLabel": "10-3"
+      }
+    },
+    {
+      "id": "2121948189770153984",
+      "number": 4,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n给在’宁波’工作的员工，加薪5%。\n\n### 表结构:\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\nCREATE TABLE `warehouse` (\n  `Wno` varchar(10),   --仓库编号\n  `City` varchar(20),  --所在城市\n  `Size` int(11),      --面积\n);\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | B01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n\n```warehouse```表：\n\n| Wno  | City | Size |\n| ---- | ---- | ---- |\n| A01  | 杭州 | 15000 |\n| A02  | 建德 | 5000  |\n| B01  | 宁波 | 1200  |\n| B02  | 奉化 | 7500  |\n| C01  | 温州 | 10000 |\n| C02  | 乐清 | 8000  |\n\n### 输出样例:\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | B01  |  8925  |\n| 0021 | 刘靖  | A02  |  2500  |",
+      "content": "本题目要求编写SQL语句，\n给在’宁波’工作的员工，加薪5%。\n\n### 表结构:\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\nCREATE TABLE `warehouse` (\n  `Wno` varchar(10),   --仓库编号\n  `City` varchar(20),  --所在城市\n  `Size` int(11),      --面积\n);\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | B01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n\n```warehouse```表：\n\n| Wno  | City | Size |\n| ---- | ---- | ---- |\n| A01  | 杭州 | 15000 |\n| A02  | 建德 | 5000  |\n| B01  | 宁波 | 1200  |\n| B02  | 奉化 | 7500  |\n| C01  | 温州 | 10000 |\n| C02  | 乐清 | 8000  |\n\n### 输出样例:\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | B01  |  8925  |\n| 0021 | 刘靖  | A02  |  2500  |",
+      "hasStatement": true,
+      "title": "给在’宁波’工作的员工，加薪5%",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2121948189770153984",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `employee` (\n  `Eid` varchar(10),\n  `EName` varchar(30),\n  `Wno` varchar(10),\n  `Salary` int(11)\n);\nCREATE TABLE `warehouse` (\n  `Wno` varchar(10),\n  `City` varchar(20),\n  `Size` int(11)\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `employee` (\n  `Eid` varchar(10),\n  `EName` varchar(30),\n  `Wno` varchar(10),\n  `Salary` int(11)\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "UPDATE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "给在’宁波’工作的员工，加薪5%",
+        "content": "本题目要求编写SQL语句，\n给在’宁波’工作的员工，加薪5%。\n\n### 表结构:\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\nCREATE TABLE `warehouse` (\n  `Wno` varchar(10),   --仓库编号\n  `City` varchar(20),  --所在城市\n  `Size` int(11),      --面积\n);\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | B01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n\n```warehouse```表：\n\n| Wno  | City | Size |\n| ---- | ---- | ---- |\n| A01  | 杭州 | 15000 |\n| A02  | 建德 | 5000  |\n| B01  | 宁波 | 1200  |\n| B02  | 奉化 | 7500  |\n| C01  | 温州 | 10000 |\n| C02  | 乐清 | 8000  |\n\n### 输出样例:\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | B01  |  8925  |\n| 0021 | 刘靖  | A02  |  2500  |",
+        "type": "SQL_PROGRAMMING",
+        "author": "浙大城院数据库课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1507966928337518592",
+        "description": "本题目要求编写SQL语句，\n给在’宁波’工作的员工，加薪5%。\n\n### 表结构:\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\nCREATE TABLE `warehouse` (\n  `Wno` varchar(10),   --仓库编号\n  `City` varchar(20),  --所在城市\n  `Size` int(11),      --面积\n);\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | B01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n\n```warehouse```表：\n\n| Wno  | City | Size |\n| ---- | ---- | ---- |\n| A01  | 杭州 | 15000 |\n| A02  | 建德 | 5000  |\n| B01  | 宁波 | 1200  |\n| B02  | 奉化 | 7500  |\n| C01  | 温州 | 10000 |\n| C02  | 乐清 | 8000  |\n\n### 输出样例:\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | B01  |  8925  |\n| 0021 | 刘靖  | A02  |  2500  |",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "2",
+        "hideFromExaminee": false,
+        "number": 4,
+        "examLabel": "10-4"
+      }
+    },
+    {
+      "id": "2121948189770153986",
+      "number": 5,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n给所有产品名中含’螺母’的订单的数量增加40%。\n\n\n### 表结构:\n\n```\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\nCREATE TABLE `product` (\n  `Pid` varchar(20),   --商品编号\n  `PName` varchar(50), --商品名称\n  `Weight` decimal(10, 3)    --重量\n);\n```\n\n### 表样例\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P03  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P05  | 60    | 50  | 2022-02-14 |\n\n```product```表：\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P02  | M8螺栓  | 40     |\n| P03  | M16螺栓 | 140    |\n| P04  | 螺帽    | 30     |\n| P05  | 螺母    | 45     |\n| P06  | 垫片    | 10     |\n| P07  | 铰链    | 70     |\n\n### 输出样例:\n\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P03  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P05  | 60    | 70  | 2022-02-14 |",
+      "content": "本题目要求编写SQL语句，\n给所有产品名中含’螺母’的订单的数量增加40%。\n\n\n### 表结构:\n\n```\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\nCREATE TABLE `product` (\n  `Pid` varchar(20),   --商品编号\n  `PName` varchar(50), --商品名称\n  `Weight` decimal(10, 3)    --重量\n);\n```\n\n### 表样例\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P03  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P05  | 60    | 50  | 2022-02-14 |\n\n```product```表：\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P02  | M8螺栓  | 40     |\n| P03  | M16螺栓 | 140    |\n| P04  | 螺帽    | 30     |\n| P05  | 螺母    | 45     |\n| P06  | 垫片    | 10     |\n| P07  | 铰链    | 70     |\n\n### 输出样例:\n\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P03  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P05  | 60    | 70  | 2022-02-14 |",
+      "hasStatement": true,
+      "title": "给所有产品名中含’螺母’的订单的数量增加40%",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2121948189770153986",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `orders` (\n  `OrdNo` int(11),\n  `Sid` varchar(10),\n  `Eid` varchar(10),\n  `Pid` varchar(20),\n  `Price` decimal(10,2),\n  `QTY` int(11),\n  `ordDate` date\n);\nCREATE TABLE `product` (\n  `Pid` varchar(20),\n  `PName` varchar(50),\n  `Weight` decimal(10, 3)\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              },
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `orders` (\n  `OrdNo` int(11),\n  `Sid` varchar(10),\n  `Eid` varchar(10),\n  `Pid` varchar(20),\n  `Price` decimal(10,2),\n  `QTY` int(11),\n  `ordDate` date\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "UPDATE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "给所有产品名中含’螺母’的订单的数量增加40%",
+        "content": "本题目要求编写SQL语句，\n给所有产品名中含’螺母’的订单的数量增加40%。\n\n\n### 表结构:\n\n```\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\nCREATE TABLE `product` (\n  `Pid` varchar(20),   --商品编号\n  `PName` varchar(50), --商品名称\n  `Weight` decimal(10, 3)    --重量\n);\n```\n\n### 表样例\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P03  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P05  | 60    | 50  | 2022-02-14 |\n\n```product```表：\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P02  | M8螺栓  | 40     |\n| P03  | M16螺栓 | 140    |\n| P04  | 螺帽    | 30     |\n| P05  | 螺母    | 45     |\n| P06  | 垫片    | 10     |\n| P07  | 铰链    | 70     |\n\n### 输出样例:\n\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P03  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P05  | 60    | 70  | 2022-02-14 |\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "浙大城院数据库课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1507970533269123072",
+        "description": "本题目要求编写SQL语句，\n给所有产品名中含’螺母’的订单的数量增加40%。\n\n\n### 表结构:\n\n```\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\nCREATE TABLE `product` (\n  `Pid` varchar(20),   --商品编号\n  `PName` varchar(50), --商品名称\n  `Weight` decimal(10, 3)    --重量\n);\n```\n\n### 表样例\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P03  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P05  | 60    | 50  | 2022-02-14 |\n\n```product```表：\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P02  | M8螺栓  | 40     |\n| P03  | M16螺栓 | 140    |\n| P04  | 螺帽    | 30     |\n| P05  | 螺母    | 45     |\n| P06  | 垫片    | 10     |\n| P07  | 铰链    | 70     |\n\n### 输出样例:\n\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P03  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P05  | 60    | 70  | 2022-02-14 |\n",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "2",
+        "hideFromExaminee": false,
+        "number": 5,
+        "examLabel": "10-5"
+      }
+    },
+    {
+      "id": "2121948189770153987",
+      "number": 6,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n删除没有销售过的产品。\n\n\n### 表结构:\n\n```\nCREATE TABLE `product` (\n  `Pid` varchar(20),   --商品编号\n  `PName` varchar(50), --商品名称\n  `Weight` decimal(10, 3)    --重量\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```product```表：\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P02  | M8螺栓  | 40     |\n| P03  | M16螺栓 | 140    |\n| P04  | 螺帽    | 30     |\n| P05  | 螺母    | 45     |\n| P06  | 垫片    | 10     |\n| P07  | 铰链    | 70     |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P05  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n### 输出样例:\n\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P03  | M16螺栓 | 140    |\n| P05  | 螺母    | 45     |",
+      "content": "本题目要求编写SQL语句，\n删除没有销售过的产品。\n\n\n### 表结构:\n\n```\nCREATE TABLE `product` (\n  `Pid` varchar(20),   --商品编号\n  `PName` varchar(50), --商品名称\n  `Weight` decimal(10, 3)    --重量\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```product```表：\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P02  | M8螺栓  | 40     |\n| P03  | M16螺栓 | 140    |\n| P04  | 螺帽    | 30     |\n| P05  | 螺母    | 45     |\n| P06  | 垫片    | 10     |\n| P07  | 铰链    | 70     |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P05  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n### 输出样例:\n\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P03  | M16螺栓 | 140    |\n| P05  | 螺母    | 45     |",
+      "hasStatement": true,
+      "title": "删除没有销售过的产品",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2121948189770153987",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `product` (\n  `Pid` varchar(20),\n  `PName` varchar(50),\n  `Weight` decimal(10, 3)\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),\n  `Sid` varchar(10),\n  `Eid` varchar(10),\n  `Pid` varchar(20),\n  `Price` decimal(10,2),\n  `QTY` int(11),\n  `ordDate` date\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `product` (\n  `Pid` varchar(20),\n  `PName` varchar(50),\n  `Weight` decimal(10, 3)\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "DELETE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "删除没有销售过的产品",
+        "content": "本题目要求编写SQL语句，\n删除没有销售过的产品。\n\n\n### 表结构:\n\n```\nCREATE TABLE `product` (\n  `Pid` varchar(20),   --商品编号\n  `PName` varchar(50), --商品名称\n  `Weight` decimal(10, 3)    --重量\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```product```表：\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P02  | M8螺栓  | 40     |\n| P03  | M16螺栓 | 140    |\n| P04  | 螺帽    | 30     |\n| P05  | 螺母    | 45     |\n| P06  | 垫片    | 10     |\n| P07  | 铰链    | 70     |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P05  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n### 输出样例:\n\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P03  | M16螺栓 | 140    |\n| P05  | 螺母    | 45     |\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "浙大城院数据库课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1507979636330672128",
+        "description": "本题目要求编写SQL语句，\n删除没有销售过的产品。\n\n\n### 表结构:\n\n```\nCREATE TABLE `product` (\n  `Pid` varchar(20),   --商品编号\n  `PName` varchar(50), --商品名称\n  `Weight` decimal(10, 3)    --重量\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```product```表：\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P02  | M8螺栓  | 40     |\n| P03  | M16螺栓 | 140    |\n| P04  | 螺帽    | 30     |\n| P05  | 螺母    | 45     |\n| P06  | 垫片    | 10     |\n| P07  | 铰链    | 70     |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P05  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n### 输出样例:\n\n\n| Pid  | PName   | Weight |\n| ---- | ------- | ------ |\n| P01  | M6螺栓  | 30     |\n| P03  | M16螺栓 | 140    |\n| P05  | 螺母    | 45     |\n",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "2",
+        "hideFromExaminee": false,
+        "number": 6,
+        "examLabel": "10-6"
+      }
+    },
+    {
+      "id": "2121948189770153988",
+      "number": 7,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n删除没有订单的员工信息。\n\n### 表结构:\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n\n### 输出样例:\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |",
+      "content": "本题目要求编写SQL语句，\n删除没有订单的员工信息。\n\n### 表结构:\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n\n### 输出样例:\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |",
+      "hasStatement": true,
+      "title": "删除没有订单的员工信息",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2121948189770153988",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `employee` (\n  `Eid` varchar(10),\n  `EName` varchar(30),\n  `Wno` varchar(10),\n  `Salary` int(11)\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),\n  `Sid` varchar(10),\n  `Eid` varchar(10),\n  `Pid` varchar(20),\n  `Price` decimal(10,2),\n  `QTY` int(11),\n  `ordDate` date\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `employee` (\n  `Eid` varchar(10),\n  `EName` varchar(30),\n  `Wno` varchar(10),\n  `Salary` int(11)\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "DELETE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "删除没有订单的员工信息",
+        "content": "本题目要求编写SQL语句，\n删除没有订单的员工信息。\n\n### 表结构:\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n\n### 输出样例:\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |",
+        "type": "SQL_PROGRAMMING",
+        "author": "浙大城院数据库课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1507980304350461952",
+        "description": "本题目要求编写SQL语句，\n删除没有订单的员工信息。\n\n### 表结构:\n\n```\nCREATE TABLE `employee` (\n  `Eid` varchar(10),   --职工编号\n  `EName` varchar(30), --职工姓名\n  `Wno` varchar(10),   --所在仓库\n  `Salary` int(11)     --职工工资\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```employee```表：\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0010 | 张三  | A01  |  3600  |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |\n| 0021 | 刘靖  | A02  |  2500  |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n\n### 输出样例:\n\n| Eid | EName | Wno  | Salary |\n| ---- | ---- | ---- | ------ |\n| 0011 | 刘勇  | A01  |  2700  |\n| 0012 | 张立  | A01  |  8500  |",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "2",
+        "hideFromExaminee": false,
+        "number": 7,
+        "examLabel": "10-7"
+      }
+    },
+    {
+      "id": "2121948189770153989",
+      "number": 8,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，\n删除没有销售记录的供货商。\n\n\n### 表结构:\n\n```\nCREATE TABLE `supplier` (\n  `Sid` varchar(10),   --供应商编号\n  `SName` varchar(50), --供应商名称\n  `City` varchar(20)   --供应商地址\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```supplier```表：\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 武汉 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S03  | 长江零件厂 | 上海 |\n| S05  | 长城机电     | 杭州 |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n\n### 输出样例:\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 武汉 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S03  | 长江零件厂 | 上海 |",
+      "content": "本题目要求编写SQL语句，\n删除没有销售记录的供货商。\n\n\n### 表结构:\n\n```\nCREATE TABLE `supplier` (\n  `Sid` varchar(10),   --供应商编号\n  `SName` varchar(50), --供应商名称\n  `City` varchar(20)   --供应商地址\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```supplier```表：\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 武汉 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S03  | 长江零件厂 | 上海 |\n| S05  | 长城机电     | 杭州 |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n\n### 输出样例:\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 武汉 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S03  | 长江零件厂 | 上海 |",
+      "hasStatement": true,
+      "title": "删除没有销售记录的供货商",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2121948189770153989",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `orders` (\n  `OrdNo` int(11),\n  `Sid` varchar(10),\n  `Eid` varchar(10),\n  `Pid` varchar(20),\n  `Price` decimal(10,2),\n  `QTY` int(11),\n  `ordDate` date\n);\nCREATE TABLE `supplier` (\n  `Sid` varchar(10),\n  `SName` varchar(50),\n  `City` varchar(20)\n);",
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `supplier` (\n  `Sid` varchar(10),\n  `SName` varchar(50),\n  `City` varchar(20)\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "DELETE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "删除没有销售记录的供货商",
+        "content": "本题目要求编写SQL语句，\n删除没有销售记录的供货商。\n\n\n### 表结构:\n\n```\nCREATE TABLE `supplier` (\n  `Sid` varchar(10),   --供应商编号\n  `SName` varchar(50), --供应商名称\n  `City` varchar(20)   --供应商地址\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```supplier```表：\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 武汉 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S03  | 长江零件厂 | 上海 |\n| S05  | 长城机电     | 杭州 |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n\n### 输出样例:\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 武汉 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S03  | 长江零件厂 | 上海 |",
+        "type": "SQL_PROGRAMMING",
+        "author": "浙大城院数据库课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1507981642688573440",
+        "description": "本题目要求编写SQL语句，\n删除没有销售记录的供货商。\n\n\n### 表结构:\n\n```\nCREATE TABLE `supplier` (\n  `Sid` varchar(10),   --供应商编号\n  `SName` varchar(50), --供应商名称\n  `City` varchar(20)   --供应商地址\n);\nCREATE TABLE `orders` (\n  `OrdNo` int(11),   --订单编号\n  `Sid` varchar(10), --供应商编号\n  `Eid` varchar(10), --职工编号\n  `Pid` varchar(20), --商品编号\n  `Price` decimal(10,2), --价格\n  `QTY` int(11),     --订购数量\n  `ordDate` date    --订单日期\n);\n```\n\n### 表样例\n\n```supplier```表：\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 武汉 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S03  | 长江零件厂 | 上海 |\n| S05  | 长城机电     | 杭州 |\n\n```orders```表：\n\n| OrdNo | Sid  | Eid  | Pid  | Price | QTY  | ordDate    |\n| ----- | ---- | ---- | ---- | ----- | ---- | ---------- |\n| 1     | S01  | 0011 | P01  | 11    | 23   | 2022-02-13 |\n| 2     | S02  | 0012 | P01  | 12    | 25   | 2022-02-14 |\n| 3     | S03  | 0012 | P03  | 60    | 55   | 2022-02-14 |\n\n\n### 输出样例:\n\n| Sid  | SName        | City |\n| ---- | ------------ | ---- |\n| S01  | 东风机械厂   | 武汉 |\n| S02  | 天鹰紧固件厂 | 温州 |\n| S03  | 长江零件厂 | 上海 |",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "2",
+        "hideFromExaminee": false,
+        "number": 8,
+        "examLabel": "10-8"
+      }
+    },
+    {
+      "id": "2121948189770153991",
+      "number": 9,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，将电子信息1班(班级编号：08)的班主任改为李丽青老师(无重名)。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.班级表：grade\n######  表结构\n![grade-1.png](~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png)\n######  表数据\n![grade-2.png](~/f9e60987-4722-423c-aa38-0e2d1eca476a.png)\n##### 2.教师表：teacher\n######  表结构\n![teacher-1.png](~/2bc0e800-33ee-4d46-8862-94665df10f29.png)\n######  表数据\n![teacher-2.png](~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png)",
+      "content": "本题目要求编写SQL语句，将电子信息1班(班级编号：08)的班主任改为李丽青老师(无重名)。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.班级表：grade\n######  表结构\n![grade-1.png](~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png)\n######  表数据\n![grade-2.png](~/f9e60987-4722-423c-aa38-0e2d1eca476a.png)\n##### 2.教师表：teacher\n######  表结构\n![teacher-1.png](~/2bc0e800-33ee-4d46-8862-94665df10f29.png)\n######  表数据\n![teacher-2.png](~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png)",
+      "hasStatement": true,
+      "title": "83.将电子信息1班(班级编号：08)的班主任改为李丽青老师(无重名)",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png",
+          "markdownPath": "~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png",
+          "location": "content",
+          "index": 324
+        },
+        {
+          "url": "https://images.ptausercontent.com/f9e60987-4722-423c-aa38-0e2d1eca476a.png",
+          "markdownPath": "~/f9e60987-4722-423c-aa38-0e2d1eca476a.png",
+          "location": "content",
+          "index": 395
+        },
+        {
+          "url": "https://images.ptausercontent.com/2bc0e800-33ee-4d46-8862-94665df10f29.png",
+          "markdownPath": "~/2bc0e800-33ee-4d46-8862-94665df10f29.png",
+          "location": "content",
+          "index": 486
+        },
+        {
+          "url": "https://images.ptausercontent.com/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png",
+          "markdownPath": "~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png",
+          "location": "content",
+          "index": 559
+        },
+        {
+          "url": "https://images.ptausercontent.com/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png",
+          "markdownPath": "~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png",
+          "location": "description",
+          "index": 324
+        },
+        {
+          "url": "https://images.ptausercontent.com/f9e60987-4722-423c-aa38-0e2d1eca476a.png",
+          "markdownPath": "~/f9e60987-4722-423c-aa38-0e2d1eca476a.png",
+          "location": "description",
+          "index": 395
+        },
+        {
+          "url": "https://images.ptausercontent.com/2bc0e800-33ee-4d46-8862-94665df10f29.png",
+          "markdownPath": "~/2bc0e800-33ee-4d46-8862-94665df10f29.png",
+          "location": "description",
+          "index": 486
+        },
+        {
+          "url": "https://images.ptausercontent.com/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png",
+          "markdownPath": "~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png",
+          "location": "description",
+          "index": 559
+        }
+      ],
+      "score": 10,
+      "apiData": {
+        "id": "2121948189770153991",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `grade`  (\n  `GId` char(2),\n  `DId` char(2),\n  `TId` char(5),\n  `GName` char(20),\n  `GYear` int(11) \n);\nCREATE TABLE `teacher`  (\n  `TId` char(5),\n  `DId` char(2),\n  `TName` char(8),\n  `TSexy` char(2),\n  `TBdate` date,\n  `TField` char(50),\n  `TProf` char(10),\n  `TTele` char(16),\n  `TQq` char(12),\n  `TEmail` char(30),\n  `TMsn` char(30)\n);",
+            "cases": {
+              "test": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `grade`  (\n  `GId` char(2),\n  `DId` char(2),\n  `TId` char(5),\n  `GName` char(20),\n  `GYear` int(11) \n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": false,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "UPDATE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "83.将电子信息1班(班级编号：08)的班主任改为李丽青老师(无重名)",
+        "content": "本题目要求编写SQL语句，将电子信息1班(班级编号：08)的班主任改为李丽青老师(无重名)。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.班级表：grade\n######  表结构\n![grade-1.png](~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png)\n######  表数据\n![grade-2.png](~/f9e60987-4722-423c-aa38-0e2d1eca476a.png)\n##### 2.教师表：teacher\n######  表结构\n![teacher-1.png](~/2bc0e800-33ee-4d46-8862-94665df10f29.png)\n######  表数据\n![teacher-2.png](~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png)\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "宋光慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1619587818228109312",
+        "description": "本题目要求编写SQL语句，将电子信息1班(班级编号：08)的班主任改为李丽青老师(无重名)。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.班级表：grade\n######  表结构\n![grade-1.png](~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png)\n######  表数据\n![grade-2.png](~/f9e60987-4722-423c-aa38-0e2d1eca476a.png)\n##### 2.教师表：teacher\n######  表结构\n![teacher-1.png](~/2bc0e800-33ee-4d46-8862-94665df10f29.png)\n######  表数据\n![teacher-2.png](~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png)\n\n",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false,
+        "number": 9,
+        "examLabel": "10-9"
+      }
+    },
+    {
+      "id": "2121948189770153992",
+      "number": 10,
+      "type": "SQL_PROGRAMMING",
+      "prompt": "本题目要求编写SQL语句，删除未担任班导师（提示：grade表）并且未安排课程（提示：information表）的教师记录。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.班级表：grade\n######  表结构\n![grade-1.png](~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png)\n######  表数据\n![grade-2.png](~/f9e60987-4722-423c-aa38-0e2d1eca476a.png)\n##### 2.教师表：teacher\n######  表结构\n![teacher-1.png](~/2bc0e800-33ee-4d46-8862-94665df10f29.png)\n######  表数据\n![teacher-2.png](~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png)\n##### 3.课程信息表：information\n######  表结构\n![information-1.png](~/5175cef4-10c9-4620-9798-5fa3e369b19d.png)\n######  表数据\n![information-2.png](~/b03e14b2-06ed-4bbe-9828-944d2afaebfa.png)",
+      "content": "本题目要求编写SQL语句，删除未担任班导师（提示：grade表）并且未安排课程（提示：information表）的教师记录。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.班级表：grade\n######  表结构\n![grade-1.png](~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png)\n######  表数据\n![grade-2.png](~/f9e60987-4722-423c-aa38-0e2d1eca476a.png)\n##### 2.教师表：teacher\n######  表结构\n![teacher-1.png](~/2bc0e800-33ee-4d46-8862-94665df10f29.png)\n######  表数据\n![teacher-2.png](~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png)\n##### 3.课程信息表：information\n######  表结构\n![information-1.png](~/5175cef4-10c9-4620-9798-5fa3e369b19d.png)\n######  表数据\n![information-2.png](~/b03e14b2-06ed-4bbe-9828-944d2afaebfa.png)",
+      "hasStatement": true,
+      "title": "90.删除未担任班导师并且未安排课程的教师记录",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png",
+          "markdownPath": "~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png",
+          "location": "content",
+          "index": 340
+        },
+        {
+          "url": "https://images.ptausercontent.com/f9e60987-4722-423c-aa38-0e2d1eca476a.png",
+          "markdownPath": "~/f9e60987-4722-423c-aa38-0e2d1eca476a.png",
+          "location": "content",
+          "index": 411
+        },
+        {
+          "url": "https://images.ptausercontent.com/2bc0e800-33ee-4d46-8862-94665df10f29.png",
+          "markdownPath": "~/2bc0e800-33ee-4d46-8862-94665df10f29.png",
+          "location": "content",
+          "index": 502
+        },
+        {
+          "url": "https://images.ptausercontent.com/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png",
+          "markdownPath": "~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png",
+          "location": "content",
+          "index": 575
+        },
+        {
+          "url": "https://images.ptausercontent.com/5175cef4-10c9-4620-9798-5fa3e369b19d.png",
+          "markdownPath": "~/5175cef4-10c9-4620-9798-5fa3e369b19d.png",
+          "location": "content",
+          "index": 674
+        },
+        {
+          "url": "https://images.ptausercontent.com/b03e14b2-06ed-4bbe-9828-944d2afaebfa.png",
+          "markdownPath": "~/b03e14b2-06ed-4bbe-9828-944d2afaebfa.png",
+          "location": "content",
+          "index": 751
+        },
+        {
+          "url": "https://images.ptausercontent.com/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png",
+          "markdownPath": "~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png",
+          "location": "description",
+          "index": 340
+        },
+        {
+          "url": "https://images.ptausercontent.com/f9e60987-4722-423c-aa38-0e2d1eca476a.png",
+          "markdownPath": "~/f9e60987-4722-423c-aa38-0e2d1eca476a.png",
+          "location": "description",
+          "index": 411
+        },
+        {
+          "url": "https://images.ptausercontent.com/2bc0e800-33ee-4d46-8862-94665df10f29.png",
+          "markdownPath": "~/2bc0e800-33ee-4d46-8862-94665df10f29.png",
+          "location": "description",
+          "index": 502
+        },
+        {
+          "url": "https://images.ptausercontent.com/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png",
+          "markdownPath": "~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png",
+          "location": "description",
+          "index": 575
+        },
+        {
+          "url": "https://images.ptausercontent.com/5175cef4-10c9-4620-9798-5fa3e369b19d.png",
+          "markdownPath": "~/5175cef4-10c9-4620-9798-5fa3e369b19d.png",
+          "location": "description",
+          "index": 674
+        },
+        {
+          "url": "https://images.ptausercontent.com/b03e14b2-06ed-4bbe-9828-944d2afaebfa.png",
+          "markdownPath": "~/b03e14b2-06ed-4bbe-9828-944d2afaebfa.png",
+          "location": "description",
+          "index": 751
+        }
+      ],
+      "score": 10,
+      "apiData": {
+        "id": "2121948189770153992",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "solutionVisible": false,
+          "sqlProgrammingProblemConfig": {
+            "createTableStatements": "CREATE TABLE `grade`  (\n  `GId` char(2),\n  `DId` char(2),\n  `TId` char(5),\n  `GName` char(20),\n  `GYear` int(11) \n);\nCREATE TABLE `information`  (\n  `IId` int(11),\n  `CId` char(4),\n  `TId` char(5),\n  `GId` char(2),\n  `IRoom` char(10),\n  `IWeek` int(11),\n  `ITimeseg` char(8),\n  `ITerm` char(12)\n);\nCREATE TABLE `teacher`  (\n  `TId` char(5),\n  `DId` char(2),\n  `TName` char(8),\n  `TSexy` char(2),\n  `TBdate` date,\n  `TField` char(50),\n  `TProf` char(10),\n  `TTele` char(16),\n  `TQq` char(12),\n  `TEmail` char(30),\n  `TMsn` char(30)\n);",
+            "cases": {
+              "test": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "timeLimit": 400,
+            "codeSizeLimit": 16,
+            "resultTableDefinition": "CREATE TABLE `teacher`  (\n  `TId` char(5),\n  `DId` char(2),\n  `TName` char(8),\n  `TSexy` char(2),\n  `TBdate` date,\n  `TField` char(50),\n  `TProf` char(10),\n  `TTele` char(16),\n  `TQq` char(12),\n  `TEmail` char(30),\n  `TMsn` char(30)\n);",
+            "dialect": "MYSQL",
+            "ignoreResultSetOrder": true,
+            "showDiff": false,
+            "sqlProblemType": "MODIFY",
+            "permissions": [
+              "SELECT",
+              "DELETE"
+            ]
+          },
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "90.删除未担任班导师并且未安排课程的教师记录",
+        "content": "本题目要求编写SQL语句，删除未担任班导师（提示：grade表）并且未安排课程（提示：information表）的教师记录。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.班级表：grade\n######  表结构\n![grade-1.png](~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png)\n######  表数据\n![grade-2.png](~/f9e60987-4722-423c-aa38-0e2d1eca476a.png)\n##### 2.教师表：teacher\n######  表结构\n![teacher-1.png](~/2bc0e800-33ee-4d46-8862-94665df10f29.png)\n######  表数据\n![teacher-2.png](~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png)\n##### 3.课程信息表：information\n######  表结构\n![information-1.png](~/5175cef4-10c9-4620-9798-5fa3e369b19d.png)\n######  表数据\n![information-2.png](~/b03e14b2-06ed-4bbe-9828-944d2afaebfa.png)\n\n",
+        "type": "SQL_PROGRAMMING",
+        "author": "宋光慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2121945932462850048",
+        "problemId": "1619598527485800448",
+        "description": "本题目要求编写SQL语句，删除未担任班导师（提示：grade表）并且未安排课程（提示：information表）的教师记录。\n#### 现有教务管理系统的关系描述如下：\n* 每个院系（部门）有多个班级和多名教师，每名教师各自开设有多门课程。\n* 每位教师管理多个班级（班主任），每个班级只能被一位老师管理。\n* 每名学生属于一个班级，可以选修多门课程。\n* 每门课程可被多位老师讲授，并且有些课程具有先导课程，每门课程的成绩由平时成绩、期中成绩、期末成绩组成，最终计算总评成绩。\n* 课程信息表供教师和学生查询，包含课程信息、任课教师、上课班级、上课教室、上课日期（周几）、上课时间（第几节课）、上课学期学年等信息。\n\n##### 1.班级表：grade\n######  表结构\n![grade-1.png](~/dc6c85ff-e918-48c9-9031-cea2ad25ea1e.png)\n######  表数据\n![grade-2.png](~/f9e60987-4722-423c-aa38-0e2d1eca476a.png)\n##### 2.教师表：teacher\n######  表结构\n![teacher-1.png](~/2bc0e800-33ee-4d46-8862-94665df10f29.png)\n######  表数据\n![teacher-2.png](~/90a97cff-6ab9-447c-8f6f-7fb91b1594b0.png)\n##### 3.课程信息表：information\n######  表结构\n![information-1.png](~/5175cef4-10c9-4620-9798-5fa3e369b19d.png)\n######  表数据\n![information-2.png](~/b03e14b2-06ed-4bbe-9828-944d2afaebfa.png)\n\n",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false,
+        "number": 10,
+        "examLabel": "10-10"
+      }
+    }
+  ]
+}

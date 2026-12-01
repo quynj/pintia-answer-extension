@@ -1,0 +1,60 @@
+{
+  "title": "26秋-前端技术-扩展案例",
+  "problemSetName": "26秋-前端技术-扩展案例",
+  "problemSetId": "2113092839226273792",
+  "examId": "2113101119433183232",
+  "source": "https://pintia.cn/problem-sets/2113092839226273792",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:45.441Z",
+  "summaries": {
+    "SUBJECTIVE": {
+      "total": 1,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2113092949221875712",
+      "number": 1,
+      "type": "SUBJECTIVE",
+      "prompt": "一、作业内容 \n\n本作业为网页制作编程题。请根据下方网页效果图，综合运用项目2「旅行游记」页面制作（HTML文档基本格式、页面格式化标签、文本格式化标签、图像标签与路径）、项目3「网上花店」专题页制作（CSS样式规则、CSS引入方式、基础选择器、字体样式属性、文本外观属性）、项目4「爱家居」企业网站首页制作的任务4-1认识盒子模型、任务4-2盒子模型基础属性、任务4-3盒子模型新增属性所学知识，编写代码实现「旅居花语」页面（旅行手记与花店专题页）。 \n\n网页效果图：[ljhy.zip](~/d5c75ab3-3dba-4642-98d4-66d4339353fe.zip \"ljhy.zip\")\n\n页面结构（共5个模块）\r\n①头部banner\t项目3 id选择器、背景综合设置；项目4-2背景\t主标题+副标语，大背景图\r\n②导航栏\t项目4-3圆角；项目3类选择器\t4个导航项横向排列，当前项高亮\r\n③游记模块\t项目2全部（标题/段落/换行/水平线/strong/em/del/ins/img）；项目3-2文本外观属性\t两篇游记：标题+段落图文混排+配图\r\n④花语图鉴\t项目4-1盒子模型、项目4-3圆角/阴影\t3个商品卡片横向排列（红玫瑰/向日葵/粉玫瑰）\r\n⑤页脚\t项目4-2背景平铺、项目4-3透明度；项目2-2特殊字符\t版权信息两行文字\n\n注意事项：\r\n（1）本作业须使用外部样式表（css/style.css，用link标签引入），遵循结构与表现分离原则；HTML中不得用style属性设置本表所列样式。\r\n（2）图片素材从作业附件《旅居花语-素材.zip》中获取，共8张：banner.jpg、footer.jpg、sunset.jpg、mountain.jpg、flower1.jpg、flower2.jpg、flower3.jpg。素材须放在images文件夹中，不得更改文件名与放置位置（页面才能正常显示）。\r\n（3）代码须书写规范：类名使用小写英文字符、CSS注释使用/\\*\\*/、HTML注释使用<!---->，选择器优先使用类选择器与id选择器。<br>\n\n二、提交方式\r\nPTA平台提交：\r\n（1）在答题框中截屏效果图，即用浏览器打开index.html后页面的完整显示效果截图（须完整包含5个模块，能看清导航高亮、卡片圆角阴影、页脚平铺背景等效果）；\r\n（2）在附件中提交zip压缩包，压缩包内需包含三个内容：index.html（网页文件）、css文件夹（内含style.css）、images文件夹（内含全部8张素材图）。\n\n素材：[images.zip](~/faeed491-1405-4087-8bda-798c26da99ce.zip \"images.zip\")",
+      "content": "一、作业内容 \n\n本作业为网页制作编程题。请根据下方网页效果图，综合运用项目2「旅行游记」页面制作（HTML文档基本格式、页面格式化标签、文本格式化标签、图像标签与路径）、项目3「网上花店」专题页制作（CSS样式规则、CSS引入方式、基础选择器、字体样式属性、文本外观属性）、项目4「爱家居」企业网站首页制作的任务4-1认识盒子模型、任务4-2盒子模型基础属性、任务4-3盒子模型新增属性所学知识，编写代码实现「旅居花语」页面（旅行手记与花店专题页）。 \n\n网页效果图：[ljhy.zip](~/d5c75ab3-3dba-4642-98d4-66d4339353fe.zip \"ljhy.zip\")\n\n页面结构（共5个模块）\r\n①头部banner\t项目3 id选择器、背景综合设置；项目4-2背景\t主标题+副标语，大背景图\r\n②导航栏\t项目4-3圆角；项目3类选择器\t4个导航项横向排列，当前项高亮\r\n③游记模块\t项目2全部（标题/段落/换行/水平线/strong/em/del/ins/img）；项目3-2文本外观属性\t两篇游记：标题+段落图文混排+配图\r\n④花语图鉴\t项目4-1盒子模型、项目4-3圆角/阴影\t3个商品卡片横向排列（红玫瑰/向日葵/粉玫瑰）\r\n⑤页脚\t项目4-2背景平铺、项目4-3透明度；项目2-2特殊字符\t版权信息两行文字\n\n注意事项：\r\n（1）本作业须使用外部样式表（css/style.css，用link标签引入），遵循结构与表现分离原则；HTML中不得用style属性设置本表所列样式。\r\n（2）图片素材从作业附件《旅居花语-素材.zip》中获取，共8张：banner.jpg、footer.jpg、sunset.jpg、mountain.jpg、flower1.jpg、flower2.jpg、flower3.jpg。素材须放在images文件夹中，不得更改文件名与放置位置（页面才能正常显示）。\r\n（3）代码须书写规范：类名使用小写英文字符、CSS注释使用/\\*\\*/、HTML注释使用<!---->，选择器优先使用类选择器与id选择器。<br>\n\n二、提交方式\r\nPTA平台提交：\r\n（1）在答题框中截屏效果图，即用浏览器打开index.html后页面的完整显示效果截图（须完整包含5个模块，能看清导航高亮、卡片圆角阴影、页脚平铺背景等效果）；\r\n（2）在附件中提交zip压缩包，压缩包内需包含三个内容：index.html（网页文件）、css文件夹（内含style.css）、images文件夹（内含全部8张素材图）。\n\n素材：[images.zip](~/faeed491-1405-4087-8bda-798c26da99ce.zip \"images.zip\")",
+      "hasStatement": true,
+      "title": "chapter02-04扩展实验",
+      "options": [],
+      "images": [],
+      "score": 100,
+      "apiData": {
+        "id": "2113092949221875712",
+        "label": "",
+        "score": 100,
+        "problemConfig": {
+          "subjectiveProblemConfig": {
+            "allowFileUpload": true
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter02-04扩展实验",
+        "content": "这是一个主观题模板。请在这里写题目描述。",
+        "type": "SUBJECTIVE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2113092839226273792",
+        "problemId": "2113092626323394560",
+        "description": "一、作业内容 \n\n本作业为网页制作编程题。请根据下方网页效果图，综合运用项目2「旅行游记」页面制作（HTML文档基本格式、页面格式化标签、文本格式化标签、图像标签与路径）、项目3「网上花店」专题页制作（CSS样式规则、CSS引入方式、基础选择器、字体样式属性、文本外观属性）、项目4「爱家居」企业网站首页制作的任务4-1认识盒子模型、任务4-2盒子模型基础属性、任务4-3盒子模型新增属性所学知识，编写代码实现「旅居花语」页面（旅行手记与花店专题页）。 \n\n网页效果图：[ljhy.zip](~/d5c75ab3-3dba-4642-98d4-66d4339353fe.zip \"ljhy.zip\")\n\n页面结构（共5个模块）\r\n①头部banner\t项目3 id选择器、背景综合设置；项目4-2背景\t主标题+副标语，大背景图\r\n②导航栏\t项目4-3圆角；项目3类选择器\t4个导航项横向排列，当前项高亮\r\n③游记模块\t项目2全部（标题/段落/换行/水平线/strong/em/del/ins/img）；项目3-2文本外观属性\t两篇游记：标题+段落图文混排+配图\r\n④花语图鉴\t项目4-1盒子模型、项目4-3圆角/阴影\t3个商品卡片横向排列（红玫瑰/向日葵/粉玫瑰）\r\n⑤页脚\t项目4-2背景平铺、项目4-3透明度；项目2-2特殊字符\t版权信息两行文字\n\n注意事项：\r\n（1）本作业须使用外部样式表（css/style.css，用link标签引入），遵循结构与表现分离原则；HTML中不得用style属性设置本表所列样式。\r\n（2）图片素材从作业附件《旅居花语-素材.zip》中获取，共8张：banner.jpg、footer.jpg、sunset.jpg、mountain.jpg、flower1.jpg、flower2.jpg、flower3.jpg。素材须放在images文件夹中，不得更改文件名与放置位置（页面才能正常显示）。\r\n（3）代码须书写规范：类名使用小写英文字符、CSS注释使用/\\*\\*/、HTML注释使用<!---->，选择器优先使用类选择器与id选择器。<br>\n\n二、提交方式\r\nPTA平台提交：\r\n（1）在答题框中截屏效果图，即用浏览器打开index.html后页面的完整显示效果截图（须完整包含5个模块，能看清导航高亮、卡片圆角阴影、页脚平铺背景等效果）；\r\n（2）在附件中提交zip压缩包，压缩包内需包含三个内容：index.html（网页文件）、css文件夹（内含style.css）、images文件夹（内含全部8张素材图）。\n\n素材：[images.zip](~/faeed491-1405-4087-8bda-798c26da99ce.zip \"images.zip\")",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false,
+        "number": 1,
+        "examLabel": "8-1"
+      }
+    }
+  ]
+}

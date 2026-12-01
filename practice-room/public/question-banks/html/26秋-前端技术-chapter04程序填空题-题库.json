@@ -1,0 +1,359 @@
+{
+  "title": "26秋-前端技术-chapter04程序填空题",
+  "problemSetName": "26秋-前端技术-chapter04程序填空题",
+  "problemSetId": "2120706273601363968",
+  "examId": "2123240264497815552",
+  "source": "https://pintia.cn/problem-sets/2120706273601363968",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:40.712Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK_FOR_PROGRAMMING": {
+      "total": 2,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2120706273618141184",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“爱家居”热门推荐模块的HTML与配套CSS。要求：①容器id为news，宽1200px、高455px、水平居中、清除浮动；②3个卡片class为news_con，左浮动横排三栏、间距70px；③标题h2 class为one，粗体16px、下方1px分隔线；④说明p class为two，浅灰#bbb、12px；⑤阴影条class为shadow，用背景图。<br>页面效果图为： ![chapter04-rendering3.png](~/7971836d-794b-46f9-86b3-e1ef1dae0a4e.png \"chapter04-rendering3.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <style> /* 模块的宽度、模块水平居中、清除浮动带来的影响 */ #news {width: ;height: 455px;margin: 18px ;padding-top: 120px; background: url(images/dongtai.jpg) center top no-repeat;: hidden;} /* 让三栏卡片向左浮动实现横向排列、卡片之间的间距控制 */ .news_con { : ;margin-left: 70px;} /* 让标题文字加粗、下框线样式控制 */ .news_con .one {width: 284px;height: 50px;line-height: 50px;: bold;font-size: 16px;: 1px solid #ddd;} /* 说明文字的颜色设置 */ .news_con .two {width: 284px;height: 70px;line-height: 20px;font-size: 12px;color: ;} .news_con .shadow { width: 294px;height: 5px;background: url(images/yinying.jpg) no-repeat;} </style> <body> <!-- 模块容器的id名、 卡片标题的类名--> <div id=\"\"> <div class=\"news_con\">![](<images/news1.jpg>) <h2 class=\"\">温馨家居</h2><p class=\"two\">家是心灵的避风港，我们精心挑选每一种材质。</p><p class=\"shadow\"></p> </div> <!-- 此处省略“惬意木居”和“闲暇时光”相关代码 --> </div> </body> ``` <br> 填空位置：________、________、________、________",
+      "content": "下面是“爱家居”热门推荐模块的HTML与配套CSS。要求：①容器id为news，宽1200px、高455px、水平居中、清除浮动；②3个卡片class为news_con，左浮动横排三栏、间距70px；③标题h2 class为one，粗体16px、下方1px分隔线；④说明p class为two，浅灰#bbb、12px；⑤阴影条class为shadow，用背景图。<br>页面效果图为：\n\n![chapter04-rendering3.png](~/7971836d-794b-46f9-86b3-e1ef1dae0a4e.png \"chapter04-rendering3.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n     /* 模块的宽度、模块水平居中、清除浮动带来的影响 */\n    #news {width: ;height: 455px;margin: 18px ;padding-top: 120px;\n        background: url(images/dongtai.jpg) center top no-repeat;: hidden;}\n    /* 让三栏卡片向左浮动实现横向排列、卡片之间的间距控制 */ \n    .news_con { : ;margin-left: 70px;}\n    /* 让标题文字加粗、下框线样式控制 */\n    .news_con .one {width: 284px;height: 50px;line-height: 50px;: bold;font-size: 16px;: 1px solid #ddd;}\n    /* 说明文字的颜色设置 */\n    .news_con .two {width: 284px;height: 70px;line-height: 20px;font-size: 12px;color: ;}\n    .news_con .shadow { width: 294px;height: 5px;background: url(images/yinying.jpg) no-repeat;}\n</style>\n\n<body>\n<!-- 模块容器的id名、 卡片标题的类名-->\n<div id=\"\">\n    <div class=\"news_con\">![](<images/news1.jpg>)\n        <h2 class=\"\">温馨家居</h2><p class=\"two\">家是心灵的避风港，我们精心挑选每一种材质。</p><p class=\"shadow\"></p>\n    </div>\n    <!-- 此处省略“惬意木居”和“闲暇时光”相关代码 -->\n</div>\n</body>\n```\n\n<br>\n\n填空位置：________、________、________、________",
+      "title": "chapter04程序填空题3-爱家居——热门推荐模块（10空)",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/7971836d-794b-46f9-86b3-e1ef1dae0a4e.png",
+          "markdownPath": "~/7971836d-794b-46f9-86b3-e1ef1dae0a4e.png",
+          "location": "description",
+          "index": 194
+        },
+        {
+          "url": "https://pintia.cn/images/news1.jpg",
+          "markdownPath": "images/news1.jpg",
+          "location": "description",
+          "index": 1040
+        }
+      ],
+      "score": 50,
+      "apiData": {
+        "id": "2120706273618141184",
+        "label": "",
+        "score": 50,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 13,
+            "scores": [
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5,
+              5
+            ],
+            "cases": {
+              "chapter04_3": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 419,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 447,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 533,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 597,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 599,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 710,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 733,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 859,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1011,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1088,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter04程序填空题3-爱家居——热门推荐模块（10空)",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120706273601363968",
+        "problemId": "2118682056377552896",
+        "description": "下面是“爱家居”热门推荐模块的HTML与配套CSS。要求：①容器id为news，宽1200px、高455px、水平居中、清除浮动；②3个卡片class为news_con，左浮动横排三栏、间距70px；③标题h2 class为one，粗体16px、下方1px分隔线；④说明p class为two，浅灰#bbb、12px；⑤阴影条class为shadow，用背景图。<br>页面效果图为：\n\n![chapter04-rendering3.png](~/7971836d-794b-46f9-86b3-e1ef1dae0a4e.png \"chapter04-rendering3.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n     /* 模块的宽度、模块水平居中、清除浮动带来的影响 */\n    #news {width: ;height: 455px;margin: 18px ;padding-top: 120px;\n        background: url(images/dongtai.jpg) center top no-repeat;: hidden;}\n    /* 让三栏卡片向左浮动实现横向排列、卡片之间的间距控制 */ \n    .news_con { : ;margin-left: 70px;}\n    /* 让标题文字加粗、下框线样式控制 */\n    .news_con .one {width: 284px;height: 50px;line-height: 50px;: bold;font-size: 16px;: 1px solid #ddd;}\n    /* 说明文字的颜色设置 */\n    .news_con .two {width: 284px;height: 70px;line-height: 20px;font-size: 12px;color: ;}\n    .news_con .shadow { width: 294px;height: 5px;background: url(images/yinying.jpg) no-repeat;}\n</style>\n\n<body>\n<!-- 模块容器的id名、 卡片标题的类名-->\n<div id=\"\">\n    <div class=\"news_con\"><img src=\"images/news1.jpg\">\n        <h2 class=\"\">温馨家居</h2><p class=\"two\">家是心灵的避风港，我们精心挑选每一种材质。</p><p class=\"shadow\"></p>\n    </div>\n    <!-- 此处省略“惬意木居”和“闲暇时光”相关代码 -->\n</div>\n</body>\n```\n\n<br>",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2120706273618141185",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是\"爱家居\"导航模块的HTML与配套CSS。要求：①导航容器class为nav，5个导航项用span承载，最后一项\"输入商品名称\"class为search；②CSS中.nav宽850px、居中、overflow隐藏；③span文字颜色#685649、左右内边距30px；④.search靠右浮动、宽200px、高30px、圆角。\\ 图片效果图为： ![chapter04-rendering2.png](~/88fcbe14-1afd-476b-9668-d964722be650.png \"chapter04-rendering2.png\")\\ 答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <style> /* 导航宽度、居中、清除浮动 */ .nav { : 850px; height: 50px; :0 auto; padding-top: 20px; : ;border: 1px solid #ccc; } /* 文字内边距 */ .nav span {color: #685649;font-size: 16px;padding: 0 ; } /* 搜索框靠右浮动、高度、圆角 */ .nav .search {: ;width: 200px;height: ;: 100px;border: 1px solid black; background: #fff url(images/f.png) no-repeat 10px center;} </style> <body> <!-- 导航容器 --> < class=\"nav\"> <span class=\"margin_more\">网站首页</span> <span>床和床垫</span> <span>卧室纺织品</span> <span>灯具照明</span> <!--搜索框--> <span class=\"\"></span> </div> </body> ``` <br> 填空位置：________、________、________、________、________、________、________、________、________、________、________",
+      "content": "下面是\"爱家居\"导航模块的HTML与配套CSS。要求：①导航容器class为nav，5个导航项用span承载，最后一项\"输入商品名称\"class为search；②CSS中.nav宽850px、居中、overflow隐藏；③span文字颜色#685649、左右内边距30px；④.search靠右浮动、宽200px、高30px、圆角。\\\n图片效果图为：\n\n![chapter04-rendering2.png](~/88fcbe14-1afd-476b-9668-d964722be650.png \"chapter04-rendering2.png\")\\\n答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n    /* 导航宽度、居中、清除浮动 */\n   .nav { : 850px; height: 50px; :0 auto; padding-top: 20px; : ;border: 1px solid #ccc; }\n    /* 文字内边距 */\n     .nav span {color: #685649;font-size: 16px;padding: 0 ; }\n/* 搜索框靠右浮动、高度、圆角 */\n     .nav .search  {: ;width: 200px;height: ;: 100px;border: 1px solid black;\n     background: #fff url(images/f.png) no-repeat 10px center;}\n    </style>\n\n<body>\n    <!-- 导航容器 -->\n    < class=\"nav\">\n        <span class=\"margin_more\">网站首页</span>\n        <span>床和床垫</span>\n        <span>卧室纺织品</span>\n        <span>灯具照明</span>\n        <!--搜索框-->        \n        <span class=\"\"></span>\n    </div>\n</body>\n```\n\n<br>\n\n填空位置：________、________、________、________、________、________、________、________、________、________、________",
+      "title": "chapter04程序填空题2-爱家居——综合：导航结构 + 浮动布局（12空）",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/88fcbe14-1afd-476b-9668-d964722be650.png",
+          "markdownPath": "~/88fcbe14-1afd-476b-9668-d964722be650.png",
+          "location": "description",
+          "index": 177
+        }
+      ],
+      "score": 50,
+      "apiData": {
+        "id": "2120706273618141185",
+        "label": "",
+        "score": 50,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 13,
+            "scores": [
+              5,
+              5,
+              5,
+              5,
+              2,
+              5,
+              5,
+              3,
+              5,
+              2,
+              5,
+              3
+            ],
+            "cases": {
+              "chanpter04_2": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 385,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 408,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 436,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 438,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 539,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 583,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 585,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 607,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 608,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 749,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 936,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 938,
+                "multipleLine": false,
+                "length": 12,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter04程序填空题2-爱家居——综合：导航结构 + 浮动布局（12空）",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2120706273601363968",
+        "problemId": "2116449811675627520",
+        "description": "下面是\"爱家居\"导航模块的HTML与配套CSS。要求：①导航容器class为nav，5个导航项用span承载，最后一项\"输入商品名称\"class为search；②CSS中.nav宽850px、居中、overflow隐藏；③span文字颜色#685649、左右内边距30px；④.search靠右浮动、宽200px、高30px、圆角。\\\n图片效果图为：\n\n![chapter04-rendering2.png](~/88fcbe14-1afd-476b-9668-d964722be650.png \"chapter04-rendering2.png\")\\\n答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n    /* 导航宽度、居中、清除浮动 */\n   .nav { : 850px; height: 50px; :0 auto; padding-top: 20px; : ;border: 1px solid #ccc; }\n    /* 文字内边距 */\n     .nav span {color: #685649;font-size: 16px;padding: 0 ; }\n/* 搜索框靠右浮动、高度、圆角 */\n     .nav .search  {: ;width: 200px;height: ;: 100px;border: 1px solid black;\n     background: #fff url(images/f.png) no-repeat 10px center;}\n    </style>\n\n<body>\n    <!-- 导航容器 -->\n    < class=\"nav\">\n        <span class=\"margin_more\">网站首页</span>\n        <span>床和床垫</span>\n        <span>卧室纺织品</span>\n        <span>灯具照明</span>\n        <!--搜索框-->        \n        <span class=\"\"></span>\n    </div>\n</body>\n```\n\n<br>",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

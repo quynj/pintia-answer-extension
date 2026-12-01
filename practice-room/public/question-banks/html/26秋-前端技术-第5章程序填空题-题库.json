@@ -1,0 +1,509 @@
+{
+  "title": "26秋-前端技术-第5章程序填空题",
+  "problemSetName": "26秋-前端技术-第5章程序填空题",
+  "problemSetId": "2119080236219047936",
+  "examId": "2125778248639754240",
+  "source": "https://pintia.cn/problem-sets/2119080236219047936",
+  "extraction": "api",
+  "exportedAt": "2026-12-01T07:20:41.853Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK_FOR_PROGRAMMING": {
+      "total": 3,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2119080236256796672",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“博学谷”导航模块的HTML与配套CSS。要求：①导航用无序列表ul承载，class为nav，第一个li放Logo图，其余6个li各嵌套一个a超链接；②.nav宽980px、水平居中；③li左浮动让导航项横排；④a标签设宽119px、高91px、文字居中；⑤鼠标悬停a:hover时显示背景图xuanfu.png。 页面效果图： ![edcation1.png](~/9b0edaf7-bf29-4e98-ba02-ecc06b988584.png \"edcation1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <style> /* 无列表符号、背景图沿x轴方向平铺 */ .nav {: none; width: 980px;margin: 0 auto; height: 128px;background: url(images/head_bg.png) ;} /* 向左浮动 */ li {: left;} /* a元素转化为行内块元素、行高属性值为70px、文字水平居中 */ li a { text-decoration: none;: inline-block;height: 91px;width: 119px; : ;: 70px;color: #fff;} /* 鼠标指针经过、悬停时超链接的状态 */ li a: {background: url(images/xuanfu.png) center center;} </style> <body> <!-- ul类名 --> <ul class=\"\"> <li class=\"logo\">![](<images/logo.png>)</li><li><a href=\"#\">首页</a></li> <li><a href=\"#\">学校介绍</a></li><li><a href=\"#\">课程设置</a></li> <li><a href=\"#\"></a></li><li><a href=\"#\">招生问答</a></li> <li><a href=\"#\">教学活动</a></li> </ul> </body> ``` <br> 填空位置：________、________、________、________、________、________、________、________、________",
+      "content": "下面是“博学谷”导航模块的HTML与配套CSS。要求：①导航用无序列表ul承载，class为nav，第一个li放Logo图，其余6个li各嵌套一个a超链接；②.nav宽980px、水平居中；③li左浮动让导航项横排；④a标签设宽119px、高91px、文字居中；⑤鼠标悬停a:hover时显示背景图xuanfu.png。\n\n页面效果图：\n\n![edcation1.png](~/9b0edaf7-bf29-4e98-ba02-ecc06b988584.png \"edcation1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n/* 无列表符号、背景图沿x轴方向平铺 */\n    .nav {: none; width: 980px;margin: 0 auto;\n        height: 128px;background: url(images/head_bg.png) ;}\n    /* 向左浮动 */\n    li {: left;}\n    /* a元素转化为行内块元素、行高属性值为70px、文字水平居中 */\n    li a { text-decoration: none;: inline-block;height: 91px;width: 119px;\n        : ;: 70px;color: #fff;}\n    /* 鼠标指针经过、悬停时超链接的状态 */\n    li a: {background: url(images/xuanfu.png) center center;}\n</style>\n\n<body>\n    <!-- ul类名 -->\n    <ul class=\"\">\n        <li class=\"logo\">![](<images/logo.png>)</li><li><a href=\"#\">首页</a></li>\n        <li><a href=\"#\">学校介绍</a></li><li><a href=\"#\">课程设置</a></li>\n        <li><a href=\"#\"></a></li><li><a href=\"#\">招生问答</a></li>\n        <li><a href=\"#\">教学活动</a></li>\n    </ul>\n</body>\n```\n\n<br>\n\n填空位置：________、________、________、________、________、________、________、________、________",
+      "title": "chapter05程序填空题1-博学谷——导航模块（10空)",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/9b0edaf7-bf29-4e98-ba02-ecc06b988584.png",
+          "markdownPath": "~/9b0edaf7-bf29-4e98-ba02-ecc06b988584.png",
+          "location": "description",
+          "index": 170
+        },
+        {
+          "url": "https://pintia.cn/images/logo.png",
+          "markdownPath": "images/logo.png",
+          "location": "description",
+          "index": 798
+        }
+      ],
+      "score": 40,
+      "apiData": {
+        "id": "2119080236256796672",
+        "label": "",
+        "score": 40,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 11,
+            "scores": [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "cases": {
+              "chapter05_1": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 354,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 449,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 475,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 557,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 607,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 609,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 610,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 667,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 770,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 949,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter05程序填空题1-博学谷——导航模块（10空)",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119080236219047936",
+        "problemId": "2118964707911135232",
+        "description": "下面是“博学谷”导航模块的HTML与配套CSS。要求：①导航用无序列表ul承载，class为nav，第一个li放Logo图，其余6个li各嵌套一个a超链接；②.nav宽980px、水平居中；③li左浮动让导航项横排；④a标签设宽119px、高91px、文字居中；⑤鼠标悬停a:hover时显示背景图xuanfu.png。\n\n页面效果图：\n\n![edcation1.png](~/9b0edaf7-bf29-4e98-ba02-ecc06b988584.png \"edcation1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n/* 无列表符号、背景图沿x轴方向平铺 */\n    .nav {: none; width: 980px;margin: 0 auto;\n        height: 128px;background: url(images/head_bg.png) ;}\n    /* 向左浮动 */\n    li {: left;}\n    /* a元素转化为行内块元素、行高属性值为70px、文字水平居中 */\n    li a { text-decoration: none;: inline-block;height: 91px;width: 119px;\n        : ;: 70px;color: #fff;}\n    /* 鼠标指针经过、悬停时超链接的状态 */\n    li a: {background: url(images/xuanfu.png) center center;}\n</style>\n\n<body>\n    <!-- ul类名 -->\n    <ul class=\"\">\n        <li class=\"logo\"><img src=\"images/logo.png\"></li><li><a href=\"#\">首页</a></li>\n        <li><a href=\"#\">学校介绍</a></li><li><a href=\"#\">课程设置</a></li>\n        <li><a href=\"#\"></a></li><li><a href=\"#\">招生问答</a></li>\n        <li><a href=\"#\">教学活动</a></li>\n    </ul>\n</body>\n```\n\n<br>",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119080236256796673",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“博学谷”首页【课程分类模块】的完整HTML与CSS。要求：①外层.style_bg宽908px白底，内层.style宽892px；②3个dl搭出左中右三栏，dl左浮动、间距4px；③每个dl内dt放配图（背景图）、dd放a超链接文字，dt/dd均左浮动；④分类项a背景浅灰#f2f2f2、文字居中；⑤悬停分类项时背景变浅橙色#eab36b。 页面效果图： ![edcation2.png](~/62827cfb-0fbc-43f8-a6ed-1034d9447d37.png \"edcation2.png\")<br>答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <style> * { margin: 0; padding: 0; list-style: none; } .style_bg { width: 908px; background: #fff; padding: 10px 36px 5px; } .style { width: 892px; } /* 分类块之间的间距 */ .style dl { width: 279px; height: 313px; float: left; margin-left: ; } .style .third { width: 322px; } /* 让配图与文字并排的浮动 */ .style dt, .style dd { : left; } /* 让背景图不平铺 */ .style .left1 { height: 169px; : (images/pic01.jpg) ;width:162px;margin-bottom:8px; } /* 让文字垂直居中 */ .style .left2 { height: 169px; : 169px; width: 117px;margin-bottom: 8px; } /* 第2个和第3个分类图样式省略 */ /* a元素类型转换为块元素 */ .style a { : ; background: #f2f2f2; text-align: center; color: #333; } /* 悬停时的链接伪类名、悬停背景色 */ .style a: { background: ; } </style> <body> <div class=\"style_bg\"><div class=\"style\"> <dl> <dt class=\"left1\"></dt><dd class=\"left2\"><a href=\"#\">应届毕业生</a></dd> <dt class=\"left3\"></dt><dd class=\"left4\"><a href=\"#\">零基础职场人</a></dd> </dl> <!-- 第2个和第3个dl省略 --> </div></div> </body> ``` <br> 填空位置：________、________、________、________、________、________、________",
+      "content": "下面是“博学谷”首页【课程分类模块】的完整HTML与CSS。要求：①外层.style_bg宽908px白底，内层.style宽892px；②3个dl搭出左中右三栏，dl左浮动、间距4px；③每个dl内dt放配图（背景图）、dd放a超链接文字，dt/dd均左浮动；④分类项a背景浅灰#f2f2f2、文字居中；⑤悬停分类项时背景变浅橙色#eab36b。\n\n页面效果图：\n\n![edcation2.png](~/62827cfb-0fbc-43f8-a6ed-1034d9447d37.png \"edcation2.png\")<br>答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n* { margin: 0; padding: 0; list-style: none; }\n.style_bg { width: 908px; background: #fff; padding: 10px 36px 5px; }\n.style { width: 892px; }\n/* 分类块之间的间距 */\n.style dl { width: 279px; height: 313px; float: left; margin-left: ; }\n.style .third { width: 322px; }\n/* 让配图与文字并排的浮动 */\n.style dt, .style dd { : left; }\n/* 让背景图不平铺 */\n.style .left1 { height: 169px; : (images/pic01.jpg) \n;width:162px;margin-bottom:8px; }\n/* 让文字垂直居中 */\n.style .left2 { height: 169px; : 169px; width: 117px;margin-bottom: 8px; }\n/* 第2个和第3个分类图样式省略 */\n/* a元素类型转换为块元素 */\n.style a { : ; background: #f2f2f2; text-align: center; color: #333; }\n/* 悬停时的链接伪类名、悬停背景色 */\n.style a: { background: ; }\n</style>\n\n<body>\n<div class=\"style_bg\"><div class=\"style\">\n<dl>\n<dt class=\"left1\"></dt><dd class=\"left2\"><a href=\"#\">应届毕业生</a></dd>\n<dt class=\"left3\"></dt><dd class=\"left4\"><a href=\"#\">零基础职场人</a></dd>\n</dl>\n<!-- 第2个和第3个dl省略 -->\n</div></div>\n</body>\n```\n\n<br>\n\n填空位置：________、________、________、________、________、________、________",
+      "title": "chapter05程序填空题2-博学谷——课程分类模块（10空)",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/62827cfb-0fbc-43f8-a6ed-1034d9447d37.png",
+          "markdownPath": "~/62827cfb-0fbc-43f8-a6ed-1034d9447d37.png",
+          "location": "description",
+          "index": 184
+        }
+      ],
+      "score": 30,
+      "apiData": {
+        "id": "2119080236256796673",
+        "label": "",
+        "score": 30,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 11,
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "cases": {
+              "chapter05_2": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 563,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 640,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 695,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 697,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 716,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 796,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 890,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 892,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 981,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 996,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter05程序填空题2-博学谷——课程分类模块（10空)",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119080236219047936",
+        "problemId": "2119057112933015552",
+        "description": "下面是“博学谷”首页【课程分类模块】的完整HTML与CSS。要求：①外层.style_bg宽908px白底，内层.style宽892px；②3个dl搭出左中右三栏，dl左浮动、间距4px；③每个dl内dt放配图（背景图）、dd放a超链接文字，dt/dd均左浮动；④分类项a背景浅灰#f2f2f2、文字居中；⑤悬停分类项时背景变浅橙色#eab36b。\n\n页面效果图：\n\n![edcation2.png](~/62827cfb-0fbc-43f8-a6ed-1034d9447d37.png \"edcation2.png\")<br>答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n* { margin: 0; padding: 0; list-style: none; }\n.style_bg { width: 908px; background: #fff; padding: 10px 36px 5px; }\n.style { width: 892px; }\n/* 分类块之间的间距 */\n.style dl { width: 279px; height: 313px; float: left; margin-left: ; }\n.style .third { width: 322px; }\n/* 让配图与文字并排的浮动 */\n.style dt, .style dd { : left; }\n/* 让背景图不平铺 */\n.style .left1 { height: 169px; : (images/pic01.jpg) \n;width:162px;margin-bottom:8px; }\n/* 让文字垂直居中 */\n.style .left2 { height: 169px; : 169px; width: 117px;margin-bottom: 8px; }\n/* 第2个和第3个分类图样式省略 */\n/* a元素类型转换为块元素 */\n.style a { : ; background: #f2f2f2; text-align: center; color: #333; }\n/* 悬停时的链接伪类名、悬停背景色 */\n.style a: { background: ; }\n</style>\n\n<body>\n<div class=\"style_bg\"><div class=\"style\">\n<dl>\n<dt class=\"left1\"></dt><dd class=\"left2\"><a href=\"#\">应届毕业生</a></dd>\n<dt class=\"left3\"></dt><dd class=\"left4\"><a href=\"#\">零基础职场人</a></dd>\n</dl>\n<!-- 第2个和第3个dl省略 -->\n</div></div>\n</body>\n```\n\n<br>",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2119080236256796674",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“博学谷”首页【页面建设准备】阶段的完整HTML与CSS（整页骨架+全局样式）。要求：①重置样式\\*清掉所有元素默认margin/padding/list-style；②body设字体微软雅黑、字号14px、背景#fff9ed；③链接公共样式a:link,a:visited去下划线、白字16px；④导航/版权模块通栏width:100%，主体模块版心980px居中；⑤整页三大模块header/content/footer。 页面效果图： ![edcation3.png](~/820424b7-3b89-44ad-bc87-23b0ba45c26d.png \"edcation3.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。<br> 样例程序： ```c++ <style> /* 匹配所有元素的通配符选择器、无列表符号 */ { margin: 0; padding: 0; : none; } /* 字体的属性名、全局字号 */ body { background: #fff9ed; : \"微软雅黑\"; font-size: ; } /* 去掉下划线 、链接文字颜色*/ a:link, a:visited { : none; : #fff; font-size: 16px; } /* 导航模块通栏宽度 */ #header { width: ; height: 128px; background: url(images/head_bg.png) repeat-x; border-bottom: 3px solid #d5d5d5; } /* 主体模块版心宽度、主体模块水平居中 */ #content { width: ; : 0 auto; } #footer { width: 100%; height: 103px; background: #020202; color: #fff; line-height: 26px; text-align: center; padding-top: 50px; margin-top: 65px; } </style> <body> <div =\"header\"> <ul class=\"nav\"><li class=\"logo\">![](<images/logo.png>)</li></ul> </div> <div id=\"content\"></div> <div id=\"footer\"><p>版权所有 博学谷</p></div> </body> ``` <br> 填空位置：________、________、________、________、________、________、________、________、________",
+      "content": "下面是“博学谷”首页【页面建设准备】阶段的完整HTML与CSS（整页骨架+全局样式）。要求：①重置样式\\*清掉所有元素默认margin/padding/list-style；②body设字体微软雅黑、字号14px、背景#fff9ed；③链接公共样式a:link,a:visited去下划线、白字16px；④导航/版权模块通栏width:100%，主体模块版心980px居中；⑤整页三大模块header/content/footer。\n\n页面效果图：\n\n![edcation3.png](~/820424b7-3b89-44ad-bc87-23b0ba45c26d.png \"edcation3.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。<br>\n\n样例程序：\n\n```c++\n<style>\n    /* 匹配所有元素的通配符选择器、无列表符号 */\n     { margin: 0; padding: 0; : none; }\n    /* 字体的属性名、全局字号 */\n    body { background: #fff9ed; : \"微软雅黑\"; font-size: ; }\n    /* 去掉下划线 、链接文字颜色*/\n    a:link, a:visited { : none; : #fff; font-size: 16px; }\n    /* 导航模块通栏宽度 */\n    #header { width: ; height: 128px; background: url(images/head_bg.png) repeat-x;\n         border-bottom: 3px solid #d5d5d5; }\n    /* 主体模块版心宽度、主体模块水平居中 */\n    #content { width: ; : 0 auto; }\n    #footer { width: 100%; height: 103px; background: #020202; color: #fff; \n    line-height: 26px; text-align: center; padding-top: 50px; margin-top: 65px; }\n</style>\n\n<body>\n    <div =\"header\">\n    <ul class=\"nav\"><li class=\"logo\">![](<images/logo.png>)</li></ul>\n    </div>\n    <div id=\"content\"></div>\n    <div id=\"footer\"><p>版权所有 博学谷</p></div>\n</body>\n```\n\n<br>\n\n填空位置：________、________、________、________、________、________、________、________、________",
+      "title": "chapter05程序填空题3-博学谷——页面建设准备工作（10空)",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/820424b7-3b89-44ad-bc87-23b0ba45c26d.png",
+          "markdownPath": "~/820424b7-3b89-44ad-bc87-23b0ba45c26d.png",
+          "location": "description",
+          "index": 226
+        },
+        {
+          "url": "https://pintia.cn/images/logo.png",
+          "markdownPath": "images/logo.png",
+          "location": "description",
+          "index": 1057
+        }
+      ],
+      "score": 30,
+      "apiData": {
+        "id": "2119080236256796674",
+        "label": "",
+        "score": 30,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 15,
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "cases": {
+              "chapter05_3": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 415,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 441,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 505,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 526,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 577,
+                "multipleLine": false,
+                "length": 15,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 585,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 652,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 810,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 812,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1009,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter05程序填空题3-博学谷——页面建设准备工作（10空)",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2119080236219047936",
+        "problemId": "2119064321045639168",
+        "description": "下面是“博学谷”首页【页面建设准备】阶段的完整HTML与CSS（整页骨架+全局样式）。要求：①重置样式\\*清掉所有元素默认margin/padding/list-style；②body设字体微软雅黑、字号14px、背景#fff9ed；③链接公共样式a:link,a:visited去下划线、白字16px；④导航/版权模块通栏width:100%，主体模块版心980px居中；⑤整页三大模块header/content/footer。\n\n页面效果图：\n\n![edcation3.png](~/820424b7-3b89-44ad-bc87-23b0ba45c26d.png \"edcation3.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。<br>\n\n样例程序：\n\n```c++\n<style>\n    /* 匹配所有元素的通配符选择器、无列表符号 */\n     { margin: 0; padding: 0; : none; }\n    /* 字体的属性名、全局字号 */\n    body { background: #fff9ed; : \"微软雅黑\"; font-size: ; }\n    /* 去掉下划线 、链接文字颜色*/\n    a:link, a:visited { : none; : #fff; font-size: 16px; }\n    /* 导航模块通栏宽度 */\n    #header { width: ; height: 128px; background: url(images/head_bg.png) repeat-x;\n         border-bottom: 3px solid #d5d5d5; }\n    /* 主体模块版心宽度、主体模块水平居中 */\n    #content { width: ; : 0 auto; }\n    #footer { width: 100%; height: 103px; background: #020202; color: #fff; \n    line-height: 26px; text-align: center; padding-top: 50px; margin-top: 65px; }\n</style>\n\n<body>\n    <div =\"header\">\n    <ul class=\"nav\"><li class=\"logo\"><img src=\"images/logo.png\"></li></ul>\n    </div>\n    <div id=\"content\"></div>\n    <div id=\"footer\"><p>版权所有 博学谷</p></div>\n</body>\n```\n\n<br>",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

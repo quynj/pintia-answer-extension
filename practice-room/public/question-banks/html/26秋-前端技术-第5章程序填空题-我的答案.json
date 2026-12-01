@@ -1,0 +1,59 @@
+{
+  "problemSetId": "2119080236219047936",
+  "answers": [
+    {
+      "problemId": "2119080236256796672",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "list-style",
+        "repeat-x",
+        "float",
+        "display",
+        "text-align",
+        "center",
+        "line-height",
+        "hover",
+        "nav",
+        "课程介绍"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119080236256796673",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "4px",
+        "float",
+        "background",
+        "url",
+        "no-repeat",
+        "line-height",
+        "display",
+        "block",
+        "hover",
+        "#eab36b"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2119080236256796674",
+      "questionNumber": 3,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "*",
+        "list-style",
+        "font-family",
+        "14px",
+        "text-decoration",
+        "color",
+        "100%",
+        "980px",
+        "margin",
+        "id"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    }
+  ]
+}

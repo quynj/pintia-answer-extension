@@ -1,5 +1,6 @@
 import { reviewMarkdown } from '../extraction/review-markdown';
 import { reviewAnswerPayload } from '../extraction/review-submissions';
+import { isPintiaPermissionDenied } from '../../shared/pintia-api-error';
 import type { PintiaProblemSet, PintiaQuestionBankResult } from '../../shared/types';
 
 interface ReviewExportState {
@@ -30,6 +31,23 @@ export function createReviewExportPanel({
   appendLog,
   errorMessage
 }: ReviewExportPanelDependencies) {
+  const permissionDeniedProblemSets = new Set<string>();
+
+  function permissionDeniedKey(problemSet: PintiaProblemSet): string {
+    return `${String(problemSet.id)}:${String(problemSet.examId || '')}`;
+  }
+
+  function skipKnownPermissionDenied(panel: HTMLElement, problemSet: PintiaProblemSet): boolean {
+    if (!permissionDeniedProblemSets.has(permissionDeniedKey(problemSet))) return false;
+    appendLog(panel, `跳过题目集“${problemSet.name}”：本页面会话已记录无操作权限，未重复请求。`, 'warn');
+    return true;
+  }
+
+  function recordPermissionDenied(panel: HTMLElement, problemSet: PintiaProblemSet): void {
+    permissionDeniedProblemSets.add(permissionDeniedKey(problemSet));
+    appendLog(panel, `跳过题目集“${problemSet.name}”：接口返回无操作权限。`, 'warn');
+  }
+
   function reviewProblemSetInterval(panel: HTMLElement): number {
     const input = requiredElement<HTMLInputElement>(panel, '[data-review-delay]');
     const delay = Number(input.value);
@@ -98,26 +116,41 @@ export function createReviewExportPanel({
     const button = requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-sets"]');
     button.disabled = true;
     let exportedCount = 0;
+    let skippedPermissionCount = 0;
     try {
       setLog(panel, `开始导出 ${problemSets.length} 套题目集；题集间隔 ${setIntervalMs} 毫秒，题目详情间隔 ${detailRequestDelayMs} 毫秒。`);
       for (const [index, problemSet] of problemSets.entries()) {
         if (index > 0 && setIntervalMs > 0) {
           await new Promise((resolve) => window.setTimeout(resolve, setIntervalMs));
         }
+        if (skipKnownPermissionDenied(panel, problemSet)) {
+          skippedPermissionCount += 1;
+          continue;
+        }
         setStatus(panel, `正在导出：${problemSet.name}`);
         appendLog(panel, `读取题目集：${problemSet.name || '未命名题目集'}`);
-        const response = await sendRuntimeMessage({
-          type: 'export-review-problem-set',
-          problemSet,
-          detailRequestDelayMs
-        });
-        if (!isQuestionBankResult(response.result)) throw new Error('后台返回了无效的题目集数据。');
-        const download = await downloadReviewMarkdown(response.result, includeAnswers);
-        exportedCount += 1;
-        setLog(panel, `下载完成：${download.filename}（${exportedCount}/${problemSets.length}）。`);
+        try {
+          const response = await sendRuntimeMessage({
+            type: 'export-review-problem-set',
+            problemSet,
+            detailRequestDelayMs
+          });
+          if (!isQuestionBankResult(response.result)) throw new Error('后台返回了无效的题目集数据。');
+          const download = await downloadReviewMarkdown(response.result, includeAnswers);
+          exportedCount += 1;
+          setLog(panel, `下载完成：${download.filename}（${exportedCount}/${problemSets.length}）。`);
+        } catch (error) {
+          if (!isPintiaPermissionDenied(error)) throw error;
+          recordPermissionDenied(panel, problemSet);
+          skippedPermissionCount += 1;
+        }
       }
       setStatus(panel, 'Markdown 导出完成');
-      setLog(panel, `Markdown 导出完成，共 ${exportedCount} 个文件。`);
+      setLog(
+        panel,
+        `Markdown 导出完成：成功 ${exportedCount} 套，因无权限跳过 ${skippedPermissionCount} 套。`,
+        skippedPermissionCount ? 'warn' : 'success'
+      );
     } catch (error) {
       setStatus(panel, 'Markdown 导出未全部完成');
       setLog(panel, `已导出 ${exportedCount} 个 Markdown 文件后失败：${errorMessage(error)}`, 'error');
@@ -137,40 +170,55 @@ export function createReviewExportPanel({
     const button = requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-answers"]');
     button.disabled = true;
     let exportedCount = 0;
+    let skippedPermissionCount = 0;
     try {
       for (const [index, problemSet] of problemSets.entries()) {
         if (index > 0 && setIntervalMs > 0) {
           await new Promise((resolve) => window.setTimeout(resolve, setIntervalMs));
         }
+        if (skipKnownPermissionDenied(panel, problemSet)) {
+          skippedPermissionCount += 1;
+          continue;
+        }
         setStatus(panel, `正在导出答案：${problemSet.name}`);
-        const response = await sendRuntimeMessage({
-          type: 'export-review-problem-set',
-          problemSet,
-          detailRequestDelayMs,
-          includeProblemStatus: true
-        });
-        if (!isQuestionBankResult(response.result) || typeof response.result.problemSetId !== 'string') {
-          throw new Error('后台返回了无效的题目集答案数据。');
+        try {
+          const response = await sendRuntimeMessage({
+            type: 'export-review-problem-set',
+            problemSet,
+            detailRequestDelayMs,
+            includeProblemStatus: true
+          });
+          if (!isQuestionBankResult(response.result) || typeof response.result.problemSetId !== 'string') {
+            throw new Error('后台返回了无效的题目集答案数据。');
+          }
+          const payload = reviewAnswerPayload(
+            response.result.problemSetId,
+            response.result.questions,
+            response.result.problemStatusById
+          );
+          if (!payload.answers.length) {
+            throw new Error(`“${problemSet.name}”没有可导出的最近作答记录。`);
+          }
+          const filename = problemSetFilename(problemSet, '我的答案');
+          downloadJson(filename, { problemSetId: payload.problemSetId, answers: payload.answers });
+          exportedCount += 1;
+          appendLog(
+            panel,
+            `${problemSet.name}：已导出 ${payload.answers.length} 道答案，略过 ${payload.skippedCount} 道无作答或格式不兼容的题目。`,
+            payload.skippedCount ? 'warn' : 'success'
+          );
+        } catch (error) {
+          if (!isPintiaPermissionDenied(error)) throw error;
+          recordPermissionDenied(panel, problemSet);
+          skippedPermissionCount += 1;
         }
-        const payload = reviewAnswerPayload(
-          response.result.problemSetId,
-          response.result.questions,
-          response.result.problemStatusById
-        );
-        if (!payload.answers.length) {
-          throw new Error(`“${problemSet.name}”没有可导出的最近作答记录。`);
-        }
-        const filename = problemSetFilename(problemSet, '我的答案');
-        downloadJson(filename, { problemSetId: payload.problemSetId, answers: payload.answers });
-        exportedCount += 1;
-        appendLog(
-          panel,
-          `${problemSet.name}：已导出 ${payload.answers.length} 道答案，略过 ${payload.skippedCount} 道无作答或格式不兼容的题目。`,
-          payload.skippedCount ? 'warn' : 'success'
-        );
       }
       setStatus(panel, '答案 JSON 导出完成');
-      setLog(panel, `答案 JSON 导出完成，共 ${exportedCount} 个文件。`);
+      setLog(
+        panel,
+        `答案 JSON 导出完成：成功 ${exportedCount} 套，因无权限跳过 ${skippedPermissionCount} 套。`,
+        skippedPermissionCount ? 'warn' : 'success'
+      );
     } catch (error) {
       setStatus(panel, '答案 JSON 导出未全部完成');
       setLog(panel, `已导出 ${exportedCount} 个答案 JSON 文件后失败：${errorMessage(error)}`, 'error');
@@ -190,44 +238,59 @@ export function createReviewExportPanel({
     const button = requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-question-bank"]');
     button.disabled = true;
     let exportedCount = 0;
+    let skippedPermissionCount = 0;
     try {
       for (const [index, problemSet] of problemSets.entries()) {
         if (index > 0 && setIntervalMs > 0) {
           await new Promise((resolve) => window.setTimeout(resolve, setIntervalMs));
         }
-        setStatus(panel, `正在导出题库：${problemSet.name}`);
-        const response = await sendRuntimeMessage({
-          type: 'export-review-problem-set',
-          problemSet,
-          detailRequestDelayMs,
-          includeSubmissions: false
-        });
-        if (!isQuestionBankResult(response.result) || typeof response.result.problemSetId !== 'string') {
-          throw new Error('后台返回了无效的题目集题库数据。');
+        if (skipKnownPermissionDenied(panel, problemSet)) {
+          skippedPermissionCount += 1;
+          continue;
         }
-        const result = response.result;
-        const questionBank: PintiaQuestionBankResult = {
-          title: result.title || problemSet.name,
-          problemSetName: problemSet.name,
-          problemSetId: result.problemSetId,
-          examId: problemSet.examId || null,
-          source: result.source,
-          extraction: 'api',
-          exportedAt: new Date().toISOString(),
-          summaries: result.summaries || {},
-          questions: result.questions.map((question) => {
-            const cleanQuestion = { ...question };
-            delete cleanQuestion.submission;
-            return cleanQuestion;
-          })
-        };
-        const filename = problemSetFilename(problemSet, '题库');
-        downloadJson(filename, questionBank);
-        exportedCount += 1;
-        appendLog(panel, `题库导出完成：${filename}（${exportedCount}/${problemSets.length}）。`, 'success');
+        setStatus(panel, `正在导出题库：${problemSet.name}`);
+        try {
+          const response = await sendRuntimeMessage({
+            type: 'export-review-problem-set',
+            problemSet,
+            detailRequestDelayMs,
+            includeSubmissions: false
+          });
+          if (!isQuestionBankResult(response.result) || typeof response.result.problemSetId !== 'string') {
+            throw new Error('后台返回了无效的题目集题库数据。');
+          }
+          const result = response.result;
+          const questionBank: PintiaQuestionBankResult = {
+            title: result.title || problemSet.name,
+            problemSetName: problemSet.name,
+            problemSetId: result.problemSetId,
+            examId: problemSet.examId || null,
+            source: result.source,
+            extraction: 'api',
+            exportedAt: new Date().toISOString(),
+            summaries: result.summaries || {},
+            questions: result.questions.map((question) => {
+              const cleanQuestion = { ...question };
+              delete cleanQuestion.submission;
+              return cleanQuestion;
+            })
+          };
+          const filename = problemSetFilename(problemSet, '题库');
+          downloadJson(filename, questionBank);
+          exportedCount += 1;
+          appendLog(panel, `题库导出完成：${filename}（${exportedCount}/${problemSets.length}）。`, 'success');
+        } catch (error) {
+          if (!isPintiaPermissionDenied(error)) throw error;
+          recordPermissionDenied(panel, problemSet);
+          skippedPermissionCount += 1;
+        }
       }
       setStatus(panel, '题库 JSON 导出完成');
-      setLog(panel, `题库 JSON 导出完成，共 ${exportedCount} 个文件。`);
+      setLog(
+        panel,
+        `题库 JSON 导出完成：成功 ${exportedCount} 套，因无权限跳过 ${skippedPermissionCount} 套。`,
+        skippedPermissionCount ? 'warn' : 'success'
+      );
     } catch (error) {
       setStatus(panel, '题库 JSON 导出未全部完成');
       setLog(panel, `已导出 ${exportedCount} 个题库 JSON 文件后失败：${errorMessage(error)}`, 'error');
@@ -255,6 +318,68 @@ export function createReviewExportPanel({
       return item;
     }));
     selectedContainer.hidden = !selectedSets.length;
+  }
+
+  function ownerNickname(problemSet: PintiaProblemSet): string {
+    const owner = problemSet.ownerNickname;
+    return typeof owner === 'string' && owner.trim() ? owner.trim() : '未知作者';
+  }
+
+  function applyOwnerFilter(panel: HTMLElement): void {
+    const select = requiredElement<HTMLSelectElement>(panel, '[data-review-owner-filter]');
+    const owner = select.value;
+    panel.querySelectorAll<HTMLLabelElement>('[data-review-sets] label[data-owner]')
+      .forEach((label) => {
+        const hidden = Boolean(owner) && label.dataset.owner !== owner;
+        label.hidden = hidden;
+        label.style.display = hidden ? 'none' : '';
+      });
+    updateVisibleSelectionControl(panel);
+  }
+
+  function visibleProblemSetCheckboxes(panel: HTMLElement): HTMLInputElement[] {
+    return [...panel.querySelectorAll<HTMLInputElement>('[data-review-sets] [data-review-set]')]
+      .filter((checkbox) => {
+        const label = checkbox.closest('label');
+        return !checkbox.disabled && label !== null && !label.hidden;
+      });
+  }
+
+  function updateVisibleSelectionControl(panel: HTMLElement): void {
+    const selectAll = requiredElement<HTMLInputElement>(panel, '[data-review-select-visible]');
+    const visibleCheckboxes = visibleProblemSetCheckboxes(panel);
+    const selectedCount = visibleCheckboxes.filter((checkbox) => checkbox.checked).length;
+    selectAll.disabled = visibleCheckboxes.length === 0;
+    selectAll.checked = visibleCheckboxes.length > 0 && selectedCount === visibleCheckboxes.length;
+    selectAll.indeterminate = selectedCount > 0 && selectedCount < visibleCheckboxes.length;
+  }
+
+  function selectVisibleProblemSets(panel: HTMLElement, checked: boolean): void {
+    visibleProblemSetCheckboxes(panel).forEach((checkbox) => {
+      checkbox.checked = checked;
+    });
+    updateVisibleSelectionControl(panel);
+    updateReviewDelayVisibility(panel);
+  }
+
+  function updateOwnerFilter(panel: HTMLElement): void {
+    const select = requiredElement<HTMLSelectElement>(panel, '[data-review-owner-filter]');
+    const previousOwner = select.value;
+    const owners = [...new Set(state.reviewProblemSets.map(ownerNickname))]
+      .sort((left, right) => left.localeCompare(right, 'zh-CN'));
+    select.replaceChildren();
+    const allOption = document.createElement('option');
+    allOption.value = '';
+    allOption.textContent = '全部作者';
+    select.appendChild(allOption);
+    owners.forEach((owner) => {
+      const option = document.createElement('option');
+      option.value = owner;
+      option.textContent = owner;
+      select.appendChild(option);
+    });
+    select.value = owners.includes(previousOwner) ? previousOwner : '';
+    applyOwnerFilter(panel);
   }
 
   async function loadReviewProblemSets(
@@ -297,6 +422,7 @@ export function createReviewExportPanel({
       list.replaceChildren();
       uniqueProblemSets.forEach((problemSet) => {
         const label = document.createElement('label');
+        label.dataset.owner = ownerNickname(problemSet);
         const isCurrent = String(problemSet.id) === String(state.problemSetId);
         if (isCurrent || problemSet.isCurrentOnly) label.dataset.currentProblemSet = '';
         const checkbox = document.createElement('input');
@@ -310,6 +436,7 @@ export function createReviewExportPanel({
         label.append(checkbox, text);
         list.appendChild(label);
       });
+      updateOwnerFilter(panel);
       updateReviewDelayVisibility(panel);
       requiredElement(panel, '[data-review-count]').textContent = `已加载 ${uniqueProblemSets.length} 套题目集`;
       if (!automatic) {
@@ -334,6 +461,10 @@ export function createReviewExportPanel({
     exportSelectedReviewAnswers,
     exportSelectedQuestionBanks,
     updateReviewDelayVisibility,
+    updateOwnerFilter,
+    applyOwnerFilter,
+    updateVisibleSelectionControl,
+    selectVisibleProblemSets,
     loadReviewProblemSets
   };
 }

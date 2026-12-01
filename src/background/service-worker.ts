@@ -1,5 +1,6 @@
 import { answerContract } from '../shared/answer-contract';
 import { aiConfig } from '../shared/ai-config';
+import { PintiaApiError } from '../shared/pintia-api-error';
 import type {
   AiApiType,
   AiConfig,
@@ -16,6 +17,7 @@ const UPDATE_CHECK_INTERVAL = 6 * 60 * 60 * 1000;
 
 interface TabMessageResponse {
   error?: string;
+  errorCode?: string;
   questions?: PintiaQuestion[];
   problemSets?: PintiaProblemSet[];
   result?: PintiaQuestionBankResult;
@@ -305,7 +307,12 @@ async function reviewExportRequest(sender: chrome.runtime.MessageSender, message
     request.includeProblemStatus = message.includeProblemStatus === true;
   }
   const response = await sendTabMessage(tabId, request);
-  if (response?.error) throw new Error(response.error);
+  if (response?.error) {
+    if (typeof response.errorCode === 'string') {
+      throw new PintiaApiError(response.errorCode, response.error);
+    }
+    throw new Error(response.error);
+  }
   if (message.type === 'list-review-problem-sets' && !Array.isArray(response?.problemSets)) {
     throw new Error('题目集列表接口返回格式无效。');
   }
@@ -622,6 +629,12 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
   else return false;
 
-  operation.then(sendResponse).catch((error) => sendResponse({ error: error.message || '操作失败。' }));
+  operation.then(sendResponse).catch((error) => {
+    if (error instanceof PintiaApiError) {
+      sendResponse({ error: error.message || '操作失败。', errorCode: error.code });
+    } else {
+      sendResponse({ error: error.message || '操作失败。' });
+    }
+  });
   return true;
 });

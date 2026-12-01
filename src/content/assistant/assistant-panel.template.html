@@ -79,6 +79,16 @@
         </div>
         <button data-action="load-review-sets"><span aria-hidden="true">↻</span><span data-loader-label>加载题目集</span></button>
       </div>
+      <div class="pintia-review-filter-row">
+        <label class="pintia-review-owner-filter">题目集作者
+          <select data-review-owner-filter>
+            <option value="">全部作者</option>
+          </select>
+        </label>
+        <label class="pintia-review-select-visible">全选题目集
+          <input type="checkbox" data-review-select-visible disabled />
+        </label>
+      </div>
       <section class="pintia-review-selected" data-selected-review-container hidden>
         <strong>已选题目集 <span data-selected-review-count>0</span></strong>
         <ul data-selected-review-sets></ul>

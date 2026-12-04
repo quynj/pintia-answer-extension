@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { onMounted, ref } from 'vue'
+import { onMounted, onUnmounted, ref } from 'vue'
 import LibraryView from './features/library/LibraryView.vue'
 import { useQuestionLibrary } from './features/library/useQuestionLibrary'
 import PracticeView from './features/practice/PracticeView.vue'
@@ -8,6 +8,19 @@ import { usePracticeSession } from './features/practice/usePracticeSession'
 const screen = ref<'library' | 'practice'>('library')
 const noticeText = ref('')
 const noticeIsError = ref(false)
+const showScrollToTop = ref(false)
+
+function updateScrollToTopVisibility(): void {
+  const threshold = Math.min(640, Math.max(420, window.innerHeight * 0.65))
+  showScrollToTop.value = window.scrollY > threshold
+}
+
+function scrollToTop(): void {
+  window.scrollTo({
+    top: 0,
+    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
+  })
+}
 
 function setNotice(message: string, isError = false): void {
   noticeText.value = message
@@ -18,11 +31,20 @@ const library = useQuestionLibrary(setNotice)
 const practice = usePracticeSession(library.bank, library.answerMap, setNotice)
 
 onMounted(() => {
+  updateScrollToTopVisibility()
+  window.addEventListener('scroll', updateScrollToTopVisibility, { passive: true })
+  window.addEventListener('resize', updateScrollToTopVisibility)
+
   const catalogUrl = new URL(
     `${import.meta.env.BASE_URL}question-banks/catalog.json`,
     window.location.href
   ).href
   void library.loadPlatformBanks(catalogUrl)
+})
+
+onUnmounted(() => {
+  window.removeEventListener('scroll', updateScrollToTopVisibility)
+  window.removeEventListener('resize', updateScrollToTopVisibility)
 })
 
 function selectBank(key: string): void {
@@ -88,6 +110,7 @@ function returnToLibrary(): void {
         v-else
         :model="practice"
         @return-to-library="returnToLibrary"
+        @notice="setNotice"
       />
     </main>
 
@@ -96,4 +119,14 @@ function returnToLibrary(): void {
       <span>作答留在你的设备 <i aria-hidden="true">✳</i></span>
     </footer>
   </div>
+
+  <Transition name="scroll-top">
+    <button
+      v-if="showScrollToTop"
+      class="scroll-to-top"
+      type="button"
+      aria-label="返回页面顶部"
+      @click="scrollToTop"
+    ><span aria-hidden="true">↑</span>回到顶部</button>
+  </Transition>
 </template>

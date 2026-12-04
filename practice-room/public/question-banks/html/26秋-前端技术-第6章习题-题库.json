@@ -1,0 +1,2524 @@
+{
+  "title": "26秋-前端技术-第6章习题",
+  "problemSetName": "26秋-前端技术-第6章习题",
+  "problemSetId": "2124406976084365312",
+  "examId": "2128314170065645568",
+  "source": "https://pintia.cn/problem-sets/2124406976084365312",
+  "extraction": "api",
+  "exportedAt": "2026-12-04T11:44:49.585Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 19,
+      "totalScore": 19
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 24,
+      "totalScore": 48
+    },
+    "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER": {
+      "total": 11,
+      "totalScore": 33
+    }
+  },
+  "questions": [
+    {
+      "id": "2124406976126308358",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "所有表单控件只有嵌套在表单域form中，提交时才会生效。【考核知识点：6-3.2创建表单】",
+      "content": "所有表单控件只有嵌套在表单域form中，提交时才会生效。【考核知识点：6-3.2创建表单】",
+      "title": "项目6【考核知识点：6-3.2创建表单】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308358",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-3.2创建表单】",
+        "content": "所有表单控件只有嵌套在表单域form中，提交时才会生效。【考核知识点：6-3.2创建表单】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087393484800",
+        "description": "所有表单控件只有嵌套在表单域form中，提交时才会生效。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308367",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "用CSS美化表单时，通常需要先清除form、input等元素浏览器默认的内外边距。【考核知识点：6-6CSS控制表单样式】",
+      "content": "用CSS美化表单时，通常需要先清除form、input等元素浏览器默认的内外边距。【考核知识点：6-6CSS控制表单样式】",
+      "title": "项目6【考核知识点：6-6CSS控制表单样式】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308367",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-6CSS控制表单样式】",
+        "content": "用CSS美化表单时，通常需要先清除form、input等元素浏览器默认的内外边距。【考核知识点：6-6CSS控制表单样式】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087427039232",
+        "description": "用CSS美化表单时，通常需要先清除form、input等元素浏览器默认的内外边距。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976122114048",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "表格中的tr标签表示一个单元格。【考核知识点：6-1.1表格的创建】",
+      "content": "表格中的tr标签表示一个单元格。【考核知识点：6-1.1表格的创建】",
+      "title": "项目6【考核知识点：6-1.1表格的创建】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976122114048",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.1表格的创建】",
+        "content": "表格中的tr标签表示一个单元格。【考核知识点：6-1.1表格的创建】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087343153152",
+        "description": "表格中的tr标签表示一个单元格。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976122114049",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "th标签定义的表头文本默认显示为粗体、居中。【考核知识点：6-1.5th标签】",
+      "content": "th标签定义的表头文本默认显示为粗体、居中。【考核知识点：6-1.5th标签】",
+      "title": "项目6【考核知识点：6-1.5th标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976122114049",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.5th标签】",
+        "content": "th标签定义的表头文本默认显示为粗体、居中。【考核知识点：6-1.5th标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087355736064",
+        "description": "th标签定义的表头文本默认显示为粗体、居中。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308362",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "label标签的for属性应与关联控件的id一致，点击文字即可选中该控件。【考核知识点：6-4.2label标签】",
+      "content": "label标签的for属性应与关联控件的id一致，点击文字即可选中该控件。【考核知识点：6-4.2label标签】",
+      "title": "项目6【考核知识点：6-4.2label标签】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308362",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.2label标签】",
+        "content": "label标签的for属性应与关联控件的id一致，点击文字即可选中该控件。【考核知识点：6-4.2label标签】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087406067713",
+        "description": "label标签的for属性应与关联控件的id一致，点击文字即可选中该控件。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308361",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "input是单标签，用type属性来区分不同的控件类型。【考核知识点：6-4.1input控件】",
+      "content": "input是单标签，用type属性来区分不同的控件类型。【考核知识点：6-4.1input控件】",
+      "title": "项目6【考核知识点：6-4.1input控件】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308361",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.1input控件】",
+        "content": "input是单标签，用type属性来区分不同的控件类型。【考核知识点：6-4.1input控件】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087406067712",
+        "description": "input是单标签，用type属性来区分不同的控件类型。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308365",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "autofocus属性用于指定页面加载完毕后控件自动获取焦点。【考核知识点：6-5.2新增input控件属性】",
+      "content": "autofocus属性用于指定页面加载完毕后控件自动获取焦点。【考核知识点：6-5.2新增input控件属性】",
+      "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308365",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+        "content": "autofocus属性用于指定页面加载完毕后控件自动获取焦点。【考核知识点：6-5.2新增input控件属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087418650624",
+        "description": "autofocus属性用于指定页面加载完毕后控件自动获取焦点。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308352",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "colspan属性用于跨行合并单元格。【考核知识点：6-1.4合并单元格】",
+      "content": "colspan属性用于跨行合并单元格。【考核知识点：6-1.4合并单元格】",
+      "title": "项目6【考核知识点：6-1.4合并单元格】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308352",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.4合并单元格】",
+        "content": "colspan属性用于跨行合并单元格。【考核知识点：6-1.4合并单元格】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087372513280",
+        "description": "colspan属性用于跨行合并单元格。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308359",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "form标签的method属性常用取值为get和post。【考核知识点：6-3.2创建表单】",
+      "content": "form标签的method属性常用取值为get和post。【考核知识点：6-3.2创建表单】",
+      "title": "项目6【考核知识点：6-3.2创建表单】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308359",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-3.2创建表单】",
+        "content": "form标签的method属性常用取值为get和post。【考核知识点：6-3.2创建表单】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087397679104",
+        "description": "form标签的method属性常用取值为get和post。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308356",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "行标签tr没有padding和margin属性，不应给行标签设置内外边距。【考核知识点：6-2.2CSS控制单元格边距】",
+      "content": "行标签tr没有padding和margin属性，不应给行标签设置内外边距。【考核知识点：6-2.2CSS控制单元格边距】",
+      "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308356",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+        "content": "行标签tr没有padding和margin属性，不应给行标签设置内外边距。【考核知识点：6-2.2CSS控制单元格边距】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087385096192",
+        "description": "行标签tr没有padding和margin属性，不应给行标签设置内外边距。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308354",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "用CSS设置表格内外边框时，只给table设置边框就够了，不必给td设置。【考核知识点：6-2.1CSS控制表格边框】",
+      "content": "用CSS设置表格内外边框时，只给table设置边框就够了，不必给td设置。【考核知识点：6-2.1CSS控制表格边框】",
+      "title": "项目6【考核知识点：6-2.1CSS控制表格边框】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308354",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-2.1CSS控制表格边框】",
+        "content": "用CSS设置表格内外边框时，只给table设置边框就够了，不必给td设置。【考核知识点：6-2.1CSS控制表格边框】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087376707584",
+        "description": "用CSS设置表格内外边框时，只给table设置边框就够了，不必给td设置。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308363",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "select标签用于创建下拉菜单，option用于定义其中的选项。【考核知识点：6-4.4select控件】",
+      "content": "select标签用于创建下拉菜单，option用于定义其中的选项。【考核知识点：6-4.4select控件】",
+      "title": "项目6【考核知识点：6-4.4select控件】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308363",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.4select控件】",
+        "content": "select标签用于创建下拉菜单，option用于定义其中的选项。【考核知识点：6-4.4select控件】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087410262016",
+        "description": "select标签用于创建下拉菜单，option用于定义其中的选项。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308353",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "合并单元格后，要删掉被合并位置的多余单元格，否则表格会错位。【考核知识点：6-1.4合并单元格】",
+      "content": "合并单元格后，要删掉被合并位置的多余单元格，否则表格会错位。【考核知识点：6-1.4合并单元格】",
+      "title": "项目6【考核知识点：6-1.4合并单元格】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308353",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.4合并单元格】",
+        "content": "合并单元格后，要删掉被合并位置的多余单元格，否则表格会错位。【考核知识点：6-1.4合并单元格】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087372513281",
+        "description": "合并单元格后，要删掉被合并位置的多余单元格，否则表格会错位。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308357",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "用CSS给某个td设置width，会作用于它所在的整列。【考核知识点：6-2.3CSS控制单元格宽高】",
+      "content": "用CSS给某个td设置width，会作用于它所在的整列。【考核知识点：6-2.3CSS控制单元格宽高】",
+      "title": "项目6【考核知识点：6-2.3CSS控制单元格宽高】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308357",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-2.3CSS控制单元格宽高】",
+        "content": "用CSS给某个td设置width，会作用于它所在的整列。【考核知识点：6-2.3CSS控制单元格宽高】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087389290496",
+        "description": "用CSS给某个td设置width，会作用于它所在的整列。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308364",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "email类型的input在提交表单时会校验输入是否为合法邮箱格式。【考核知识点：6-5.1新增input控件类型】",
+      "content": "email类型的input在提交表单时会校验输入是否为合法邮箱格式。【考核知识点：6-5.1新增input控件类型】",
+      "title": "项目6【考核知识点：6-5.1新增input控件类型】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308364",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-5.1新增input控件类型】",
+        "content": "email类型的input在提交表单时会校验输入是否为合法邮箱格式。【考核知识点：6-5.1新增input控件类型】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087414456320",
+        "description": "email类型的input在提交表单时会校验输入是否为合法邮箱格式。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308360",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "input控件的type取值radio表示复选框。【考核知识点：6-4.1input控件】",
+      "content": "input控件的type取值radio表示复选框。【考核知识点：6-4.1input控件】",
+      "title": "项目6【考核知识点：6-4.1input控件】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308360",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.1input控件】",
+        "content": "input控件的type取值radio表示复选框。【考核知识点：6-4.1input控件】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087401873408",
+        "description": "input控件的type取值radio表示复选框。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976122114050",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在td中直接写文字而不放进tr，文字会被浏览器挤到表格外面。【考核知识点：6-1.1表格的创建】",
+      "content": "在td中直接写文字而不放进tr，文字会被浏览器挤到表格外面。【考核知识点：6-1.1表格的创建】",
+      "title": "项目6【考核知识点：6-1.1表格的创建】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976122114050",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.1表格的创建】",
+        "content": "在td中直接写文字而不放进tr，文字会被浏览器挤到表格外面。【考核知识点：6-1.1表格的创建】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087364124672",
+        "description": "在td中直接写文字而不放进tr，文字会被浏览器挤到表格外面。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308355",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "外边距margin对单元格td是有效的。【考核知识点：6-2.2CSS控制单元格边距】",
+      "content": "外边距margin对单元格td是有效的。【考核知识点：6-2.2CSS控制单元格边距】",
+      "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308355",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+        "content": "外边距margin对单元格td是有效的。【考核知识点：6-2.2CSS控制单元格边距】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087380901888",
+        "description": "外边距margin对单元格td是有效的。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308366",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "placeholder属性设置的提示信息在输入框获得焦点时会消失。【考核知识点：6-5.2新增input控件属性】",
+      "content": "placeholder属性设置的提示信息在输入框获得焦点时会消失。【考核知识点：6-5.2新增input控件属性】",
+      "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2124406976126308366",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+        "content": "placeholder属性设置的提示信息在输入框获得焦点时会消失。【考核知识点：6-5.2新增input控件属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405087422844928",
+        "description": "placeholder属性设置的提示信息在输入框获得焦点时会消失。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502656",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用CSS拉开单元格内容与边框之间的距离，应使用（ ）。【考核知识点：6-2.2CSS控制单元格边距】",
+      "content": "用CSS拉开单元格内容与边框之间的距离，应使用（   ）。【考核知识点：6-2.2CSS控制单元格边距】",
+      "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+      "options": [
+        "margin",
+        "padding",
+        "border",
+        "float"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502656",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "margin",
+              "padding",
+              "border",
+              "float"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+        "content": "用CSS拉开单元格内容与边框之间的距离，应使用（   ）。【考核知识点：6-2.2CSS控制单元格边距】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361793888256",
+        "description": "用CSS拉开单元格内容与边框之间的距离，应使用（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308368",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "创建一个表格，需要使用的标签是（ ）。【考核知识点：6-1.1表格的创建】",
+      "content": "创建一个表格，需要使用的标签是（   ）。【考核知识点：6-1.1表格的创建】",
+      "title": "项目6【考核知识点：6-1.1表格的创建】",
+      "options": [
+        "table",
+        "tr",
+        "td",
+        "th"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976126308368",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "table",
+              "tr",
+              "td",
+              "th"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.1表格的创建】",
+        "content": "创建一个表格，需要使用的标签是（   ）。【考核知识点：6-1.1表格的创建】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361747750912",
+        "description": "创建一个表格，需要使用的标签是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502669",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "定义邮箱输入框，input的type取值应为（ ）。【考核知识点：6-5.1新增input控件类型】",
+      "content": "定义邮箱输入框，input的type取值应为（   ）。【考核知识点：6-5.1新增input控件类型】",
+      "title": "项目6【考核知识点：6-5.1新增input控件类型】",
+      "options": [
+        "email",
+        "url",
+        "tel",
+        "search"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502669",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "email",
+              "url",
+              "tel",
+              "search"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-5.1新增input控件类型】",
+        "content": "定义邮箱输入框，input的type取值应为（   ）。【考核知识点：6-5.1新增input控件类型】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361840025600",
+        "description": "定义邮箱输入框，input的type取值应为（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 21,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502665",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "使单选按钮或复选框默认被选中，应使用（ ）属性。【考核知识点：6-4.1input控件】",
+      "content": "使单选按钮或复选框默认被选中，应使用（   ）属性。【考核知识点：6-4.1input控件】",
+      "title": "项目6【考核知识点：6-4.1input控件】",
+      "options": [
+        "checked",
+        "readonly",
+        "disabled",
+        "required"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502665",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "checked",
+              "readonly",
+              "disabled",
+              "required"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.1input控件】",
+        "content": "使单选按钮或复选框默认被选中，应使用（   ）属性。【考核知识点：6-4.1input控件】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361827442688",
+        "description": "使单选按钮或复选框默认被选中，应使用（   ）属性。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502666",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于输入多行文本的标签是（ ）。【考核知识点：6-4.3textarea控件】",
+      "content": "用于输入多行文本的标签是（   ）。【考核知识点：6-4.3textarea控件】",
+      "title": "项目6【考核知识点：6-4.3textarea控件】",
+      "options": [
+        "input",
+        "textarea",
+        "select",
+        "button"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502666",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "input",
+              "textarea",
+              "select",
+              "button"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.3textarea控件】",
+        "content": "用于输入多行文本的标签是（   ）。【考核知识点：6-4.3textarea控件】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361827442689",
+        "description": "用于输入多行文本的标签是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502658",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "表单的三个组成部分不包括（ ）。【考核知识点：6-3.1初识表单】",
+      "content": "表单的三个组成部分不包括（   ）。【考核知识点：6-3.1初识表单】",
+      "title": "项目6【考核知识点：6-3.1初识表单】",
+      "options": [
+        "表单控件",
+        "提示信息",
+        "表单域",
+        "表格"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502658",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "表单控件",
+              "提示信息",
+              "表单域",
+              "表格"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-3.1初识表单】",
+        "content": "表单的三个组成部分不包括（   ）。【考核知识点：6-3.1初识表单】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361802276864",
+        "description": "表单的三个组成部分不包括（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308372",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "要横向合并单元格（跨列），应使用的属性是（ ）。【考核知识点：6-1.4合并单元格】",
+      "content": "要横向合并单元格（跨列），应使用的属性是（   ）。【考核知识点：6-1.4合并单元格】",
+      "title": "项目6【考核知识点：6-1.4合并单元格】",
+      "options": [
+        "colspan",
+        "rowspan",
+        "padding",
+        "margin"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976126308372",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "colspan",
+              "rowspan",
+              "padding",
+              "margin"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.4合并单元格】",
+        "content": "要横向合并单元格（跨列），应使用的属性是（   ）。【考核知识点：6-1.4合并单元格】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361777111040",
+        "description": "要横向合并单元格（跨列），应使用的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502661",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "表单数据两种提交方式中，保密性较好且无数据量限制的是（ ）。【考核知识点：6-3.2创建表单】",
+      "content": "表单数据两种提交方式中，保密性较好且无数据量限制的是（   ）。【考核知识点：6-3.2创建表单】",
+      "title": "项目6【考核知识点：6-3.2创建表单】",
+      "options": [
+        "get",
+        "post",
+        "name",
+        "text"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502661",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "get",
+              "post",
+              "name",
+              "text"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-3.2创建表单】",
+        "content": "表单数据两种提交方式中，保密性较好且无数据量限制的是（   ）。【考核知识点：6-3.2创建表单】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361810665472",
+        "description": "表单数据两种提交方式中，保密性较好且无数据量限制的是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502660",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "form标签中用于指定数据提交方式的属性是（ ）。【考核知识点：6-3.2创建表单】",
+      "content": "form标签中用于指定数据提交方式的属性是（   ）。【考核知识点：6-3.2创建表单】",
+      "title": "项目6【考核知识点：6-3.2创建表单】",
+      "options": [
+        "action",
+        "method",
+        "name",
+        "type"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502660",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "action",
+              "method",
+              "name",
+              "type"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-3.2创建表单】",
+        "content": "form标签中用于指定数据提交方式的属性是（   ）。【考核知识点：6-3.2创建表单】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361806471169",
+        "description": "form标签中用于指定数据提交方式的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502659",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "form标签中用于指定数据提交地址的属性是（ ）。【考核知识点：6-3.2创建表单】",
+      "content": "form标签中用于指定数据提交地址的属性是（   ）。【考核知识点：6-3.2创建表单】",
+      "title": "项目6【考核知识点：6-3.2创建表单】",
+      "options": [
+        "action",
+        "method",
+        "name",
+        "type"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502659",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "action",
+              "method",
+              "name",
+              "type"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-3.2创建表单】",
+        "content": "form标签中用于指定数据提交地址的属性是（   ）。【考核知识点：6-3.2创建表单】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361806471168",
+        "description": "form标签中用于指定数据提交地址的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502670",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "input控件的placeholder属性的作用是（ ）。【考核知识点：6-5.2新增input控件属性】",
+      "content": "input控件的placeholder属性的作用是（   ）。【考核知识点：6-5.2新增input控件属性】",
+      "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+      "options": [
+        "设置默认值",
+        "设置提示信息",
+        "设为必填项",
+        "设置最多字符数"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502670",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "设置默认值",
+              "设置提示信息",
+              "设为必填项",
+              "设置最多字符数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+        "content": "input控件的placeholder属性的作用是（   ）。【考核知识点：6-5.2新增input控件属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361840025601",
+        "description": "input控件的placeholder属性的作用是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 22,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308374",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用CSS控制表格内外边框时，除了给table设置边框，还必须给（ ）单独设置边框。【考核知识点：6-2.1CSS控制表格边框】",
+      "content": "用CSS控制表格内外边框时，除了给table设置边框，还必须给（   ）单独设置边框。【考核知识点：6-2.1CSS控制表格边框】",
+      "title": "项目6【考核知识点：6-2.1CSS控制表格边框】",
+      "options": [
+        "caption",
+        "tr",
+        "td和th",
+        "thead"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976126308374",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "caption",
+              "tr",
+              "td和th",
+              "thead"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-2.1CSS控制表格边框】",
+        "content": "用CSS控制表格内外边框时，除了给table设置边框，还必须给（   ）单独设置边框。【考核知识点：6-2.1CSS控制表格边框】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361789693952",
+        "description": "用CSS控制表格内外边框时，除了给table设置边框，还必须给（   ）单独设置边框。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502671",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "input控件的required属性的作用是（ ）。【考核知识点：6-5.2新增input控件属性】",
+      "content": "input控件的required属性的作用是（   ）。【考核知识点：6-5.2新增input控件属性】",
+      "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+      "options": [
+        "设置提示信息",
+        "设置默认值",
+        "设为必填项",
+        "设为只读"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502671",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "设置提示信息",
+              "设置默认值",
+              "设为必填项",
+              "设为只读"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+        "content": "input控件的required属性的作用是（   ）。【考核知识点：6-5.2新增input控件属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361844219904",
+        "description": "input控件的required属性的作用是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 23,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502662",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "定义单行文本输入框，input的type取值应为（ ）。【考核知识点：6-4.1input控件】",
+      "content": "定义单行文本输入框，input的type取值应为（   ）。【考核知识点：6-4.1input控件】",
+      "title": "项目6【考核知识点：6-4.1input控件】",
+      "options": [
+        "text",
+        "password",
+        "radio",
+        "checkbox"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502662",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "text",
+              "password",
+              "radio",
+              "checkbox"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.1input控件】",
+        "content": "定义单行文本输入框，input的type取值应为（   ）。【考核知识点：6-4.1input控件】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361814859776",
+        "description": "定义单行文本输入框，input的type取值应为（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308369",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "表格中用于定义\"一行\"的标签是（ ）。【考核知识点：6-1.1表格的创建】",
+      "content": "表格中用于定义\"一行\"的标签是（   ）。【考核知识点：6-1.1表格的创建】",
+      "title": "项目6【考核知识点：6-1.1表格的创建】",
+      "options": [
+        "td",
+        "tr",
+        "th",
+        "table"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976126308369",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "td",
+              "tr",
+              "th",
+              "table"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.1表格的创建】",
+        "content": "表格中用于定义\"一行\"的标签是（   ）。【考核知识点：6-1.1表格的创建】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361760333824",
+        "description": "表格中用于定义\"一行\"的标签是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308373",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "要纵向合并单元格（跨行），应使用的属性是（ ）。【考核知识点：6-1.4合并单元格】",
+      "content": "要纵向合并单元格（跨行），应使用的属性是（   ）。【考核知识点：6-1.4合并单元格】",
+      "title": "项目6【考核知识点：6-1.4合并单元格】",
+      "options": [
+        "colspan",
+        "rowspan",
+        "padding",
+        "margin"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976126308373",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "colspan",
+              "rowspan",
+              "padding",
+              "margin"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.4合并单元格】",
+        "content": "要纵向合并单元格（跨行），应使用的属性是（   ）。【考核知识点：6-1.4合并单元格】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361785499648",
+        "description": "要纵向合并单元格（跨行），应使用的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308370",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "表格中用于定义\"一个单元格\"的标签是（ ）。【考核知识点：6-1.1表格的创建】",
+      "content": "表格中用于定义\"一个单元格\"的标签是（   ）。【考核知识点：6-1.1表格的创建】",
+      "title": "项目6【考核知识点：6-1.1表格的创建】",
+      "options": [
+        "table",
+        "tr",
+        "td",
+        "th"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976126308370",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "table",
+              "tr",
+              "td",
+              "th"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.1表格的创建】",
+        "content": "表格中用于定义\"一个单元格\"的标签是（   ）。【考核知识点：6-1.1表格的创建】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361768722432",
+        "description": "表格中用于定义\"一个单元格\"的标签是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502668",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在下拉菜单中对选项进行分组，应使用（ ）标签。【考核知识点：6-4.4select控件】",
+      "content": "在下拉菜单中对选项进行分组，应使用（   ）标签。【考核知识点：6-4.4select控件】",
+      "title": "项目6【考核知识点：6-4.4select控件】",
+      "options": [
+        "optgroup",
+        "option",
+        "select",
+        "label"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502668",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "optgroup",
+              "option",
+              "select",
+              "label"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.4select控件】",
+        "content": "在下拉菜单中对选项进行分组，应使用（   ）标签。【考核知识点：6-4.4select控件】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361835831296",
+        "description": "在下拉菜单中对选项进行分组，应使用（   ）标签。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502657",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下CSS属性中，对td不起作用的是（ ）。【考核知识点：6-2.2CSS控制单元格边距】",
+      "content": "以下CSS属性中，对td不起作用的是（   ）。【考核知识点：6-2.2CSS控制单元格边距】",
+      "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+      "options": [
+        "margin",
+        "padding",
+        "border",
+        "width"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502657",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "margin",
+              "padding",
+              "border",
+              "width"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+        "content": "以下CSS属性中，对td不起作用的是（   ）。【考核知识点：6-2.2CSS控制单元格边距】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361798082560",
+        "description": "以下CSS属性中，对td不起作用的是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502664",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "一组单选按钮要实现\"单选\"，必须为它们设置相同的（ ）。【考核知识点：6-4.1input控件】",
+      "content": "一组单选按钮要实现\"单选\"，必须为它们设置相同的（   ）。【考核知识点：6-4.1input控件】",
+      "title": "项目6【考核知识点：6-4.1input控件】",
+      "options": [
+        "value",
+        "id",
+        "name",
+        "type"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502664",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "value",
+              "id",
+              "name",
+              "type"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.1input控件】",
+        "content": "一组单选按钮要实现\"单选\"，必须为它们设置相同的（   ）。【考核知识点：6-4.1input控件】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361823248384",
+        "description": "一组单选按钮要实现\"单选\"，必须为它们设置相同的（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502672",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "input控件的pattern属性使用（ ）来校验输入内容。【考核知识点：6-5.2新增input控件属性】",
+      "content": "input控件的pattern属性使用（   ）来校验输入内容。【考核知识点：6-5.2新增input控件属性】",
+      "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+      "options": [
+        "通配符",
+        "CSS选择器",
+        "JavaScript函数",
+        "正则表达式"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502672",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "通配符",
+              "CSS选择器",
+              "JavaScript函数",
+              "正则表达式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-5.2新增input控件属性】",
+        "content": "input控件的pattern属性使用（   ）来校验输入内容。【考核知识点：6-5.2新增input控件属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361848414208",
+        "description": "input控件的pattern属性使用（   ）来校验输入内容。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 24,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502663",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "定义密码输入框（内容以圆点显示），input的type取值应为（ ）。【考核知识点：6-4.1input控件】",
+      "content": "定义密码输入框（内容以圆点显示），input的type取值应为（   ）。【考核知识点：6-4.1input控件】",
+      "title": "项目6【考核知识点：6-4.1input控件】",
+      "options": [
+        "text",
+        "password",
+        "radio",
+        "checkbox"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502663",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "text",
+              "password",
+              "radio",
+              "checkbox"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.1input控件】",
+        "content": "定义密码输入框（内容以圆点显示），input的type取值应为（   ）。【考核知识点：6-4.1input控件】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361819054080",
+        "description": "定义密码输入框（内容以圆点显示），input的type取值应为（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976126308371",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于设置表头、文本默认粗体居中的标签是（ ）。【考核知识点：6-1.5th标签】",
+      "content": "用于设置表头、文本默认粗体居中的标签是（   ）。【考核知识点：6-1.5th标签】",
+      "title": "项目6【考核知识点：6-1.5th标签】",
+      "options": [
+        "td",
+        "tr",
+        "caption",
+        "th"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976126308371",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "td",
+              "tr",
+              "caption",
+              "th"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.5th标签】",
+        "content": "用于设置表头、文本默认粗体居中的标签是（   ）。【考核知识点：6-1.5th标签】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361772916736",
+        "description": "用于设置表头、文本默认粗体居中的标签是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502667",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于创建下拉菜单的标签是（ ）。【考核知识点：6-4.4select控件】",
+      "content": "用于创建下拉菜单的标签是（   ）。【考核知识点：6-4.4select控件】",
+      "title": "项目6【考核知识点：6-4.4select控件】",
+      "options": [
+        "input",
+        "textarea",
+        "select",
+        "option"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2124406976130502667",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "input",
+              "textarea",
+              "select",
+              "option"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.4select控件】",
+        "content": "用于创建下拉菜单的标签是（   ）。【考核知识点：6-4.4select控件】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124403361831636992",
+        "description": "用于创建下拉菜单的标签是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502673",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "创建表格需要使用到的标签有（ ）。【考核知识点：6-1.1表格的创建】",
+      "content": "创建表格需要使用到的标签有（   ）。【考核知识点：6-1.1表格的创建】",
+      "title": "项目6【考核知识点：6-1.1表格的创建】",
+      "options": [
+        "table",
+        "tr",
+        "td",
+        "li"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976130502673",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "table",
+              "tr",
+              "td",
+              "li"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.1表格的创建】",
+        "content": "创建表格需要使用到的标签有（   ）。【考核知识点：6-1.1表格的创建】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643447664640",
+        "description": "创建表格需要使用到的标签有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502674",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "可以直接嵌套在tr标签内的标签有（ ）。【考核知识点：6-1.1表格的创建】",
+      "content": "可以直接嵌套在tr标签内的标签有（   ）。【考核知识点：6-1.1表格的创建】",
+      "title": "项目6【考核知识点：6-1.1表格的创建】",
+      "options": [
+        "td",
+        "table",
+        "th",
+        "caption"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976130502674",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "td",
+              "table",
+              "th",
+              "caption"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.1表格的创建】",
+        "content": "可以直接嵌套在tr标签内的标签有（   ）。【考核知识点：6-1.1表格的创建】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643451858944",
+        "description": "可以直接嵌套在tr标签内的标签有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502677",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "用CSS控制表格边框时，下列说法正确的有（ ）。【考核知识点：6-2.1CSS控制表格边框】",
+      "content": "用CSS控制表格边框时，下列说法正确的有（   ）。【考核知识点：6-2.1CSS控制表格边框】",
+      "title": "项目6【考核知识点：6-2.1CSS控制表格边框】",
+      "options": [
+        "需要给table设置border",
+        "还需要给td、th单独设置border",
+        "只给table设置border，单元格之间就会出现边框线",
+        "表格和单元格都设置后，才能显示完整网格线"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976130502677",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "需要给table设置border",
+              "还需要给td、th单独设置border",
+              "只给table设置border，单元格之间就会出现边框线",
+              "表格和单元格都设置后，才能显示完整网格线"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-2.1CSS控制表格边框】",
+        "content": "用CSS控制表格边框时，下列说法正确的有（   ）。【考核知识点：6-2.1CSS控制表格边框】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643456053250",
+        "description": "用CSS控制表格边框时，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502679",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "一个完整的表单由（ ）组成。【考核知识点：6-3.1初识表单】",
+      "content": "一个完整的表单由（   ）组成。【考核知识点：6-3.1初识表单】",
+      "title": "项目6【考核知识点：6-3.1初识表单】",
+      "options": [
+        "表单控件",
+        "提示信息",
+        "表单域",
+        "表格"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976130502679",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "表单控件",
+              "提示信息",
+              "表单域",
+              "表格"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-3.1初识表单】",
+        "content": "一个完整的表单由（   ）组成。【考核知识点：6-3.1初识表单】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643456053252",
+        "description": "一个完整的表单由（   ）组成。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502675",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于th表头标签，下列说法正确的有（ ）。【考核知识点：6-1.5th标签】",
+      "content": "关于th表头标签，下列说法正确的有（   ）。【考核知识点：6-1.5th标签】",
+      "title": "项目6【考核知识点：6-1.5th标签】",
+      "options": [
+        "用于设置表头",
+        "文本默认粗体",
+        "文本默认居中，一般位于首行或首列",
+        "与普通单元格td完全一样，没有任何区别"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976130502675",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "用于设置表头",
+              "文本默认粗体",
+              "文本默认居中，一般位于首行或首列",
+              "与普通单元格td完全一样，没有任何区别"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.5th标签】",
+        "content": "关于th表头标签，下列说法正确的有（   ）。【考核知识点：6-1.5th标签】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643456053248",
+        "description": "关于th表头标签，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502680",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "form标签的常用属性有（ ）。【考核知识点：6-3.2创建表单】",
+      "content": "form标签的常用属性有（   ）。【考核知识点：6-3.2创建表单】",
+      "title": "项目6【考核知识点：6-3.2创建表单】",
+      "options": [
+        "action",
+        "method",
+        "name",
+        "type"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976130502680",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "action",
+              "method",
+              "name",
+              "type"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-3.2创建表单】",
+        "content": "form标签的常用属性有（   ）。【考核知识点：6-3.2创建表单】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643456053253",
+        "description": "form标签的常用属性有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976134696963",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于input控件，下列说法正确的有（ ）。【考核知识点：6-4.1input控件】",
+      "content": "关于input控件，下列说法正确的有（   ）。【考核知识点：6-4.1input控件】",
+      "title": "项目6【考核知识点：6-4.1input控件】",
+      "options": [
+        "input是单标签",
+        "用type属性区分控件类型",
+        "type=\"button\"的普通按钮常与JavaScript配合使用",
+        "type=\"hidden\"的隐藏域对用户不可见"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976134696963",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "input是单标签",
+              "用type属性区分控件类型",
+              "type=\"button\"的普通按钮常与JavaScript配合使用",
+              "type=\"hidden\"的隐藏域对用户不可见"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.1input控件】",
+        "content": "关于input控件，下列说法正确的有（   ）。【考核知识点：6-4.1input控件】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643460247554",
+        "description": "关于input控件，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976134696961",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "下列属于input控件常用功能属性的有（ ）。【考核知识点：6-4.1input控件】",
+      "content": "下列属于input控件常用功能属性的有（   ）。【考核知识点：6-4.1input控件】",
+      "title": "项目6【考核知识点：6-4.1input控件】",
+      "options": [
+        "name",
+        "value",
+        "checked",
+        "maxlength"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976134696961",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "name",
+              "value",
+              "checked",
+              "maxlength"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.1input控件】",
+        "content": "下列属于input控件常用功能属性的有（   ）。【考核知识点：6-4.1input控件】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643460247552",
+        "description": "下列属于input控件常用功能属性的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502678",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "用CSS控制单元格边距时，下列说法正确的有（ ）。【考核知识点：6-2.2CSS控制单元格边距】",
+      "content": "用CSS控制单元格边距时，下列说法正确的有（   ）。【考核知识点：6-2.2CSS控制单元格边距】",
+      "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+      "options": [
+        "行标签tr没有padding和margin属性",
+        "外边距margin对单元格无效",
+        "单元格之间的间距可以用CSS的border-spacing设置",
+        "相邻单元格间距只能用margin设置"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976130502678",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "行标签tr没有padding和margin属性",
+              "外边距margin对单元格无效",
+              "单元格之间的间距可以用CSS的border-spacing设置",
+              "相邻单元格间距只能用margin设置"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-2.2CSS控制单元格边距】",
+        "content": "用CSS控制单元格边距时，下列说法正确的有（   ）。【考核知识点：6-2.2CSS控制单元格边距】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643456053251",
+        "description": "用CSS控制单元格边距时，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976134696962",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于select下拉菜单，下列说法正确的有（ ）。【考核知识点：6-4.4select控件】",
+      "content": "关于select下拉菜单，下列说法正确的有（   ）。【考核知识点：6-4.4select控件】",
+      "title": "项目6【考核知识点：6-4.4select控件】",
+      "options": [
+        "select用于创建下拉菜单",
+        "option用于定义选项",
+        "optgroup可将选项分组",
+        "multiple可实现多选"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976134696962",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "select用于创建下拉菜单",
+              "option用于定义选项",
+              "optgroup可将选项分组",
+              "multiple可实现多选"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-4.4select控件】",
+        "content": "关于select下拉菜单，下列说法正确的有（   ）。【考核知识点：6-4.4select控件】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643460247553",
+        "description": "关于select下拉菜单，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124406976130502676",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于合并单元格，下列说法正确的有（ ）。【考核知识点：6-1.4合并单元格】",
+      "content": "关于合并单元格，下列说法正确的有（   ）。【考核知识点：6-1.4合并单元格】",
+      "title": "项目6【考核知识点：6-1.4合并单元格】",
+      "options": [
+        "colspan用于跨列合并",
+        "rowspan用于跨行合并",
+        "合并后要删除被合并位置的多余单元格",
+        "colspan和rowspan是用CSS实现的样式属性"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2124406976130502676",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "colspan用于跨列合并",
+              "rowspan用于跨行合并",
+              "合并后要删除被合并位置的多余单元格",
+              "colspan和rowspan是用CSS实现的样式属性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目6【考核知识点：6-1.4合并单元格】",
+        "content": "关于合并单元格，下列说法正确的有（   ）。【考核知识点：6-1.4合并单元格】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124406976084365312",
+        "problemId": "2124405643456053249",
+        "description": "关于合并单元格，下列说法正确的有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

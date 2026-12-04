@@ -130,7 +130,7 @@
 #pintia-assistant-panel .pintia-review-loader button:focus-visible,
 #pintia-assistant-panel .pintia-review-export-button:focus-visible { outline: 2px solid #ff8066; outline-offset: 2px; }
 #pintia-assistant-panel .pintia-review-filter-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 8px 0; }
-#pintia-assistant-panel .pintia-review-owner-filter { display: flex; flex: 1 1 auto; justify-content: space-between; align-items: center; gap: 6px; min-width: 0; margin: 0; font-size: 11px; }
+#pintia-assistant-panel .pintia-review-owner-filter { display: flex; flex: 1 1 auto; justify-content: flex-start; align-items: center; gap: 6px; min-width: 0; margin: 0; font-size: 11px; }
 #pintia-assistant-panel .pintia-review-owner-filter select { min-width: 100px; max-width: 150px; padding: 4px; border: 1px solid rgba(23, 32, 38, .3); background: rgba(255, 255, 255, .65); }
 #pintia-assistant-panel .pintia-review-select-visible { display: flex; flex: 0 0 auto; justify-content: flex-start; align-items: center; gap: 6px; margin: 0; font-size: 11px; }
 #pintia-assistant-panel .pintia-review-export [data-review-sets] { display: grid; gap: 5px; max-height: 150px; overflow: auto; margin: 8px 0; padding: 7px; border: 1px solid rgba(23, 32, 38, .14); background: rgba(255, 255, 255, .32); }

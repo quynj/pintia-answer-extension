@@ -189,7 +189,13 @@ test('skips a permission-denied question bank and continues exporting selected s
     ['[data-problem-detail-delay]', { value: '0' }],
     ['[data-review-include-answers]', { checked: false }],
     ['[data-action="export-review-question-bank"]', { disabled: false }],
-    ['[data-action="export-review-sets"]', { disabled: false }]
+    ['[data-action="export-review-sets"]', { disabled: false }],
+    ['[data-action="export-review-answers"]', { disabled: false }],
+    ['[data-review-delay-option]', { hidden: false }],
+    ['[data-review-delay-hint]', { hidden: false }],
+    ['[data-selected-review-container]', { hidden: false }],
+    ['[data-selected-review-sets]', { replaceChildren() {} }],
+    ['[data-selected-review-count]', { textContent: '' }]
   ]);
   const panel = {
     querySelectorAll: () => selectedSetIds.map((id) => ({ value: id }))
@@ -282,5 +288,109 @@ test('skips a permission-denied question bank and continues exporting selected s
     }
     if (originalCreateObjectUrl) Object.defineProperty(URL, 'createObjectURL', originalCreateObjectUrl);
     else Reflect.deleteProperty(URL, 'createObjectURL');
+  }
+});
+
+test('queues distinct review exports in click order and snapshots selected problem sets', async () => {
+  const originalDescriptors = new Map(
+    ['chrome', 'document'].map((key) => [
+      key,
+      Object.getOwnPropertyDescriptor(globalThis, key)
+    ])
+  );
+  const problemSets = [
+    { id: 'set-1', name: '题目集一', examId: 'exam-1' },
+    { id: 'set-2', name: '题目集二', examId: 'exam-2' }
+  ];
+  const buttons = [
+    { disabled: false },
+    { disabled: false },
+    { disabled: false }
+  ];
+  const elements = new Map([
+    ['[data-review-delay]', { value: '0' }],
+    ['[data-problem-detail-delay]', { value: '0' }],
+    ['[data-review-include-answers]', { checked: false }],
+    ['[data-action="export-review-sets"]', buttons[0]],
+    ['[data-action="export-review-answers"]', buttons[1]],
+    ['[data-action="export-review-question-bank"]', buttons[2]],
+    ['[data-review-delay-option]', { hidden: false }],
+    ['[data-review-delay-hint]', { hidden: false }],
+    ['[data-selected-review-container]', { hidden: false }],
+    ['[data-selected-review-sets]', { replaceChildren() {} }],
+    ['[data-selected-review-count]', { textContent: '' }]
+  ]);
+  let selectedSetIds = ['set-1'];
+  const panel = {
+    querySelectorAll: () => selectedSetIds.map((value) => ({ value }))
+  };
+  const exportRequests = [];
+  const responseResolvers = [];
+  const statusMessages = [];
+
+  globalThis.chrome = { storage: { local: { set: async () => {} } } };
+  globalThis.document = {
+    createElement() {
+      return { textContent: '' };
+    }
+  };
+
+  try {
+    const exporter = createReviewExportPanel({
+      state: { reviewProblemSets: problemSets, problemSetId: null },
+      requiredElement(_panel, selector) {
+        const element = elements.get(selector);
+        if (!element) throw new Error(`Unexpected selector: ${selector}`);
+        return element;
+      },
+      isQuestionBankResult: () => false,
+      isProblemSet: () => false,
+      async sendRuntimeMessage(message) {
+        if (message.type !== 'export-review-problem-set') return {};
+        exportRequests.push(message);
+        return new Promise((resolve) => responseResolvers.push(resolve));
+      },
+      setStatus(_panel, message) {
+        statusMessages.push(message);
+      },
+      setLog() {},
+      appendLog() {},
+      errorMessage: (error) => String(error)
+    });
+
+    const firstExport = exporter.exportSelectedQuestionBanks(panel);
+    assert.deepEqual(buttons.map(({ disabled }) => disabled), [false, false, true]);
+
+    selectedSetIds = ['set-2'];
+    const secondExport = exporter.exportSelectedReviewAnswers(panel);
+    assert.deepEqual(buttons.map(({ disabled }) => disabled), [false, true, true]);
+    assert.ok(statusMessages.at(-1).includes('已加入导出队列'));
+
+    const duplicateExport = exporter.exportSelectedQuestionBanks(panel);
+    await duplicateExport;
+    for (let attempts = 0; attempts < 10 && responseResolvers.length < 1; attempts += 1) {
+      await new Promise((resolve) => setImmediate(resolve));
+    }
+    assert.equal(exportRequests.length, 1);
+    assert.equal(exportRequests[0].problemSet.id, 'set-1');
+    assert.equal(exportRequests[0].includeSubmissions, false);
+
+    responseResolvers[0]({});
+    await firstExport;
+    for (let attempts = 0; attempts < 10 && responseResolvers.length < 2; attempts += 1) {
+      await new Promise((resolve) => setImmediate(resolve));
+    }
+    assert.equal(exportRequests.length, 2);
+    assert.equal(exportRequests[1].problemSet.id, 'set-2');
+    assert.equal(exportRequests[1].includeProblemStatus, true);
+
+    responseResolvers[1]({});
+    await secondExport;
+    assert.deepEqual(buttons.map(({ disabled }) => disabled), [false, false, false]);
+  } finally {
+    for (const [key, descriptor] of originalDescriptors) {
+      if (descriptor) Object.defineProperty(globalThis, key, descriptor);
+      else Reflect.deleteProperty(globalThis, key);
+    }
   }
 });

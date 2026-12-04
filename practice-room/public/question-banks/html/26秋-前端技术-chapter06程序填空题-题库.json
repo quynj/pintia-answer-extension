@@ -1,0 +1,657 @@
+{
+  "title": "26秋-前端技术-chapter06程序填空题",
+  "problemSetName": "26秋-前端技术-chapter06程序填空题",
+  "problemSetId": "2124844785147662336",
+  "examId": "2128319825063440384",
+  "source": "https://pintia.cn/problem-sets/2124844785147662336",
+  "extraction": "api",
+  "exportedAt": "2026-12-04T11:44:48.370Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK_FOR_PROGRAMMING": {
+      "total": 4,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2124844785177022464",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“书隅”网站头部模块的HTML与配套CSS。要求：①用HTML5文档基本格式搭建页面，字符集为utf-8，标题为“书隅”；②头部模块用div承载，id为head，内部放images/logo.jpg，并为图片添加替换文本；③用通配符选择器清除所有标签的默认内外边距、列表符号、边框和背景；④body字体为微软雅黑、字号14px；⑤头部宽980px、高70px、水平居中、上内边距20px；⑥图片转为块元素显示。 页面效果图： ![reading-01.png](~/7094a0a5-761c-419a-b521-e3231ceace26.png \"reading-01.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <style> /* 去掉元素四周多余的外部间距、去掉列表项前面自带的圆点标记、去掉点击时出现的外轮廓线 */ * {: 0;padding: 0;: none;: none;border: 0;background: none;} /* 把文字调整到设定大小、让文字统一成主题色 */ body {font-family: \"微软雅黑\";: 14px;: #333;background: #f6f8f6;} /* 让元素在父容器中水平居中摆放、让内容与区域顶部拉开一段距离 */ #head {width: 980px;height: 70px;margin: 0 ;: 20px;border:1px solid #ccc} /* 让头部标志图片独占一行显示，按块状排列 */ #head img {: block;} </style> <body> <div id=\"head\"> <!-- 在页面中展示标志图片 --> <img =\"images/\" alt=\"书隅Logo\"> </div> </body> ``` <br> 填空位置：________、________、________、________、________、________、________、________、________、________",
+      "content": "下面是“书隅”网站头部模块的HTML与配套CSS。要求：①用HTML5文档基本格式搭建页面，字符集为utf-8，标题为“书隅”；②头部模块用div承载，id为head，内部放images/logo.jpg，并为图片添加替换文本；③用通配符选择器清除所有标签的默认内外边距、列表符号、边框和背景；④body字体为微软雅黑、字号14px；⑤头部宽980px、高70px、水平居中、上内边距20px；⑥图片转为块元素显示。\n\n页面效果图：\n\n![reading-01.png](~/7094a0a5-761c-419a-b521-e3231ceace26.png \"reading-01.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n/* 去掉元素四周多余的外部间距、去掉列表项前面自带的圆点标记、去掉点击时出现的外轮廓线 */\n* {: 0;padding: 0;: none;: none;border: 0;background: none;}\n/* 把文字调整到设定大小、让文字统一成主题色 */\nbody {font-family: \"微软雅黑\";: 14px;: #333;background: #f6f8f6;}\n/* 让元素在父容器中水平居中摆放、让内容与区域顶部拉开一段距离 */\n#head {width: 980px;height: 70px;margin: 0 ;: 20px;border:1px solid #ccc}\n/* 让头部标志图片独占一行显示，按块状排列 */\n#head img {: block;}\n</style>\n\n<body>\n<div id=\"head\">\n<!-- 在页面中展示标志图片 -->\n<img =\"images/\" alt=\"书隅Logo\">\n</div>\n</body>\n```\n\n<br>\n\n填空位置：________、________、________、________、________、________、________、________、________、________",
+      "title": "chapter06程序填空题1-书隅——头部模块（Logo 区）制作",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/7094a0a5-761c-419a-b521-e3231ceace26.png",
+          "markdownPath": "~/7094a0a5-761c-419a-b521-e3231ceace26.png",
+          "location": "description",
+          "index": 218
+        }
+      ],
+      "score": 20,
+      "apiData": {
+        "id": "2124844785177022464",
+        "label": "",
+        "score": 20,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 11,
+            "scores": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "cases": {
+              "chapter06_1": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 422,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 437,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 444,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 533,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 540,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 648,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 649,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 716,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 784,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 793,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter06程序填空题1-书隅——头部模块（Logo 区）制作",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124844785147662336",
+        "problemId": "2124708310749327360",
+        "description": "下面是“书隅”网站头部模块的HTML与配套CSS。要求：①用HTML5文档基本格式搭建页面，字符集为utf-8，标题为“书隅”；②头部模块用div承载，id为head，内部放images/logo.jpg，并为图片添加替换文本；③用通配符选择器清除所有标签的默认内外边距、列表符号、边框和背景；④body字体为微软雅黑、字号14px；⑤头部宽980px、高70px、水平居中、上内边距20px；⑥图片转为块元素显示。\n\n页面效果图：\n\n![reading-01.png](~/7094a0a5-761c-419a-b521-e3231ceace26.png \"reading-01.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<style>\n/* 去掉元素四周多余的外部间距、去掉列表项前面自带的圆点标记、去掉点击时出现的外轮廓线 */\n* {: 0;padding: 0;: none;: none;border: 0;background: none;}\n/* 把文字调整到设定大小、让文字统一成主题色 */\nbody {font-family: \"微软雅黑\";: 14px;: #333;background: #f6f8f6;}\n/* 让元素在父容器中水平居中摆放、让内容与区域顶部拉开一段距离 */\n#head {width: 980px;height: 70px;margin: 0 ;: 20px;border:1px solid #ccc}\n/* 让头部标志图片独占一行显示，按块状排列 */\n#head img {: block;}\n</style>\n\n<body>\n<div id=\"head\">\n<!-- 在页面中展示标志图片 -->\n<img =\"images/\" alt=\"书隅Logo\">\n</div>\n</body>\n```\n\n<br>",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124844785177022465",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“书隅”网站内容模块中“注册步骤”标题与“您的账号信息”表单的HTML与配套CSS。要求：①内容卡片宽830px、高420px，背景图content_bg_440.jpg不平铺，水平居中，左内边距150px；②标题用h2承载，class为step，宽454px、高80px、字号20px、字重100，文字#26b960，背景图step.jpg右侧居中不平铺，行高80px；③表单域action为#、以post方式提交，表单名regForm；④表格两列，左侧单元格宽120px、文字右对齐，行高50px；⑤注册方式单选按钮同组（name为sex），label的for与控件id关联；⑥邮箱用email类型且必填，手机用tel类型且最多11位，密码框最多8位；⑦输入控件垂直居中。 页面效果图： ![reading-02.png](https://images.ptausercontent.com/603cfd89-2128-46d7-a7e7-b0cb1922d349.png \"reading-02.png\") 答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 <br> 样例程序： ```c++ <!DOCTYPE html> <html> <head> <meta charset=\"utf-8\"> <title>书隅 · 注册步骤与账号信息</title> <style> * { margin: 0; padding: 0; } body { font-family: \"微软雅黑\"; background: #fff; } #content { width: 680px; height: 420px; background: url(images/content_bg_440.jpg) no-repeat; margin: 0 auto; /* 让卡片内容整体向右缩进，与左侧边缘留出空白 */ padding: 20px 0 0 ; } .step { width: 454px; height: 80px; font-size: 20px; font-weight: 100; color: #26b960; /* 为区域铺上背景图右侧居中，且只显示一次不重复 */ background: url(images/step.jpg) right no-repeat; line-height: 80px; } h3 { width: 444px; height: 45px; font-size: 20px; font-weight: 100; color: #26b960; line-height: 45px; /* 在该侧描出一条细线，形成分隔 */ : 1px solid #26b960; } td { height: 50px; color: #26b960; } /* 让左侧说明文字靠右对齐，贴近输入区 */ .left { width: 120px; : right; } .right { width: 320px; height: 28px; border: 1px solid #26b960; } /* 统一输入控件的垂直对齐方式，让控件与同一行的文字在垂直方向对齐 */ input { : middle; } </style> </head> <body> <div id=\"content\"> <h2 class=\"step\">注册步骤：</h2> <form action=\"#\" method=\"post\" name=\"regForm\" class=\"one\"> <h3>您的账号信息：</h3> <table class=\"content\"> <tr> <td class=\"left\">注册方式：</td> <td> <label for=\"one\">________E-mail注册</label> <!-- 提供“手机号码注册”这一可选文字，点击文字即可选中对应项 --> <label for=\"two\">________手机号码注册</label> </td> </tr> <tr> <td class=\"left\">注册邮箱：</td> <!-- 提供邮箱输入框，并校验邮箱格式是否正确 --> <td>________</td> </tr> <tr> <td class=\"left\">注册手机：</td> <!-- 提供手机号输入框，并限制可输入的位数 --> <td>________</td> </tr> <tr> <td class=\"left\">登录密码：</td> <!-- 提供密码输入框，输入内容以圆点隐藏 --> <td>________</td> </tr> <tr> <td class=\"left\">昵称：</td> <!-- 提供单行文字输入框，供填写昵称 --> <td>________</td> </tr> </table> </form> </div> </body> </html> ``` <br>",
+      "content": "下面是“书隅”网站内容模块中“注册步骤”标题与“您的账号信息”表单的HTML与配套CSS。要求：①内容卡片宽830px、高420px，背景图content_bg_440.jpg不平铺，水平居中，左内边距150px；②标题用h2承载，class为step，宽454px、高80px、字号20px、字重100，文字#26b960，背景图step.jpg右侧居中不平铺，行高80px；③表单域action为#、以post方式提交，表单名regForm；④表格两列，左侧单元格宽120px、文字右对齐，行高50px；⑤注册方式单选按钮同组（name为sex），label的for与控件id关联；⑥邮箱用email类型且必填，手机用tel类型且最多11位，密码框最多8位；⑦输入控件垂直居中。\n\n页面效果图：\n\n![reading-02.png](https://images.ptausercontent.com/603cfd89-2128-46d7-a7e7-b0cb1922d349.png \"reading-02.png\")\n\n答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n<br>\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>书隅 · 注册步骤与账号信息</title>\n  <style>\n    * { margin: 0; padding: 0; }\n    body { font-family: \"微软雅黑\"; background: #fff; }\n    #content {\n      width: 680px;\n      height: 420px;\n      background: url(images/content_bg_440.jpg) no-repeat;\n      margin: 0 auto;\n    /* 让卡片内容整体向右缩进，与左侧边缘留出空白 */\n      padding: 20px 0 0 ;\n    }\n    .step {\n      width: 454px;\n      height: 80px;\n      font-size: 20px;\n      font-weight: 100;   \n      color: #26b960;\n    /* 为区域铺上背景图右侧居中，且只显示一次不重复 */\n      background: url(images/step.jpg)  right no-repeat;\n      line-height: 80px;\n    }\n    h3 {\n      width: 444px; height: 45px;\n      font-size: 20px; font-weight: 100;\n      color: #26b960; line-height: 45px;\n      /* 在该侧描出一条细线，形成分隔 */\n      : 1px solid #26b960;\n    }\n    td { height: 50px; color: #26b960; }\n    /* 让左侧说明文字靠右对齐，贴近输入区 */\n    .left { width: 120px; : right; }\n    .right { width: 320px; height: 28px; border: 1px solid #26b960; }\n    /* 统一输入控件的垂直对齐方式，让控件与同一行的文字在垂直方向对齐 */\n    input { : middle; }\n  </style>\n</head>\n<body>\n  <div id=\"content\">\n    <h2 class=\"step\">注册步骤：</h2>\n    <form action=\"#\" method=\"post\" name=\"regForm\" class=\"one\">\n      <h3>您的账号信息：</h3>\n      <table class=\"content\">\n        <tr>\n          <td class=\"left\">注册方式：</td>\n          <td>\n            <label for=\"one\">________E-mail注册</label>\n          <!-- 提供“手机号码注册”这一可选文字，点击文字即可选中对应项 -->\n            <label for=\"two\">________手机号码注册</label>\n          </td>\n        </tr>\n        <tr>\n          <td class=\"left\">注册邮箱：</td>\n          <!-- 提供邮箱输入框，并校验邮箱格式是否正确 -->\n          <td>________</td>\n        </tr>\n        <tr>\n          <td class=\"left\">注册手机：</td>\n          <!-- 提供手机号输入框，并限制可输入的位数 -->\n          <td>________</td>\n        </tr>\n        <tr>\n          <td class=\"left\">登录密码：</td>\n          <!-- 提供密码输入框，输入内容以圆点隐藏 -->\n          <td>________</td>\n        </tr>\n        <tr>\n          <td class=\"left\">昵称：</td>\n          <!-- 提供单行文字输入框，供填写昵称 -->\n          <td>________</td>\n        </tr>\n      </table>\n    </form>\n  </div>\n</body>\n</html>\n```\n\n<br>",
+      "title": "chapter06程序填空题2-书隅——注册步骤标题与“您的账号信息”表单模块",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/603cfd89-2128-46d7-a7e7-b0cb1922d349.png",
+          "markdownPath": "https://images.ptausercontent.com/603cfd89-2128-46d7-a7e7-b0cb1922d349.png",
+          "location": "description",
+          "index": 351
+        }
+      ],
+      "score": 20,
+      "apiData": {
+        "id": "2124844785177022465",
+        "label": "",
+        "score": 20,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 14,
+            "scores": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "cases": {
+              "chapter06_2": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 912,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1116,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1323,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1445,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1580,
+                "multipleLine": false,
+                "length": 14,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2042,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2215,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2411,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2588,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2760,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter06程序填空题2-书隅——注册步骤标题与“您的账号信息”表单模块",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124844785147662336",
+        "problemId": "2124816681444429824",
+        "description": "下面是“书隅”网站内容模块中“注册步骤”标题与“您的账号信息”表单的HTML与配套CSS。要求：①内容卡片宽830px、高420px，背景图content_bg_440.jpg不平铺，水平居中，左内边距150px；②标题用h2承载，class为step，宽454px、高80px、字号20px、字重100，文字#26b960，背景图step.jpg右侧居中不平铺，行高80px；③表单域action为#、以post方式提交，表单名regForm；④表格两列，左侧单元格宽120px、文字右对齐，行高50px；⑤注册方式单选按钮同组（name为sex），label的for与控件id关联；⑥邮箱用email类型且必填，手机用tel类型且最多11位，密码框最多8位；⑦输入控件垂直居中。\n\n页面效果图：\n\n![reading-02.png](https://images.ptausercontent.com/603cfd89-2128-46d7-a7e7-b0cb1922d349.png \"reading-02.png\")\n\n答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n<br>\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>书隅 · 注册步骤与账号信息</title>\n  <style>\n    * { margin: 0; padding: 0; }\n    body { font-family: \"微软雅黑\"; background: #fff; }\n    #content {\n      width: 680px;\n      height: 420px;\n      background: url(images/content_bg_440.jpg) no-repeat;\n      margin: 0 auto;\n    /* 让卡片内容整体向右缩进，与左侧边缘留出空白 */\n      padding: 20px 0 0 ;\n    }\n    .step {\n      width: 454px;\n      height: 80px;\n      font-size: 20px;\n      font-weight: 100;   \n      color: #26b960;\n    /* 为区域铺上背景图右侧居中，且只显示一次不重复 */\n      background: url(images/step.jpg)  right no-repeat;\n      line-height: 80px;\n    }\n    h3 {\n      width: 444px; height: 45px;\n      font-size: 20px; font-weight: 100;\n      color: #26b960; line-height: 45px;\n      /* 在该侧描出一条细线，形成分隔 */\n      : 1px solid #26b960;\n    }\n    td { height: 50px; color: #26b960; }\n    /* 让左侧说明文字靠右对齐，贴近输入区 */\n    .left { width: 120px; : right; }\n    .right { width: 320px; height: 28px; border: 1px solid #26b960; }\n    /* 统一输入控件的垂直对齐方式，让控件与同一行的文字在垂直方向对齐 */\n    input { : middle; }\n  </style>\n</head>\n<body>\n  <div id=\"content\">\n    <h2 class=\"step\">注册步骤：</h2>\n    <form action=\"#\" method=\"post\" name=\"regForm\" class=\"one\">\n      <h3>您的账号信息：</h3>\n      <table class=\"content\">\n        <tr>\n          <td class=\"left\">注册方式：</td>\n          <td>\n            <label for=\"one\"><input type=\"radio\" name=\"sex\" id=\"one\">E-mail注册</label>\n          <!-- 提供“手机号码注册”这一可选文字，点击文字即可选中对应项 -->\n            <label for=\"two\"><input type=\"radio\" name=\"\" id=\"two\">手机号码注册</label>\n          </td>\n        </tr>\n        <tr>\n          <td class=\"left\">注册邮箱：</td>\n          <!-- 提供邮箱输入框，并校验邮箱格式是否正确 -->\n          <td><input type=\"\" name=\"email\" class=\"right\" placeholder=\"请输入常用邮箱\" required></td>\n        </tr>\n        <tr>\n          <td class=\"left\">注册手机：</td>\n          <!-- 提供手机号输入框，并限制可输入的位数 -->\n          <td><input type=\"\" name=\"tel\" maxlength=\"11\" class=\"right\"></td>\n        </tr>\n        <tr>\n          <td class=\"left\">登录密码：</td>\n          <!-- 提供密码输入框，输入内容以圆点隐藏 -->\n          <td><input type=\"\" name=\"pwd\" maxlength=\"8\" class=\"right\"></td>\n        </tr>\n        <tr>\n          <td class=\"left\">昵称：</td>\n          <!-- 提供单行文字输入框，供填写昵称 -->\n          <td><input type=\"\" name=\"nick\" placeholder=\"2-10个字符\" class=\"right\"></td>\n        </tr>\n      </table>\n    </form>\n  </div>\n</body>\n</html>\n```\n\n<br>",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124844785177022466",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“书隅”网站内容模块中“您的个人信息”子模块的HTML与配套CSS。要求：①内容卡片宽830px、高360px，背景图不平铺且水平居中；②表格行高50px、文字#26b960，左侧单元格宽120px、文字右对齐；③性别为单选按钮，默认选中“男”，name均为gender，label与控件id关联；④学历、所在城市用下拉菜单，城市默认选中“北京”；⑤邮箱输入框用value设置默认值并设为只读；⑥下拉菜单边框为1px实线#26b960，宽171px。 页面效果图： ![reading-03.png](~/71a57b4c-3e75-4486-b46e-f313725c0a27.png \"reading-03.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <!DOCTYPE html> <html> <head> <meta charset=\"utf-8\"> <title>书隅 · 个人信息</title> <style> * { margin: 0; padding: 0; } /* 统一整页的文字字体 */ body { : \"微软雅黑\"; background: #fff; } #content { width: 680px; height: 360px; /* 为区域铺上背景图，且只显示一次不重复 */ background: (images/content_bg_380.jpg) ; margin: 0 auto; padding: 20px 0 0 150px; border: 1px solid #ccc; } h3 { width: 444px; height: 45px; font-size: 20px; color: #26b960; line-height: 45px; border-bottom: 1px solid #26b960; } /* 让表格边框合并 */ table { : collapse; width: 680px; } td { height: 50px; color: #26b960; border-bottom: 1px dashed #cfe8d8; } .left { width: 120px; text-align: right; } /* 给下拉框描上细边框，把元素的横向尺寸固定下来，形成稳定版心 */ { width: 171px; border: 1px solid #26b960; color: #26b960; } .right { width: 320px; height: 28px; border: 1px solid #26b960; } input, select { vertical-align: middle; } </style> </head> <body> <div id=\"content\"> <h3>您的个人信息：</h3> <table class=\"content\"> <tr> <td class=\"left\">性别：</td> <td> <!-- 提供“男”这一可选文字，点击文字即可选中对应项，默认选中“男” --> <label for=\"boy\">________男</label> <label for=\"girl\">________女</label> </td> </tr> <tr> <td class=\"left\">学历：</td> <td> <select name=\"edu\"> <option>-请选择-</option> <option>中职/高中</option> <option>专科/本科</option> </select> </td> </tr> <tr> <td class=\"left\">所在城市：</td> <td> <!-- 学历、所在城市用下拉菜单，城市默认选中“北京” --> <select name=\"city\"> <option>-请选择-</option> <option =\"true\">北京</option> <option>上海</option> </select> </td> </tr> <tr> <td class=\"left\">邮箱：</td> <!-- 邮箱单行输入框用value设置默认值并设为只读 --> <td>________</td> </tr> </table> </div> </body> </html> ``` 填空位置：________、________、________、________、________",
+      "content": "下面是“书隅”网站内容模块中“您的个人信息”子模块的HTML与配套CSS。要求：①内容卡片宽830px、高360px，背景图不平铺且水平居中；②表格行高50px、文字#26b960，左侧单元格宽120px、文字右对齐；③性别为单选按钮，默认选中“男”，name均为gender，label与控件id关联；④学历、所在城市用下拉菜单，城市默认选中“北京”；⑤邮箱输入框用value设置默认值并设为只读；⑥下拉菜单边框为1px实线#26b960，宽171px。\n\n页面效果图：\n\n![reading-03.png](~/71a57b4c-3e75-4486-b46e-f313725c0a27.png \"reading-03.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>书隅 · 个人信息</title>\n  <style>\n    * { margin: 0; padding: 0; }\n    /* 统一整页的文字字体 */\n    body { : \"微软雅黑\"; background: #fff; }\n    #content {\n      width: 680px;\n      height: 360px;\n      /* 为区域铺上背景图，且只显示一次不重复 */\n      background: (images/content_bg_380.jpg) ;\n      margin: 0 auto;\n      padding: 20px 0 0 150px;\n      border: 1px solid #ccc;\n    }\n    h3 {\n      width: 444px; height: 45px;\n      font-size: 20px; color: #26b960; line-height: 45px;\n      border-bottom: 1px solid #26b960;\n    }\n    /* 让表格边框合并 */\n    table { : collapse; width: 680px; }\n    td { height: 50px; color: #26b960; border-bottom: 1px dashed #cfe8d8; }\n    .left { width: 120px; text-align: right; }\n    /* 给下拉框描上细边框，把元素的横向尺寸固定下来，形成稳定版心 */\n     { width: 171px; border: 1px solid #26b960; color: #26b960; }\n    .right { width: 320px; height: 28px; border: 1px solid #26b960; }\n    input, select { vertical-align: middle; }\n  </style>\n</head>\n<body>\n  <div id=\"content\">\n    <h3>您的个人信息：</h3>\n    <table class=\"content\">\n      <tr>\n        <td class=\"left\">性别：</td>\n        <td>\n          <!-- 提供“男”这一可选文字，点击文字即可选中对应项，默认选中“男” -->\n          <label for=\"boy\">________男</label>\n          <label for=\"girl\">________女</label>\n        </td>\n      </tr>\n      <tr>\n        <td class=\"left\">学历：</td>\n        <td>\n          <select name=\"edu\">\n            <option>-请选择-</option>\n            <option>中职/高中</option>\n            <option>专科/本科</option>\n          </select>\n        </td>\n      </tr>\n      <tr>\n        <td class=\"left\">所在城市：</td>\n        <td>\n          <!-- 学历、所在城市用下拉菜单，城市默认选中“北京” -->\n          <select name=\"city\">\n            <option>-请选择-</option>\n            <option =\"true\">北京</option>\n            <option>上海</option>\n          </select>\n        </td>\n      </tr>\n      <tr>\n        <td class=\"left\">邮箱：</td>\n        <!-- 邮箱单行输入框用value设置默认值并设为只读 -->\n        <td>________</td>\n      </tr>\n    </table>\n  </div>\n</body>\n</html>\n```\n\n填空位置：________、________、________、________、________",
+      "title": "chapter06程序填空题3-书隅----“您的个人信息”表格制作",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/71a57b4c-3e75-4486-b46e-f313725c0a27.png",
+          "markdownPath": "~/71a57b4c-3e75-4486-b46e-f313725c0a27.png",
+          "location": "description",
+          "index": 238
+        }
+      ],
+      "score": 30,
+      "apiData": {
+        "id": "2124844785177022466",
+        "label": "",
+        "score": 30,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 17,
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "cases": {
+              "chapter06_3": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 539,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 674,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 702,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 970,
+                "multipleLine": false,
+                "length": 15,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1165,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1618,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2172,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2381,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2404,
+                "multipleLine": false,
+                "length": 17,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2406,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter06程序填空题3-书隅----“您的个人信息”表格制作",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124844785147662336",
+        "problemId": "2124830874637217792",
+        "description": "下面是“书隅”网站内容模块中“您的个人信息”子模块的HTML与配套CSS。要求：①内容卡片宽830px、高360px，背景图不平铺且水平居中；②表格行高50px、文字#26b960，左侧单元格宽120px、文字右对齐；③性别为单选按钮，默认选中“男”，name均为gender，label与控件id关联；④学历、所在城市用下拉菜单，城市默认选中“北京”；⑤邮箱输入框用value设置默认值并设为只读；⑥下拉菜单边框为1px实线#26b960，宽171px。\n\n页面效果图：\n\n![reading-03.png](~/71a57b4c-3e75-4486-b46e-f313725c0a27.png \"reading-03.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>书隅 · 个人信息</title>\n  <style>\n    * { margin: 0; padding: 0; }\n    /* 统一整页的文字字体 */\n    body { : \"微软雅黑\"; background: #fff; }\n    #content {\n      width: 680px;\n      height: 360px;\n      /* 为区域铺上背景图，且只显示一次不重复 */\n      background: (images/content_bg_380.jpg) ;\n      margin: 0 auto;\n      padding: 20px 0 0 150px;\n      border: 1px solid #ccc;\n    }\n    h3 {\n      width: 444px; height: 45px;\n      font-size: 20px; color: #26b960; line-height: 45px;\n      border-bottom: 1px solid #26b960;\n    }\n    /* 让表格边框合并 */\n    table { : collapse; width: 680px; }\n    td { height: 50px; color: #26b960; border-bottom: 1px dashed #cfe8d8; }\n    .left { width: 120px; text-align: right; }\n    /* 给下拉框描上细边框，把元素的横向尺寸固定下来，形成稳定版心 */\n     { width: 171px; border: 1px solid #26b960; color: #26b960; }\n    .right { width: 320px; height: 28px; border: 1px solid #26b960; }\n    input, select { vertical-align: middle; }\n  </style>\n</head>\n<body>\n  <div id=\"content\">\n    <h3>您的个人信息：</h3>\n    <table class=\"content\">\n      <tr>\n        <td class=\"left\">性别：</td>\n        <td>\n          <!-- 提供“男”这一可选文字，点击文字即可选中对应项，默认选中“男” -->\n          <label for=\"boy\"><input type=\"radio\" name=\"gender\" id=\"boy\" =\"true\">男</label>\n          <label for=\"girl\"><input type=\"radio\" name=\"gender\" id=\"girl\">女</label>\n        </td>\n      </tr>\n      <tr>\n        <td class=\"left\">学历：</td>\n        <td>\n          <select name=\"edu\">\n            <option>-请选择-</option>\n            <option>中职/高中</option>\n            <option>专科/本科</option>\n          </select>\n        </td>\n      </tr>\n      <tr>\n        <td class=\"left\">所在城市：</td>\n        <td>\n          <!-- 学历、所在城市用下拉菜单，城市默认选中“北京” -->\n          <select name=\"city\">\n            <option>-请选择-</option>\n            <option =\"true\">北京</option>\n            <option>上海</option>\n          </select>\n        </td>\n      </tr>\n      <tr>\n        <td class=\"left\">邮箱：</td>\n        <!-- 邮箱单行输入框用value设置默认值并设为只读 -->\n        <td><input type=\"\" class=\"right\" value=\"\" =\"true\"></td>\n      </tr>\n    </table>\n  </div>\n</body>\n</html>\n```",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2124844785177022467",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“书隅”网站内容模块中兴趣爱好、自我介绍与提交按钮部分的HTML与配套CSS。要求：①兴趣爱好用复选框，各选项之间用&nbsp;留白；②自我介绍用多行文本域，60列、8行；③提交行需要合并两列；④按钮为普通按钮，class为btn，按钮文字为“立即注册”；⑤文本域禁止拖动改变大小，按钮背景图右侧居中不平铺。 页面效果图： ![reading-04.png](~/159e8cfd-806a-49c2-a22b-5377a71a5e96.png \"reading-04.png\")<br>答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <!DOCTYPE html> <html> <head> <meta charset=\"utf-8\"> <title>书隅 · 兴趣与提交</title> <style> * { margin: 0; padding: 0; } body { font-family: \"微软雅黑\"; color: #26b960; background: #fff; } #content { width: 680px; height: 380px; background: url(images/content_bg_420.jpg) no-repeat; /* 让元素在父容器中水平居中摆放 */ : 0 auto; padding: 30px 0 0 150px; } table { border-collapse: collapse; } td { height: 50px; color: #26b960; vertical-align: middle; } .left { width: 120px; text-align: right; } input { vertical-align: middle; } /* 固定文本域大小并留出内边距 */ { width: 380px; /* 为元素描上一圈细边框，勾勒轮廓 */ : 1px solid #26b960; /* 锁定文本域大小，禁止拖动改变 */ : none; font-size: 12px; padding: 20px; } /* 把提交按钮做成整幅绿色图片按钮 */ . { /* 独占一行，按块状排列 */ display: ; margin: 0 auto; width: 408px; height: 76px; /* 去掉元素自带的边框线 */ : 0; color: #fff; font-size: 20px; /* 按钮背景图右侧居中不平铺 */ background: url(images/btn.jpg) center no-repeat; } </style> </head> <body> <div id=\"content\"> <table class=\"content\"> <tr> <td class=\"left\">兴趣爱好：</td> <td> ________足球&nbsp;________篮球&nbsp;________游泳 </td> </tr> <tr> <td class=\"left\">自我介绍：</td> <td> <!-- 自我介绍用多行文本域，60列、8行 --> <textarea =\"60\" rows=\"8\">喜欢在字里行间寻找同频的人。</textarea> </td> </tr> <tr> <!-- 显示“立即注册”按钮,且需要合并两列--> <td =\"2\">________</td> </tr> </table> </div> </body> </html> ``` 填空位置：________、________、________、________",
+      "content": "下面是“书隅”网站内容模块中兴趣爱好、自我介绍与提交按钮部分的HTML与配套CSS。要求：①兴趣爱好用复选框，各选项之间用&nbsp;留白；②自我介绍用多行文本域，60列、8行；③提交行需要合并两列；④按钮为普通按钮，class为btn，按钮文字为“立即注册”；⑤文本域禁止拖动改变大小，按钮背景图右侧居中不平铺。\n\n页面效果图：\n\n![reading-04.png](~/159e8cfd-806a-49c2-a22b-5377a71a5e96.png \"reading-04.png\")<br>答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>书隅 · 兴趣与提交</title>\n  <style>\n    * { margin: 0; padding: 0; }\n    body { font-family: \"微软雅黑\"; color: #26b960; background: #fff; }\n    #content {\n      width: 680px; height: 380px;\n      background: url(images/content_bg_420.jpg) no-repeat;\n    /* 让元素在父容器中水平居中摆放 */\n      : 0 auto;\n      padding: 30px 0 0 150px;\n    }\n    table { border-collapse: collapse; }\n    td { height: 50px; color: #26b960; vertical-align: middle; }\n    .left { width: 120px; text-align: right; }\n    input { vertical-align: middle; }\n    /* 固定文本域大小并留出内边距 */\n     {\n      width: 380px;\n    /* 为元素描上一圈细边框，勾勒轮廓 */\n      : 1px solid #26b960;\n    /* 锁定文本域大小，禁止拖动改变 */\n      : none;\n      font-size: 12px;\n      padding: 20px;\n    }\n    /* 把提交按钮做成整幅绿色图片按钮 */\n    . {\n      /* 独占一行，按块状排列 */\n      display: ;\n      margin: 0 auto;\n      width: 408px;\n      height: 76px;\n      /* 去掉元素自带的边框线 */\n      : 0;\n      color: #fff;\n      font-size: 20px;\n      /* 按钮背景图右侧居中不平铺 */\n      background: url(images/btn.jpg)  center no-repeat;\n    }\n  </style>\n</head>\n<body>\n  <div id=\"content\">\n    <table class=\"content\">\n      <tr>\n        <td class=\"left\">兴趣爱好：</td>\n        <td>\n          ________足球&nbsp;________篮球&nbsp;________游泳\n        </td>\n      </tr>\n      <tr>\n        <td class=\"left\">自我介绍：</td>\n        <td>\n          <!-- 自我介绍用多行文本域，60列、8行 -->\n          <textarea =\"60\" rows=\"8\">喜欢在字里行间寻找同频的人。</textarea>\n        </td>\n      </tr>\n      <tr>\n        <!-- 显示“立即注册”按钮,且需要合并两列-->\n        <td =\"2\">________</td>\n      </tr>\n    </table>\n  </div>\n</body>\n</html>\n```\n\n填空位置：________、________、________、________",
+      "title": "chapter06程序填空题4-书隅——兴趣爱好、自我介绍与提交按钮",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/159e8cfd-806a-49c2-a22b-5377a71a5e96.png",
+          "markdownPath": "~/159e8cfd-806a-49c2-a22b-5377a71a5e96.png",
+          "location": "description",
+          "index": 167
+        }
+      ],
+      "score": 30,
+      "apiData": {
+        "id": "2124844785177022467",
+        "label": "",
+        "score": 30,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 8,
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "cases": {
+              "chapter06_4": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 651,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 917,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 972,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1024,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1113,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1154,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1247,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1357,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1758,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1883,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter06程序填空题4-书隅——兴趣爱好、自我介绍与提交按钮",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2124844785147662336",
+        "problemId": "2124841669681676288",
+        "description": "下面是“书隅”网站内容模块中兴趣爱好、自我介绍与提交按钮部分的HTML与配套CSS。要求：①兴趣爱好用复选框，各选项之间用&nbsp;留白；②自我介绍用多行文本域，60列、8行；③提交行需要合并两列；④按钮为普通按钮，class为btn，按钮文字为“立即注册”；⑤文本域禁止拖动改变大小，按钮背景图右侧居中不平铺。\n\n页面效果图：\n\n![reading-04.png](~/159e8cfd-806a-49c2-a22b-5377a71a5e96.png \"reading-04.png\")<br>答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>书隅 · 兴趣与提交</title>\n  <style>\n    * { margin: 0; padding: 0; }\n    body { font-family: \"微软雅黑\"; color: #26b960; background: #fff; }\n    #content {\n      width: 680px; height: 380px;\n      background: url(images/content_bg_420.jpg) no-repeat;\n    /* 让元素在父容器中水平居中摆放 */\n      : 0 auto;\n      padding: 30px 0 0 150px;\n    }\n    table { border-collapse: collapse; }\n    td { height: 50px; color: #26b960; vertical-align: middle; }\n    .left { width: 120px; text-align: right; }\n    input { vertical-align: middle; }\n    /* 固定文本域大小并留出内边距 */\n     {\n      width: 380px;\n    /* 为元素描上一圈细边框，勾勒轮廓 */\n      : 1px solid #26b960;\n    /* 锁定文本域大小，禁止拖动改变 */\n      : none;\n      font-size: 12px;\n      padding: 20px;\n    }\n    /* 把提交按钮做成整幅绿色图片按钮 */\n    . {\n      /* 独占一行，按块状排列 */\n      display: ;\n      margin: 0 auto;\n      width: 408px;\n      height: 76px;\n      /* 去掉元素自带的边框线 */\n      : 0;\n      color: #fff;\n      font-size: 20px;\n      /* 按钮背景图右侧居中不平铺 */\n      background: url(images/btn.jpg)  center no-repeat;\n    }\n  </style>\n</head>\n<body>\n  <div id=\"content\">\n    <table class=\"content\">\n      <tr>\n        <td class=\"left\">兴趣爱好：</td>\n        <td>\n          <input type=\"checkbox\">足球&nbsp;<input type=\"checkbox\">篮球&nbsp;<input type=\"checkbox\">游泳\n        </td>\n      </tr>\n      <tr>\n        <td class=\"left\">自我介绍：</td>\n        <td>\n          <!-- 自我介绍用多行文本域，60列、8行 -->\n          <textarea =\"60\" rows=\"8\">喜欢在字里行间寻找同频的人。</textarea>\n        </td>\n      </tr>\n      <tr>\n        <!-- 显示“立即注册”按钮,且需要合并两列-->\n        <td =\"2\"><input type=\"button\" class=\"btn\" value=\"立即注册\"></td>\n      </tr>\n    </table>\n  </div>\n</body>\n</html>\n```",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

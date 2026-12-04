@@ -1,0 +1,1292 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业11",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业11",
+  "problemSetId": "2125953540176027648",
+  "examId": "2127921059733602304",
+  "source": "https://pintia.cn/problem-sets/2125953540176027648",
+  "extraction": "api",
+  "exportedAt": "2026-12-04T11:44:50.685Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 25,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2125954089785044992",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列关于总线的叙述中，错误的是： @[](2) A. 总线是在两个或多个部件之间进行数据交换的传输介质 B. 同步总线由时钟信号定时，时钟频率不一定等于工作频率 C. 异步总线由握手信号定时，一次握手过程完成一位数据交换 D. 突发（Burst）传送总线事务可以在总线上连续传送多个数据",
+      "content": "下列关于总线的叙述中，错误的是：\n@[](2)\n\nA. 总线是在两个或多个部件之间进行数据交换的传输介质\nB. 同步总线由时钟信号定时，时钟频率不一定等于工作频率\nC. 异步总线由握手信号定时，一次握手过程完成一位数据交换\nD. 突发（Burst）传送总线事务可以在总线上连续传送多个数据",
+      "title": "下列关于总线的叙述中，错误的是：",
+      "options": [
+        "总线是在两个或多个部件之间进行数据交换的传输介质",
+        "同步总线由时钟信号定时，时钟频率不一定等于工作频率",
+        "异步总线由握手信号定时，一次握手过程完成一位数据交换",
+        "突发（Burst）传送总线事务可以在总线上连续传送多个数据"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125954089785044992",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "总线是在两个或多个部件之间进行数据交换的传输介质",
+              "同步总线由时钟信号定时，时钟频率不一定等于工作频率",
+              "异步总线由握手信号定时，一次握手过程完成一位数据交换",
+              "突发（Burst）传送总线事务可以在总线上连续传送多个数据"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列关于总线的叙述中，错误的是：",
+        "content": "下列关于总线的叙述中，错误的是：\n@[](2)\n\nA. 总线是在两个或多个部件之间进行数据交换的传输介质\nB. 同步总线由时钟信号定时，时钟频率不一定等于工作频率\nC. 异步总线由握手信号定时，一次握手过程完成一位数据交换\nD. 突发（Burst）传送总线事务可以在总线上连续传送多个数据",
+        "type": "MULTIPLE_CHOICE",
+        "author": "考研真题",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "1356590521420795904",
+        "description": "下列关于总线的叙述中，错误的是：",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125954089785044993",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在集中式总线仲裁中，（ ）方式响应时间最快。",
+      "content": "在集中式总线仲裁中，（  ）方式响应时间最快。",
+      "title": "在集中式总线仲裁中，（  ）方式响应时间最快。",
+      "options": [
+        "菊花链",
+        "独立授权",
+        "计数器定时查询",
+        "独立请求"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125954089785044993",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "菊花链",
+              "独立授权",
+              "计数器定时查询",
+              "独立请求"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在集中式总线仲裁中，（  ）方式响应时间最快。",
+        "content": "在集中式总线仲裁中，（  ）方式响应时间最快。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "1389796322950082560",
+        "description": "在集中式总线仲裁中，（  ）方式响应时间最快。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125954089785044994",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在集中式总线仲裁中，（ ）方式对电路故障最敏感。",
+      "content": "在集中式总线仲裁中，（  ）方式对电路故障最敏感。",
+      "title": "在集中式总线仲裁中，（  ）方式对电路故障最敏感。",
+      "options": [
+        "菊花链",
+        "独立授权",
+        "计数器定时查询",
+        "独立请求"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125954089785044994",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "菊花链",
+              "独立授权",
+              "计数器定时查询",
+              "独立请求"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在集中式总线仲裁中，（  ）方式对电路故障最敏感。",
+        "content": "在集中式总线仲裁中，（  ）方式对电路故障最敏感。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "1389796478978191360",
+        "description": "在集中式总线仲裁中，（  ）方式对电路故障最敏感。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125954089785044995",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下关于总线说法错误的是（ ）。",
+      "content": "以下关于总线说法错误的是（ ）。",
+      "title": "以下关于总线说法错误的是（ ）。",
+      "options": [
+        "按传输方向分为单向和双向",
+        "地址总线是单向的，传输方向是CPU到存储器",
+        "按时序控制方式可分为同步总线和异步总线",
+        "数据总线是单向的，传输方向是存储器到CPU"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125954089785044995",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "按传输方向分为单向和双向",
+              "地址总线是单向的，传输方向是CPU到存储器",
+              "按时序控制方式可分为同步总线和异步总线",
+              "数据总线是单向的，传输方向是存储器到CPU"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下关于总线说法错误的是（ ）。",
+        "content": "以下关于总线说法错误的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "1530368535531327488",
+        "description": "以下关于总线说法错误的是（ ）。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125954089785044996",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "总线按传输信号线的功能分类不包括（）。",
+      "content": "总线按传输信号线的功能分类不包括（）。",
+      "title": "总线按传输信号线的功能分类不包括（）。",
+      "options": [
+        "数据总线",
+        "地址总线",
+        "同步总线",
+        "控制总线"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125954089785044996",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据总线",
+              "地址总线",
+              "同步总线",
+              "控制总线"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "总线按传输信号线的功能分类不包括（）。",
+        "content": "总线按传输信号线的功能分类不包括（）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "1530368535539716097",
+        "description": "总线按传输信号线的功能分类不包括（）。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125954089785044997",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "系统总线中的地址线的作用是（）。",
+      "content": "系统总线中的地址线的作用是（）。",
+      "title": "系统总线中的地址线的作用是（）。",
+      "options": [
+        "用于选择主存单元。",
+        "用于指定主存单元和I/O设备接口电路的地址。",
+        "用于选择进行信息传输的设备。",
+        "用于传送主存物理地址和逻辑地址。"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125954089785044997",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "用于选择主存单元。",
+              "用于指定主存单元和I/O设备接口电路的地址。",
+              "用于选择进行信息传输的设备。",
+              "用于传送主存物理地址和逻辑地址。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "系统总线中的地址线的作用是（）。",
+        "content": "系统总线中的地址线的作用是（）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "1530368535539716098",
+        "description": "系统总线中的地址线的作用是（）。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125954089785044998",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "内部总线是用来连接（ ）。",
+      "content": "内部总线是用来连接（  ）。",
+      "title": "内部总线是用来连接（  ）。",
+      "options": [
+        "CPU内部各部件",
+        "CPU与I/O系统之间的连线",
+        "主板和键盘",
+        "CPU与存储器"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125954089785044998",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CPU内部各部件",
+              "CPU与I/O系统之间的连线",
+              "主板和键盘",
+              "CPU与存储器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "内部总线是用来连接（  ）。",
+        "content": "内部总线是用来连接（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "1530368535539716100",
+        "description": "内部总线是用来连接（  ）。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097106247680",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "总线的主要功能是：",
+      "content": "总线的主要功能是：",
+      "title": "总线的主要功能是：",
+      "options": [
+        "在多个部件之间传输信息",
+        "存储程序和数据",
+        "进行算术运算",
+        "提供电源"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097106247680",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "在多个部件之间传输信息",
+              "存储程序和数据",
+              "进行算术运算",
+              "提供电源"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "总线的主要功能是：",
+        "content": "总线的主要功能是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037681410048",
+        "description": "总线的主要功能是：",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441984",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "按传输信息类型划分，总线通常不包括：",
+      "content": "按传输信息类型划分，总线通常不包括：",
+      "title": "按传输信息类型划分，总线通常不包括：",
+      "options": [
+        "数据总线",
+        "地址总线",
+        "控制总线",
+        "握手总线"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441984",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数据总线",
+              "地址总线",
+              "控制总线",
+              "握手总线"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "按传输信息类型划分，总线通常不包括：",
+        "content": "按传输信息类型划分，总线通常不包括：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037698187264",
+        "description": "按传输信息类型划分，总线通常不包括：",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441985",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "地址总线通常是：",
+      "content": "地址总线通常是：",
+      "title": "地址总线通常是：",
+      "options": [
+        "单向的，由CPU输出地址",
+        "双向的",
+        "只能传输数据",
+        "不需要定时"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441985",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "单向的，由CPU输出地址",
+              "双向的",
+              "只能传输数据",
+              "不需要定时"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "地址总线通常是：",
+        "content": "地址总线通常是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037702381568",
+        "description": "地址总线通常是：",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441986",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "数据总线通常是：",
+      "content": "数据总线通常是：",
+      "title": "数据总线通常是：",
+      "options": [
+        "单向的",
+        "双向的",
+        "只传地址",
+        "只传控制信号"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441986",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "单向的",
+              "双向的",
+              "只传地址",
+              "只传控制信号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "数据总线通常是：",
+        "content": "数据总线通常是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037706575872",
+        "description": "数据总线通常是：",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441987",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "总线宽度通常指：",
+      "content": "总线宽度通常指：",
+      "title": "总线宽度通常指：",
+      "options": [
+        "地址线的根数",
+        "控制线的根数",
+        "数据线的根数",
+        "总线的物理长度"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441987",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "地址线的根数",
+              "控制线的根数",
+              "数据线的根数",
+              "总线的物理长度"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "总线宽度通常指：",
+        "content": " 总线宽度通常指：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037706575873",
+        "description": " 总线宽度通常指：",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441988",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某总线宽度为32位，时钟频率为100MHz，每个时钟周期传送一次数据，则总线带宽约为：",
+      "content": "某总线宽度为32位，时钟频率为100MHz，每个时钟周期传送一次数据，则总线带宽约为：",
+      "title": "某总线宽度为32位，时钟频率为100MHz，每个时钟周期传送一次数据，则总线带宽约为：",
+      "options": [
+        "100MB/s",
+        "400MB/s",
+        "800MB/s",
+        "3200MB/s"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441988",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "100MB/s",
+              "400MB/s",
+              "800MB/s",
+              "3200MB/s"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "某总线宽度为32位，时钟频率为100MHz，每个时钟周期传送一次数据，则总线带宽约为：",
+        "content": "某总线宽度为32位，时钟频率为100MHz，每个时钟周期传送一次数据，则总线带宽约为：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037710770176",
+        "description": "某总线宽度为32位，时钟频率为100MHz，每个时钟周期传送一次数据，则总线带宽约为：",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441989",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "同步总线主要由什么信号定时？",
+      "content": "同步总线主要由什么信号定时？",
+      "title": "同步总线主要由什么信号定时？",
+      "options": [
+        "时钟信号",
+        "握手信号",
+        "中断信号",
+        "复位信号"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441989",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "时钟信号",
+              "握手信号",
+              "中断信号",
+              "复位信号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "同步总线主要由什么信号定时？",
+        "content": "同步总线主要由什么信号定时？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037714964480",
+        "description": "同步总线主要由什么信号定时？",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441990",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于同步总线，下列说法正确的是：",
+      "content": "关于同步总线，下列说法正确的是：",
+      "title": "关于同步总线，下列说法正确的是：",
+      "options": [
+        "时钟频率一定等于工作频率",
+        "不需要时钟信号",
+        "时钟频率不一定等于工作频率",
+        "只能用于异步传送"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441990",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "时钟频率一定等于工作频率",
+              "不需要时钟信号",
+              "时钟频率不一定等于工作频率",
+              "只能用于异步传送"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于同步总线，下列说法正确的是：",
+        "content": "关于同步总线，下列说法正确的是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037719158784",
+        "description": "关于同步总线，下列说法正确的是：",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441991",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "异步总线主要由什么信号定时？",
+      "content": "异步总线主要由什么信号定时？",
+      "title": "异步总线主要由什么信号定时？",
+      "options": [
+        "时钟信号",
+        "握手信号",
+        "地址信号",
+        "数据信号"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441991",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "时钟信号",
+              "握手信号",
+              "地址信号",
+              "数据信号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "异步总线主要由什么信号定时？",
+        "content": "异步总线主要由什么信号定时？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037723353088",
+        "description": "异步总线主要由什么信号定时？",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441992",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "异步总线的一次握手过程通常完成：",
+      "content": "异步总线的一次握手过程通常完成：",
+      "title": "异步总线的一次握手过程通常完成：",
+      "options": [
+        "一位数据交换",
+        "一个地址译码",
+        "一次中断响应",
+        "一个数据单元的传送"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441992",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "一位数据交换",
+              "一个地址译码",
+              "一次中断响应",
+              "一个数据单元的传送"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "异步总线的一次握手过程通常完成：",
+        "content": "异步总线的一次握手过程通常完成：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037723353089",
+        "description": "异步总线的一次握手过程通常完成：",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441993",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "突发传送总线事务的主要特点是：",
+      "content": "突发传送总线事务的主要特点是：",
+      "title": "突发传送总线事务的主要特点是：",
+      "options": [
+        "一次给出地址后可连续传送多个数据",
+        "每传一个数据都必须重新仲裁",
+        "只能传送一个字节",
+        "不需要地址"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441993",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "一次给出地址后可连续传送多个数据",
+              "每传一个数据都必须重新仲裁",
+              "只能传送一个字节",
+              "不需要地址"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "突发传送总线事务的主要特点是：",
+        "content": "突发传送总线事务的主要特点是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037727547392",
+        "description": "突发传送总线事务的主要特点是：",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441994",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "总线复用的主要目的是：",
+      "content": "总线复用的主要目的是：",
+      "title": "总线复用的主要目的是：",
+      "options": [
+        "提高电源电压",
+        "增加存储容量",
+        "减少信号线数量",
+        "取消总线仲裁"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441994",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "提高电源电压",
+              "增加存储容量",
+              "减少信号线数量",
+              "取消总线仲裁"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "总线复用的主要目的是：",
+        "content": "总线复用的主要目的是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037735936000",
+        "description": "总线复用的主要目的是：",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441995",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "总线仲裁的主要作用是：",
+      "content": "总线仲裁的主要作用是：",
+      "title": "总线仲裁的主要作用是：",
+      "options": [
+        "提高时钟频率",
+        "解决多个主设备争用总线的问题",
+        "完成数据校验",
+        "扩大内存容量"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441995",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "提高时钟频率",
+              "解决多个主设备争用总线的问题",
+              "完成数据校验",
+              "扩大内存容量"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "总线仲裁的主要作用是：",
+        "content": "总线仲裁的主要作用是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037735936001",
+        "description": "总线仲裁的主要作用是：",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441997",
+      "number": 21,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "链式查询仲裁方式的特点是：",
+      "content": "链式查询仲裁方式的特点是：",
+      "title": "链式查询仲裁方式的特点是：",
+      "options": [
+        "离总线控制器越近的设备优先级越高",
+        "所有设备优先级完全相同",
+        "不需要控制线",
+        "响应速度一定最快"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441997",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "离总线控制器越近的设备优先级越高",
+              "所有设备优先级完全相同",
+              "不需要控制线",
+              "响应速度一定最快"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "链式查询仲裁方式的特点是：",
+        "content": "链式查询仲裁方式的特点是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037740130305",
+        "description": "链式查询仲裁方式的特点是：",
+        "problemPoolIndex": 21,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441998",
+      "number": 22,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "独立请求仲裁方式的特点是：",
+      "content": "独立请求仲裁方式的特点是：",
+      "title": "独立请求仲裁方式的特点是：",
+      "options": [
+        "控制线少但响应慢",
+        "不需要仲裁器",
+        "响应较快但控制线较多",
+        "只能用于异步总线"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441998",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "控制线少但响应慢",
+              "不需要仲裁器",
+              "响应较快但控制线较多",
+              "只能用于异步总线"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "独立请求仲裁方式的特点是：",
+        "content": "独立请求仲裁方式的特点是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037744324608",
+        "description": "独立请求仲裁方式的特点是：",
+        "problemPoolIndex": 22,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110441999",
+      "number": 23,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "半同步总线的主要特点是：",
+      "content": "半同步总线的主要特点是：",
+      "title": "半同步总线的主要特点是：",
+      "options": [
+        "完全不需要时钟",
+        "综合了同步总线和异步总线的特点",
+        "只能进行突发传送",
+        "不需要握手信号"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110441999",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "完全不需要时钟",
+              "综合了同步总线和异步总线的特点",
+              "只能进行突发传送",
+              "不需要握手信号"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "半同步总线的主要特点是：",
+        "content": "半同步总线的主要特点是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037744324609",
+        "description": "半同步总线的主要特点是：",
+        "problemPoolIndex": 23,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110442000",
+      "number": 24,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列通常不属于总线事务组成环节的是：",
+      "content": "下列通常不属于总线事务组成环节的是：",
+      "title": "下列通常不属于总线事务组成环节的是：",
+      "options": [
+        "总线请求与仲裁",
+        "寻址",
+        "程序编译",
+        "数据传输"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110442000",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "总线请求与仲裁",
+              "寻址",
+              "程序编译",
+              "数据传输"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列通常不属于总线事务组成环节的是：",
+        "content": "下列通常不属于总线事务组成环节的是：",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037748518912",
+        "description": "下列通常不属于总线事务组成环节的是：",
+        "problemPoolIndex": 24,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2125960097110442001",
+      "number": 25,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "总线带宽主要与下列哪两项有关？",
+      "content": "总线带宽主要与下列哪两项有关？",
+      "title": "总线带宽主要与下列哪两项有关？",
+      "options": [
+        "总线宽度和工作频率",
+        "内存容量和磁盘容量",
+        "程序长度和指令条数",
+        "中断个数和I/O设备数"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2125960097110442001",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "总线宽度和工作频率",
+              "内存容量和磁盘容量",
+              "程序长度和指令条数",
+              "中断个数和I/O设备数"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "总线带宽主要与下列哪两项有关？",
+        "content": "总线带宽主要与下列哪两项有关？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2125953540176027648",
+        "problemId": "2125960037748518913",
+        "description": "总线带宽主要与下列哪两项有关？",
+        "problemPoolIndex": 25,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

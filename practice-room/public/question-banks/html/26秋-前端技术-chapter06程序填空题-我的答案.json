@@ -1,0 +1,77 @@
+{
+  "problemSetId": "2124844785147662336",
+  "answers": [
+    {
+      "problemId": "2124844785177022464",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "margin",
+        "list-style",
+        "outline",
+        "font-size",
+        "color",
+        "auto",
+        "padding-top",
+        "display",
+        "src",
+        "logo.jpg"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2124844785177022465",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "0",
+        "center",
+        "border",
+        "text-align",
+        "vertical-align",
+        "sex",
+        "email",
+        "tel",
+        "password",
+        "text"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2124844785177022466",
+      "questionNumber": 3,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "font-style",
+        "url",
+        "no-repeat",
+        "border-collapse",
+        "select",
+        "checked",
+        "checked",
+        "email",
+        "reader@bookyu.com",
+        "readonly"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2124844785177022467",
+      "questionNumber": 4,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "margin",
+        "textarea",
+        "border",
+        "resize",
+        "btn",
+        "block",
+        "outline",
+        "right",
+        "cols",
+        "colspan"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    }
+  ]
+}

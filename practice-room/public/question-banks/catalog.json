@@ -187,12 +187,6 @@
       "answerUrl": "html/26秋-2前端技术-第4章1-3习题-我的答案.json"
     },
     {
-      "id": "html-2097891858395295744",
-      "categoryIds": ["web.frontend"],
-      "questionBankUrl": "html/26秋-前端技术-chapter01实验-题库.json",
-      "answerUrl": "html/26秋-前端技术-chapter01实验-我的答案.json"
-    },
-    {
       "id": "html-2112910527033298944",
       "categoryIds": ["web.frontend"],
       "questionBankUrl": "html/26秋-前端技术-chapter03程序填空题1-题库.json",
@@ -215,12 +209,6 @@
       "categoryIds": ["web.frontend"],
       "questionBankUrl": "html/26秋-前端技术-chapter04程序填空题1-题库.json",
       "answerUrl": "html/26秋-前端技术-chapter04程序填空题1-我的答案.json"
-    },
-    {
-      "id": "html-2113092839226273792",
-      "categoryIds": ["web.frontend"],
-      "questionBankUrl": "html/26秋-前端技术-扩展案例-题库.json",
-      "answerUrl": "html/26秋-前端技术-扩展案例-我的答案.json"
     },
     {
       "id": "html-2097876212324364288",
@@ -257,6 +245,18 @@
       "categoryIds": ["web.frontend"],
       "questionBankUrl": "html/26秋-前端技术-第5章程序填空题-题库.json",
       "answerUrl": "html/26秋-前端技术-第5章程序填空题-我的答案.json"
+    },
+    {
+      "id": "html-2124406976084365312",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-第6章习题-题库.json",
+      "answerUrl": "html/26秋-前端技术-第6章习题-我的答案.json"
+    },
+    {
+      "id": "html-2124844785147662336",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-chapter06程序填空题-题库.json",
+      "answerUrl": "html/26秋-前端技术-chapter06程序填空题-我的答案.json"
     },
     {
       "id": "computer-organization-2120333741162184704",
@@ -323,6 +323,12 @@
       "categoryIds": ["computer.organization"],
       "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业10-题库.json",
       "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业10-我的答案.json"
+    },
+    {
+      "id": "computer-organization-2125953540176027648",
+      "categoryIds": ["computer.organization"],
+      "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业11-题库.json",
+      "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业11-我的答案.json"
     }
   ]
 }

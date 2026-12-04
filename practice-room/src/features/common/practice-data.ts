@@ -63,8 +63,20 @@ function escapeRegExp(value: string): string {
   return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 }
 
+function stripTemplatePrefix(text: string): string {
+  return text.replace(
+    /^(?:这是一个SQL编程题模板|这是一个函数题模板，这里写题目要求|这是程序填空题模板|这是一个编程题模板|这是一个多文件编程题的样例)[。.!！]?\s*/u,
+    ''
+  ).trim()
+}
+
 function isTemplateStem(text: string): boolean {
-  return /^(?:这是一个(?:单选题|判断题)的样例|这是一道(?:单选题|判断题)的样例|这是一个SQL编程题模板|这是一道填空题模板|这是一个主观题模板|请在这里(?:写题目描述|写定义表结构的SQL语句|给出输出样例))/u.test(text)
+  return /^(?:这是一个(?:(?:单选|多选|判断)题的样例|完型题模板|图形化编程题模板|主观题模板)|这是一道(?:单选题|多选题|判断题)的样例|这是一道(?:完型|填空)题模板|在这里填写题目要求[，,]\s*例如[：:]\s*本题目要求打印[“"']?Hello World!|例如[：:]\s*本题要求实现一个函数，可统计任一整数中某个位数出现的次数|请在这里(?:写题目描述|写定义表结构的SQL语句|给出输出样例))/u.test(text)
+}
+
+function cleanTemplateCandidate(text: string): string | null {
+  const cleaned = stripTemplatePrefix(text)
+  return cleaned && !isTemplateStem(cleaned) ? cleaned : null
 }
 
 function questionStem(value: Record<string, unknown>): { text: string; fromContent: boolean } {
@@ -76,14 +88,16 @@ function questionStem(value: Record<string, unknown>): { text: string; fromConte
   const sqlTemplatePrefix = /^这是一个SQL编程题模板[。.]?\s*/u
 
   if (content && sqlTemplatePrefix.test(content)) {
-    const body = content.replace(sqlTemplatePrefix, '').trim()
-    if (body.length >= 20) return { text: body, fromContent: true }
+    const body = cleanTemplateCandidate(content.replace(sqlTemplatePrefix, ''))
+    if (body && body.length >= 20) return { text: body, fromContent: true }
   }
 
   for (const [text, fromContent] of [[content, true], [description, false], [prompt, false]] as const) {
-    if (text && !isTemplateStem(text)) return { text, fromContent }
+    if (text && fromContent && sqlTemplatePrefix.test(text)) continue
+    const cleaned = text ? cleanTemplateCandidate(text) : null
+    if (cleaned) return { text: cleaned, fromContent }
   }
-  return { text: title, fromContent: false }
+  return { text: stripTemplatePrefix(title) || title, fromContent: false }
 }
 
 function inlineOptionsStart(text: string, options: string[]): number | null {
@@ -247,10 +261,8 @@ export function parseQuestionBank(input: unknown): QuestionBank {
     } else if (blankPositions.length > 0 && stem.fromContent) {
       text = insertInlineBlankMarkers(rawContent, blankPositions)
       blankCount = blankPositions.length
-      if (text !== rawContent && /^这是一个SQL编程题模板/u.test(text)) {
-        text = text.replace(/^这是一个SQL编程题模板[。.]?\s*/u, '')
-      }
     }
+    text = stripTemplatePrefix(text)
     text = text.replace(/@@?\s*\[\s*\]\s*\(\s*\d+\s*\)/g, '')
     if (value.type === 'FILL_IN_THE_BLANK' || value.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING') {
       const withoutBlankHint = text.replace(
@@ -264,6 +276,13 @@ export function parseQuestionBank(input: unknown): QuestionBank {
       .replace(/&nbsp;/giu, ' ')
       .replace(/\u00a0/g, ' ')
       .replace(/\\(_{2,})\\_/g, '$1')
+    if (value.type === 'FILL_IN_THE_BLANK' && !text.includes('\uE000')) {
+      const underlineCount = [...text.matchAll(/_{3,}/g)].length
+      if (underlineCount > 0 && underlineCount === blankCount) {
+        let blankIndex = 0
+        text = text.replace(/_{3,}/g, () => `\uE000${blankIndex++}\uE001`)
+      }
+    }
     text = text.replace(/(?:请在这里写定义表结构的SQL语句|请在这里给出输出样例)[。.]?/gu, '')
     const choicesStart = inlineOptionsStart(text, options)
     if (choicesStart !== null) text = text.slice(0, choicesStart).trimEnd()

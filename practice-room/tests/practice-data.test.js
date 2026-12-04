@@ -70,6 +70,18 @@ test('keeps Markdown and derives the number of fill-in blanks', () => {
   assert.equal(bank.questions[1].blankCount, 2)
 })
 
+test('turns ordinary fill-in underline runs into inline blank markers', () => {
+  const bank = parseQuestionBank({
+    questions: [{
+      type: 'FILL_IN_THE_BLANK',
+      content: '图书（书号，书名，作者，____，____）'
+    }]
+  })
+
+  assert.equal(bank.questions[0].blankCount, 2)
+  assert.equal(bank.questions[0].text, '图书（书号，书名，作者，\uE0000\uE001，\uE0001\uE001）')
+})
+
 test('places configured fill-in blanks at their stem offsets and removes the trailing blank hint', () => {
   const text = '请填写：\nALTER TABLE course ADD ;\n\n填空位置：________、________'
   const bank = parseQuestionBank({
@@ -124,6 +136,31 @@ test('skips sample stems and uses a real API description or title', () => {
   assert.deepEqual(bank.questions.map((question) => question.text), ['真实题干', '标题题干'])
 })
 
+test('skips the supplied Pintia frontend templates and falls back to real descriptions', () => {
+  const templates = [
+    '这是一道完型题模板，选中后点击添加填空。',
+    '这是一个函数题模板，这里写题目要求。\n例如：本题要求实现一个函数，可统计任一整数中某个位数出现的次数。',
+    '这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。',
+    '这是一道填空题模板，选中后点击添加填空。',
+    '这是一个编程题模板。\n\n请在这里写题目描述。例如：本题目要求读入2个整数A和B，然后输出它们的和。',
+    '这是一个多文件编程题的样例。请在这里写题目描述。',
+    '这是一个图形化编程题模板',
+    '这是一个多选题的样例。答案为AC，分值为2分。'
+  ]
+  const bank = parseQuestionBank({
+    questions: templates.map((content, index) => ({
+      type: 'SUBJECTIVE',
+      content,
+      apiData: { description: `真实题干 ${index + 1}` }
+    }))
+  })
+
+  assert.deepEqual(
+    bank.questions.map((question) => question.text),
+    templates.map((_template, index) => `真实题干 ${index + 1}`)
+  )
+})
+
 test('removes only the SQL template prefix when it precedes a real question', () => {
   const bank = parseQuestionBank({
     questions: [{
@@ -134,6 +171,53 @@ test('removes only the SQL template prefix when it precedes a real question', ()
   })
 
   assert.equal(bank.questions[0].text, '查询 Grade 表中的记录，并按成绩排序。\n\n### 表结构')
+})
+
+test('removes the programming template heading while preserving a real prompt', () => {
+  const bank = parseQuestionBank({
+    questions: [{
+      type: 'PROGRAMMING',
+      content: '这是一个编程题模板。\n\n某公司根据包裹重量计算运费，请输出对应金额。'
+    }]
+  })
+
+  assert.equal(bank.questions[0].text, '某公司根据包裹重量计算运费，请输出对应金额。')
+})
+
+test('strips the program-fill template heading before placing its inline blank', () => {
+  const bank = parseQuestionBank({
+    questions: [{
+      type: 'FILL_IN_THE_BLANK_FOR_PROGRAMMING',
+      content: '这是程序填空题模板。\n输出：@@[](1)'
+    }]
+  })
+
+  assert.equal(bank.questions[0].blankCount, 1)
+  assert.equal(bank.questions[0].text, '输出：\uE0000\uE001')
+})
+
+test('uses the title instead of a default SQL template description', () => {
+  const bank = parseQuestionBank({
+    questions: [{
+      type: 'SQL_PROGRAMMING',
+      content: '这是一个SQL编程题模板。\n\n请在这里写题目描述。例如：本题目要求编写SQL语句，检索出 Student 表中 id > 50 的记录。',
+      title: '查询符合条件的学生'
+    }]
+  })
+
+  assert.equal(bank.questions[0].text, '查询符合条件的学生')
+})
+
+test('does not use a short body after the SQL template prefix', () => {
+  const bank = parseQuestionBank({
+    questions: [{
+      type: 'SQL_PROGRAMMING',
+      content: '这是一个SQL编程题模板。\n短题干',
+      title: '有效题目标题'
+    }]
+  })
+
+  assert.equal(bank.questions[0].text, '有效题目标题')
 })
 
 test('converts existing fill-in labels without duplicating configured blank positions', () => {

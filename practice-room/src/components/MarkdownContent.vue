@@ -49,13 +49,19 @@ function syncBlankValues(values: string[]): void {
     const index = Number(input.dataset.blankIndex)
     const value = Number.isInteger(index) && index >= 0 ? values[index] ?? '' : ''
     if (input.value !== value) input.value = value
+    resizeBlankInput(input)
   })
+}
+
+function resizeBlankInput(input: HTMLInputElement): void {
+  input.size = Math.max(4, [...input.value].length + 1)
 }
 
 function handleInput(event: Event): void {
   const target = event.target
   if (!(target instanceof HTMLInputElement) || !target.hasAttribute('data-blank-index')) return
   const index = Number(target.dataset.blankIndex)
+  resizeBlankInput(target)
   if (Number.isInteger(index) && index >= 0) emit('blank-input', index, target.value)
 }
 

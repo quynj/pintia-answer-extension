@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { defineAsyncComponent, ref } from 'vue'
 import MarkdownContent from '../../components/MarkdownContent.vue'
-import { codeAsMarkdown } from '../../utils/markdown'
+import { codeAsMarkdown, normalizeMarkdownSource } from '../../utils/markdown'
 import type { PracticeQuestion } from '../common/practice-data'
 import { usePracticeSession } from './usePracticeSession'
 
@@ -12,6 +12,7 @@ const props = defineProps<{
 }>()
 const emit = defineEmits<{
   'return-to-library': []
+  notice: [message: string, isError?: boolean]
 }>()
 
 const {
@@ -87,9 +88,36 @@ function reviewFromProgress(index: number): void {
   reviewQuestion(index)
 }
 
+function questionClipboardText(question: PracticeQuestion): string {
+  const prompt = normalizeMarkdownSource(question.text).replace(/\uE000\d+\uE001/g, '_____')
+  const parts = [`第 ${question.number} 题（${typeLabel(question.type)}）`, prompt]
+  if (question.options.length) {
+    parts.push(question.options
+      .map((option, index) => `${String.fromCharCode(65 + index)}. ${option}`)
+      .join('\n'))
+  }
+  if (question.imageUrls.length) {
+    parts.push(`题目图片：\n${question.imageUrls.join('\n')}`)
+  }
+  return parts.join('\n\n')
+}
+
+function hasInlineBlanks(question: PracticeQuestion): boolean {
+  return /\uE000\d+\uE001/.test(question.text)
+}
+
 function codeResponseFor(question: PracticeQuestion): string {
   const response = responseFor(question)
   return typeof response === 'string' ? response : ''
+}
+
+async function copyQuestion(question: PracticeQuestion): Promise<void> {
+  try {
+    await navigator.clipboard.writeText(questionClipboardText(question))
+    emit('notice', `第 ${question.number} 题题干和选项已复制。`)
+  } catch {
+    emit('notice', '复制失败，请检查浏览器剪贴板权限后重试。', true)
+  }
 }
 </script>
 
@@ -197,11 +225,18 @@ function codeResponseFor(question: PracticeQuestion): string {
               rel="noopener noreferrer"
             >Pintia 查看 <span aria-hidden="true">↗</span></a>
             <span class="score-pill">分值 <strong>{{ question.score === null ? '未提供' : `${question.score} 分` }}</strong></span>
+            <button
+              class="copy-question-button"
+              type="button"
+              aria-label="复制题干和选项"
+              title="复制题干和选项"
+              @click="copyQuestion(question)"
+            ><span aria-hidden="true">⧉</span>复制题干</button>
           </div>
           <div class="question-text">
             <MarkdownContent
               :content="question.text"
-              :interactive-blanks="question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"
+              :interactive-blanks="question.type === 'FILL_IN_THE_BLANK' || question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"
               :blank-values="responseLines(responseFor(question))"
               @blank-input="(index, value) => setBlankResponseValue(question, index, value)"
             />
@@ -260,7 +295,7 @@ function codeResponseFor(question: PracticeQuestion): string {
               </label>
             </div>
             <div
-              v-else-if="question.type === 'FILL_IN_THE_BLANK'"
+              v-else-if="question.type === 'FILL_IN_THE_BLANK' && !hasInlineBlanks(question)"
               class="blank-fields"
             >
               <label v-for="blankIndex in blankCountFor(question)" :key="blankIndex" class="response-field">
@@ -274,6 +309,9 @@ function codeResponseFor(question: PracticeQuestion): string {
                 >
               </label>
             </div>
+            <p v-else-if="question.type === 'FILL_IN_THE_BLANK' && hasInlineBlanks(question)" class="inline-blank-note">
+              请直接在题干中的空格填写。
+            </p>
             <p v-else-if="question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'" class="inline-blank-note">
               请直接在题干代码空位中作答。
             </p>
@@ -289,12 +327,11 @@ function codeResponseFor(question: PracticeQuestion): string {
               />
             </div>
             <label v-else class="response-field long-response">
-              <span>{{ isCodeQuestion(question) ? '编写代码' : '写下你的答案' }}</span>
+              <span>写下你的答案</span>
               <textarea
                 :value="typeof responseFor(question) === 'string' ? responseFor(question) : ''"
-                :aria-label="isCodeQuestion(question) ? `第 ${question.number} 题代码答案` : `第 ${question.number} 题文字答案`"
-                :class="{ 'code-response': isCodeQuestion(question) }"
-                :spellcheck="!isCodeQuestion(question)"
+                :aria-label="`第 ${question.number} 题文字答案`"
+                spellcheck="true"
                 rows="5"
                 @input="setTextResponse(question, $event)"
               />
@@ -355,13 +392,21 @@ function codeResponseFor(question: PracticeQuestion): string {
           <span class="score-pill">
             分值 <strong>{{ currentQuestion?.score === null || !currentQuestion ? '未提供' : `${currentQuestion.score} 分` }}</strong>
           </span>
+          <button
+            v-if="currentQuestion"
+            class="copy-question-button"
+            type="button"
+            aria-label="复制题干和选项"
+            title="复制题干和选项"
+            @click="copyQuestion(currentQuestion)"
+          ><span aria-hidden="true">⧉</span>复制题干</button>
         </div>
 
         <div class="question-text">
           <MarkdownContent
             v-if="currentQuestion"
             :content="currentQuestion.text"
-            :interactive-blanks="currentQuestion.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"
+            :interactive-blanks="currentQuestion.type === 'FILL_IN_THE_BLANK' || currentQuestion.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"
             :blank-values="currentPracticeAnswers"
             @blank-input="(index, value) => setBlankResponseValue(currentQuestion, index, value)"
           />
@@ -413,7 +458,7 @@ function codeResponseFor(question: PracticeQuestion): string {
           </div>
 
           <div
-            v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK'"
+            v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK' && !hasInlineBlanks(currentQuestion)"
             class="blank-fields"
           >
             <label v-for="index in currentBlankCount" :key="index" class="response-field">
@@ -427,6 +472,9 @@ function codeResponseFor(question: PracticeQuestion): string {
               >
             </label>
           </div>
+          <p v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK' && hasInlineBlanks(currentQuestion)" class="inline-blank-note">
+            请直接在题干中的空格填写。
+          </p>
           <p v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'" class="inline-blank-note">
             请直接在题干代码空位中作答。
           </p>
@@ -443,12 +491,11 @@ function codeResponseFor(question: PracticeQuestion): string {
             />
           </div>
           <label v-else class="response-field long-response">
-            <span>{{ currentQuestion.type === 'PROGRAMMING' || currentQuestion.type === 'SQL_PROGRAMMING' ? '编写代码' : '写下你的答案' }}</span>
+            <span>写下你的答案</span>
             <textarea
               :value="typeof currentPracticeResponse === 'string' ? currentPracticeResponse : ''"
-              :aria-label="currentQuestion.type === 'PROGRAMMING' || currentQuestion.type === 'SQL_PROGRAMMING' ? '代码答案' : '文字答案'"
-              :class="{ 'code-response': currentQuestion.type === 'PROGRAMMING' || currentQuestion.type === 'SQL_PROGRAMMING' }"
-              :spellcheck="currentQuestion.type !== 'PROGRAMMING' && currentQuestion.type !== 'SQL_PROGRAMMING'"
+              aria-label="文字答案"
+              spellcheck="true"
               rows="7"
               @input="setTextResponse(currentQuestion, $event)"
             />
@@ -494,13 +541,14 @@ function codeResponseFor(question: PracticeQuestion): string {
             <span v-else>尚未导入这道题的答案。</span>
           </div>
         </section>
-        <button
-          v-if="currentQuestion"
-          class="answer-toggle-link answer-toggle-single"
-          type="button"
-          :aria-expanded="isAnswerVisible(currentQuestion)"
-          @click="toggleAnswerVisibility(currentQuestion)"
-        >{{ isAnswerVisible(currentQuestion) ? '隐藏答案' : '显示答案' }}</button>
+        <div v-if="currentQuestion" class="question-card-actions">
+          <button
+            class="answer-toggle-link"
+            type="button"
+            :aria-expanded="isAnswerVisible(currentQuestion)"
+            @click="toggleAnswerVisibility(currentQuestion)"
+          >{{ isAnswerVisible(currentQuestion) ? '隐藏答案' : '显示答案' }}</button>
+        </div>
 
       </article>
 
@@ -564,4 +612,5 @@ function codeResponseFor(question: PracticeQuestion): string {
       <p class="progress-dialog-note">题号使用本轮顺序；题目状态仅基于当前作答和已导入的评测记录。</p>
     </div>
   </dialog>
+
 </template>

@@ -9,7 +9,7 @@
 - `src/features/practice/`：刷题页、作答状态和练习会话恢复。
 - `src/features/common/practice-data.ts`：题库与答案解析、题库合并和随机抽题等共享数据逻辑。
 - `src/features/practice/types.ts`：练习题、作答和会话快照类型。
-- `src/components/MarkdownContent.vue`、`src/utils/markdown.ts`：Markdown 渲染与内容净化。
+- `src/components/MarkdownContent.vue`、`src/components/CodeEditor.vue`、`src/utils/markdown.ts`：Markdown 渲染与净化、代码高亮和程序题代码编辑。
 - `src/styles/common.css`：应用共用的设计变量、布局和响应式样式。
 - `tests/`：数据解析、题库管理和练习会话测试。
 
@@ -46,6 +46,9 @@ npm run build
 - 题干按 `content`、`apiData.description`、`prompt`、`title` 的顺序清洗选择；已知平台样例/模板题干会跳过，SQL 模板前缀会在正文有效时剥离。支持保留换行的 Markdown、代码块、KaTeX 数学公式和 HTTPS 图片；程序填空可直接在题干代码块的空位中作答。
 - 进度总览区分未作答、作答中、正确、错误、部分正确、待判定和需自行核对。只有导入记录带平台评测状态时才进行保守比对：单选、多选和判断题的答案可用于判断；填空答案不一致时显示待判定；部分正确只采用平台明确标记。主观题、程序题不自动比对。
 - 可随时显示或隐藏单题参考答案；全题总览中也可逐题独立显示或隐藏。
+- Markdown 代码围栏按语言语法高亮；代码块工具栏提供复制、全屏及字号/配色设置。字号和配色应用于当前练习页全部代码块，全屏默认使用更大字号；刷新后恢复默认。旧题库中的 `<pre>...</pre>` 代码样例会转换为 Markdown 代码围栏。
+- 程序题答案输入使用 CodeMirror，支持 C++、Java、Python、JavaScript、TypeScript、SQL、HTML、CSS 和 JSON；语言可单独切换，SQL 题默认 SQL、其他程序题默认 C++。编辑器提供复制、字号/配色和全屏工具。
+- 编程题与 SQL 编程题的参考答案按原始代码文本显示，保留换行和缩进，并提供相同代码块工具。代码仅作为文本编辑和展示，不会执行。
 - 显示题库总分和题目分值；题库未提供时会明确显示“未提供”。
 - 导入的“我的答案”是个人作答记录，不会被当作通用标准答案；作答仅保存在当前页面内存中，不会发送到 Pintia 或写入站点存储。
 - 题库、答案和作答仅在当前浏览器标签页内处理，不写入站点存储。渲染题目图片时，浏览器会向题库提供的 HTTPS 图片地址发出请求；不会随请求发送答案。代码答案仅供编辑和自评，不会执行。

@@ -1,7 +1,11 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { defineAsyncComponent, ref } from 'vue'
 import MarkdownContent from '../../components/MarkdownContent.vue'
+import { codeAsMarkdown } from '../../utils/markdown'
+import type { PracticeQuestion } from '../common/practice-data'
 import { usePracticeSession } from './usePracticeSession'
+
+const CodeEditor = defineAsyncComponent(() => import('../../components/CodeEditor.vue'))
 
 const props = defineProps<{
   model: ReturnType<typeof usePracticeSession>
@@ -81,6 +85,11 @@ function closeProgressDialog(): void {
 function reviewFromProgress(index: number): void {
   closeProgressDialog()
   reviewQuestion(index)
+}
+
+function codeResponseFor(question: PracticeQuestion): string {
+  const response = responseFor(question)
+  return typeof response === 'string' ? response : ''
 }
 </script>
 
@@ -268,6 +277,17 @@ function reviewFromProgress(index: number): void {
             <p v-else-if="question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'" class="inline-blank-note">
               请直接在题干代码空位中作答。
             </p>
+            <div v-else-if="isCodeQuestion(question)" class="response-field long-response">
+              <span>编写代码</span>
+              <CodeEditor
+                :key="questionKey(question)"
+                :model-value="codeResponseFor(question)"
+                :label="`第 ${question.number} 题代码答案`"
+                :rows="5"
+                :initial-language="question.type === 'SQL_PROGRAMMING' ? 'sql' : 'cpp'"
+                @update:model-value="value => setPracticeResponse(question, value)"
+              />
+            </div>
             <label v-else class="response-field long-response">
               <span>{{ isCodeQuestion(question) ? '编写代码' : '写下你的答案' }}</span>
               <textarea
@@ -294,7 +314,10 @@ function reviewFromProgress(index: number): void {
             <div class="answer-heading"><span>REFERENCE ANSWER</span><span>{{ questionAnswer(question)?.problemStatus ? statusNames[questionAnswer(question)?.problemStatus ?? ''] ?? questionAnswer(question)?.problemStatus : '' }}</span></div>
             <div class="answer-text">
               <template v-if="questionAnswer(question)">
-                <MarkdownContent v-for="(line, answerIndex) in answerLines(questionAnswer(question))" :key="answerIndex" :content="line" />
+                <MarkdownContent v-if="isCodeQuestion(question)" :content="codeAsMarkdown(answerLines(questionAnswer(question)).join('\n'))" />
+                <template v-else>
+                  <MarkdownContent v-for="(line, answerIndex) in answerLines(questionAnswer(question))" :key="answerIndex" :content="line" />
+                </template>
               </template>
               <span v-else>尚未导入这道题的答案。</span>
             </div>
@@ -408,6 +431,17 @@ function reviewFromProgress(index: number): void {
             请直接在题干代码空位中作答。
           </p>
 
+          <div v-else-if="isCodeQuestion(currentQuestion)" class="response-field long-response">
+            <span>编写代码</span>
+            <CodeEditor
+              :key="questionKey(currentQuestion)"
+              :model-value="typeof currentPracticeResponse === 'string' ? currentPracticeResponse : ''"
+              :label="currentQuestion.type === 'SQL_PROGRAMMING' ? 'SQL 代码答案' : '代码答案'"
+              :rows="7"
+              :initial-language="currentQuestion.type === 'SQL_PROGRAMMING' ? 'sql' : 'cpp'"
+              @update:model-value="value => setPracticeResponse(currentQuestion, value)"
+            />
+          </div>
           <label v-else class="response-field long-response">
             <span>{{ currentQuestion.type === 'PROGRAMMING' || currentQuestion.type === 'SQL_PROGRAMMING' ? '编写代码' : '写下你的答案' }}</span>
             <textarea
@@ -452,7 +486,10 @@ function reviewFromProgress(index: number): void {
           </div>
           <div class="answer-text">
             <template v-if="currentAnswer">
-              <MarkdownContent v-for="(line, index) in answerLines(currentAnswer)" :key="index" :content="line" />
+              <MarkdownContent v-if="isCodeQuestion(currentQuestion)" :content="codeAsMarkdown(answerLines(currentAnswer).join('\n'))" />
+              <template v-else>
+                <MarkdownContent v-for="(line, index) in answerLines(currentAnswer)" :key="index" :content="line" />
+              </template>
             </template>
             <span v-else>尚未导入这道题的答案。</span>
           </div>

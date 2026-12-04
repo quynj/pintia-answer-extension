@@ -43,12 +43,12 @@
 - 重做本题集会清空当前题组内的作答与提交状态、保留题组和题目顺序，以便二刷；不影响当前题组之外的作答。
 - 进度分为未作答、作答中、正确、错误、部分正确、待判定和需自行核对。平台评测为通过且当前答案与导入记录一致时标为正确；平台未通过且当前答案与导入记录一致时标为错误；平台未通过但答案不同则待判定。平台明确标记部分正确时，当前答案与该记录一致才显示部分正确。
 - 单选、多选和判断题可按答案进行比对；填空题仅精确匹配时才显示正确或错误，答案不一致时保持待判定。主观题、程序题不自动比对，完成后显示需自行核对。参考答案由每题独立的“显示答案/隐藏答案”控件管理，在单题和全题预览模式下均可随时查看，不依赖作答或提交状态；没有导入参考答案时显示明确提示。
-- 代码答案作为文本编辑和展示，不会被执行。
+- 程序题答案使用 CodeMirror 编辑，支持 C++、Java、Python、JavaScript、TypeScript、SQL、HTML、CSS 和 JSON 语法高亮；每个编辑器可独立切换语言，并提供复制、字号/配色设置和全屏工具。SQL 题默认 SQL 模式，其他程序题默认 C++。代码仅作为文本编辑和展示，不会被执行。
 - 总分仅在题库能提供可靠分值时显示；未知分值显示“未提供”。
 
 ### 3.3 内容呈现与外部请求
 
-- 题干、选项和参考答案以 Markdown 呈现；行内换行保留，`$...$` / `$$...$$` 公式由 KaTeX 渲染，代码围栏保留原始代码行。程序填空的 `@@[](n)` 标记或 `fillInTheBlankForProgrammingProblemConfig.blanks` 配置会生成代码块内的可编辑空位；普通填空仍使用题目下方的输入框。原始 HTML 不启用，并使用 DOMPurify 净化渲染结果。
+- 题干、选项和非编程题参考答案以 Markdown 呈现；行内换行保留，`$...$` / `$$...$$` 公式由 KaTeX 渲染，代码围栏保留原始代码行并按标注语言高亮，未标注语言时尝试自动识别。代码块提供复制、字号/配色和全屏工具；格式设置应用于当前练习页的全部代码块，仅在当前页面生效。全屏默认使用更大字号。题库中的 `<pre>...</pre>` 代码样例会转换为 Markdown 代码围栏；原始 HTML 仍不启用，并使用 DOMPurify 净化渲染结果。编程题与 SQL 编程题的参考答案按原始代码文本显示，保留换行、缩进和长行，并使用相同代码块工具。程序填空的 `@@[](n)` 标记或 `fillInTheBlankForProgrammingProblemConfig.blanks` 配置会生成代码块内的可编辑空位；普通填空仍使用题目下方的输入框。
 - Markdown 图片与独立图片字段仅接受 HTTPS 地址。图片延迟加载，不发送 referrer；显示题目图片会使浏览器向题库提供的图片主机发出请求。
 - Pintia 外链仅从经过校验的 Pintia 题集地址生成，并在新标签页打开。
 
@@ -67,7 +67,7 @@
 | `src/features/practice/usePracticeSession.ts` | 管理题组、筛选、作答、提交状态、进度、随机化及可恢复会话快照。 |
 | `src/features/common/practice-data.ts` | 定义题库/题目/答案领域类型，实现 JSON 校验、数据规范化、合并和抽题算法。 |
 | `src/features/practice/types.ts` | 定义练习作答和会话快照类型。 |
-| `src/components/MarkdownContent.vue`、`src/utils/markdown.ts` | 渲染 Markdown，净化输出并限制图片来源为 HTTPS。 |
+| `src/components/MarkdownContent.vue`、`src/components/CodeEditor.vue`、`src/utils/markdown.ts` | 渲染和净化 Markdown；编辑程序题代码并支持语言高亮；限制图片来源为 HTTPS。 |
 | `src/styles/common.css` | 全局样式、布局及响应式规则。 |
 
 视图层不直接负责题库 JSON 解析。静态目录位于 `public/question-banks/catalog.json`；清单通过 `questionBankUrl` 和 `answerUrl` 引用题库/答案 JSON，并可通过 `categories` 与每项的 `categoryIds` 提供分类元数据。数据地址可使用相对地址或 HTTPS 地址（本地开发时允许同源 HTTP）。该加载层把数据转换为通用 `QuestionBank`、`AnswerItem` 和分类标签，和练习会话逻辑解耦。功能 composable 使用 Vue 响应式状态，不将用户导入内容或作答状态写入 `localStorage`、`sessionStorage`、Cookie 或远端服务。

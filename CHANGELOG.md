@@ -1,5 +1,15 @@
 # 更新日志
 
+## v1.10.1
+
+### 更新日志
+
+- 三种导出按点击顺序排队并逐个执行，减少并发请求对平台的压力；运行或排队中的同格式任务不会重复加入，排队任务保留点击时的选择和设置。
+
+### Change Log
+
+- Queued the three export formats in click order and run them sequentially to reduce concurrent platform requests. Duplicate exports of the same format are not queued while running or pending, and queued tasks retain the selections and settings made when clicked.
+
 ## v1.10.0
 
 ### 更新日志

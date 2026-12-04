@@ -20,6 +20,23 @@ interface ReviewExportPanelDependencies {
   errorMessage: (error: unknown, fallback?: string) => string;
 }
 
+type ReviewExportKind = 'markdown' | 'answers' | 'question-bank';
+
+interface ReviewExportOptions {
+  problemSets: PintiaProblemSet[];
+  setIntervalMs: number;
+  detailRequestDelayMs: number;
+  includeAnswers: boolean;
+}
+
+interface QueuedReviewExport {
+  kind: ReviewExportKind;
+  panel: HTMLElement;
+  run: () => Promise<void>;
+  resolve: () => void;
+  reject: (error: unknown) => void;
+}
+
 export function createReviewExportPanel({
   state,
   requiredElement,
@@ -32,6 +49,9 @@ export function createReviewExportPanel({
   errorMessage
 }: ReviewExportPanelDependencies) {
   const permissionDeniedProblemSets = new Set<string>();
+  const exportQueue: QueuedReviewExport[] = [];
+  const scheduledExportKinds = new Set<ReviewExportKind>();
+  let activeExportKind: ReviewExportKind | null = null;
 
   function permissionDeniedKey(problemSet: PintiaProblemSet): string {
     return `${String(problemSet.id)}:${String(problemSet.examId || '')}`;
@@ -98,6 +118,16 @@ export function createReviewExportPanel({
     return problemSets;
   }
 
+  function reviewExportOptions(panel: HTMLElement): ReviewExportOptions {
+    const problemSets = selectedProblemSets(panel);
+    return {
+      problemSets: [...problemSets],
+      setIntervalMs: problemSets.length > 1 ? reviewProblemSetInterval(panel) : 0,
+      detailRequestDelayMs: problemDetailRequestDelay(panel),
+      includeAnswers: requiredElement<HTMLInputElement>(panel, '[data-review-include-answers]').checked
+    };
+  }
+
   function problemSetFilename(problemSet: PintiaProblemSet, suffix: string): string {
     const safeName = (problemSet.name || 'pintia')
       .replace(/[\\/:*?"<>|]/g, '_')
@@ -105,16 +135,11 @@ export function createReviewExportPanel({
     return `${safeName}-${suffix}.json`;
   }
 
-  async function exportSelectedReviewSets(panel: HTMLElement): Promise<void> {
-    const problemSets = selectedProblemSets(panel);
-    const setIntervalMs = problemSets.length > 1 ? reviewProblemSetInterval(panel) : 0;
-    const detailRequestDelayMs = problemDetailRequestDelay(panel);
-    const includeAnswers = requiredElement<HTMLInputElement>(panel, '[data-review-include-answers]').checked;
+  async function exportReviewSets(panel: HTMLElement, options: ReviewExportOptions): Promise<void> {
+    const { problemSets, setIntervalMs, detailRequestDelayMs, includeAnswers } = options;
     const requestSettings: Record<string, number> = { problemDetailRequestDelayMs: detailRequestDelayMs };
     if (problemSets.length > 1) requestSettings.reviewExportRequestDelayMs = setIntervalMs;
     await chrome.storage.local.set(requestSettings);
-    const button = requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-sets"]');
-    button.disabled = true;
     let exportedCount = 0;
     let skippedPermissionCount = 0;
     try {
@@ -154,21 +179,15 @@ export function createReviewExportPanel({
     } catch (error) {
       setStatus(panel, 'Markdown 导出未全部完成');
       setLog(panel, `已导出 ${exportedCount} 个 Markdown 文件后失败：${errorMessage(error)}`, 'error');
-    } finally {
-      button.disabled = false;
     }
   }
 
-  async function exportSelectedReviewAnswers(panel: HTMLElement): Promise<void> {
-    const problemSets = selectedProblemSets(panel);
-    const setIntervalMs = problemSets.length > 1 ? reviewProblemSetInterval(panel) : 0;
-    const detailRequestDelayMs = problemDetailRequestDelay(panel);
+  async function exportReviewAnswers(panel: HTMLElement, options: ReviewExportOptions): Promise<void> {
+    const { problemSets, setIntervalMs, detailRequestDelayMs } = options;
     await chrome.storage.local.set({
       problemDetailRequestDelayMs: detailRequestDelayMs,
       ...(problemSets.length > 1 ? { reviewExportRequestDelayMs: setIntervalMs } : {})
     });
-    const button = requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-answers"]');
-    button.disabled = true;
     let exportedCount = 0;
     let skippedPermissionCount = 0;
     try {
@@ -222,21 +241,15 @@ export function createReviewExportPanel({
     } catch (error) {
       setStatus(panel, '答案 JSON 导出未全部完成');
       setLog(panel, `已导出 ${exportedCount} 个答案 JSON 文件后失败：${errorMessage(error)}`, 'error');
-    } finally {
-      button.disabled = false;
     }
   }
 
-  async function exportSelectedQuestionBanks(panel: HTMLElement): Promise<void> {
-    const problemSets = selectedProblemSets(panel);
-    const setIntervalMs = problemSets.length > 1 ? reviewProblemSetInterval(panel) : 0;
-    const detailRequestDelayMs = problemDetailRequestDelay(panel);
+  async function exportQuestionBanks(panel: HTMLElement, options: ReviewExportOptions): Promise<void> {
+    const { problemSets, setIntervalMs, detailRequestDelayMs } = options;
     await chrome.storage.local.set({
       problemDetailRequestDelayMs: detailRequestDelayMs,
       ...(problemSets.length > 1 ? { reviewExportRequestDelayMs: setIntervalMs } : {})
     });
-    const button = requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-question-bank"]');
-    button.disabled = true;
     let exportedCount = 0;
     let skippedPermissionCount = 0;
     try {
@@ -294,9 +307,70 @@ export function createReviewExportPanel({
     } catch (error) {
       setStatus(panel, '题库 JSON 导出未全部完成');
       setLog(panel, `已导出 ${exportedCount} 个题库 JSON 文件后失败：${errorMessage(error)}`, 'error');
-    } finally {
-      button.disabled = false;
     }
+  }
+
+  function queueReviewExport(
+    panel: HTMLElement,
+    kind: ReviewExportKind,
+    exportTask: (options: ReviewExportOptions) => Promise<void>
+  ): Promise<void> {
+    if (scheduledExportKinds.has(kind)) {
+      setStatus(panel, '该格式的导出已在运行或排队中。');
+      return Promise.resolve();
+    }
+
+    const options = reviewExportOptions(panel);
+    const isQueued = activeExportKind !== null;
+    const exportPromise = new Promise<void>((resolve, reject) => {
+      exportQueue.push({
+        kind,
+        panel,
+        run: () => exportTask(options),
+        resolve,
+        reject
+      });
+    });
+    scheduledExportKinds.add(kind);
+    updateReviewDelayVisibility(panel);
+    if (isQueued) {
+      setStatus(panel, '已加入导出队列，当前任务完成后会按点击顺序处理。');
+    }
+    processExportQueue();
+    return exportPromise;
+  }
+
+  function processExportQueue(): void {
+    if (activeExportKind !== null) return;
+    const task = exportQueue.shift();
+    if (!task) return;
+
+    activeExportKind = task.kind;
+    void (async () => {
+      try {
+        await task.run();
+        task.resolve();
+      } catch (error) {
+        task.reject(error);
+      } finally {
+        scheduledExportKinds.delete(task.kind);
+        activeExportKind = null;
+        updateReviewDelayVisibility(task.panel);
+        processExportQueue();
+      }
+    })();
+  }
+
+  function exportSelectedReviewSets(panel: HTMLElement): Promise<void> {
+    return queueReviewExport(panel, 'markdown', (options) => exportReviewSets(panel, options));
+  }
+
+  function exportSelectedReviewAnswers(panel: HTMLElement): Promise<void> {
+    return queueReviewExport(panel, 'answers', (options) => exportReviewAnswers(panel, options));
+  }
+
+  function exportSelectedQuestionBanks(panel: HTMLElement): Promise<void> {
+    return queueReviewExport(panel, 'question-bank', (options) => exportQuestionBanks(panel, options));
   }
 
   function updateReviewDelayVisibility(panel: HTMLElement): void {
@@ -305,9 +379,9 @@ export function createReviewExportPanel({
     const visible = selectedSets.length > 1;
     requiredElement(panel, '[data-review-delay-option]').hidden = !visible;
     requiredElement(panel, '[data-review-delay-hint]').hidden = !visible;
-    requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-sets"]').disabled = !selectedSets.length;
-    requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-answers"]').disabled = !selectedSets.length;
-    requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-question-bank"]').disabled = !selectedSets.length;
+    requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-sets"]').disabled = !selectedSets.length || scheduledExportKinds.has('markdown');
+    requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-answers"]').disabled = !selectedSets.length || scheduledExportKinds.has('answers');
+    requiredElement<HTMLButtonElement>(panel, '[data-action="export-review-question-bank"]').disabled = !selectedSets.length || scheduledExportKinds.has('question-bank');
     const selectedContainer = requiredElement<HTMLElement>(panel, '[data-selected-review-container]');
     const selectedList = requiredElement<HTMLUListElement>(panel, '[data-selected-review-sets]');
     requiredElement(panel, '[data-selected-review-count]').textContent = String(selectedSets.length);

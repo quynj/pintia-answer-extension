@@ -14,6 +14,7 @@ import type {
   PintiaQuestion,
   PintiaQuestionBankResult
 } from '../../shared/types';
+import { visibleProgrammingEditors } from '../programming-editor';
 
 const promptApi = promptBuilder;
 const { labels: typeLabels, isProgramming: isProgrammingQuestion } = questionTypes;
@@ -364,6 +365,10 @@ function isProblemSet(value: unknown): value is PintiaProblemSet {
 
   window.addEventListener('focus', refreshAiConfigWhenVisible);
   document.addEventListener('visibilitychange', refreshAiConfigWhenVisible);
+  document.addEventListener('focusin', () => {
+    const panel = document.getElementById('pintia-assistant-panel');
+    if (panel) refreshProgrammingCodeAnswer(panel);
+  });
   chrome.storage.onChanged.addListener((changes, areaName) => {
     if (areaName !== 'local' || !changes.aiConfig) return;
     const panel = document.getElementById('pintia-assistant-panel');
@@ -526,8 +531,7 @@ function isProblemSet(value: unknown): value is PintiaProblemSet {
 
   function currentProgrammingQuestion(): PintiaQuestion | null {
     const programmingQuestions = state.questions.filter(isProgrammingQuestion);
-    const visibleEditors = [...document.querySelectorAll('[data-e2e="code-editor-input"]')]
-      .filter((editor) => editor.getClientRects().length > 0);
+    const visibleEditors = visibleProgrammingEditors();
     const editorQuestionIds = new Set<string>();
     for (const editor of visibleEditors) {
       let current: Element | null = editor;
@@ -773,7 +777,9 @@ function isProblemSet(value: unknown): value is PintiaProblemSet {
       const answerCount = answers.answers.filter((answer) => selectedTypes.includes(answer.type)).length;
       if (!answerCount) throw new Error('答案 JSON 中没有已勾选题型的答案。');
       const save = options.save ?? true;
-      setStatus(panel, selectedTypes.includes('PROGRAMMING') || selectedTypes.includes('SQL_PROGRAMMING')
+      setStatus(panel, selectedTypes.includes('PROGRAMMING')
+        || selectedTypes.includes('SQL_PROGRAMMING')
+        || selectedTypes.includes('CODE_COMPLETION')
         ? '正在校验答案并逐字输入编程代码'
         : '正在校验并回填答案');
       setLog(panel, `开始回填 ${answerCount} 道题，题型：${selectedTypes.join('、')}。`);

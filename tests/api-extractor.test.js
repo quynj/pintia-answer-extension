@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { pintiaExtractor } from '../src/content/extraction/api-extractor.ts';
+import { reviewAnswerPayload } from '../src/content/extraction/review-submissions.ts';
 
 const problemSetId = '2119080236219047936';
 const examId = '2125778248639754240';
@@ -178,4 +179,183 @@ test('preserves permission-denied API errors and does not try an alternate quest
       else Reflect.deleteProperty(globalThis, key);
     }
   }
+});
+
+test('extracts code completion from collection or list/detail endpoints and orders request parameters', async () => {
+  const codeCompletionType = 'CODE_COMPLETION';
+  const codeCompletionId = '2129889433092542464';
+  const detail = {
+    id: codeCompletionId,
+    problemId: '1383611198839107584',
+    type: codeCompletionType,
+    title: '矩形类的设计',
+    description: '设计一个名为 Rectangle 的类。',
+    content: 'class Rectangle { /* 请在这里填写答案 */ }',
+    compiler: 'JAVAC',
+    problemConfig: {
+      codeCompletionProblemConfig: {
+        timeLimit: 400,
+        memoryLimit: 65536,
+        codeSizeLimit: 16,
+        exampleTestDatas: [{ input: '3.14 2.78', output: '8.73\\n11.84' }],
+        cases: { hidden: { isPublic: false } }
+      }
+    }
+  };
+
+  for (const useCollection of [true, false]) {
+    const originals = new Map(
+      ['fetch', 'location', 'chrome', 'performance'].map((key) => [
+        key,
+        Object.getOwnPropertyDescriptor(globalThis, key)
+      ])
+    );
+    const requestedUrls = [];
+    const collectionUrl = `https://pintia.cn/api/problem-sets/${problemSetId}/exam-problems?problem_type=${codeCompletionType}&exam_id=${examId}`;
+    const listUrl = `https://pintia.cn/api/problem-sets/${problemSetId}/exam-problem-list?problem_type=${codeCompletionType}&exam_id=${examId}`;
+
+    globalThis.location = new URL(`https://pintia.cn/problem-sets/${problemSetId}/exam/problems/type/${codeCompletionType}`);
+    globalThis.chrome = {
+      runtime: {
+        sendMessage(_message, callback) {
+          callback({ entries: {} });
+        }
+      }
+    };
+    Object.defineProperty(globalThis, 'performance', {
+      configurable: true,
+      value: {
+        getEntriesByType() {
+          return [{ name: collectionUrl }, { name: listUrl }];
+        }
+      }
+    });
+
+    globalThis.fetch = async (input) => {
+      const url = new URL(String(input));
+      requestedUrls.push(url);
+      if (url.pathname.endsWith('/exams')) {
+        return jsonResponse({ problemSet: { name: '代码补全测试' }, exam: { id: examId } });
+      }
+      if (url.pathname.endsWith('/problem-summaries')) {
+        return jsonResponse({ summaries: { [codeCompletionType]: { total: 1 } } });
+      }
+      if (url.pathname.endsWith('/exam-problems')) {
+        return jsonResponse({
+          problemSetProblems: useCollection ? [detail] : []
+        });
+      }
+      if (url.pathname.endsWith('/exam-problem-list')) {
+        return jsonResponse({
+          total: 1,
+          problemSetProblems: [{ id: codeCompletionId, type: codeCompletionType, problemPoolIndex: 1 }]
+        });
+      }
+      if (url.pathname.endsWith(`/exam-problems/${codeCompletionId}`)) {
+        return jsonResponse({ problemSetProblem: detail });
+      }
+      throw new Error(`Unexpected request: ${url.href}`);
+    };
+
+    try {
+      const result = await pintiaExtractor.extractFromApi({ detailRequestDelayMs: 0 });
+      const question = result.questions.find((item) => item.id === codeCompletionId);
+      assert.ok(question);
+      assert.equal(question.type, codeCompletionType);
+      assert.equal(question.prompt, detail.description);
+      assert.equal(question.apiData.problemConfig.codeCompletionProblemConfig.timeLimit, 400);
+
+      for (const endpoint of ['/exam-problems', '/exam-problem-list']) {
+        const request = requestedUrls.find((url) => url.pathname.endsWith(endpoint));
+        if (endpoint === '/exam-problem-list' && useCollection) {
+          assert.equal(request, undefined);
+          continue;
+        }
+        assert.deepEqual([...request.searchParams.keys()].slice(0, 2), ['exam_id', 'problem_type']);
+      }
+      assert.equal(
+        requestedUrls.filter((url) => url.pathname.endsWith(`/exam-problems/${codeCompletionId}`)).length,
+        useCollection ? 0 : 1
+      );
+    } finally {
+      for (const [key, descriptor] of originals) {
+        if (descriptor) Object.defineProperty(globalThis, key, descriptor);
+        else Reflect.deleteProperty(globalThis, key);
+      }
+    }
+    }
+});
+
+test('exports code completion submissions as code answers', async () => {
+    const originals = new Map(
+      ['fetch', 'location', 'chrome'].map((key) => [
+        key,
+        Object.getOwnPropertyDescriptor(globalThis, key)
+      ])
+    );
+    const codeCompletionId = '2129889433092542464';
+    const detail = {
+      id: codeCompletionId,
+      type: 'CODE_COMPLETION',
+      title: '矩形类的设计',
+      description: '设计 Rectangle 类。',
+      content: 'class Rectangle { /* answer */ }'
+    };
+    globalThis.location = new URL(`https://pintia.cn/problem-sets/${problemSetId}/exam/overview`);
+    globalThis.chrome = {
+      runtime: {
+        sendMessage(_message, callback) {
+          callback({ entries: {} });
+        }
+      }
+    };
+    globalThis.fetch = async (input) => {
+      const url = new URL(String(input));
+      if (url.pathname.endsWith('/problem-summaries')) {
+        return jsonResponse({ summaries: { CODE_COMPLETION: { total: 1 } } });
+      }
+      if (url.pathname.endsWith('/exam-problems')) return jsonResponse({ problemSetProblems: [] });
+      if (url.pathname.endsWith('/exam-problem-list')) {
+        return jsonResponse({
+          total: 1,
+          problemSetProblems: [{ id: codeCompletionId, type: 'CODE_COMPLETION', problemPoolIndex: 1 }]
+        });
+      }
+      if (url.pathname.endsWith(`/exam-problems/${codeCompletionId}`)) {
+        return jsonResponse({ problemSetProblem: detail });
+      }
+      if (url.pathname.endsWith('/last-submissions')) {
+        return jsonResponse({
+          submission: {
+            submissionDetails: [{
+              problemSetProblemId: codeCompletionId,
+              programSubmissionDetail: { program: 'class Rectangle {}' }
+            }]
+          }
+        });
+      }
+      throw new Error(`Unexpected request: ${url.href}`);
+    };
+
+    try {
+      const result = await pintiaExtractor.extractProblemSetForReview({
+        id: problemSetId,
+        name: '代码补全作业',
+        examId
+      }, 0, true);
+      const answerPayload = reviewAnswerPayload(problemSetId, result.questions);
+
+      assert.equal(result.questions[0].submission.answer, 'class Rectangle {}');
+      assert.deepEqual(answerPayload.answers, [{
+        problemId: codeCompletionId,
+        questionNumber: 1,
+        type: 'CODE_COMPLETION',
+        answer: 'class Rectangle {}'
+      }]);
+    } finally {
+      for (const [key, descriptor] of originals) {
+        if (descriptor) Object.defineProperty(globalThis, key, descriptor);
+        else Reflect.deleteProperty(globalThis, key);
+      }
+    }
 });

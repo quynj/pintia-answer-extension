@@ -1,5 +1,17 @@
 # 更新日志
 
+## v1.11.0
+
+### 更新日志
+
+- 新增代码补全题（`CODE_COMPLETION`）提取、AI 提示词、作答导出及代码回填支持；兼容题目集合与列表/详情两种接口响应，并固定题目请求参数顺序。
+- 兼容 Pintia 更新后的 CodeMirror 编辑器结构，修复编程代码无法定位的问题。
+
+### Change Log
+
+- Added `CODE_COMPLETION` extraction, AI prompting, submission export, and code filling. Supports both full collection responses and list/detail endpoints, with canonical request parameter ordering.
+- Added support for Pintia's updated CodeMirror structure to fix programming editor detection.
+
 ## v1.10.1
 
 ### 更新日志

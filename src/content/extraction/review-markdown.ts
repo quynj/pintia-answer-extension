@@ -277,7 +277,9 @@ function render(result: PintiaQuestionBankResult, includeAnswers = true): string
       }
       if (includeAnswers) {
         const answer = answerText(submission?.answer);
-        lines.push(`**我的作答：** ${question.type === 'PROGRAMMING' || question.type === 'SQL_PROGRAMMING'
+        lines.push(`**我的作答：** ${question.type === 'PROGRAMMING'
+          || question.type === 'SQL_PROGRAMMING'
+          || question.type === 'CODE_COMPLETION'
           ? `\n\n${codeFence(answer)}`
           : answer}`);
       }

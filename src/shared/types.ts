@@ -73,6 +73,7 @@ export interface PintiaProblemConfig extends Record<string, unknown> {
   multipleChoiceProblemConfig?: PintiaChoiceConfig;
   multipleChoiceMoreThanOneAnswerProblemConfig?: PintiaChoiceConfig;
   programmingProblemConfig?: PintiaProgrammingConfig;
+  codeCompletionProblemConfig?: PintiaProgrammingConfig;
   codeProblemConfig?: PintiaProgrammingConfig;
 }
 

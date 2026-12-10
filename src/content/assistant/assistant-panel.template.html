@@ -17,7 +17,7 @@
     <div class="pintia-assistant-options">
       <details class="pintia-assistant-help">
         <summary>支持范围与注意事项</summary>
-        <small>范围跟随下方「回填题型」选择，支持单选、多选、判断、填空（含程序填空）及编程题；主观题暂不支持回填。编程题需进入具体题目页面，并手动将编辑器切换到所选语言。</small>
+        <small>范围跟随下方「回填题型」选择，支持单选、多选、判断、填空（含程序填空）、编程、SQL 编程及代码补全；主观题暂不支持回填。编程题需进入具体题目页面，并手动将编辑器切换到所选语言。</small>
       </details>
     </div>
     <section class="pintia-assistant-scopes" aria-label="题目范围">
@@ -52,8 +52,8 @@
       <button type="button" data-action="apply">校验并回填/输入</button>
     </div>
     <section class="pintia-assistant-code-answer" data-code-answer hidden>
-      <label for="pintia-assistant-code">当前编程题代码</label>
-      <small>直接粘贴完整代码；回填会替换编辑器现有内容并保留换行。</small>
+      <label for="pintia-assistant-code">当前编程/代码补全题代码</label>
+      <small>适用于编程、SQL 编程和代码补全题。直接粘贴完整代码；回填会替换编辑器现有内容并保留换行。</small>
       <textarea id="pintia-assistant-code" data-programming-code placeholder="在这里粘贴编程题代码…"></textarea>
       <button type="button" data-action="apply-code">直接回填代码</button>
     </section>

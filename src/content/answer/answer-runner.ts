@@ -1,4 +1,5 @@
 import { answerContract } from '../../shared/answer-contract';
+import { programmingEditorsWithin, visibleProgrammingEditors } from '../programming-editor';
 import type {
   AnswerRunReport,
   JsonValue,
@@ -29,13 +30,14 @@ type QuestionResolution =
   | { success: false; reason: string };
 type InternalAnswerRunResult = Record<string, unknown> & { success: boolean; skipped?: boolean };
 
-  const supportedTypes = ['PROGRAMMING', 'SQL_PROGRAMMING', 'MULTIPLE_CHOICE', 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER', 'TRUE_OR_FALSE', 'FILL_IN_THE_BLANK', 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'];
+  const supportedTypes = ['PROGRAMMING', 'SQL_PROGRAMMING', 'CODE_COMPLETION', 'MULTIPLE_CHOICE', 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER', 'TRUE_OR_FALSE', 'FILL_IN_THE_BLANK', 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'];
   const saveDelayMs = 500;
   const typingDelayMs = 8;
   let focusedEditor: EditorElement | null = null;
   let focusedEditorSelection: EditorSelection | null = null;
   const observedDocuments = new WeakSet<Document>();
-  const isProgrammingType = (type: string): boolean => type === 'PROGRAMMING' || type === 'SQL_PROGRAMMING';
+  const isProgrammingType = (type: string): boolean =>
+    type === 'PROGRAMMING' || type === 'SQL_PROGRAMMING' || type === 'CODE_COMPLETION';
   const programmingAnswerText = (item: PintiaAnswerItem): string => stringAnswer(item).replace(/\r\n?/g, '\n');
 
   function isEditorElement(element: Element | null): element is EditorElement {
@@ -156,13 +158,11 @@ type InternalAnswerRunResult = Record<string, unknown> & { success: boolean; ski
   function resolveQuestion(item: PintiaAnswerItem, allowSingleEditorFallback = false): QuestionResolution {
     const question = QuestionResolver.resolve(item.problemId);
     if (!isProgrammingType(item.type)) return question;
-    if (question.success && (question.root.matches('[data-e2e="code-editor-input"]')
-      || question.root.querySelector('[data-e2e="code-editor-input"]'))) {
+    if (question.success && programmingEditorsWithin(question.root).length === 1) {
       return question;
     }
     if (!allowSingleEditorFallback) return question;
-    const visibleEditors = [...document.querySelectorAll('[data-e2e="code-editor-input"]')]
-      .filter((editor) => editor.getClientRects().length > 0);
+    const visibleEditors = visibleProgrammingEditors();
     return visibleEditors.length === 1
       ? { success: true, root: visibleEditors[0] }
       : { success: false, reason: 'question container not found and no unique visible code editor is available' };
@@ -350,13 +350,9 @@ type InternalAnswerRunResult = Record<string, unknown> & { success: boolean; ski
   }
 
   function programmingEditorFor(root: Element): EditorElement | null {
-    const editorContainer = root.matches('[data-e2e="code-editor-input"]')
-      ? root
-      : root.querySelector('[data-e2e="code-editor-input"]');
-    const editor = editorContainer?.querySelector(
-      '.cm-content[contenteditable="true"], textarea, input[type="text"]'
-    );
-    if (editor && isEditorElement(editor)) return editor;
+    const editors = programmingEditorsWithin(root)
+      .filter((editor): editor is EditorElement => isEditorElement(editor));
+    if (editors.length === 1) return editors[0];
     return focusedEditor?.isConnected && belongsToQuestion(focusedEditor, root)
       ? focusedEditor
       : null;
@@ -623,6 +619,7 @@ type InternalAnswerRunResult = Record<string, unknown> & { success: boolean; ski
   const injectors: Record<string, AnswerInjector> = {
     PROGRAMMING: ProgrammingInjector,
     SQL_PROGRAMMING: ProgrammingInjector,
+    CODE_COMPLETION: ProgrammingInjector,
     MULTIPLE_CHOICE: SingleChoiceInjector,
     MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER: MultipleChoiceInjector,
     TRUE_OR_FALSE: TrueFalseInjector,

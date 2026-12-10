@@ -259,6 +259,12 @@ type FetchQuestionOptions = {
     return result.binary ? extractProtobufQuestions(result.binary) : commonApi.problemSetProblems(result.data);
   }
 
+  function hasQuestionDetails(question: PintiaQuestion): boolean {
+    const apiData = asRecord(question.apiData);
+    return ['description', 'question', 'text', 'body', 'content']
+      .some((field) => typeof apiData[field] === 'string' && String(apiData[field]).trim().length > 0);
+  }
+
   function paginationInfo(data: unknown, count: number): { total: number; pageSize: number } {
     const root = asRecord(data);
     const source = asRecord(root.data || root);
@@ -502,7 +508,20 @@ type FetchQuestionOptions = {
 
   function isListBackedProblemType(type: string): boolean {
     return type === 'PROGRAMMING' || type === 'SQL_PROGRAMMING'
-      || type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING' || type === 'SUBJECTIVE';
+      || type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'
+      || type === 'CODE_COMPLETION'
+      || type === 'SUBJECTIVE';
+  }
+
+  function orderProblemTypeQuery(parsed: URL, type?: string | null, examId?: string | null): void {
+    const selectedType = type ?? parsed.searchParams.get('problem_type');
+    const selectedExamId = examId ?? parsed.searchParams.get('exam_id');
+    const remainingParameters = [...parsed.searchParams.entries()]
+      .filter(([key]) => key !== 'exam_id' && key !== 'problem_type');
+    parsed.search = '';
+    if (selectedExamId) parsed.searchParams.set('exam_id', selectedExamId);
+    if (selectedType) parsed.searchParams.set('problem_type', selectedType);
+    remainingParameters.forEach(([key, value]) => parsed.searchParams.append(key, value));
   }
 
   function typedUrl(url: string | null | undefined, type: string): string | null {
@@ -510,7 +529,7 @@ type FetchQuestionOptions = {
     const parsed = new URL(url, location.origin);
     parsed.searchParams.delete('problemType');
     parsed.searchParams.delete('type');
-    parsed.searchParams.set('problem_type', type);
+    orderProblemTypeQuery(parsed, type);
     return parsed.href;
   }
 
@@ -542,24 +561,25 @@ type FetchQuestionOptions = {
   function withExamId(url: string | null, examId: string | null | undefined): string | null {
     if (!url || !examId) return url;
     const parsed = new URL(url, location.origin);
-    parsed.searchParams.set('exam_id', examId);
+    orderProblemTypeQuery(parsed, undefined, examId);
     return parsed.href;
   }
 
   async function fetchQuestionsForType(type: string, options: FetchQuestionOptions = {}): Promise<PintiaQuestion[]> {
     const requestDelayMs = options.requestDelayMs || 0;
-    if (type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING') {
+    if (type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING' || type === 'CODE_COMPLETION') {
       const collectionUrl = withExamId(typedUrl(options.collectionUrl, type), options.examId);
       if (collectionUrl) {
         try {
           const questions = await fetchExamUrl(collectionUrl, options.expectedTotal || 0, requestDelayMs);
-          if (questions.length) {
+          if (questions.length
+            && (type !== 'CODE_COMPLETION' || questions.every(hasQuestionDetails))) {
             questions.forEach((question) => options.onQuestion?.(question));
             return questions;
           }
         } catch (error) {
           if (isPintiaPermissionDenied(error)) throw error;
-          console.warn('程序填空题目集合接口读取失败，将尝试列表接口：', error);
+          console.warn(`${type}题目集合接口读取失败，将尝试列表接口：`, error);
         }
       }
 

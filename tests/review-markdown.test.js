@@ -150,3 +150,18 @@ test('does not append a question image already embedded using its Pintia path', 
 
   assert.equal((markdown.match(/question\.png/g) || []).length, 1);
 });
+
+test('renders code completion submissions as code blocks', () => {
+  const markdown = reviewMarkdown.render({
+    title: '代码补全作业',
+    questions: [{
+      type: 'CODE_COMPLETION',
+      number: 1,
+      content: '完成 Rectangle 类。',
+      submission: { answer: 'class Rectangle {}' }
+    }]
+  }, true);
+
+  assert.match(markdown, /## 代码补全题/);
+  assert.match(markdown, /\*\*我的作答：\*\* \n\n```\nclass Rectangle \{\}\n```/);
+});

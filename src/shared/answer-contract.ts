@@ -73,7 +73,7 @@ export const answerContract: PintiaAnswerContractApi = {
           throw new Error(`题目 ${questionLabel} 的程序填空答案必须包含 ${expectedQuestion.fillBlankCount} 个字符串。`);
         }
       }
-      if ((type === 'PROGRAMMING' || type === 'SQL_PROGRAMMING')
+      if ((type === 'PROGRAMMING' || type === 'SQL_PROGRAMMING' || type === 'CODE_COMPLETION')
         && (typeof answer !== 'string' || !answer.trim())) {
         throw new Error(`题目 ${questionLabel} 的编程答案必须是非空字符串。`);
       }

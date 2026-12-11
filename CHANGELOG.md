@@ -6,11 +6,21 @@
 
 - 新增代码补全题（`CODE_COMPLETION`）提取、AI 提示词、作答导出及代码回填支持；兼容题目集合与列表/详情两种接口响应，并固定题目请求参数顺序。
 - 兼容 Pintia 更新后的 CodeMirror 编辑器结构，修复编程代码无法定位的问题。
+- 改进程序填空控件扫描，支持文本框和文本域并恢复原滚动位置；若页面未呈现全部空位导致控件数与答案数不符，将停止自动回填，该题需手动填写。
+- Markdown 导出识别更多 Pintia 题目模板，并保留模板前缀后的真实题干。
+- 刷题室题干清理补充更多模板识别，并保留短 SQL 题干及非 SQL 题目中的相似正文。
+- 按职责拆分扩展的题目提取、答案回填、助手操作和后台服务模块，改善代码导航与维护体验。
+- 精简开发者文档并补充架构导览；新增扩展 PR 自动检查，覆盖测试、类型检查和构建。
 
 ### Change Log
 
 - Added `CODE_COMPLETION` extraction, AI prompting, submission export, and code filling. Supports both full collection responses and list/detail endpoints, with canonical request parameter ordering.
 - Added support for Pintia's updated CodeMirror structure to fix programming editor detection.
+- Improved programming blank control scanning for text inputs and textareas while restoring the original scroll position. If the page does not render every blank and the detected count differs from the answer count, automatic filling stops and that question must be completed manually.
+- Recognized more Pintia question templates in Markdown exports while preserving real question stems following template headings.
+- Improved practice-room question cleanup for additional templates while preserving short SQL prompts and similar prose in non-SQL questions.
+- Reorganized extension modules around question extraction, answer filling, assistant actions, and background services to improve code navigation and maintainability.
+- Streamlined developer documentation, added an architecture guide, and introduced pull-request checks for tests, type checking, and builds.
 
 ## v1.10.1
 

@@ -14,6 +14,7 @@ on:
       - 'package.json'
       - 'package-lock.json'
       - 'scripts/**'
+      - '!scripts/update-release.mjs'
       - 'src/**'
 
 permissions:
@@ -34,7 +35,7 @@ jobs:
           BASE_REF: ${{ github.base_ref }}
         run: |
           set -euo pipefail
-          changed_files=$(git diff --name-only "origin/$BASE_REF...HEAD")
+          changed_files=$(git diff --name-only "origin/$BASE_REF...HEAD" -- . ':(exclude)scripts/update-release.mjs')
           if ! grep -Eq '^(CHANGELOG\.md|LICENSE|manifest\.json|package\.json|package-lock\.json|scripts/|src/)' <<< "$changed_files"; then
             echo "No extension changes; release metadata validation is not needed."
             exit 0

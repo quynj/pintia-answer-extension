@@ -63,7 +63,9 @@ function normalizeApiQuestion(item: unknown, index: number): PintiaQuestion | nu
   if (!isRecord(item)) return null;
   const textFields = ['content', 'description', 'question', 'text', 'body', 'title'];
   const type = normalizeType(item.type || item.problem_type || item.problemType || item.question_type, []);
-  const isProgramming = type === 'PROGRAMMING' || type === 'SQL_PROGRAMMING';
+  const isProgramming = type === 'PROGRAMMING'
+    || type === 'SQL_PROGRAMMING'
+    || type === 'CODE_COMPLETION';
   const isListBackedProblem = isProgramming || type === 'SUBJECTIVE';
   const isFillInTheBlank = type === 'FILL_IN_THE_BLANK'
     || type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING';

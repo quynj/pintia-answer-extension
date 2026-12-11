@@ -175,13 +175,40 @@ test('removes only the SQL template prefix when it precedes a real question', ()
 
 test('removes the programming template heading while preserving a real prompt', () => {
   const bank = parseQuestionBank({
-    questions: [{
-      type: 'PROGRAMMING',
-      content: '这是一个编程题模板。\n\n某公司根据包裹重量计算运费，请输出对应金额。'
-    }]
+    questions: [
+      {
+        type: 'PROGRAMMING',
+        content: '这是一个编程题模板。\n\n某公司根据包裹重量计算运费，请输出对应金额。'
+      },
+      {
+        type: 'FILL_IN_THE_BLANK',
+        content: '这是一道填空题模板。\n请计算本题的结果。'
+      }
+    ]
   })
 
-  assert.equal(bank.questions[0].text, '某公司根据包裹重量计算运费，请输出对应金额。')
+  assert.deepEqual(bank.questions.map((question) => question.text), [
+    '某公司根据包裹重量计算运费，请输出对应金额。',
+    '请计算本题的结果。'
+  ])
+})
+
+test('removes standalone SQL placeholder lines without stripping matching prose elsewhere', () => {
+  const bank = parseQuestionBank({
+    questions: [
+      {
+        type: 'SQL_PROGRAMMING',
+        content: '这是一个SQL编程题模板。\n请在这里给出输出样例。\n查询 Grade 表中的记录。'
+      },
+      {
+        type: 'SUBJECTIVE',
+        content: '请在这里给出输出样例。'
+      }
+    ]
+  })
+
+  assert.equal(bank.questions[0].text, '查询 Grade 表中的记录。')
+  assert.equal(bank.questions[1].text, '请在这里给出输出样例。')
 })
 
 test('strips the program-fill template heading before placing its inline blank', () => {
@@ -208,7 +235,7 @@ test('uses the title instead of a default SQL template description', () => {
   assert.equal(bank.questions[0].text, '查询符合条件的学生')
 })
 
-test('does not use a short body after the SQL template prefix', () => {
+test('keeps a short real body after the SQL template prefix', () => {
   const bank = parseQuestionBank({
     questions: [{
       type: 'SQL_PROGRAMMING',
@@ -217,7 +244,7 @@ test('does not use a short body after the SQL template prefix', () => {
     }]
   })
 
-  assert.equal(bank.questions[0].text, '有效题目标题')
+  assert.equal(bank.questions[0].text, '短题干')
 })
 
 test('converts existing fill-in labels without duplicating configured blank positions', () => {

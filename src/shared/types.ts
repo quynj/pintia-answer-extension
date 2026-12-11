@@ -62,8 +62,8 @@ export interface PintiaQuestion {
   problemConfig?: PintiaProblemConfig;
   submission?: {
     answer?: unknown;
-    evaluation?: string;
-  };
+    evaluation?: string | null;
+  } | null;
   [key: string]: unknown;
 }
 
@@ -73,6 +73,7 @@ export interface PintiaProblemConfig extends Record<string, unknown> {
   multipleChoiceProblemConfig?: PintiaChoiceConfig;
   multipleChoiceMoreThanOneAnswerProblemConfig?: PintiaChoiceConfig;
   programmingProblemConfig?: PintiaProgrammingConfig;
+  codeCompletionProblemConfig?: PintiaProgrammingConfig;
   codeProblemConfig?: PintiaProgrammingConfig;
 }
 

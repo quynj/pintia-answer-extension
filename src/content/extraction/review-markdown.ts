@@ -25,9 +25,7 @@ function normalizedText(value: unknown, type: string): string {
   if (type === 'SQL_PROGRAMMING') {
     text = text.replace(/^\s*这是一个SQL编程题模板[。.!！]?\s*/i, '');
     text = text.split('\n').filter((line) => {
-      const trimmed = line.trim();
-      return trimmed !== '请在这里写定义表结构的SQL语句。'
-        && trimmed !== '请在这里给出输出样例。';
+      return !/^\s*(?:请在这里写定义表结构的SQL语句|请在这里给出输出样例)[。.]?\s*$/u.test(line);
     }).join('\n');
   }
   text = text.split('\n').filter((line) => {
@@ -38,6 +36,23 @@ function normalizedText(value: unknown, type: string): string {
       && !/^请在这里写题目描述[。.!！…]*$/.test(trimmed);
   }).join('\n');
   return text.replace(/\n*填空位置：(?:_{2,}(?:、|$))+$/, '').trim();
+}
+
+function stripTemplatePrefix(text: string): string {
+  return text.replace(
+    /^(?:这是一个SQL编程题模板|这是一个函数题模板，这里写题目要求|这是程序填空题模板|这是一个编程题模板|这是一个多文件编程题的样例|这是一个完型题模板|这是一个图形化编程题模板|这是一个主观题模板|这是一道完型题模板|这是一道填空题模板)[。.!！，,]?\s*/u,
+    ''
+  ).trim();
+}
+
+function isTemplateStem(text: string): boolean {
+  return /^(?:这是一个(?:(?:单选|多选|判断)题的样例)|这是一道(?:单选题|多选题|判断题)的样例)/u.test(text)
+    || /^(?:选中后点击添加填空[。.!！]*|在这里填写题目要求[，,]\s*例如[：:]\s*本题目要求打印[“"']?Hello World![”"']?[。.!！…]*|例如[：:]\s*本题要求实现一个函数，可统计任一整数中某个位数出现的次数[。.!！…]*|请在这里写题目描述[。.!！…]*|请在这里写题目描述[。.!！…]*例如[：:]\s*本题目要求(?:读入2个整数A和B，然后输出它们的和|编写SQL语句，检索出 Student 表中 id > 50 的记录)[。.!！…]*)$/u.test(text);
+}
+
+function normalizedQuestionText(value: unknown, type: string): string {
+  const text = stripTemplatePrefix(normalizedText(value, type));
+  return isTemplateStem(text) ? '' : text;
 }
 
 function questionContent(question: PintiaQuestion): QuestionContent | null {
@@ -53,7 +68,7 @@ function questionContent(question: PintiaQuestion): QuestionContent | null {
   ];
   for (const candidate of candidates) {
     if (typeof candidate.value !== 'string') continue;
-    if (!normalizedText(candidate.value, question.type)) continue;
+    if (!normalizedQuestionText(candidate.value, question.type)) continue;
     return { text: candidate.value, source: candidate.source };
   }
   return null;
@@ -194,7 +209,7 @@ function questionMarkdown(question: PintiaQuestion): RenderedQuestionContent {
   const selected = questionContent(question);
   if (!selected) return { text: '', warning: '未找到可用题干内容，请回到题目来源复核。' };
   const prepared = fillBlankContent(selected.text, question, selected.source);
-  const content = expandedImageMarkdown(normalizedText(prepared.text, question.type));
+  const content = expandedImageMarkdown(normalizedQuestionText(prepared.text, question.type));
   const includesOptions = hasInlineOptions(content, question.options || []);
   const contentWithOptionImages = inlineOptionsWithImages(content, question);
   const contentImages = [...new Set((question.images || [])
@@ -277,7 +292,9 @@ function render(result: PintiaQuestionBankResult, includeAnswers = true): string
       }
       if (includeAnswers) {
         const answer = answerText(submission?.answer);
-        lines.push(`**我的作答：** ${question.type === 'PROGRAMMING' || question.type === 'SQL_PROGRAMMING'
+        lines.push(`**我的作答：** ${question.type === 'PROGRAMMING'
+          || question.type === 'SQL_PROGRAMMING'
+          || question.type === 'CODE_COMPLETION'
           ? `\n\n${codeFence(answer)}`
           : answer}`);
       }

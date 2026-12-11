@@ -65,13 +65,14 @@ function escapeRegExp(value: string): string {
 
 function stripTemplatePrefix(text: string): string {
   return text.replace(
-    /^(?:这是一个SQL编程题模板|这是一个函数题模板，这里写题目要求|这是程序填空题模板|这是一个编程题模板|这是一个多文件编程题的样例)[。.!！]?\s*/u,
+    /^(?:这是一个SQL编程题模板|这是一个函数题模板，这里写题目要求|这是程序填空题模板|这是一个编程题模板|这是一个多文件编程题的样例|这是一个完型题模板|这是一个图形化编程题模板|这是一个主观题模板|这是一道完型题模板|这是一道填空题模板)[。.!！，,]?\s*/u,
     ''
   ).trim()
 }
 
 function isTemplateStem(text: string): boolean {
-  return /^(?:这是一个(?:(?:单选|多选|判断)题的样例|完型题模板|图形化编程题模板|主观题模板)|这是一道(?:单选题|多选题|判断题)的样例|这是一道(?:完型|填空)题模板|在这里填写题目要求[，,]\s*例如[：:]\s*本题目要求打印[“"']?Hello World!|例如[：:]\s*本题要求实现一个函数，可统计任一整数中某个位数出现的次数|请在这里(?:写题目描述|写定义表结构的SQL语句|给出输出样例))/u.test(text)
+  return /^(?:这是一个(?:(?:单选|多选|判断)题的样例)|这是一道(?:单选题|多选题|判断题)的样例)/u.test(text)
+    || /^(?:选中后点击添加填空[。.!！]*|在这里填写题目要求[，,]\s*例如[：:]\s*本题目要求打印[“"']?Hello World![”"']?[。.!！…]*|例如[：:]\s*本题要求实现一个函数，可统计任一整数中某个位数出现的次数[。.!！…]*|请在这里写题目描述[。.!！…]*|请在这里写题目描述[。.!！…]*例如[：:]\s*本题目要求(?:读入2个整数A和B，然后输出它们的和|编写SQL语句，检索出 Student 表中 id > 50 的记录)[。.!！…]*)$/u.test(text)
 }
 
 function cleanTemplateCandidate(text: string): string | null {
@@ -89,7 +90,7 @@ function questionStem(value: Record<string, unknown>): { text: string; fromConte
 
   if (content && sqlTemplatePrefix.test(content)) {
     const body = cleanTemplateCandidate(content.replace(sqlTemplatePrefix, ''))
-    if (body && body.length >= 20) return { text: body, fromContent: true }
+    if (body) return { text: body, fromContent: true }
   }
 
   for (const [text, fromContent] of [[content, true], [description, false], [prompt, false]] as const) {
@@ -283,7 +284,11 @@ export function parseQuestionBank(input: unknown): QuestionBank {
         text = text.replace(/_{3,}/g, () => `\uE000${blankIndex++}\uE001`)
       }
     }
-    text = text.replace(/(?:请在这里写定义表结构的SQL语句|请在这里给出输出样例)[。.]?/gu, '')
+    if (value.type === 'SQL_PROGRAMMING') {
+      text = text.split('\n').filter((line) =>
+        !/^\s*(?:请在这里写定义表结构的SQL语句|请在这里给出输出样例)[。.]?\s*$/u.test(line)
+      ).join('\n')
+    }
     const choicesStart = inlineOptionsStart(text, options)
     if (choicesStart !== null) text = text.slice(0, choicesStart).trimEnd()
     const inlineImages = inlineImageSources(text, value.images)

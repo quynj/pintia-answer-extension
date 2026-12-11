@@ -27,6 +27,54 @@ test('falls back from a platform sample to the real API description and removes 
   assert.doesNotMatch(markdown, /SQL编程题模板|请在这里/);
 });
 
+test('skips Pintia frontend templates and keeps the real description', () => {
+  const templates = [
+    '这是一道完型题模板，选中后点击添加填空。',
+    '这是一个函数题模板，这里写题目要求。\n例如：本题要求实现一个函数，可统计任一整数中某个位数出现的次数。',
+    '这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。',
+    '这是一道填空题模板，选中后点击添加填空。',
+    '这是一个编程题模板。\n\n请在这里写题目描述。例如：本题目要求读入2个整数A和B，然后输出它们的和。',
+    '这是一个多文件编程题的样例。请在这里写题目描述。',
+    '这是一个图形化编程题模板',
+    '这是一个多选题的样例。答案为AC，分值为2分。'
+  ];
+  const markdown = reviewMarkdown.render({
+    title: '题集',
+    questions: templates.map((content, index) => ({
+      type: 'SUBJECTIVE',
+      number: index + 1,
+      content,
+      apiData: { description: `真实题干 ${index + 1}` }
+    }))
+  }, false);
+
+  templates.forEach((_template, index) => {
+    assert.match(markdown, new RegExp(`真实题干 ${index + 1}`));
+  });
+  assert.doesNotMatch(markdown, /完型题模板|函数题模板|程序填空题模板|编程题模板|多文件编程题|图形化编程题模板|多选题的样例/);
+});
+
+test('keeps a short real SQL question after its template prefix', () => {
+  const markdown = renderQuestion({
+    type: 'SQL_PROGRAMMING',
+    content: '这是一个SQL编程题模板。\n短题干',
+    title: '不应回退到的标题'
+  });
+
+  assert.match(markdown, /短题干/);
+  assert.doesNotMatch(markdown, /SQL编程题模板|不应回退到的标题/);
+});
+
+test('removes known template headings while preserving the following real question', () => {
+  const markdown = renderQuestion({
+    type: 'FILL_IN_THE_BLANK',
+    content: '这是一道填空题模板。\n请计算本题的结果。'
+  });
+
+  assert.match(markdown, /请计算本题的结果。/);
+  assert.doesNotMatch(markdown, /填空题模板/);
+});
+
 test('uses the original content for blank offsets and replaces existing blank labels only once', () => {
   const indexed = renderQuestion({
     type: 'FILL_IN_THE_BLANK',

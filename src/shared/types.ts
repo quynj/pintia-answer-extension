@@ -62,8 +62,8 @@ export interface PintiaQuestion {
   problemConfig?: PintiaProblemConfig;
   submission?: {
     answer?: unknown;
-    evaluation?: string;
-  };
+    evaluation?: string | null;
+  } | null;
   [key: string]: unknown;
 }
 

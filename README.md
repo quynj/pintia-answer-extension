@@ -9,16 +9,43 @@ Chrome/Edge Manifest V3 扩展，用于识别并导出 Pintia 题目、整理作
 - 校验答案后按题目 ID 精确定位支持的题型；部分 AI 答案可按所选范围自动写入并保存。
 - 手动检查活跃题集的已作答比例，并查看 GitHub Release 更新提示。
 
-## 安装
+## 安装与更新
 
-### GitHub Release（推荐）
+### 普通用户：安装或更新 Release
 
-1. 从[最新 Release](https://github.com/quynj/pintia-answer-extension/releases/latest) 下载 ZIP 并解压到固定目录。
-2. 打开 Chrome `chrome://extensions` 或 Edge `edge://extensions`，启用「开发者模式」。
-3. 选择「加载已解压的扩展程序」，载入包含 `manifest.json` 的解压目录。
-4. 刷新已打开的 Pintia 页面。扩展不会自动更新本地目录；升级时下载新版并重新加载。
+首次安装时，从[最新 Release](https://github.com/quynj/pintia-answer-extension/releases/latest) 下载 ZIP 并解压，在 Chrome/Edge 扩展管理页启用「开发者模式」，选择「加载已解压的扩展程序」，载入包含 `manifest.json` 的目录。
 
-### 从源码构建
+之后在扩展目录打开终端（Windows 使用 PowerShell），运行对应命令。脚本会检查 GitHub 最新版本，只在有更新时下载并替换文件。需要 Node.js 18+ 和 `tar` 命令。
+
+macOS/Linux：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/quynj/pintia-answer-extension/main/scripts/update-release.mjs | node --input-type=module -
+```
+
+Windows：
+
+```powershell
+curl.exe -fsSL https://raw.githubusercontent.com/quynj/pintia-answer-extension/main/scripts/update-release.mjs | node --input-type=module -
+```
+
+如果扩展不在当前目录，在命令末尾加上扩展目录路径：
+
+macOS/Linux：
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/quynj/pintia-answer-extension/main/scripts/update-release.mjs | node --input-type=module - "/path/to/extension"
+```
+
+Windows：
+
+```powershell
+curl.exe -fsSL https://raw.githubusercontent.com/quynj/pintia-answer-extension/main/scripts/update-release.mjs | node --input-type=module - "C:\path\to\extension"
+```
+
+更新后，在扩展管理页点击「重新加载」，再刷新已打开的网页。
+
+### 开发者：从源码构建
 
 需要 Node.js 22 或更新版本。在仓库根目录运行：
 
@@ -27,7 +54,7 @@ npm ci
 npm run build
 ```
 
-在扩展管理页加载生成的 `dist/`，不要加载源码目录。
+在扩展管理页加载生成的 `dist/`。修改源码后重新运行 `npm run build`，再在扩展管理页点击「重新加载」。
 
 ## 快速使用
 

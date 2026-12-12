@@ -5,7 +5,8 @@ import { tmpdir } from 'node:os';
 import { closeSync, openSync, readSync, writeSync } from 'node:fs';
 
 const repository = 'quynj/pintia-answer-extension';
-const apiUrl = `https://api.github.com/repos/${repository}/releases/latest`;
+const latestReleaseUrl = process.env.PINTIA_UPDATE_RELEASE_LATEST_URL ??
+  `https://github.com/${repository}/releases/latest`;
 const scriptPath = process.argv[1] === '-' ? undefined : resolve(process.argv[1]);
 const scriptDirectory = scriptPath ? dirname(scriptPath) : undefined;
 const extensionEntries = new Set(['manifest.json', 'LICENSE', 'src']);
@@ -212,21 +213,25 @@ function compareVersions(left, right) {
 }
 
 const installedVersion = await readInstalledVersion();
-const releaseResponse = await fetch(apiUrl, {
-  headers: {
-    Accept: 'application/vnd.github+json',
-    'User-Agent': 'pintia-extension-updater'
-  }
+const releaseResponse = await fetch(latestReleaseUrl, {
+  headers: { 'User-Agent': 'pintia-extension-updater' },
+  redirect: 'manual'
 });
-if (!releaseResponse.ok) {
+if (releaseResponse.status < 300 || releaseResponse.status >= 400) {
   throw new Error(`GitHub latest-release check failed: HTTP ${releaseResponse.status}`);
 }
 
-const release = await releaseResponse.json();
-if (typeof release.tag_name !== 'string' || !/^v\d+\.\d+\.\d+$/.test(release.tag_name)) {
+const releaseLocation = releaseResponse.headers.get('location');
+if (!releaseLocation) {
+  throw new Error('GitHub latest-release check did not return a release redirect.');
+}
+const releaseUrl = new URL(releaseLocation, latestReleaseUrl);
+const releaseTagMatch = releaseUrl.pathname.match(/\/releases\/tag\/(v\d+\.\d+\.\d+)\/?$/);
+if (releaseUrl.origin !== new URL(latestReleaseUrl).origin || !releaseTagMatch) {
   throw new Error('GitHub returned an invalid latest-release tag.');
 }
-const latestVersion = release.tag_name.slice(1);
+const releaseTag = releaseTagMatch[1];
+const latestVersion = releaseTag.slice(1);
 if (installedVersion && compareVersions(installedVersion, latestVersion) >= 0) {
   console.log(
     installedVersion === latestVersion
@@ -236,13 +241,12 @@ if (installedVersion && compareVersions(installedVersion, latestVersion) >= 0) {
   process.exit(0);
 }
 
-const assetName = `pintia-answer-extension-${release.tag_name}.zip`;
-const asset = Array.isArray(release.assets)
-  ? release.assets.find((entry) => entry.name === assetName && typeof entry.browser_download_url === 'string')
-  : undefined;
-if (!asset) {
-  throw new Error(`Release ${release.tag_name} does not contain ${assetName}.`);
-}
+const assetName = `pintia-answer-extension-${releaseTag}.zip`;
+const assetUrl = new URL(releaseUrl);
+assetUrl.pathname = releaseUrl.pathname.replace(
+  /\/releases\/tag\/v\d+\.\d+\.\d+\/?$/,
+  `/releases/download/${releaseTag}/${assetName}`
+);
 
 console.log(
   installedVersion
@@ -256,7 +260,7 @@ try {
   const extractDirectory = join(tempDirectory, 'extension');
   await mkdir(extractDirectory);
 
-  const assetResponse = await fetch(asset.browser_download_url, {
+  const assetResponse = await fetch(assetUrl, {
     headers: { 'User-Agent': 'pintia-extension-updater' }
   });
   if (!assetResponse.ok) {

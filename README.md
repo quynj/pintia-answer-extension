@@ -11,7 +11,7 @@ Chrome/Edge Manifest V3 扩展，用于识别并导出 Pintia 题目、整理作
 
 ## 安装与更新
 
-### 普通用户：安装或更新 Release
+### 安装或更新 Release
 
 首次安装时，从[最新 Release](https://github.com/quynj/pintia-answer-extension/releases/latest) 下载 ZIP 并解压，在 Chrome/Edge 扩展管理页启用「开发者模式」，选择「加载已解压的扩展程序」，载入包含 `manifest.json` 的目录。
 
@@ -45,7 +45,7 @@ curl.exe -fsSL https://raw.githubusercontent.com/quynj/pintia-answer-extension/m
 
 更新后，在扩展管理页点击「重新加载」，再刷新已打开的网页。
 
-### 开发者：从源码构建
+### 从源码构建
 
 需要 Node.js 22 或更新版本。在仓库根目录运行：
 

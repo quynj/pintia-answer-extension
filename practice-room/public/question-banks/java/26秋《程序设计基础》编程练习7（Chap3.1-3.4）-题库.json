@@ -1,0 +1,990 @@
+{
+  "title": "26秋《程序设计基础》编程练习7（Chap3.1-3.4）",
+  "problemSetName": "26秋《程序设计基础》编程练习7（Chap3.1-3.4）",
+  "problemSetId": "2129887988817522688",
+  "examId": "2129901982013218816",
+  "source": "https://pintia.cn/problem-sets/2129887988817522688",
+  "extraction": "api",
+  "exportedAt": "2026-12-10T06:26:55.313Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK_FOR_PROGRAMMING": {
+      "total": 5,
+      "totalScore": 50
+    },
+    "CODE_COMPLETION": {
+      "total": 3,
+      "totalScore": 30
+    },
+    "PROGRAMMING": {
+      "total": 2,
+      "totalScore": 20
+    }
+  },
+  "questions": [
+    {
+      "id": "2129888504632360960",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "设计一个名为Square的正方形类。该类包括： （1）一个名为side的double成员变量，表示这个正方形的边长。 （2）一个无参构造方法，将正方形的边长设置为默认值1.0。 （3）一个带参数的构造方法，参数列表为“double side”,用这个参数的值初始化正方形的边长。 （4）成员变量side的get方法和set方法。 （5）一个名为getArea()的方法返回这个正方形的面积。 （6） 一个名为toString()的方法返回这个正方形的字符串描述。如边长分别为1.0，则返回字符串“Square: side=1.0 area=1.0”。 （7）设计一个测试程序，输入边长x，输出正方形的描述。如输入为3.0，则输出为：Square: side=3.0 area=9.0 所有的成员变量都为私有变量，所有的成员方法都为公共方法。 运行该程序，当输入10时，输出为： Square: side=10.0 area=100.0 根据设计要求用Java语言编写程序，在以下空格处填上合适的内容： ```Java import java.util.Scanner; class Square{ private double ; public Square(){ side = 1.0 ; } public (double side) { = side ; } public double getSide() { } public setSide (double side) { = side; } public double getArea(){ } public toString(){ } } public class Main{ public static void main(String[] args) { Scanner input = new Scanner( System.in ); double x = input. nextDouble() ; Square s = ; System.out.println( s.toString() ); } } ``` 填空位置：________、________、________、________、________、________、________、________、________、________",
+      "content": "设计一个名为Square的正方形类。该类包括：\n \n （1）一个名为side的double成员变量，表示这个正方形的边长。\n\t\n（2）一个无参构造方法，将正方形的边长设置为默认值1.0。\n\n（3）一个带参数的构造方法，参数列表为“double side”,用这个参数的值初始化正方形的边长。\n\n（4）成员变量side的get方法和set方法。\n\n（5）一个名为getArea()的方法返回这个正方形的面积。\t\n\n（6） 一个名为toString()的方法返回这个正方形的字符串描述。如边长分别为1.0，则返回字符串“Square: side=1.0 area=1.0”。\n\n（7）设计一个测试程序，输入边长x，输出正方形的描述。如输入为3.0，则输出为：Square: side=3.0 area=9.0\n\n\n所有的成员变量都为私有变量，所有的成员方法都为公共方法。\n运行该程序，当输入10时，输出为：\n\nSquare: side=10.0 area=100.0\n\n根据设计要求用Java语言编写程序，在以下空格处填上合适的内容：\n\n```Java\nimport java.util.Scanner;\n\nclass  Square{\n\n    private double   ;\n    public  Square(){\n        side = 1.0    ;\n    }\n    public   (double side)  {\n          = side ;\n    }\n\n    public    double      getSide() {\n       \n    }\n\n    public  setSide (double side) {\n        = side;\n    }\n    public double getArea(){\n       \n    }\n\n    public    toString(){\n       \n    }\n}\npublic class Main{\n    public static void main(String[] args) {\n        Scanner input = new Scanner(    System.in     );\n        double x = input.    nextDouble()     ;\n        Square s =   ;\n        System.out.println(    s.toString()     );\n    }\n}\n```\n\n填空位置：________、________、________、________、________、________、________、________、________、________",
+      "title": "设计一个square类",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2129888504632360960",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 67,
+            "scores": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "cases": {
+              "test1": {
+                "hint": "",
+                "showHint": false,
+                "score": 0,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 538,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 606,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 631,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 694,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 713,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 745,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 796,
+                "multipleLine": false,
+                "length": 22,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 816,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 837,
+                "multipleLine": false,
+                "length": 67,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 1034,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "设计一个square类",
+        "content": "设计一个名为Square的正方形类。该类包括：\n \n （1）一个名为side的double成员变量，表示这个正方形的边长。\n\t\n（2）一个无参构造方法，将正方形的边长设置为默认值1.0。\n\n（3）一个带参数的构造方法，参数列表为“double side”,用这个参数的值初始化正方形的边长。\n\n（4）成员变量side的get方法和set方法。\n\n（5）一个名为getArea()的方法返回这个正方形的面积。\t\n\n（6） 一个名为toString()的方法返回这个正方形的字符串描述。如边长分别为1.0，则返回字符串“Square: side=1.0 area=1.0”。\n\n（7）设计一个测试程序，输入边长x，输出正方形的描述。如输入为3.0，则输出为：Square: side=3.0 area=9.0\n\n\n所有的成员变量都为私有变量，所有的成员方法都为公共方法。\n运行该程序，当输入10时，输出为：\n\nSquare: side=10.0 area=100.0\n\n根据设计要求用Java语言编写程序，在以下空格处填上合适的内容：\n\n```Java\nimport java.util.Scanner;\n\nclass  Square{\n\n    private double   ;\n    public  Square(){\n        side = 1.0    ;\n    }\n    public   (double side)  {\n          = side ;\n    }\n\n    public    double      getSide() {\n       \n    }\n\n    public  setSide (double side) {\n        = side;\n    }\n    public double getArea(){\n       \n    }\n\n    public    toString(){\n       \n    }\n}\npublic class Main{\n    public static void main(String[] args) {\n        Scanner input = new Scanner(    System.in     );\n        double x = input.    nextDouble()     ;\n        Square s =   ;\n        System.out.println(    s.toString()     );\n    }\n}\n```\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "JAVAC",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1384421378543185920",
+        "description": "设计一个名为Square的正方形类。该类包括：\n \n （1）一个名为side的double成员变量，表示这个正方形的边长。\n\t\n（2）一个无参构造方法，将正方形的边长设置为默认值1.0。\n\n（3）一个带参数的构造方法，参数列表为“double side”,用这个参数的值初始化正方形的边长。\n\n（4）成员变量side的get方法和set方法。\n\n（5）一个名为getArea()的方法返回这个正方形的面积。\t\n\n（6） 一个名为toString()的方法返回这个正方形的字符串描述。如边长分别为1.0，则返回字符串“Square: side=1.0 area=1.0”。\n\n（7）设计一个测试程序，输入边长x，输出正方形的描述。如输入为3.0，则输出为：Square: side=3.0 area=9.0\n\n\n所有的成员变量都为私有变量，所有的成员方法都为公共方法。\n运行该程序，当输入10时，输出为：\n\nSquare: side=10.0 area=100.0\n\n根据设计要求用Java语言编写程序，在以下空格处填上合适的内容：\n\n```Java\nimport java.util.Scanner;\n\nclass  Square{\n\n    private double   ;\n    public  Square(){\n        side = 1.0    ;\n    }\n    public   (double side)  {\n          = side ;\n    }\n\n    public    double      getSide() {\n       \n    }\n\n    public  setSide (double side) {\n        = side;\n    }\n    public double getArea(){\n       \n    }\n\n    public    toString(){\n       \n    }\n}\npublic class Main{\n    public static void main(String[] args) {\n        Scanner input = new Scanner(    System.in     );\n        double x = input.    nextDouble()     ;\n        Square s =   ;\n        System.out.println(    s.toString()     );\n    }\n}\n```\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129888504636555264",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "输入圆的半径，打印它的周长和面积。 要求： （1）创建类Circle表示圆这种图形。 （2）周长和面积各保留2位小数，中间用1个空格分开。如果半径小于0，不能构成Circle类的对象，周长和面积均为0.00。 （圆周率利用：Math.PI 来表示。） ```Java import java.util.Scanner; class Circle { double r; public Circle(double r) { } public double length() { } public double area() { } } public class Main { public static void main(String[] args) { Scanner input = new Scanner(System.in); double r=input.nextDouble(); } } 填空位置：________、________、________、________",
+      "content": "输入圆的半径，打印它的周长和面积。\n\n要求：\n\n（1）创建类Circle表示圆这种图形。\n\n（2）周长和面积各保留2位小数，中间用1个空格分开。如果半径小于0，不能构成Circle类的对象，周长和面积均为0.00。\n\n（圆周率利用：Math.PI 来表示。）\n\n```Java\nimport java.util.Scanner;\nclass Circle {\n\tdouble r;\n\tpublic Circle(double r) {\n\n\t} \n\tpublic double length()\n\t{\n\n\t}\n\tpublic double area()\n\t{\n\n\t}\n}\n\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\tScanner input = new Scanner(System.in);\n\t\tdouble r=input.nextDouble();\n\n\t}\n}\n\n填空位置：________、________、________、________",
+      "title": "输入圆的半径，打印它的周长和面积。要求：各保留2位小数，中间用1个空格分开。",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2129888504636555264",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 77,
+            "scores": [
+              3,
+              3,
+              2,
+              2
+            ],
+            "cases": {
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 0,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 218,
+                "multipleLine": true,
+                "length": 20,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 250,
+                "multipleLine": true,
+                "length": 19,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 279,
+                "multipleLine": true,
+                "length": 19,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 421,
+                "multipleLine": true,
+                "length": 77,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "输入圆的半径，打印它的周长和面积。要求：各保留2位小数，中间用1个空格分开。",
+        "content": "输入圆的半径，打印它的周长和面积。\n\n要求：\n\n（1）创建类Circle表示圆这种图形。\n\n（2）周长和面积各保留2位小数，中间用1个空格分开。如果半径小于0，不能构成Circle类的对象，周长和面积均为0.00。\n\n（圆周率利用：Math.PI 来表示。）\n\n```Java\nimport java.util.Scanner;\nclass Circle {\n\tdouble r;\n\tpublic Circle(double r) {\n\n\t} \n\tpublic double length()\n\t{\n\n\t}\n\tpublic double area()\n\t{\n\n\t}\n}\n\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\tScanner input = new Scanner(System.in);\n\t\tdouble r=input.nextDouble();\n\n\t}\n}  \n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "JAVAC",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1401136457245593600",
+        "description": "输入圆的半径，打印它的周长和面积。\n\n要求：\n\n（1）创建类Circle表示圆这种图形。\n\n（2）周长和面积各保留2位小数，中间用1个空格分开。如果半径小于0，不能构成Circle类的对象，周长和面积均为0.00。\n\n（圆周率利用：Math.PI 来表示。）\n\n```Java\nimport java.util.Scanner;\nclass Circle {\n\tdouble r;\n\tpublic Circle(double r) {\n\n\t} \n\tpublic double length()\n\t{\n\n\t}\n\tpublic double area()\n\t{\n\n\t}\n}\n\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\tScanner input = new Scanner(System.in);\n\t\tdouble r=input.nextDouble();\n\n\t}\n}  \n",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129888504636555265",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "输入长方形的长和宽，打印它的周长和面积。要求：中间用1个空格分开。 创建类Rectangle类表示长方形这种图形。 如果长或宽的值小于0，则不能构成Rectangle类的对象，周长和面积均为0。 ```Java import java.util.Scanner; class Rectangle { int a, b; public Rectangle() { } public Rectangle(int a, int b) { } public int getA() { return a; } public void setA(int a) { } public int getB() { return b; } public void setB(int b) { } public int length() { } public int area() { } } public class Main { public static void main(String[] args) { Scanner input = new Scanner(System.in); int a = input.nextInt(); int b = input.nextInt(); Rectangle rect1 = System.out.println(rect1.length()+\" \"+rect1.area()); int c=input.nextInt(); int d=input.nextInt(); Rectangle rect2 = rect2.setA(c); rect2.setB(d); System.out.println(rect2.length()+\" \"+rect2.area()); } } ``` 填空位置：________、________、________、________、________、________、________",
+      "content": "输入长方形的长和宽，打印它的周长和面积。要求：中间用1个空格分开。\n\n创建类Rectangle类表示长方形这种图形。\n\n如果长或宽的值小于0，则不能构成Rectangle类的对象，周长和面积均为0。\n\n```Java\nimport java.util.Scanner;\nclass Rectangle {\n\tint a, b;\n\tpublic Rectangle() {\n\t}\n\t\n\tpublic Rectangle(int a, int b) {\n\n\t}\n\n\tpublic int getA() {\n\t\treturn a;\n\t}\n\n\tpublic void setA(int a) {\n\n\t}\n\n\tpublic int getB() {\n\t\treturn b;\n\t}\n\n\tpublic void setB(int b) {\n\n\t}\n\n\tpublic int length() {\n\n\t}\n\n\tpublic int area() {\n\n\t}\n}\n\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\tScanner input = new Scanner(System.in);\n\t\tint a = input.nextInt(); \n\t\tint b = input.nextInt();\n\t\tRectangle rect1 = \n\t\tSystem.out.println(rect1.length()+\" \"+rect1.area());\n\t\t\n\t\tint c=input.nextInt();\n\t\tint d=input.nextInt();\n\t\tRectangle rect2 = \n\t\trect2.setA(c);\n\t\trect2.setB(d);\n\t\tSystem.out.println(rect2.length()+\" \"+rect2.area());\n\t}\n}\n```\n\n填空位置：________、________、________、________、________、________、________",
+      "title": "输入长方形的长和宽，打印它的周长和面积。",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2129888504636555265",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 55,
+            "scores": [
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1
+            ],
+            "cases": {
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 0,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 226,
+                "multipleLine": true,
+                "length": 55,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 295,
+                "multipleLine": true,
+                "length": 22,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 364,
+                "multipleLine": true,
+                "length": 22,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 392,
+                "multipleLine": true,
+                "length": 19,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 418,
+                "multipleLine": true,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 604,
+                "multipleLine": false,
+                "length": 19,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 733,
+                "multipleLine": false,
+                "length": 16,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "输入长方形的长和宽，打印它的周长和面积。",
+        "content": "\n输入长方形的长和宽，打印它的周长和面积。要求：中间用1个空格分开。\n\n创建类Rectangle类表示长方形这种图形。\n\n如果长或宽的值小于0，则不能构成Rectangle类的对象，周长和面积均为0。\n\n```Java\nimport java.util.Scanner;\nclass Rectangle {\n\tint a, b;\n\tpublic Rectangle() {\n\t}\n\t\n\tpublic Rectangle(int a, int b) {\n\n\t}\n\n\tpublic int getA() {\n\t\treturn a;\n\t}\n\n\tpublic void setA(int a) {\n\n\t}\n\n\tpublic int getB() {\n\t\treturn b;\n\t}\n\n\tpublic void setB(int b) {\n\n\t}\n\n\tpublic int length() {\n\n\t}\n\n\tpublic int area() {\n\n\t}\n}\n\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\tScanner input = new Scanner(System.in);\n\t\tint a = input.nextInt(); \n\t\tint b = input.nextInt();\n\t\tRectangle rect1 = \n\t\tSystem.out.println(rect1.length()+\" \"+rect1.area());\n\t\t\n\t\tint c=input.nextInt();\n\t\tint d=input.nextInt();\n\t\tRectangle rect2 = \n\t\trect2.setA(c);\n\t\trect2.setB(d);\n\t\tSystem.out.println(rect2.length()+\" \"+rect2.area());\n\t}\n}\n```\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "JAVAC",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1401157712434733056",
+        "description": "\n输入长方形的长和宽，打印它的周长和面积。要求：中间用1个空格分开。\n\n创建类Rectangle类表示长方形这种图形。\n\n如果长或宽的值小于0，则不能构成Rectangle类的对象，周长和面积均为0。\n\n```Java\nimport java.util.Scanner;\nclass Rectangle {\n\tint a, b;\n\tpublic Rectangle() {\n\t}\n\t\n\tpublic Rectangle(int a, int b) {\n\n\t}\n\n\tpublic int getA() {\n\t\treturn a;\n\t}\n\n\tpublic void setA(int a) {\n\n\t}\n\n\tpublic int getB() {\n\t\treturn b;\n\t}\n\n\tpublic void setB(int b) {\n\n\t}\n\n\tpublic int length() {\n\n\t}\n\n\tpublic int area() {\n\n\t}\n}\n\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\tScanner input = new Scanner(System.in);\n\t\tint a = input.nextInt(); \n\t\tint b = input.nextInt();\n\t\tRectangle rect1 = \n\t\tSystem.out.println(rect1.length()+\" \"+rect1.area());\n\t\t\n\t\tint c=input.nextInt();\n\t\tint d=input.nextInt();\n\t\tRectangle rect2 = \n\t\trect2.setA(c);\n\t\trect2.setB(d);\n\t\tSystem.out.println(rect2.length()+\" \"+rect2.area());\n\t}\n}\n```\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129888504636555266",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "定义一个Person类，该类包括age，name两个数据成员和eat(),work()两个成员方法，并实现对两个数据成员的Getter方法。然后通过测试程序，实现相应对象的操作。程序输出结果如下： ![屏幕截图 2021-12-22 085223.jpg](~/2b7ca5e0-5b01-46b3-93ce-946abf10d39a.jpg) 请按提示完善相应的程序。 ```c++ class Person { public int age; //声明公共字段age ; //声明私有字段name public int getAge() {//实现age成员的Getter方法 return age; } public String getName() {//实现name成员的Getter方法 ; } public void eat() //定义无参数的eat方法 { System.out.println(); } public void work(String s) //定义带参数的work方法 { System.out.println(\"努力创造\"+s); } public Person(int age, String name) //定义一个带参数构造函数 { this.age = age; this.name = name; } } public class Main { public static void main(String[] args) { Person p = (18, \"张三\");//调用类的有参构造函数 System.out.println(\"姓名:\"+p.getName()+\"\\n年龄:\" + p.getAge()); ; //调用对象的eat方法 p.work(\"美好生活\");// } } ``` 填空位置：________、________、________、________、________",
+      "content": "定义一个Person类，该类包括age，name两个数据成员和eat(),work()两个成员方法，并实现对两个数据成员的Getter方法。然后通过测试程序，实现相应对象的操作。程序输出结果如下：\n\n![屏幕截图 2021-12-22 085223.jpg](~/2b7ca5e0-5b01-46b3-93ce-946abf10d39a.jpg)\n\n请按提示完善相应的程序。\n\n```c++\nclass Person\n{\n    public int age;             //声明公共字段age  \n    ;        //声明私有字段name     \n    public int getAge() {//实现age成员的Getter方法\n        return age;\n    }\n    public String getName() {//实现name成员的Getter方法\n        ;\n    }\n    public void eat()           //定义无参数的eat方法  \n       {  \n        System.out.println();  \n       }  \n    public void work(String s)   //定义带参数的work方法  \n       {  \n        System.out.println(\"努力创造\"+s);  \n       }  \n    public Person(int age, String name) //定义一个带参数构造函数  \n       {  \n        this.age = age;\n        this.name = name;  \n        }\n}  \npublic class Main  \n{  \n    public static void main(String[] args)  \n    {  \n    Person p = (18, \"张三\");//调用类的有参构造函数  \n    System.out.println(\"姓名:\"+p.getName()+\"\\n年龄:\" + p.getAge());  \n    ;           //调用对象的eat方法  \n    p.work(\"美好生活\");//\n    }  \n}  \n```\n\n填空位置：________、________、________、________、________",
+      "title": "类和对象的创建和使用",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/2b7ca5e0-5b01-46b3-93ce-946abf10d39a.jpg",
+          "markdownPath": "~/2b7ca5e0-5b01-46b3-93ce-946abf10d39a.jpg",
+          "location": "content",
+          "index": 100
+        },
+        {
+          "url": "https://images.ptausercontent.com/2b7ca5e0-5b01-46b3-93ce-946abf10d39a.jpg",
+          "markdownPath": "~/2b7ca5e0-5b01-46b3-93ce-946abf10d39a.jpg",
+          "location": "description",
+          "index": 100
+        }
+      ],
+      "score": 10,
+      "apiData": {
+        "id": "2129888504636555266",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 22,
+            "scores": [
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "cases": {
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 0,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 261,
+                "multipleLine": false,
+                "length": 19,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 415,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 509,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 862,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 958,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类和对象的创建和使用",
+        "content": "定义一个Person类，该类包括age，name两个数据成员和eat(),work()两个成员方法，并实现对两个数据成员的Getter方法。然后通过测试程序，实现相应对象的操作。程序输出结果如下：\n\n![屏幕截图 2021-12-22 085223.jpg](~/2b7ca5e0-5b01-46b3-93ce-946abf10d39a.jpg)\n\n请按提示完善相应的程序。\n\n```c++\nclass Person\n{\n    public int age;             //声明公共字段age  \n    ;        //声明私有字段name     \n    public int getAge() {//实现age成员的Getter方法\n        return age;\n    }\n    public String getName() {//实现name成员的Getter方法\n        ;\n    }\n    public void eat()           //定义无参数的eat方法  \n       {  \n        System.out.println();  \n       }  \n    public void work(String s)   //定义带参数的work方法  \n       {  \n        System.out.println(\"努力创造\"+s);  \n       }  \n    public Person(int age, String name) //定义一个带参数构造函数  \n       {  \n        this.age = age;\n        this.name = name;  \n        }\n}  \npublic class Main  \n{  \n    public static void main(String[] args)  \n    {  \n    Person p = (18, \"张三\");//调用类的有参构造函数  \n    System.out.println(\"姓名:\"+p.getName()+\"\\n年龄:\" + p.getAge());  \n    ;           //调用对象的eat方法  \n    p.work(\"美好生活\");//\n    }  \n}  \n```\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "曹记东",
+        "difficulty": 0,
+        "compiler": "JAVAC",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1473470177622474752",
+        "description": "定义一个Person类，该类包括age，name两个数据成员和eat(),work()两个成员方法，并实现对两个数据成员的Getter方法。然后通过测试程序，实现相应对象的操作。程序输出结果如下：\n\n![屏幕截图 2021-12-22 085223.jpg](~/2b7ca5e0-5b01-46b3-93ce-946abf10d39a.jpg)\n\n请按提示完善相应的程序。\n\n```c++\nclass Person\n{\n    public int age;             //声明公共字段age  \n    ;        //声明私有字段name     \n    public int getAge() {//实现age成员的Getter方法\n        return age;\n    }\n    public String getName() {//实现name成员的Getter方法\n        ;\n    }\n    public void eat()           //定义无参数的eat方法  \n       {  \n        System.out.println();  \n       }  \n    public void work(String s)   //定义带参数的work方法  \n       {  \n        System.out.println(\"努力创造\"+s);  \n       }  \n    public Person(int age, String name) //定义一个带参数构造函数  \n       {  \n        this.age = age;\n        this.name = name;  \n        }\n}  \npublic class Main  \n{  \n    public static void main(String[] args)  \n    {  \n    Person p = (18, \"张三\");//调用类的有参构造函数  \n    System.out.println(\"姓名:\"+p.getName()+\"\\n年龄:\" + p.getAge());  \n    ;           //调用对象的eat方法  \n    p.work(\"美好生活\");//\n    }  \n}  \n```\n",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "130",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129888504636555267",
+      "number": 5,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "设计并实现Box类，它包含盒子的高度、宽带和深度的实例数据：还包含布尔变量full这个实例数据，变量full表示盒子是否满了。所有数据都定义为私有。定义Box构造函数接收并初始化盒子的高度、宽带和深度。每次新创建的Box都为空，构造函数将full初始化为假。该类所有实例都有getter和setter方法；该类还包含了一个计算盒子体积的方法。 该类包含一个toString方法，用来返回一行关于盒子的描述。 例如，输入的长、宽、高分别为4，如果盒子为空，则输出： Box is empty, The Volumn is 64 若将盒子的宽度修改为5，盒子设置为满，则输出： Box is full, The Volumn is 80 创建一个测试类BoxTest，其main方法输入盒子的长、宽、高，实例化一个Box对象，并输出盒子的描述。 根据以下的测试类，在空格出填入Box类的设计程序。 ```java class { private boolean ; private int width; private int height; private int lenght; public Box() { full = false; this.width = width; this.height = height; this.lenght = lenght; } public isFull() { return full; } public void setFull(boolean full) { this.full = full; } public int getWidth() { return width; } public void setWidth(int width) { this.width = width; } public int getHeight() { return height; } public void setHeight(int h) { this.height = height; } public int getLenght() { return lenght; } public void setLenght(int lenght) { this.lenght = lenght; } public int getVolumn() { } @Override public String { return \"Box is \" + (full ? \"full\" : \"empty\") + \", The Volumn is \" + getVolumn(); } } public class Main { public main(String[] args) { Scanner input = new Scanner(System.in); int w = input.nextInt(); int h = input.nextInt(); int l = input.nextInt(); Box box1 = System.out.println(box1.toString()); box1.setWidth(5); box1.setFull(); System.out.println(box1.toString()); } } ``` 填空位置：________、________、________、________、________、________、________、________、________、________",
+      "content": "设计并实现Box类，它包含盒子的高度、宽带和深度的实例数据：还包含布尔变量full这个实例数据，变量full表示盒子是否满了。所有数据都定义为私有。定义Box构造函数接收并初始化盒子的高度、宽带和深度。每次新创建的Box都为空，构造函数将full初始化为假。该类所有实例都有getter和setter方法；该类还包含了一个计算盒子体积的方法。\n该类包含一个toString方法，用来返回一行关于盒子的描述。\n例如，输入的长、宽、高分别为4，如果盒子为空，则输出：\nBox is empty, The Volumn is 64\n若将盒子的宽度修改为5，盒子设置为满，则输出：\nBox is full, The Volumn is 80\n创建一个测试类BoxTest，其main方法输入盒子的长、宽、高，实例化一个Box对象，并输出盒子的描述。\n根据以下的测试类，在空格出填入Box类的设计程序。\n\n\n\n```java\n\n\nclass  {\n    private boolean ;\n    private int width;\n    private int height;\n    private int lenght;\n\n    public Box() {\n        full = false;\n        this.width = width;\n        this.height = height;\n        this.lenght = lenght;\n    }\n\n    public  isFull() {\n        return full;\n    }\n\n    public void setFull(boolean full) {\n        this.full = full;\n    }\n\n    public int getWidth() {\n        return width;\n    }\n\n    public void setWidth(int width) {\n        this.width = width;\n    }\n\n    public int getHeight() {\n        return height;\n    }\n\n    public void setHeight(int h) {\n        this.height = height;\n    }\n\n    public int getLenght() {\n        return lenght;\n    }\n\n    public void setLenght(int lenght) {\n\t\t\tthis.lenght = lenght;\n    }\n\n    public int getVolumn() {\n       \n    }\n\n    @Override\n    public String  {\n        return \"Box is \" + (full ? \"full\" : \"empty\") + \", The Volumn is \" + getVolumn();\n    }\n}\npublic class Main {\n    public  main(String[] args) {\n        Scanner input = new Scanner(System.in);\n        int w = input.nextInt();\n        int h = input.nextInt();\n        int l = input.nextInt();\n        Box box1 = \n        System.out.println(box1.toString());\n        box1.setWidth(5);\n        box1.setFull();\n        System.out.println(box1.toString());\n\n    }\n}\n\n\n```\n\n填空位置：________、________、________、________、________、________、________、________、________、________",
+      "title": "创建一个Box类，求其体积",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2129888504636555267",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 22,
+            "scores": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "cases": {
+              "test": {
+                "hint": "",
+                "showHint": false,
+                "score": 0,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 408,
+                "multipleLine": false,
+                "length": 25,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 416,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 439,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 528,
+                "multipleLine": false,
+                "length": 33,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 660,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 1201,
+                "multipleLine": false,
+                "length": 31,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 1241,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 1372,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 1561,
+                "multipleLine": false,
+                "length": 15,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 1654,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建一个Box类，求其体积",
+        "content": "设计并实现Box类，它包含盒子的高度、宽带和深度的实例数据：还包含布尔变量full这个实例数据，变量full表示盒子是否满了。所有数据都定义为私有。定义Box构造函数接收并初始化盒子的高度、宽带和深度。每次新创建的Box都为空，构造函数将full初始化为假。该类所有实例都有getter和setter方法；该类还包含了一个计算盒子体积的方法。\n该类包含一个toString方法，用来返回一行关于盒子的描述。\n例如，输入的长、宽、高分别为4，如果盒子为空，则输出：\nBox is empty, The Volumn is 64\n若将盒子的宽度修改为5，盒子设置为满，则输出：\nBox is full, The Volumn is 80\n创建一个测试类BoxTest，其main方法输入盒子的长、宽、高，实例化一个Box对象，并输出盒子的描述。\n根据以下的测试类，在空格出填入Box类的设计程序。\n\n\n\n```java\n\n\nclass  {\n    private boolean ;\n    private int width;\n    private int height;\n    private int lenght;\n\n    public Box() {\n        full = false;\n        this.width = width;\n        this.height = height;\n        this.lenght = lenght;\n    }\n\n    public  isFull() {\n        return full;\n    }\n\n    public void setFull(boolean full) {\n        this.full = full;\n    }\n\n    public int getWidth() {\n        return width;\n    }\n\n    public void setWidth(int width) {\n        this.width = width;\n    }\n\n    public int getHeight() {\n        return height;\n    }\n\n    public void setHeight(int h) {\n        this.height = height;\n    }\n\n    public int getLenght() {\n        return lenght;\n    }\n\n    public void setLenght(int lenght) {\n\t\t\tthis.lenght = lenght;\n    }\n\n    public int getVolumn() {\n       \n    }\n\n    @Override\n    public String  {\n        return \"Box is \" + (full ? \"full\" : \"empty\") + \", The Volumn is \" + getVolumn();\n    }\n}\npublic class Main {\n    public  main(String[] args) {\n        Scanner input = new Scanner(System.in);\n        int w = input.nextInt();\n        int h = input.nextInt();\n        int l = input.nextInt();\n        Box box1 = \n        System.out.println(box1.toString());\n        box1.setWidth(5);\n        box1.setFull();\n        System.out.println(box1.toString());\n\n    }\n}\n\n\n```\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "JAVAC",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1528976316136144896",
+        "description": "设计并实现Box类，它包含盒子的高度、宽带和深度的实例数据：还包含布尔变量full这个实例数据，变量full表示盒子是否满了。所有数据都定义为私有。定义Box构造函数接收并初始化盒子的高度、宽带和深度。每次新创建的Box都为空，构造函数将full初始化为假。该类所有实例都有getter和setter方法；该类还包含了一个计算盒子体积的方法。\n该类包含一个toString方法，用来返回一行关于盒子的描述。\n例如，输入的长、宽、高分别为4，如果盒子为空，则输出：\nBox is empty, The Volumn is 64\n若将盒子的宽度修改为5，盒子设置为满，则输出：\nBox is full, The Volumn is 80\n创建一个测试类BoxTest，其main方法输入盒子的长、宽、高，实例化一个Box对象，并输出盒子的描述。\n根据以下的测试类，在空格出填入Box类的设计程序。\n\n\n\n```java\n\n\nclass  {\n    private boolean ;\n    private int width;\n    private int height;\n    private int lenght;\n\n    public Box() {\n        full = false;\n        this.width = width;\n        this.height = height;\n        this.lenght = lenght;\n    }\n\n    public  isFull() {\n        return full;\n    }\n\n    public void setFull(boolean full) {\n        this.full = full;\n    }\n\n    public int getWidth() {\n        return width;\n    }\n\n    public void setWidth(int width) {\n        this.width = width;\n    }\n\n    public int getHeight() {\n        return height;\n    }\n\n    public void setHeight(int h) {\n        this.height = height;\n    }\n\n    public int getLenght() {\n        return lenght;\n    }\n\n    public void setLenght(int lenght) {\n\t\t\tthis.lenght = lenght;\n    }\n\n    public int getVolumn() {\n       \n    }\n\n    @Override\n    public String  {\n        return \"Box is \" + (full ? \"full\" : \"empty\") + \", The Volumn is \" + getVolumn();\n    }\n}\npublic class Main {\n    public  main(String[] args) {\n        Scanner input = new Scanner(System.in);\n        int w = input.nextInt();\n        int h = input.nextInt();\n        int l = input.nextInt();\n        Box box1 = \n        System.out.println(box1.toString());\n        box1.setWidth(5);\n        box1.setFull();\n        System.out.println(box1.toString());\n\n    }\n}\n\n\n```\n",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129889433092542464",
+      "number": 1,
+      "type": "CODE_COMPLETION",
+      "prompt": "``` 设计一个名为Rectangle的类表示矩形。这个类包括： （1）2个属性：width和height，均为double数据类型，分别表示矩形的长和宽。 （2）无参构造方法，width和height的默认值都为1 。 （3）带参构造方法：width和height指定值的矩形的初始长和宽。 （4）方法getArea()，返回矩形的面积，保留2位小数。 （5）方法getPerimeter()，返回矩形的周长，保留2位小数。 ``` 提示：在JAVA中，String.format(\"%.2f\", 123.456) 方法可以将123.456转换成字符串对象，其值为：123.46（保留2位小数的字符串） ### 函数接口定义： ``` class Rectangle{ } ``` ### 裁判测试程序样例： ```c++ 在这里给出函数被调用进行测试的例子。例如： import java.util.Scanner; public class Main { public static void main(String[] args) { Scanner input = new Scanner(System.in); double w = input.nextDouble(); double h = input.nextDouble(); Rectangle myRectangle = new Rectangle(w, h); System.out.println(myRectangle.getArea()); System.out.println(myRectangle.getPerimeter()); input.close(); } } /* 请在这里填写答案 */ ``` ### 输入样例： 在这里给出一组输入。例如： ```in 3.14 2.78 ``` ### 输出样例： 在这里给出相应的输出。例如： ```out 8.73 11.84 ```",
+      "content": "```\n设计一个名为Rectangle的类表示矩形。这个类包括：\n（1）2个属性：width和height，均为double数据类型，分别表示矩形的长和宽。\n（2）无参构造方法，width和height的默认值都为1 。 \n（3）带参构造方法：width和height指定值的矩形的初始长和宽。\n（4）方法getArea()，返回矩形的面积，保留2位小数。\n（5）方法getPerimeter()，返回矩形的周长，保留2位小数。\n```\n提示：在JAVA中，String.format(\"%.2f\", 123.456) 方法可以将123.456转换成字符串对象，其值为：123.46（保留2位小数的字符串）\n\n### 函数接口定义：\n```\nclass Rectangle{\n\n}\n```\n\n\n### 裁判测试程序样例：\n```c++\n在这里给出函数被调用进行测试的例子。例如：\nimport java.util.Scanner;\n\npublic class Main {\n  public static void main(String[] args) {\n    Scanner input = new Scanner(System.in);\n\n    double w = input.nextDouble();\n    double h = input.nextDouble();\n    Rectangle myRectangle = new Rectangle(w, h);\n    System.out.println(myRectangle.getArea());\n    System.out.println(myRectangle.getPerimeter());\n\n    input.close();\n  }\n}\n/* 请在这里填写答案 */\n```\n\n### 输入样例：\n\n在这里给出一组输入。例如：\n\n```in\n3.14  2.78\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n8.73\n11.84\n```",
+      "title": "sdut-oop-3-矩形类的设计",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2129889433092542464",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "codeCompletionProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "codeSizeLimit": 16,
+            "cases": {
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              },
+              "2": {
+                "hint": "",
+                "showHint": false,
+                "score": 5,
+                "isPublic": false
+              }
+            },
+            "exampleTestDatas": [
+              {
+                "name": "",
+                "input": "3.14  2.78",
+                "output": "8.73\n11.84"
+              },
+              {
+                "name": "",
+                "input": "3.14  2.78",
+                "output": "8.73\n11.84"
+              }
+            ],
+            "testdataDescriptionCode": "",
+            "tools": [],
+            "ignorePresentationError": false,
+            "pathAsStdin": "",
+            "pathAsStdout": ""
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "sdut-oop-3-矩形类的设计",
+        "content": "```\n设计一个名为Rectangle的类表示矩形。这个类包括：\n（1）2个属性：width和height，均为double数据类型，分别表示矩形的长和宽。\n（2）无参构造方法，width和height的默认值都为1 。 \n（3）带参构造方法：width和height指定值的矩形的初始长和宽。\n（4）方法getArea()，返回矩形的面积，保留2位小数。\n（5）方法getPerimeter()，返回矩形的周长，保留2位小数。\n```\n提示：在JAVA中，String.format(\"%.2f\", 123.456) 方法可以将123.456转换成字符串对象，其值为：123.46（保留2位小数的字符串）\n\n### 函数接口定义：\n```\nclass Rectangle{\n\n}\n```\n\n\n### 裁判测试程序样例：\n```c++\n在这里给出函数被调用进行测试的例子。例如：\nimport java.util.Scanner;\n\npublic class Main {\n  public static void main(String[] args) {\n    Scanner input = new Scanner(System.in);\n\n    double w = input.nextDouble();\n    double h = input.nextDouble();\n    Rectangle myRectangle = new Rectangle(w, h);\n    System.out.println(myRectangle.getArea());\n    System.out.println(myRectangle.getPerimeter());\n\n    input.close();\n  }\n}\n/* 请在这里填写答案 */\n```\n\n### 输入样例：\n\n在这里给出一组输入。例如：\n\n```in\n3.14  2.78\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n8.73\n11.84\n```\n",
+        "type": "CODE_COMPLETION",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "JAVAC",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1383611198839107584",
+        "description": "```\n设计一个名为Rectangle的类表示矩形。这个类包括：\n（1）2个属性：width和height，均为double数据类型，分别表示矩形的长和宽。\n（2）无参构造方法，width和height的默认值都为1 。 \n（3）带参构造方法：width和height指定值的矩形的初始长和宽。\n（4）方法getArea()，返回矩形的面积，保留2位小数。\n（5）方法getPerimeter()，返回矩形的周长，保留2位小数。\n```\n提示：在JAVA中，String.format(\"%.2f\", 123.456) 方法可以将123.456转换成字符串对象，其值为：123.46（保留2位小数的字符串）\n\n### 函数接口定义：\n```\nclass Rectangle{\n\n}\n```\n\n\n### 裁判测试程序样例：\n```c++\n在这里给出函数被调用进行测试的例子。例如：\nimport java.util.Scanner;\n\npublic class Main {\n  public static void main(String[] args) {\n    Scanner input = new Scanner(System.in);\n\n    double w = input.nextDouble();\n    double h = input.nextDouble();\n    Rectangle myRectangle = new Rectangle(w, h);\n    System.out.println(myRectangle.getArea());\n    System.out.println(myRectangle.getPerimeter());\n\n    input.close();\n  }\n}\n/* 请在这里填写答案 */\n```\n\n### 输入样例：\n\n在这里给出一组输入。例如：\n\n```in\n3.14  2.78\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n8.73\n11.84\n```\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129889433092542465",
+      "number": 2,
+      "type": "CODE_COMPLETION",
+      "prompt": "定义游客类(其测试类已给出)，要求如下： 一个景区根据游人的年龄收取不同价格的门票。请编写游客类，根据年龄段决定能够购买的门票价格并输出 * 当输入的年龄小于18或者大于60（不包括18,60）时，程序输出： * 年龄为：XX，免费 * 当输入的年龄在18与60之间时，程序输出 * 年龄为：XX，价格为20元 ### 裁判测试程序样例： ```java /* 请在这里填写答案 */ //使用该类创建使用对象的测试类如下： public class Main { public static void main(String[] args) { Scanner input = new Scanner(System.in); Tourist v = new Tourist(); v.age = input.nextInt(); v.show(); } } ``` ### 输入样例1： ```in 18 ``` ### 输出样例1： ```out 年龄为：18，价格为20元 ``` ### 输入样例2： ```in 15 ``` ### 输出样例2： ```out 年龄为：15，免费 ```",
+      "content": "定义游客类(其测试类已给出)，要求如下：\n一个景区根据游人的年龄收取不同价格的门票。请编写游客类，根据年龄段决定能够购买的门票价格并输出\n* 当输入的年龄小于18或者大于60（不包括18,60）时，程序输出：\n* 年龄为：XX，免费\n* 当输入的年龄在18与60之间时，程序输出\n* 年龄为：XX，价格为20元\n\n### 裁判测试程序样例：\n```java\n/* 请在这里填写答案 */\n\n//使用该类创建使用对象的测试类如下：\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\tScanner input = new Scanner(System.in);\n\t\tTourist v = new Tourist();\t\t\n\t\tv.age = input.nextInt();\t\t\n\t\tv.show(); \n\t}\n}\n\n```\n### 输入样例1：\n```in\n18\n```\n### 输出样例1：\n```out\n年龄为：18，价格为20元\n\n```\n### 输入样例2：\n```in\n15\n```\n### 输出样例2：\n```out\n年龄为：15，免费\n\n```",
+      "title": "定义游客类",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2129889433092542465",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "codeCompletionProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "codeSizeLimit": 16,
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 2,
+                "isPublic": false
+              },
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 2,
+                "isPublic": false
+              },
+              "2": {
+                "hint": "",
+                "showHint": false,
+                "score": 2,
+                "isPublic": false
+              },
+              "3": {
+                "hint": "",
+                "showHint": false,
+                "score": 2,
+                "isPublic": false
+              },
+              "4": {
+                "hint": "",
+                "showHint": false,
+                "score": 2,
+                "isPublic": false
+              }
+            },
+            "exampleTestDatas": [
+              {
+                "name": "",
+                "input": "18",
+                "output": "年龄为：18，价格为20元\n"
+              },
+              {
+                "name": "",
+                "input": "15",
+                "output": "年龄为：15，免费\n"
+              },
+              {
+                "name": "",
+                "input": "18",
+                "output": "年龄为：18，价格为20元\n"
+              },
+              {
+                "name": "",
+                "input": "15",
+                "output": "年龄为：15，免费\n"
+              }
+            ],
+            "testdataDescriptionCode": "",
+            "tools": [
+              "MAKE"
+            ],
+            "ignorePresentationError": false,
+            "pathAsStdin": "",
+            "pathAsStdout": ""
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "定义游客类",
+        "content": "定义游客类(其测试类已给出)，要求如下：\n一个景区根据游人的年龄收取不同价格的门票。请编写游客类，根据年龄段决定能够购买的门票价格并输出\n* 当输入的年龄小于18或者大于60（不包括18,60）时，程序输出：\n* 年龄为：XX，免费\n* 当输入的年龄在18与60之间时，程序输出\n* 年龄为：XX，价格为20元\n\n### 裁判测试程序样例：\n```java\n/* 请在这里填写答案 */\n\n//使用该类创建使用对象的测试类如下：\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\tScanner input = new Scanner(System.in);\n\t\tTourist v = new Tourist();\t\t\n\t\tv.age = input.nextInt();\t\t\n\t\tv.show(); \n\t}\n}\n\n```\n### 输入样例1：\n```in\n18\n```\n### 输出样例1：\n```out\n年龄为：18，价格为20元\n\n```\n### 输入样例2：\n```in\n15\n```\n### 输出样例2：\n```out\n年龄为：15，免费\n\n```",
+        "type": "CODE_COMPLETION",
+        "author": "fpc",
+        "difficulty": 0,
+        "compiler": "JAVAC",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1567660215745323008",
+        "description": "定义游客类(其测试类已给出)，要求如下：\n一个景区根据游人的年龄收取不同价格的门票。请编写游客类，根据年龄段决定能够购买的门票价格并输出\n* 当输入的年龄小于18或者大于60（不包括18,60）时，程序输出：\n* 年龄为：XX，免费\n* 当输入的年龄在18与60之间时，程序输出\n* 年龄为：XX，价格为20元\n\n### 裁判测试程序样例：\n```java\n/* 请在这里填写答案 */\n\n//使用该类创建使用对象的测试类如下：\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\tScanner input = new Scanner(System.in);\n\t\tTourist v = new Tourist();\t\t\n\t\tv.age = input.nextInt();\t\t\n\t\tv.show(); \n\t}\n}\n\n```\n### 输入样例1：\n```in\n18\n```\n### 输出样例1：\n```out\n年龄为：18，价格为20元\n\n```\n### 输入样例2：\n```in\n15\n```\n### 输出样例2：\n```out\n年龄为：15，免费\n\n```",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "10",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129889433092542466",
+      "number": 3,
+      "type": "CODE_COMPLETION",
+      "prompt": "编写Fruit类，按照下面要求添加成员变量和成员方法： ① 在该类中添加字符串类型成员变量name，代表水果名 ② 在该类中添加int类型成员变量count，代表水果数量 ③ 在该类中添加公有成员方法showInfo，该方法没有返回值（也就是返回类型为void），方法的功能是输出水果的数量（见输出样例）。 ### 裁判测试程序样例： ``` import java.util.Scanner; public class Main{ public static void main(String[] args) { Scanner input=new Scanner(System.in); Fruit fruit1=new Fruit(); fruit1.name=\"苹果\"; fruit1.count=input.nextInt(); Fruit fruit2=new Fruit(); fruit2.name=\"香蕉\"; fruit2.count=input.nextInt(); fruit1.showInfo(); fruit2.showInfo(); } } //在这里填写你的答案 ``` ### 输入样例： ```in 200 100 ``` ### 输出样例： 在这里给出相应的输出。例如： ```out 苹果的数量是200 香蕉的数量是100 ```",
+      "content": "编写Fruit类，按照下面要求添加成员变量和成员方法：\n①　在该类中添加字符串类型成员变量name，代表水果名\n②　在该类中添加int类型成员变量count，代表水果数量\n③　在该类中添加公有成员方法showInfo，该方法没有返回值（也就是返回类型为void），方法的功能是输出水果的数量（见输出样例）。\n\n\n\n### 裁判测试程序样例：\n```\nimport java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args) {\n        Scanner input=new Scanner(System.in);\n        Fruit fruit1=new Fruit();\n        fruit1.name=\"苹果\";\n        fruit1.count=input.nextInt();\n       \n        Fruit fruit2=new Fruit();\n        fruit2.name=\"香蕉\";\n        fruit2.count=input.nextInt();\n\t\t\t\t\n\t\t\t\tfruit1.showInfo();\n        fruit2.showInfo();\n\n\n    }\n}\n\n//在这里填写你的答案\n\n```\n### 输入样例：\n\n```in\n200\n100\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n苹果的数量是200\n香蕉的数量是100\n```",
+      "title": "编写Fruit类，按照下面要求添加成员变量和成员方法",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2129889433092542466",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "codeCompletionProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "codeSizeLimit": 16,
+            "cases": {
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "exampleTestDatas": [
+              {
+                "name": "",
+                "input": "200\n100",
+                "output": "苹果的数量是200\n香蕉的数量是100"
+              },
+              {
+                "name": "",
+                "input": "200\n100",
+                "output": "苹果的数量是200\n香蕉的数量是100"
+              }
+            ],
+            "testdataDescriptionCode": "",
+            "tools": [
+              "MAKE"
+            ],
+            "ignorePresentationError": false,
+            "pathAsStdin": "",
+            "pathAsStdout": ""
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "编写Fruit类，按照下面要求添加成员变量和成员方法",
+        "content": "编写Fruit类，按照下面要求添加成员变量和成员方法：\n①　在该类中添加字符串类型成员变量name，代表水果名\n②　在该类中添加int类型成员变量count，代表水果数量\n③　在该类中添加公有成员方法showInfo，该方法没有返回值（也就是返回类型为void），方法的功能是输出水果的数量（见输出样例）。\n\n\n\n### 裁判测试程序样例：\n```\nimport java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args) {\n        Scanner input=new Scanner(System.in);\n        Fruit fruit1=new Fruit();\n        fruit1.name=\"苹果\";\n        fruit1.count=input.nextInt();\n       \n        Fruit fruit2=new Fruit();\n        fruit2.name=\"香蕉\";\n        fruit2.count=input.nextInt();\n\t\t\t\t\n\t\t\t\tfruit1.showInfo();\n        fruit2.showInfo();\n\n\n    }\n}\n\n//在这里填写你的答案\n\n```\n### 输入样例：\n\n```in\n200\n100\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n苹果的数量是200\n香蕉的数量是100\n```\n\n\n",
+        "type": "CODE_COMPLETION",
+        "author": "wm",
+        "difficulty": 0,
+        "compiler": "JAVAC",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1602969404466528256",
+        "description": "编写Fruit类，按照下面要求添加成员变量和成员方法：\n①　在该类中添加字符串类型成员变量name，代表水果名\n②　在该类中添加int类型成员变量count，代表水果数量\n③　在该类中添加公有成员方法showInfo，该方法没有返回值（也就是返回类型为void），方法的功能是输出水果的数量（见输出样例）。\n\n\n\n### 裁判测试程序样例：\n```\nimport java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args) {\n        Scanner input=new Scanner(System.in);\n        Fruit fruit1=new Fruit();\n        fruit1.name=\"苹果\";\n        fruit1.count=input.nextInt();\n       \n        Fruit fruit2=new Fruit();\n        fruit2.name=\"香蕉\";\n        fruit2.count=input.nextInt();\n\t\t\t\t\n\t\t\t\tfruit1.showInfo();\n        fruit2.showInfo();\n\n\n    }\n}\n\n//在这里填写你的答案\n\n```\n### 输入样例：\n\n```in\n200\n100\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n苹果的数量是200\n香蕉的数量是100\n```\n\n\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "35",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129889825767485440",
+      "number": 1,
+      "type": "PROGRAMMING",
+      "prompt": "定义一个类表示圆（Circle），成员变量r表示圆的半径，成员方法printArea( )用于输出圆的面积。<br />\n定义测试类Main，在它的main方法中定义两个Circle类的对象c1、c2，从键盘输入两个数据分别作为c1和c2的半径，并分别调用它们的printArea( )方法输出其面积。<br />\n（提示：使用Math.PI表示圆周率，使用Scanner类进行输入，使用printf函数保留小数点后两位。）\n\n### 输入格式:\n\n输入两个数据分别作为圆c1和c2的半径，中间以空格隔开。\n\n### 输出格式:\n\n按两行分别输出圆c1和c2的面积，保留小数点后两位。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n3  7.2\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n28.27\n162.86\n\n```",
+      "content": "定义一个类表示圆（Circle），成员变量r表示圆的半径，成员方法printArea( )用于输出圆的面积。<br />\n定义测试类Main，在它的main方法中定义两个Circle类的对象c1、c2，从键盘输入两个数据分别作为c1和c2的半径，并分别调用它们的printArea( )方法输出其面积。<br />\n（提示：使用Math.PI表示圆周率，使用Scanner类进行输入，使用printf函数保留小数点后两位。）\n\n### 输入格式:\n\n输入两个数据分别作为圆c1和c2的半径，中间以空格隔开。\n\n### 输出格式:\n\n按两行分别输出圆c1和c2的面积，保留小数点后两位。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n3  7.2\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n28.27\n162.86\n\n```",
+      "hasStatement": true,
+      "title": "定义一个类表示圆（Circle）",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2129889825767485440",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "programmingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "codeSizeLimit": 16,
+            "cases": {
+              "test": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "exampleTestDatas": [
+              {
+                "name": "",
+                "input": "3  7.2",
+                "output": "28.27\n162.86\n"
+              },
+              {
+                "name": "",
+                "input": "3  7.2",
+                "output": "28.27\n162.86\n"
+              }
+            ],
+            "testdataDescriptionCode": "",
+            "customizeLimits": [],
+            "stackSizeLimit": 8192,
+            "tools": [],
+            "ignorePresentationError": false,
+            "pathAsStdin": "",
+            "pathAsStdout": ""
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "定义一个类表示圆（Circle）",
+        "content": "定义一个类表示圆（Circle），成员变量r表示圆的半径，成员方法printArea( )用于输出圆的面积。<br />\n定义测试类Main，在它的main方法中定义两个Circle类的对象c1、c2，从键盘输入两个数据分别作为c1和c2的半径，并分别调用它们的printArea( )方法输出其面积。<br />\n（提示：使用Math.PI表示圆周率，使用Scanner类进行输入，使用printf函数保留小数点后两位。）\n\n### 输入格式:\n\n输入两个数据分别作为圆c1和c2的半径，中间以空格隔开。\n\n### 输出格式:\n\n按两行分别输出圆c1和c2的面积，保留小数点后两位。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n3  7.2\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n28.27\n162.86\n\n```\n",
+        "type": "PROGRAMMING",
+        "author": "吴光生",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1508770214526136320",
+        "description": "定义一个类表示圆（Circle），成员变量r表示圆的半径，成员方法printArea( )用于输出圆的面积。<br />\n定义测试类Main，在它的main方法中定义两个Circle类的对象c1、c2，从键盘输入两个数据分别作为c1和c2的半径，并分别调用它们的printArea( )方法输出其面积。<br />\n（提示：使用Math.PI表示圆周率，使用Scanner类进行输入，使用printf函数保留小数点后两位。）\n\n### 输入格式:\n\n输入两个数据分别作为圆c1和c2的半径，中间以空格隔开。\n\n### 输出格式:\n\n按两行分别输出圆c1和c2的面积，保留小数点后两位。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n3  7.2\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n28.27\n162.86\n\n```\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "974911818648657920",
+        "hideFromExaminee": false,
+        "number": 1,
+        "examLabel": "7-1"
+      }
+    },
+    {
+      "id": "2129889825767485441",
+      "number": 2,
+      "type": "PROGRAMMING",
+      "prompt": "1.创建一个类Student,具体属性和方法如下：\n属性：（全部私有,数据类型自己选择使用）\n姓名（name）,性别(sex)，学号（studentID），年龄(age)，专业（major）\n方法：\n（1）定义一个空参数构造器public Student();\n（2）定义一个多参数的构造器，用于为所有属性赋值public Student(String name,String sex,String studentID,int age,String major)\n（3）由于所有属性私有的，为所有属性提供getter（）和setter（）方法；\n（4）public String toString()用于返回学生的所有属性信息；\n（5）public void printInfo()用于打印学生的信息\n2.定义一个测试类Test，在main方法中创建一个Student对象，根据提示输入学生信息保存在对象中，调用printInfo()方法输出学生信息。      \n3.输出结果参考“输出样例”\n\n### 输入格式:\n\n请在这里写输入格式。例如：输入在一行中给出2个绝对值不超过1000的整数A和B。\n\n### 输出格式:\n\n姓名：Tom，性别：23，学号：20221201234,年龄：23,专业：计算机科学\n\n\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n张三\n男\n23\n计算机科学\n2022120\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n姓名：张三，性别：男，学号：2022120,年龄：23,专业：计算机科学\n```",
+      "content": "1.创建一个类Student,具体属性和方法如下：\n属性：（全部私有,数据类型自己选择使用）\n姓名（name）,性别(sex)，学号（studentID），年龄(age)，专业（major）\n方法：\n（1）定义一个空参数构造器public Student();\n（2）定义一个多参数的构造器，用于为所有属性赋值public Student(String name,String sex,String studentID,int age,String major)\n（3）由于所有属性私有的，为所有属性提供getter（）和setter（）方法；\n（4）public String toString()用于返回学生的所有属性信息；\n（5）public void printInfo()用于打印学生的信息\n2.定义一个测试类Test，在main方法中创建一个Student对象，根据提示输入学生信息保存在对象中，调用printInfo()方法输出学生信息。      \n3.输出结果参考“输出样例”\n\n### 输入格式:\n\n请在这里写输入格式。例如：输入在一行中给出2个绝对值不超过1000的整数A和B。\n\n### 输出格式:\n\n姓名：Tom，性别：23，学号：20221201234,年龄：23,专业：计算机科学\n\n\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n张三\n男\n23\n计算机科学\n2022120\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n姓名：张三，性别：男，学号：2022120,年龄：23,专业：计算机科学\n```",
+      "hasStatement": true,
+      "title": "类和对象的使用",
+      "options": [],
+      "images": [],
+      "score": 10,
+      "apiData": {
+        "id": "2129889825767485441",
+        "label": "",
+        "score": 10,
+        "problemConfig": {
+          "programmingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "codeSizeLimit": 16,
+            "cases": {
+              "input": {
+                "hint": "",
+                "showHint": false,
+                "score": 10,
+                "isPublic": false
+              }
+            },
+            "exampleTestDatas": [
+              {
+                "name": "",
+                "input": "张三\n男\n23\n计算机科学\n2022120",
+                "output": "姓名：张三，性别：男，学号：2022120,年龄：23,专业：计算机科学\n"
+              },
+              {
+                "name": "",
+                "input": "张三\n男\n23\n计算机科学\n2022120",
+                "output": "姓名：张三，性别：男，学号：2022120,年龄：23,专业：计算机科学\n"
+              }
+            ],
+            "testdataDescriptionCode": "",
+            "customizeLimits": [],
+            "stackSizeLimit": 8192,
+            "tools": [],
+            "ignorePresentationError": false,
+            "pathAsStdin": "",
+            "pathAsStdout": ""
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类和对象的使用",
+        "content": "1.创建一个类Student,具体属性和方法如下：\n属性：（全部私有,数据类型自己选择使用）\n姓名（name）,性别(sex)，学号（studentID），年龄(age)，专业（major）\n方法：\n（1）定义一个空参数构造器public Student();\n（2）定义一个多参数的构造器，用于为所有属性赋值public Student(String name,String sex,String studentID,int age,String major)\n（3）由于所有属性私有的，为所有属性提供getter（）和setter（）方法；\n（4）public String toString()用于返回学生的所有属性信息；\n（5）public void printInfo()用于打印学生的信息\n2.定义一个测试类Test，在main方法中创建一个Student对象，根据提示输入学生信息保存在对象中，调用printInfo()方法输出学生信息。      \n3.输出结果参考“输出样例”\n\n### 输入格式:\n\n请在这里写输入格式。例如：输入在一行中给出2个绝对值不超过1000的整数A和B。\n\n### 输出格式:\n\n姓名：Tom，性别：23，学号：20221201234,年龄：23,专业：计算机科学\n\n\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n张三\n男\n23\n计算机科学\n2022120\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n姓名：张三，性别：男，学号：2022120,年龄：23,专业：计算机科学\n```\n",
+        "type": "PROGRAMMING",
+        "author": "向北",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129887988817522688",
+        "problemId": "1590261961609302016",
+        "description": "1.创建一个类Student,具体属性和方法如下：\n属性：（全部私有,数据类型自己选择使用）\n姓名（name）,性别(sex)，学号（studentID），年龄(age)，专业（major）\n方法：\n（1）定义一个空参数构造器public Student();\n（2）定义一个多参数的构造器，用于为所有属性赋值public Student(String name,String sex,String studentID,int age,String major)\n（3）由于所有属性私有的，为所有属性提供getter（）和setter（）方法；\n（4）public String toString()用于返回学生的所有属性信息；\n（5）public void printInfo()用于打印学生的信息\n2.定义一个测试类Test，在main方法中创建一个Student对象，根据提示输入学生信息保存在对象中，调用printInfo()方法输出学生信息。      \n3.输出结果参考“输出样例”\n\n### 输入格式:\n\n请在这里写输入格式。例如：输入在一行中给出2个绝对值不超过1000的整数A和B。\n\n### 输出格式:\n\n姓名：Tom，性别：23，学号：20221201234,年龄：23,专业：计算机科学\n\n\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n张三\n男\n23\n计算机科学\n2022120\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n姓名：张三，性别：男，学号：2022120,年龄：23,专业：计算机科学\n```\n",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1565165241954803712",
+        "hideFromExaminee": false,
+        "number": 2,
+        "examLabel": "7-2"
+      }
+    }
+  ]
+}

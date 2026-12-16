@@ -1,0 +1,88 @@
+{
+  "problemSetId": "2131203421420183552",
+  "answers": [
+    {
+      "problemId": "2131207378649411584",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "this();",
+        "this(1);"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2131207378649411585",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "this.x = a; this.y = b;",
+        "Base"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2131216951808552960",
+      "questionNumber": 1,
+      "type": "CODE_COMPLETION",
+      "answer": "class Person{\n    private String name;\n    private String sex;\n    private int age;\n\n    public Person(){\n        \n    }\n\n    public Person(String n,String s,int a){\n        name = n;\n        sex= s;\n        age = a;\n    }\n\n    public void setName(String n){\n        name = n;\n    }\n\n    public String getName(){\n        return name;\n    }\n\n    public void setSex(String s){\n        sex =s;\n    }\n    public String getSex(){\n        return sex;\n    }\n    public void setAge(int a){\n        age = a;\n    }\n    public int getAge(){\n        return age;\n    }\n\n    public void print(){\n        System.out.println(\"name:\"+name+\"; sex:\"+sex+\"; age:\"+age);\n    }\n\n    \n\n    \n\n    \n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2131216951808552961",
+      "questionNumber": 2,
+      "type": "CODE_COMPLETION",
+      "answer": "class Car{\n    String status = \"off\";\n    int speed = 0;\n\n    public void speedUp(){\n        if (status.equals(\"on\") && speed <160){\n            speed += 10;\n        }\n        \n    }\n\n    public void slowDown(){\n        if(status.equals(\"on\") && speed > 0){\n            speed -= 10;\n        }\n        \n    }\n\n    public void start(){\n        status = \"on\";\n    }\n\n    public void stop(){\n        status = \"off\";\n    }\n\n\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2131216951808552962",
+      "questionNumber": 3,
+      "type": "CODE_COMPLETION",
+      "answer": "class Circle{\n    double radius;\n\n    public Circle(double r){\n        radius = r;\n    }\n\n    public double getArea(){\n        return Math.PI*(radius*radius);\n    }\n\n    public double getLength(){\n        return Math.PI*(radius*2);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2131216951808552963",
+      "questionNumber": 4,
+      "type": "CODE_COMPLETION",
+      "answer": "class BankAccount{\n    static int accountNumber;\n    int balance;\n\n    public BankAccount(){\n        balance = 0;\n        accountNumber++;\n    }\n\n    public BankAccount(int b){\n        balance = b;\n        accountNumber++;\n    }\n\n    public int getBalance(){\n        return balance;\n    }\n\n    public void withdraw(int amount){\n        if(amount<0 || amount > balance){\n            System.out.println(\"Invalid Amount\");\n        }else {\n            balance -= amount;\n        }\n    }\n\n    public void deposit(int amount){\n        if(amount<0){\n            System.out.println(\"Invalid Amount\");\n        }else {\n            balance += amount;\n        }\n        \n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2131216951812747265",
+      "questionNumber": 5,
+      "type": "CODE_COMPLETION",
+      "answer": "class Cuboid{\n    double x,y,z;\n    double p;\n    public Cuboid(double x,double y,double z,double p){\n        if(x <1||y<1||z<1||p<1){\n            x = 0;\n            y = 0;\n            z = 0;\n            p = 0;\n        }else {\n            this.x = x;\n            this.y = y;\n            this.z = z;\n            this.p = p;\n        }\n    }\n\n    public double length(){\n        return 2*(x+y);\n    }\n\n    public double area(){\n        return x*y;\n    }\n\n    public double volumn(){\n        return x*y*z;\n    }\n\n    public double weight(){\n        return x*y*z*p;\n    }\n\n\n\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2131203421445349378",
+      "questionNumber": 1,
+      "type": "PROGRAMMING",
+      "answer": "public class Main{\n    public static void main(String[] args){\n        Person p1 = new Person();\n        p1.setName(\"张三\");\n        p1.setAge(18);\n        p1.setSex(\"男\");\n        System.out.println(p1.getName() + \"，\" + p1.getAge() + \"，\" + p1.getSex());\n        p1.speak();\n        Person p2 = new Person(\"李四\",19,\"man\");\n        System.out.println(p2.getName() + \"，\" + p2.getAge() + \"，\" + p2.getSex());\n        p2.speak();\n    }\n}\nclass Person{\n    private String name;\n    private int age;\n    private String sex;\n    public Person(){\n        System.out.println(\"Person的空参构造方法被执行了\");\n    }\n    public Person(String name,int age,String sex){\n        this.name = name;\n        this.age = age;\n        this.sex = sex;\n        System.out.println(\"Person的有参构造方法被执行了\");\n    }\n    public String getName(){\n        return name;\n    }\n    public void setName(String name){\n        this.name = name;\n    }\n    public int getAge(){\n        return age;\n    }\n    public void setAge(int age){\n        this.age = age;\n    }\n    public String getSex(){\n        return sex;\n    }\n    public void setSex(String sex){\n        this.sex = sex;\n    }\n    public void speak(){\n        System.out.println(name + \"会说话\");\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2131203421445349379",
+      "questionNumber": 2,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String[] args){\n        Square s1 = new Square();\n        System.out.println(\"s1:edge=\" + s1.getEdge());\n        System.out.println(\"s1:area=\" + s1.getArea());\n        Scanner sc = new Scanner(System.in);\n        int val = sc.nextInt();\n        Square s2 = new Square();\n        s2.setEdge(val);\n        System.out.println(\"s2:edge=\" + s2.getEdge());\n        System.out.println(\"s2:area=\" + s2.getArea());\n    }\n}\nclass Square{\n    private int edge;\n    public Square(){\n        edge = 2;\n        System.out.println(\"this is constructor method\");\n    }\n    public void setEdge(int edge){\n        if(edge <= 0){\n            this.edge = 1;\n        }else{\n            this.edge = edge;\n        }\n    }\n    public int getEdge(){\n        return edge;\n    }\n    public int getArea(){\n        return edge * edge;\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2131203421445349380",
+      "questionNumber": 3,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        double w1 = sc.nextDouble();\n        double h1 = sc.nextDouble();\n        double w2 = sc.nextDouble();\n        double h2 = sc.nextDouble();\n        Rectangle r1 = new Rectangle(w1,h1);\n        Rectangle r2 = new Rectangle(w2,h2);\n        System.out.println(r1.width + \" \" + r1.height + \" \" + r1.getArea() + \" \" + r1.getPerimeter());\n        System.out.println(r2.width + \" \" + r2.height + \" \" + r2.getArea() + \" \" + r2.getPerimeter());\n    }\n}\nclass Rectangle{\n    double width = 1;\n    double height = 1;\n    public Rectangle(){}\n    public Rectangle(double w,double h){\n        width = w;\n        height = h;\n    }\n    public double getArea(){\n        return width * height;\n    }\n    public double getPerimeter(){\n        return 2 * (width + height);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2131203421445349381",
+      "questionNumber": 4,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        RoomMate[] arr = new RoomMate[n];\n        for(int i = 0;i < n;i++){\n            String name = sc.next();\n            int age = sc.nextInt();\n            String favor = sc.next();\n            arr[i] = new RoomMate(name,age,favor);\n        }\n        for(RoomMate r : arr){\n            r.show();\n        }\n    }\n}\nclass RoomMate{\n    private String name;\n    private int age;\n    private String favor;\n    public RoomMate(String name,int age,String favor){\n        this.name = name;\n        this.age = age;\n        this.favor = favor;\n    }\n    public String getName(){\n        return name;\n    }\n    public void setName(String name){\n        this.name = name;\n    }\n    public int getAge(){\n        return age;\n    }\n    public void setAge(int age){\n        this.age = age;\n    }\n    public String getFavor(){\n        return favor;\n    }\n    public void setFavor(String favor){\n        this.favor = favor;\n    }\n    public void show(){\n        System.out.println(\"name:\" + name + \" age:\" + age + \" favor:\" + favor);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

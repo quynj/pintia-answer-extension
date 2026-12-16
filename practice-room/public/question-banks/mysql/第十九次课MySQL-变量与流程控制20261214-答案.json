@@ -1,0 +1,77 @@
+{
+  "problemSetId": "2131949103814725632",
+  "answers": [
+    {
+      "problemId": "2131949104041648128",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "FUNCTION",
+        "FLOAT",
+        "DECLARE",
+        "INTO",
+        "student_id",
+        "SELECT"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2131949104041648129",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "sum_score",
+        "c_cno",
+        "@sumscore",
+        "SELECT"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2131949104041648130",
+      "questionNumber": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "SET"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2131949104041648131",
+      "questionNumber": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "BEGIN",
+        "ecount",
+        "e_name",
+        "ecount",
+        "CALL"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2131949104041648132",
+      "questionNumber": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "RETURNS",
+        "CASE",
+        "SELECT"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2131949104041648133",
+      "questionNumber": 6,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "%",
+        "sum_result",
+        "WHILE",
+        "sum_result",
+        "CALL"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    }
+  ]
+}

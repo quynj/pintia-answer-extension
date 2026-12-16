@@ -1,0 +1,63 @@
+{
+  "problemSetId": "2129744706228944896",
+  "answers": [
+    {
+      "problemId": "2129744706447048704",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "BEGIN",
+        "END"
+      ],
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2129744706447048705",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "FUNCTION"
+      ],
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2129744706447048706",
+      "questionNumber": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "PROCEDURE",
+        "()",
+        "begin",
+        "class='25计科1'",
+        "end",
+        "call"
+      ],
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2129744706447048708",
+      "questionNumber": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "PROCEDURE",
+        "IN",
+        "UPDATE sc",
+        "p_score"
+      ],
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2129744706447048707",
+      "questionNumber": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "answer": [
+        "FUNCTION",
+        "RETURNS DECIMAL(4,1)",
+        "AVG(score)",
+        "RETURN",
+        "SELECT"
+      ],
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

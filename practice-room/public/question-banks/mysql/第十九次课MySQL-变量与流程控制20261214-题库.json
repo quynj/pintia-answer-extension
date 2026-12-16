@@ -1,0 +1,494 @@
+{
+  "title": "第十九次课MySQL-变量与流程控制20261214",
+  "problemSetName": "第十九次课MySQL-变量与流程控制20261214",
+  "problemSetId": "2131949103814725632",
+  "examId": "2132313983436451840",
+  "source": "https://pintia.cn/problem-sets/2131949103814725632",
+  "extraction": "api",
+  "exportedAt": "2026-12-16T04:48:22.493Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK": {
+      "total": 6,
+      "totalScore": 72
+    }
+  },
+  "questions": [
+    {
+      "id": "2131949104041648128",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "已知Grade表结构如下： CREATE TABLE IF NOT EXISTS Grade ( ``` ID INT AUTO_INCREMENT PRIMARY KEY, StudentID CHAR(8), CourseID CHAR(8), Grade FLOAT ``` ); 要求创建一个自定义函数GetAveGrade，能够通过输入学号返回学生的平均成绩。 注意：填写时关键字都大写，其余都小写，使用英文符号，不要有多余空格。<br> DELIMITER \\$\\$ CREATE GetAveGrade(student_id CHAR(8)) RETURNS BEGIN ``` avg_grade FLOAT DEFAULT 0.0; SELECT AVG(Grade) avg_grade FROM Grade WHERE StudentID = ; RETURN avg_grade; ``` END\\$\\$ DELIMITER ; GetAveGrade('St010905') 填空位置：________",
+      "content": "已知Grade表结构如下：\n\nCREATE TABLE IF NOT EXISTS Grade (\n\n```\nID INT AUTO_INCREMENT PRIMARY KEY,\n\nStudentID CHAR(8),\n\nCourseID CHAR(8),\n\nGrade FLOAT\n```\n\n);\n\n要求创建一个自定义函数GetAveGrade，能够通过输入学号返回学生的平均成绩。\n\n注意：填写时关键字都大写，其余都小写，使用英文符号，不要有多余空格。<br>\n\nDELIMITER \\$\\$\n\nCREATE  GetAveGrade(student_id CHAR(8))\n\nRETURNS \n\nBEGIN\n\n```\n avg_grade FLOAT DEFAULT 0.0;\n\nSELECT AVG(Grade)  avg_grade\n\nFROM Grade\n\nWHERE StudentID = ;  \n\nRETURN avg_grade;\n```\n\nEND\\$\\$\n\nDELIMITER ;\n\n GetAveGrade('St010905')\n\n填空位置：________",
+      "title": "创建一个自定义函数GetAveGrade，能够通过输入学号返回学生的平均成绩",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 18,
+      "apiData": {
+        "id": "2131949104041648128",
+        "label": "1",
+        "score": 18,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 11,
+            "blanks": [
+              {
+                "index": 257,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 299,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 312,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 361,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 403,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 453,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建一个自定义函数GetAveGrade，能够通过输入学号返回学生的平均成绩",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2131949103814725632",
+        "problemId": "1998258621219332096",
+        "description": "已知Grade表结构如下：\n\nCREATE TABLE IF NOT EXISTS Grade (\n\n```\nID INT AUTO_INCREMENT PRIMARY KEY,\n\nStudentID CHAR(8),\n\nCourseID CHAR(8),\n\nGrade FLOAT\n```\n\n);\n\n要求创建一个自定义函数GetAveGrade，能够通过输入学号返回学生的平均成绩。\n\n注意：填写时关键字都大写，其余都小写，使用英文符号，不要有多余空格。<br>\n\nDELIMITER \\$\\$\n\nCREATE  GetAveGrade(student_id CHAR(8))\n\nRETURNS \n\nBEGIN\n\n```\n avg_grade FLOAT DEFAULT 0.0;\n\nSELECT AVG(Grade)  avg_grade\n\nFROM Grade\n\nWHERE StudentID = ;  \n\nRETURN avg_grade;\n```\n\nEND\\$\\$\n\nDELIMITER ;\n\n GetAveGrade('St010905')",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2131949104041648129",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "1\\.创建一个从sc表查询某一门课程考试成绩总分的存储过程proc_4。在proc_4存储过程中，要查询的课程号通过执行语句中的输入参数c_cno传递给存储过程，sum_score作为输出参数用来存放查询得到的总分。 2\\.调用存储过程proc_4，通过@sumscore变量输出。 sc表说明：sno为学号、cno为课程号、score为课程考试成绩、point为绩点。 注意：填写时关键字都大写，其余都小写，使用英文符号，不要有多余空格。 \\--创建存储过程代码如下： DELIMITER \\$\\$<br> CREATE PROCEDURE proc_4(in c_cno char(20),out sum_score int) BEGIN SELECT sum(score) INTO FROM sc WHERE cno=; END\\$\\$<br> DELIMITER ; \\--调用存储过程代码如下： CALL proc_4 ('0000010',); @sumscore;",
+      "content": "1\\.创建一个从sc表查询某一门课程考试成绩总分的存储过程proc_4。在proc_4存储过程中，要查询的课程号通过执行语句中的输入参数c_cno传递给存储过程，sum_score作为输出参数用来存放查询得到的总分。\n\n2\\.调用存储过程proc_4，通过@sumscore变量输出。\n\nsc表说明：sno为学号、cno为课程号、score为课程考试成绩、point为绩点。\n\n注意：填写时关键字都大写，其余都小写，使用英文符号，不要有多余空格。\n\n\\--创建存储过程代码如下：\n\nDELIMITER \\$\\$<br>\n\nCREATE PROCEDURE proc_4(in c_cno char(20),out sum_score int)\n\nBEGIN\n\nSELECT sum(score) INTO  FROM sc WHERE cno=;\n\nEND\\$\\$<br>\n\nDELIMITER ;\n\n\\--调用存储过程代码如下：\n\nCALL proc_4 ('0000010',);\n\n @sumscore;",
+      "title": "创建一个从sc表查询某一门课程考试成绩总分的存储过程proc_4并调用",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 12,
+      "apiData": {
+        "id": "2131949104041648129",
+        "label": "2",
+        "score": 12,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 9,
+            "blanks": [
+              {
+                "index": 353,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 372,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 440,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 444,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建一个从sc表查询某一门课程考试成绩总分的存储过程proc_4并调用",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2131949103814725632",
+        "problemId": "1998263414485807104",
+        "description": "1\\.创建一个从sc表查询某一门课程考试成绩总分的存储过程proc_4。在proc_4存储过程中，要查询的课程号通过执行语句中的输入参数c_cno传递给存储过程，sum_score作为输出参数用来存放查询得到的总分。\n\n2\\.调用存储过程proc_4，通过@sumscore变量输出。\n\nsc表说明：sno为学号、cno为课程号、score为课程考试成绩、point为绩点。\n\n注意：填写时关键字都大写，其余都小写，使用英文符号，不要有多余空格。\n\n\\--创建存储过程代码如下：\n\nDELIMITER \\$\\$<br>\n\nCREATE PROCEDURE proc_4(in c_cno char(20),out sum_score int)\n\nBEGIN\n\nSELECT sum(score) INTO  FROM sc WHERE cno=;\n\nEND\\$\\$<br>\n\nDELIMITER ;\n\n\\--调用存储过程代码如下：\n\nCALL proc_4 ('0000010',);\n\n @sumscore;",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2131949104041648130",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "局部变量使用关键字定义。 填空位置：________",
+      "content": "局部变量使用关键字定义。\n\n填空位置：________",
+      "title": "局部变量使用关键字定义。",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2131949104041648130",
+        "label": "3",
+        "score": 3,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3
+            ],
+            "blankLength": 20,
+            "blanks": [
+              {
+                "index": 6,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "局部变量使用关键字定义。",
+        "content": "局部变量使用关键字定义。\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2131949103814725632",
+        "problemId": "1442054633925316608",
+        "description": "局部变量使用关键字定义。\n",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2131949104041648131",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "员工管理系统中经常需要根据输入的员工姓名返回对应的员工信息，如果输入为空，则显示输入的值为空；如输入的员工姓名在员工表中不存在，则显示员工不存在。将这个需求编写成存储过程proc_isnull并调用 <br>DELIMITER && CREATE PROCEDURE proc_isnull(IN e_name VARCHAR(20)) DECLARE ecount INT DEFAULT 0; SELECT COUNT(\\*) INTO FROM emp WHERE ename=e_name; IF IS NULL ``` THEN SELECT '输入的值为空'; ``` ELSEIF =0 ``` THEN SELECT '员工不存在'; ``` ELSE ``` SELECT \\* FROM emp WHERE ename=e_name; ``` END IF; END && DELIMITER ; proc_isnull;",
+      "content": "员工管理系统中经常需要根据输入的员工姓名返回对应的员工信息，如果输入为空，则显示输入的值为空；如输入的员工姓名在员工表中不存在，则显示员工不存在。将这个需求编写成存储过程proc_isnull并调用\n\n<br>DELIMITER &&\n\nCREATE PROCEDURE proc_isnull(IN e_name VARCHAR(20))\n\n \n\n  DECLARE ecount INT DEFAULT 0;\n\n  SELECT COUNT(\\*) INTO  FROM emp WHERE ename=e_name;\n\n  IF  IS NULL\n\n```\n      THEN SELECT '输入的值为空';\n```\n\n  ELSEIF =0\n\n```\n      THEN SELECT '员工不存在';\n```\n\n  ELSE\n\n```\n      SELECT \\* FROM emp WHERE ename=e_name;\n```\n\n  END IF;\n\n END &&\n\nDELIMITER ;\n\n proc_isnull;",
+      "title": "编写存储过程：输入的员工姓名返回对应的员工信息",
+      "options": [],
+      "images": [],
+      "score": 15,
+      "apiData": {
+        "id": "2131949104041648131",
+        "label": "4",
+        "score": 15,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 13,
+            "blanks": [
+              {
+                "index": 173,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 232,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 268,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 324,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 459,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "编写存储过程：输入的员工姓名返回对应的员工信息",
+        "content": "员工管理系统中经常需要根据输入的员工姓名返回对应的员工信息，如果输入为空，则显示输入的值为空；如输入的员工姓名在员工表中不存在，则显示员工不存在。将这个需求编写成存储过程proc_isnull并调用\n\n<br>DELIMITER &&\n\nCREATE PROCEDURE proc_isnull(IN e_name VARCHAR(20))\n\n \n\n  DECLARE ecount INT DEFAULT 0;\n\n  SELECT COUNT(\\*) INTO  FROM emp WHERE ename=e_name;\n\n  IF  IS NULL\n\n```\n      THEN SELECT '输入的值为空';\n```\n\n  ELSEIF =0\n\n```\n      THEN SELECT '员工不存在';\n```\n\n  ELSE\n\n```\n      SELECT \\* FROM emp WHERE ename=e_name;\n```\n\n  END IF;\n\n END &&\n\nDELIMITER ;\n\n proc_isnull;",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2131949103814725632",
+        "problemId": "1735136428620107776",
+        "description": "员工管理系统中经常需要根据输入的员工姓名返回对应的员工信息，如果输入为空，则显示输入的值为空；如输入的员工姓名在员工表中不存在，则显示员工不存在。将这个需求编写成存储过程proc_isnull并调用\n\n<br>DELIMITER &&\n\nCREATE PROCEDURE proc_isnull(IN e_name VARCHAR(20))\n\n \n\n  DECLARE ecount INT DEFAULT 0;\n\n  SELECT COUNT(\\*) INTO  FROM emp WHERE ename=e_name;\n\n  IF  IS NULL\n\n```\n      THEN SELECT '输入的值为空';\n```\n\n  ELSEIF =0\n\n```\n      THEN SELECT '员工不存在';\n```\n\n  ELSE\n\n```\n      SELECT \\* FROM emp WHERE ename=e_name;\n```\n\n  END IF;\n\n END &&\n\nDELIMITER ;\n\n proc_isnull;",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2131949104041648132",
+      "number": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "员工管理系统中经常需要根据输入的员工工资返回对应的工资等级，如果工资大于等于5000，则返回高薪资；如果小于5000并且大于等于4000则返回中等薪资；如果小于4000并且大于等于2000则返回低薪资；其他金额则返回不合理薪资。将这个需求编写成存储函数func_level并使用。 <br>DELIMITER && CREATE FUNCTION func_level(esal DECIMAL(7,2)) VARCHAR(20) BEGIN CASE WHEN esal>=5000 THEN RETURN '高薪资'; WHEN esal >=4000 THEN RETURN '中等薪资'; WHEN esal >=2000 THEN RETURN '低薪资'; ELSE RETURN '不合理薪资'; END ; END && DELIMITER ; func_level(4567.89);",
+      "content": "员工管理系统中经常需要根据输入的员工工资返回对应的工资等级，如果工资大于等于5000，则返回高薪资；如果小于5000并且大于等于4000则返回中等薪资；如果小于4000并且大于等于2000则返回低薪资；其他金额则返回不合理薪资。将这个需求编写成存储函数func_level并使用。\n\n<br>DELIMITER &&\n\nCREATE FUNCTION func_level(esal DECIMAL(7,2))\n\n  VARCHAR(20)\n\n BEGIN\n\n  CASE\n\n  WHEN esal>=5000 THEN RETURN '高薪资';\n\n  WHEN esal >=4000 THEN RETURN '中等薪资';\n\n  WHEN esal >=2000 THEN RETURN '低薪资';\n\n  ELSE RETURN '不合理薪资';\n\n  END ;\n\n END &&\n\nDELIMITER ;\n\n func_level(4567.89);",
+      "title": "自定义函数：输入工资返回对应的等级",
+      "options": [],
+      "images": [],
+      "score": 9,
+      "apiData": {
+        "id": "2131949104041648132",
+        "label": "5",
+        "score": 9,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3
+            ],
+            "blankLength": 15,
+            "blanks": [
+              {
+                "index": 208,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 385,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 410,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "自定义函数：输入工资返回对应的等级",
+        "content": "员工管理系统中经常需要根据输入的员工工资返回对应的工资等级，如果工资大于等于5000，则返回高薪资；如果小于5000并且大于等于4000则返回中等薪资；如果小于4000并且大于等于2000则返回低薪资；其他金额则返回不合理薪资。将这个需求编写成存储函数func_level并使用。\n\n<br>DELIMITER &&\n\nCREATE FUNCTION func_level(esal DECIMAL(7,2))\n\n  VARCHAR(20)\n\n BEGIN\n\n  CASE\n\n  WHEN esal>=5000 THEN RETURN '高薪资';\n\n  WHEN esal >=4000 THEN RETURN '中等薪资';\n\n  WHEN esal >=2000 THEN RETURN'低薪资';\n\n  ELSE '不合理薪资';\n\n  END CASE;\n\n END &&\n\nDELIMITER ;\n\n func_level(4567.89);",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2131949103814725632",
+        "problemId": "1735139366855888896",
+        "description": "员工管理系统中经常需要根据输入的员工工资返回对应的工资等级，如果工资大于等于5000，则返回高薪资；如果小于5000并且大于等于4000则返回中等薪资；如果小于4000并且大于等于2000则返回低薪资；其他金额则返回不合理薪资。将这个需求编写成存储函数func_level并使用。\n\n<br>DELIMITER &&\n\nCREATE FUNCTION func_level(esal DECIMAL(7,2))\n\n  VARCHAR(20)\n\n BEGIN\n\n  CASE\n\n  WHEN esal>=5000 THEN RETURN '高薪资';\n\n  WHEN esal >=4000 THEN RETURN '中等薪资';\n\n  WHEN esal >=2000 THEN RETURN '低薪资';\n\n  ELSE RETURN '不合理薪资';\n\n  END ;\n\n END &&\n\nDELIMITER ;\n\n func_level(4567.89);",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2131949104041648133",
+      "number": 6,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "注意：填写时关键字都大写，其余都小写，使用英文符号，不要有多余空格。<br> \\#计算0\\~10之间偶数的和 DELIMITER \\$\\$<br> CREATE PROCEDURE CalculateEvenSum() BEGIN ``` DECLARE i INT DEFAULT 1; DECLARE sum_result INT DEFAULT 0; WHILE i <= 10 DO IF i 2 = 0 THEN SET sum_result = + i; END IF; SET i = i + 1; END ; SELECT '计算1\\~10间的所有偶数之和是：' AS 描述, AS 结果; ``` END\\$\\$<br> DELIMITER ;<br> \\-- 调用存储过程 CalculateEvenSum(); 填空位置：________、________、________",
+      "content": "注意：填写时关键字都大写，其余都小写，使用英文符号，不要有多余空格。<br>\n\n\\#计算0\\~10之间偶数的和\n\nDELIMITER \\$\\$<br>\n\nCREATE PROCEDURE CalculateEvenSum()\n\nBEGIN\n\n```\nDECLARE i INT DEFAULT 1;\n\nDECLARE sum_result INT DEFAULT 0;    \n\nWHILE i <= 10 DO\n\n    IF i  2 = 0 THEN\n\n        SET sum_result =  + i;\n\n    END IF;\n\n    SET i = i + 1;\n\nEND ;\n\nSELECT '计算1\\~10间的所有偶数之和是：' AS 描述,  AS 结果;\n```\n\nEND\\$\\$<br>\n\nDELIMITER ;<br>\n\n\\-- 调用存储过程\n\n CalculateEvenSum();\n\n填空位置：________、________、________",
+      "title": "写存储过程计算0~10之间偶数的和",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 15,
+      "apiData": {
+        "id": "2131949104041648133",
+        "label": "6",
+        "score": 15,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 10,
+            "blanks": [
+              {
+                "index": 217,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 255,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 299,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 336,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 391,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "写存储过程计算0~10之间偶数的和",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2131949103814725632",
+        "problemId": "1998225705894367232",
+        "description": "注意：填写时关键字都大写，其余都小写，使用英文符号，不要有多余空格。<br>\n\n\\#计算0\\~10之间偶数的和\n\nDELIMITER \\$\\$<br>\n\nCREATE PROCEDURE CalculateEvenSum()\n\nBEGIN\n\n```\nDECLARE i INT DEFAULT 1;\n\nDECLARE sum_result INT DEFAULT 0;    \n\nWHILE i <= 10 DO\n\n    IF i  2 = 0 THEN\n\n        SET sum_result =  + i;\n\n    END IF;\n\n    SET i = i + 1;\n\nEND ;\n\nSELECT '计算1\\~10间的所有偶数之和是：' AS 描述,  AS 结果;\n```\n\nEND\\$\\$<br>\n\nDELIMITER ;<br>\n\n\\-- 调用存储过程\n\n CalculateEvenSum();",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

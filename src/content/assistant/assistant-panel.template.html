@@ -67,7 +67,7 @@
       <label data-review-delay-option hidden>题集间隔（毫秒）
         <input type="number" min="0" max="10000" step="100" value="1000" data-review-delay />
       </label>
-      <small data-review-delay-hint hidden>适用于 Markdown、我的答案 JSON 和题库 JSON 批量导出；每套完成后等待再导出下一套。</small>
+      <small data-review-delay-hint hidden>适用于题库 Markdown、答案 JSON 和题库 JSON 批量导出；每套完成后等待再导出下一套。</small>
       <label>题目详情间隔（毫秒）
         <input type="number" min="0" max="10000" step="100" value="1000" data-problem-detail-delay />
       </label>
@@ -94,12 +94,12 @@
         <ul data-selected-review-sets></ul>
       </section>
       <div data-review-sets aria-live="polite"></div>
-      <label class="pintia-review-answers"><input type="checkbox" data-review-include-answers checked />Markdown 包含作答内容</label>
-      <small class="pintia-review-answer-hint">此选项只控制 Markdown；我的答案 JSON 始终导出可用的最近作答记录。</small>
-      <button class="pintia-review-export-button" data-action="export-review-sets" disabled>导出 Markdown</button>
-      <button class="pintia-review-export-button" data-action="export-review-answers" disabled>导出我的答案 JSON</button>
+      <label class="pintia-review-answers"><input type="checkbox" data-review-include-answers checked />题库 Markdown 包含作答内容</label>
+      <small class="pintia-review-answer-hint">此选项只控制题库 Markdown；答题截止后才读取标准答案，缺少时使用你的最近提交（程序题始终使用最近提交）。</small>
+      <button class="pintia-review-export-button" data-action="export-review-sets" disabled>导出题库 Markdown</button>
+      <button class="pintia-review-export-button" data-action="export-review-answers" disabled>导出答案 JSON</button>
       <button class="pintia-review-export-button" data-action="export-review-question-bank" disabled>导出题库 JSON</button>
-      <small>当前题目集会自动识别并默认勾选；可直接导出 Markdown、我的答案 JSON 或题库 JSON。连续点击不同格式会按点击顺序排队，当前格式运行或排队时不可重复加入。答案 JSON 使用各题型最近提交记录，可直接用于「答题」页。不会导出或推断标准答案。</small>
+      <small>当前题目集会自动识别并默认勾选；可直接导出题库 Markdown、答案 JSON 或题库 JSON。连续点击不同格式会按点击顺序排队，当前格式运行或排队时不可重复加入。答案 JSON 可直接用于「答题」页；题集截止后，普通题型优先使用标准答案并在缺少时回退到最近提交，程序题始终使用最近提交。</small>
     </section>
   </section>
   <section id="pintia-panel-progress" class="pintia-assistant-tab-panel" role="tabpanel" aria-labelledby="pintia-tab-progress" tabindex="0" data-tab-panel="progress" hidden>

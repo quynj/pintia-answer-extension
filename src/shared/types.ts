@@ -125,6 +125,7 @@ export interface PintiaQuestionBankResult {
   examId?: string | null;
   summaries?: Record<string, unknown>;
   problemStatusById?: Record<string, PintiaProblemSubmissionStatus>;
+  standardAnswerById?: Record<string, unknown>;
   reason?: string | null;
   exportedAt?: string;
   questions: PintiaQuestion[];
@@ -172,7 +173,8 @@ export interface PintiaExtractorApi extends PintiaExtractorCommonApi {
     problemSet: PintiaProblemSet,
     detailRequestDelayMs?: number,
     includeSubmissions?: boolean,
-    includeProblemStatus?: boolean
+    includeProblemStatus?: boolean,
+    includeStandardAnswers?: boolean
   ): Promise<PintiaQuestionBankResult>;
   extractFromApi(options?: PintiaExtractOptions): Promise<PintiaQuestionBankResult>;
 }

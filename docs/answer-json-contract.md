@@ -1,6 +1,6 @@
 # 答案 JSON 契约
 
-本文是答案粘贴、AI 输出及「我的答案」导出的字段基准。扩展行为需求见[产品规格](./product-specification.md)，页面写入流程见[回填设计](./answer-fill-design.md)。
+本文是答案粘贴、AI 输出及答案导出的字段基准。扩展行为需求见[产品规格](./product-specification.md)，页面写入流程见[回填设计](./answer-fill-design.md)。
 
 ## 结构
 
@@ -29,7 +29,7 @@
 | `questionNumber` | 必填，数字或 `null`，仅供显示和报告。 |
 | `type` | Pintia 原始大写题型值。 |
 | `answer` | 按题型使用下表类型。 |
-| `problemStatus` | 可选字符串，只表示平台状态，不参与定位或回填。 |
+| `problemStatus` | 可选状态字符串，不参与定位或回填；使用标准答案时导出为 `PROBLEM_ACCEPTED`，使用最近提交时保留可关联的平台状态。 |
 
 ## 题型和值
 
@@ -51,6 +51,7 @@
 - 通过整体校验后，页面仍可能缺少题目或控件；这些属于逐题执行错误，应单独报告。
 - `problemStatus` 兼容旧文件的可选元数据。当前常见值包括 `PROBLEM_NO_ANSWER`、`PROBLEM_SUBMITTED`、`PROBLEM_WRONG_ANSWER` 和 `PROBLEM_ACCEPTED`；未知字符串不应被解释为标准答案。
 - 未使用的额外字段不得参与定位或回填。
+- 答案导出只在题集截止后请求标准答案；普通题型优先采用标准答案，接口未返回对应答案时回退到用户最近提交。`PROGRAMMING`、`SQL_PROGRAMMING` 和 `CODE_COMPLETION` 始终采用用户最近提交。标准答案只按题目 ID 关联。
 
 ## AI 生成约定
 

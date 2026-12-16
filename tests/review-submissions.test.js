@@ -1,6 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { reviewAnswerPayload, submissionResults } from '../src/content/extraction/review-submissions.ts';
+import {
+  reviewAnswerPayload,
+  standardAnswerResults,
+  submissionResults
+} from '../src/content/extraction/review-submissions.ts';
 
 test('associates returned answers with recognized evaluation statuses', () => {
   const results = submissionResults({
@@ -126,6 +130,63 @@ test('builds a reusable answer JSON payload from recent submissions across quest
     'PROGRAMMING',
     'SQL_PROGRAMMING',
     'SUBJECTIVE'
+  ]);
+});
+
+test('prefers standard answers except for programming submissions and falls back by question ID', () => {
+  const standardAnswers = standardAnswerResults({
+    data: {
+      submissionDetailByProblemSetProblemId: {
+        choice: { multipleChoiceSubmissionDetail: { answer: 'A' } },
+        multi: { multipleChoiceMoreThanOneAnswerSubmissionDetail: { answers: ['A', 'C'] } },
+        boolean: { trueOrFalseSubmissionDetail: { answer: 'TRUE' } },
+        blank: { fillInTheBlankSubmissionDetail: { answers: ['standard', 'answers'] } },
+        programBlank: { fillInTheBlankForProgrammingSubmissionDetail: { answers: ['standard'] } },
+        program: { programmingSubmissionDetail: { program: 'class Standard {}' } },
+        sql: { sqlProgrammingSubmissionDetail: { program: 'SELECT 2;' } },
+        completion: { codeCompletionSubmissionDetail: { program: 'class StandardCompletion {}' } },
+        unrelated: { multipleChoiceSubmissionDetail: { answer: 'D' } }
+      }
+    }
+  });
+  const result = reviewAnswerPayload('set-1', [
+    { id: 'choice', type: 'MULTIPLE_CHOICE', submission: { answer: 'B' } },
+    { id: 'multi', type: 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER', submission: { answer: '["B"]' } },
+    { id: 'boolean', type: 'TRUE_OR_FALSE', submission: { answer: 'FALSE' } },
+    { id: 'blank', type: 'FILL_IN_THE_BLANK', submission: { answer: ['mine'] } },
+    { id: 'programBlank', type: 'FILL_IN_THE_BLANK_FOR_PROGRAMMING', submission: { answer: ['mine'] } },
+    { id: 'program', type: 'PROGRAMMING', submission: { answer: 'class UserProgram {}' } },
+    { id: 'sql', type: 'SQL_PROGRAMMING', submission: { answer: 'SELECT 1;' } },
+    { id: 'completion', type: 'CODE_COMPLETION', submission: { answer: 'class UserCompletion {}' } },
+    { id: 'fallback', type: 'MULTIPLE_CHOICE', submission: { answer: 'C' } }
+  ], {
+    choice: 'PROBLEM_WRONG_ANSWER',
+    multi: 'PROBLEM_SUBMITTED',
+    program: 'PROBLEM_WRONG_ANSWER',
+    fallback: 'PROBLEM_WRONG_ANSWER'
+  }, Object.fromEntries(standardAnswers));
+
+  assert.deepEqual(result.answers.map(({ answer }) => answer), [
+    'A',
+    ['A', 'C'],
+    true,
+    ['standard', 'answers'],
+    ['standard'],
+    'class UserProgram {}',
+    'SELECT 1;',
+    'class UserCompletion {}',
+    'C'
+  ]);
+  assert.deepEqual(result.answers.map(({ problemId, problemStatus }) => [problemId, problemStatus]), [
+    ['choice', 'PROBLEM_ACCEPTED'],
+    ['multi', 'PROBLEM_ACCEPTED'],
+    ['boolean', 'PROBLEM_ACCEPTED'],
+    ['blank', 'PROBLEM_ACCEPTED'],
+    ['programBlank', 'PROBLEM_ACCEPTED'],
+    ['program', 'PROBLEM_WRONG_ANSWER'],
+    ['sql', undefined],
+    ['completion', undefined],
+    ['fallback', 'PROBLEM_WRONG_ANSWER']
   ]);
 });
 

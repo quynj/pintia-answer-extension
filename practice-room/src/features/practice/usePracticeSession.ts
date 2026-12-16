@@ -39,11 +39,11 @@ export function usePracticeSession(
   }
 
   const statusNames: Record<string, string> = {
-    PROBLEM_ACCEPTED: '平台标记：通过',
-    PROBLEM_WRONG_ANSWER: '平台标记：未通过',
-    PROBLEM_PARTIALLY_CORRECT: '平台标记：部分正确',
-    PROBLEM_SUBMITTED: '平台标记：已提交',
-    PROBLEM_NO_ANSWER: '平台标记：未作答'
+    PROBLEM_ACCEPTED: '导入状态：通过',
+    PROBLEM_WRONG_ANSWER: '导入状态：未通过',
+    PROBLEM_PARTIALLY_CORRECT: '导入状态：部分正确',
+    PROBLEM_SUBMITTED: '导入状态：已提交',
+    PROBLEM_NO_ANSWER: '导入状态：未作答'
   }
 
   const immediateAnswerTypes = new Set(['MULTIPLE_CHOICE', 'SINGLE_CHOICE', 'TRUE_OR_FALSE', 'TRUE_FALSE'])

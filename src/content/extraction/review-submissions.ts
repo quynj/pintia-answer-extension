@@ -87,6 +87,26 @@ export function submissionResults(data: unknown, fallbackProblemId?: string): Ma
   return byProblemId;
 }
 
+export function standardAnswerResults(data: unknown): Map<string, unknown> {
+  const root = asRecord(data);
+  const nestedData = asRecord(root.data);
+  const answersByProblemId = asRecord(
+    root.submissionDetailByProblemSetProblemId
+      || nestedData.submissionDetailByProblemSetProblemId
+  );
+  const results = new Map<string, unknown>();
+  for (const [problemId, detail] of Object.entries(answersByProblemId)) {
+    if (!problemId || problemId === '0') continue;
+    const answer = extractSubmissionAnswer(detail);
+    if (answer !== undefined) results.set(problemId, answer);
+  }
+  return results;
+}
+
+export function isSubmissionOnlyAnswerType(type: string): boolean {
+  return type === 'PROGRAMMING' || type === 'SQL_PROGRAMMING' || type === 'CODE_COMPLETION';
+}
+
 function answerForType(type: string, answer: unknown): unknown {
   if (type === 'TRUE_OR_FALSE' && typeof answer === 'string') {
     const normalized = answer.trim().toUpperCase();
@@ -117,14 +137,20 @@ function fillBlankCount(question: PintiaQuestion): number | undefined {
 export function reviewAnswerPayload(
   problemSetId: string,
   questions: PintiaQuestion[],
-  problemStatusById: Record<string, PintiaProblemSubmissionStatus> = {}
+  problemStatusById: Record<string, PintiaProblemSubmissionStatus> = {},
+  standardAnswerById: Record<string, unknown> = {}
 ): ReviewAnswerPayload {
   const answers: PintiaAnswerItem[] = [];
   const seenProblemIds = new Set<string>();
   let skippedCount = 0;
   for (const question of questions) {
     const problemId = question.id ?? question.problemId;
-    const answer = question.submission?.answer;
+    const hasStandardAnswer = typeof problemId === 'string'
+      && !isSubmissionOnlyAnswerType(question.type)
+      && Object.prototype.hasOwnProperty.call(standardAnswerById, problemId);
+    const answer = hasStandardAnswer
+      ? standardAnswerById[problemId]
+      : question.submission?.answer;
     if (typeof problemId !== 'string' || !problemId || answer === undefined || answer === null || answer === '') {
       skippedCount += 1;
       continue;
@@ -144,9 +170,11 @@ export function reviewAnswerPayload(
       skippedCount += 1;
       continue;
     }
-    const problemStatus = Object.prototype.hasOwnProperty.call(problemStatusById, problemId)
-      ? problemStatusById[problemId]
-      : undefined;
+    const problemStatus = hasStandardAnswer
+      ? 'PROBLEM_ACCEPTED'
+      : Object.prototype.hasOwnProperty.call(problemStatusById, problemId)
+        ? problemStatusById[problemId]
+        : undefined;
     const candidate = {
       questionNumber,
       problemId,

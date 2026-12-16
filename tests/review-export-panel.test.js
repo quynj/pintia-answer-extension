@@ -276,9 +276,9 @@ test('skips a permission-denied question bank and continues exporting selected s
     assert.deepEqual(requestedSetIds, ['denied', 'allowed']);
     assert.ok(appendedLogs.some(({ message, level }) =>
       message.includes('未重复请求') && level === 'warn'));
-    assert.equal(statusMessages.at(-1), 'Markdown 导出完成');
+    assert.equal(statusMessages.at(-1), '题库 Markdown 导出完成');
     assert.deepEqual(finalLogs.at(-1), {
-      message: 'Markdown 导出完成：成功 0 套，因无权限跳过 1 套。',
+      message: '题库 Markdown 导出完成：成功 0 套，因无权限跳过 1 套。',
       level: 'warn'
     });
   } finally {
@@ -383,6 +383,7 @@ test('queues distinct review exports in click order and snapshots selected probl
     assert.equal(exportRequests.length, 2);
     assert.equal(exportRequests[1].problemSet.id, 'set-2');
     assert.equal(exportRequests[1].includeProblemStatus, true);
+    assert.equal(exportRequests[1].includeStandardAnswers, true);
 
     responseResolvers[1]({});
     await secondExport;

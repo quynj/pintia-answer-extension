@@ -1,6 +1,6 @@
 # 题库导出契约
 
-本文规定扩展题库 JSON 的稳定输出字段及题目归一化边界。用户可见导出行为见[产品规格](./product-specification.md)；「我的答案」JSON 见[答案契约](./answer-json-contract.md)；题干清洗见[Pintia 清洗规则](./pintia-question-cleaning-rules.md)。
+本文规定扩展题库 JSON 的稳定输出字段及题目归一化边界。用户可见导出行为见[产品规格](./product-specification.md)；答案 JSON 见[答案契约](./answer-json-contract.md)；题干清洗见[Pintia 清洗规则](./pintia-question-cleaning-rules.md)。
 
 ## 题库 JSON
 
@@ -50,7 +50,7 @@
 
 题目结构和字段会随题型变化。归一化需保留原始 `apiData`，将题型和选项转换为扩展内部结构，并把 HTML 图片提取为 `images`。填空题按配置在题干对应位置加入编号标记；程序填空保留代码空位信息。跨扩展与刷题室共享的题干清洗规则只维护在[Pintia 清洗规则](./pintia-question-cleaning-rules.md)。
 
-Markdown 和 JSON 导出不得推断标准答案。最近提交是用户作答，不等于正确答案；只有可关联的题目状态才能显示平台评测信息。AI 请求只发送用户主动选择的题目数据，不发送整个 API 原始对象或隐藏测试数据。
+题库 JSON 和 Markdown 不读取或推断标准答案；答案 JSON 的来源优先级见[答案契约](./answer-json-contract.md)。只有可关联的题目状态才能显示平台评测信息。AI 请求只发送用户主动选择的题目数据，不发送整个 API 原始对象或隐藏测试数据。
 
 ## 兼容边界
 

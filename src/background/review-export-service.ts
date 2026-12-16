@@ -16,6 +16,7 @@ interface ReviewExportMessage {
   detailRequestDelayMs?: unknown;
   includeSubmissions?: boolean;
   includeProblemStatus?: boolean;
+  includeStandardAnswers?: boolean;
   forceRefresh?: boolean;
 }
 
@@ -55,6 +56,7 @@ export function createReviewExportService(sendTabMessage: SendTabMessage) {
       request.detailRequestDelayMs = detailRequestDelayMs;
       request.includeSubmissions = message.includeSubmissions !== false;
       request.includeProblemStatus = message.includeProblemStatus === true;
+      request.includeStandardAnswers = message.includeStandardAnswers === true;
     }
     const response = await sendTabMessage(tabId, request);
     if (response?.error) {
@@ -80,7 +82,7 @@ export function createReviewExportService(sendTabMessage: SendTabMessage) {
     message: ReviewMarkdownMessage
   ): Promise<{ downloadId: number; filename: string }> {
     if (!sender.tab?.url?.startsWith('https://pintia.cn/')) {
-      throw new Error('只能从 Pintia 页面导出 Markdown。');
+      throw new Error('只能从 Pintia 页面导出题库 Markdown。');
     }
     if (typeof message.markdown !== 'string' || !message.markdown.trim()) {
       throw new Error('Markdown 内容为空，无法下载。');

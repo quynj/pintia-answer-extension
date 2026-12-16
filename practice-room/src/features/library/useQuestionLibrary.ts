@@ -253,7 +253,7 @@ export function useQuestionLibrary(setNotice: SetNotice) {
         ? { ...item, answers: loadedAnswers, answerFileName: file.name }
         : item)
       if (activeBankKey.value === bankKey) {
-        setNotice(`答案已载入并按题目 ID 匹配，共匹配 ${matchedAnswerCount.value} 道。导入答案仅供参考，不代表标准答案。`)
+        setNotice(`答案已载入并按题目 ID 匹配，共匹配 ${matchedAnswerCount.value} 道。导入答案可能来自标准答案或用户提交；带“通过”状态的答案会作为正确性参考。`)
       } else {
         setNotice(`「${entry.bank.title}」的答案已载入。`)
       }

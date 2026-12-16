@@ -1,5 +1,9 @@
 import { extractorApi as commonApi } from './extractor-common';
-import { submissionResults } from './review-submissions';
+import {
+  isSubmissionOnlyAnswerType,
+  standardAnswerResults,
+  submissionResults
+} from './review-submissions';
 import type { ReviewSubmission } from './review-submissions';
 import {
   calculateQuestionProgress,
@@ -69,6 +73,15 @@ export function createReviewExtractor({
     return url.href;
   }
 
+  function standardAnswerUrl(problemSetId: string, type: string): string {
+    const url = new URL(
+      `/api/problem-sets/${encodeURIComponent(problemSetId)}/standard-answers`,
+      location.origin
+    );
+    url.searchParams.set('problem_type', type);
+    return url.href;
+  }
+
   async function listProblemSets(forceRefresh = false): Promise<PintiaProblemSet[]> {
     if (!forceRefresh && reviewProblemSetsCache) return reviewProblemSetsCache;
     if (!forceRefresh && reviewProblemSetsPromise) return reviewProblemSetsPromise;
@@ -125,7 +138,8 @@ export function createReviewExtractor({
     problemSet: PintiaProblemSet,
     detailRequestDelayMs = 1000,
     includeSubmissions = true,
-    includeProblemStatus = false
+    includeProblemStatus = false,
+    includeStandardAnswers = false
   ) {
     const problemSetId = String(problemSet?.id || '');
     const examId = String(problemSet?.examId || '');
@@ -145,8 +159,26 @@ export function createReviewExtractor({
       .map(([type]) => type);
     if (!types.length) throw new Error(`“${problemSet.name}”没有可导出的题型。`);
 
+    let standardAnswersUnlocked = false;
+    if (includeStandardAnswers && types.some((type) => !isSubmissionOnlyAnswerType(type))) {
+      const metadataUrl = new URL(
+        `/api/problem-sets/${encodeURIComponent(problemSetId)}/exams`,
+        location.origin
+      );
+      const metadataResponse = await fetchResponse(metadataUrl.href);
+      if (metadataResponse) {
+        const metadataResult = await responseData(metadataResponse);
+        const deadline = progressDeadlineFromExamResponse(metadataResult.data, problemSet.endAt);
+        const serverNow = serverTimeFromResponse(metadataResult.data, metadataResponse.headers.get('date'));
+        standardAnswersUnlocked = deadline !== null
+          && serverNow !== null
+          && isPastProgressDeadline(deadline, serverNow);
+      }
+    }
+
     const questions: PintiaQuestion[] = [];
     const submissions = new Map<string, ReviewSubmission>();
+    const standardAnswers = new Map<string, unknown>();
     const collectionUrl = new URL(
       `/api/problem-sets/${encodeURIComponent(problemSetId)}/exam-problems`,
       location.origin
@@ -170,6 +202,17 @@ export function createReviewExtractor({
         throw new Error(`${type}题目读取失败：接口未返回可导出的题目。`);
       }
       questions.push(...typeQuestions);
+
+      if (standardAnswersUnlocked && !isSubmissionOnlyAnswerType(type)) {
+        const response = requiredResponse(
+          await fetchResponse(standardAnswerUrl(problemSetId, type)),
+          `${type}标准答案`
+        );
+        const result = await responseData(response);
+        for (const [id, answer] of standardAnswerResults(result.data || {}).entries()) {
+          standardAnswers.set(id, answer);
+        }
+      }
 
       if (!includeSubmissions) continue;
       if (type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING') {
@@ -231,9 +274,10 @@ export function createReviewExtractor({
       exportedAt: new Date().toISOString(),
       summaries,
       ...(statuses ? { problemStatusById: statuses } : {}),
+      ...(includeStandardAnswers ? { standardAnswerById: Object.fromEntries(standardAnswers) } : {}),
       questions: uniqueQuestions.map((question) => ({
         ...question,
-        submission: submissions.get(String(question.id || '')) || null
+        submission: submissions.get(String(question.id ?? question.problemId ?? '')) || null
       }))
     };
   }

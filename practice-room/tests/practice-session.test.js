@@ -163,7 +163,7 @@ test('redo clears only the current set responses and completion state', () => {
   assert.match(notices[0], /二刷/)
 })
 
-test('reports progress using imported platform statuses conservatively', () => {
+test('reports progress using imported answer statuses conservatively', () => {
   const acceptedQuestion = question('accepted', '通过题', 'SINGLE_CHOICE')
   const acceptedMismatchQuestion = question('accepted-mismatch', '答案不一致题', 'SINGLE_CHOICE')
   const rejectedQuestion = question('rejected', '未通过题', 'SINGLE_CHOICE')

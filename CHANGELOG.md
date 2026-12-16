@@ -1,5 +1,17 @@
 # 更新日志
 
+## v1.12.0
+
+### 更新日志
+
+- 答案 JSON 导出仅在题集截止后请求标准答案；缺少对应答案时回退到用户最近提交。普通程序、SQL 编程和代码补全题始终使用用户提交。
+- 将导出入口从「我的答案」更正为「答案」。
+
+### Change Log
+
+- Answer JSON exports request standard answers only after the problem set deadline, and fall back to the user's latest submission when unavailable. Programming, SQL programming, and code completion always use user submissions.
+- Renamed the export action from "My Answers" to "Answers".
+
 ## v1.11.0
 
 ### 更新日志
@@ -60,7 +72,7 @@
 
 ### 更新日志
 
-- 修复作业 Markdown 导出中的题干清洗，减少格式噪声并改进导出内容的可读性。
+- 修复题库 Markdown 导出中的题干清洗，减少格式噪声并改进导出内容的可读性。
 
 ### Change Log
 
@@ -134,7 +146,7 @@
 
 ## v1.4.0
 
-- 新增作业作答回顾 Markdown 导出，可选择是否包含平台返回的最近作答，并显示可识别的评测状态；无法确认时标记为未评测，不推断标准答案。
+- 新增题库 Markdown 导出，可选择是否包含平台返回的最近作答，并显示可识别的评测状态；无法确认时标记为未评测，不推断标准答案。
 - 将扩展源码迁移至严格类型检查的 TypeScript，并加入自动化测试、构建脚本和发布前验证。
 - 重组项目需求、架构及数据契约文档，明确答案回填与保存行为。
 
@@ -165,7 +177,7 @@
 
 ## v1.0.6
 
-- 新增作业 Markdown 导出：支持从 Pintia 题集页导出题目，并直接下载为 Markdown 文件。
+- 新增题库 Markdown 导出：支持从 Pintia 题集页导出题目，并直接下载为 Markdown 文件。
 - 完善题目提取与 AI 答案格式校验：强化多选题、填空题、编程题和 SQL 编程题的题型识别和输出规则。
 - 修正答案契约与提示词：严格保留 Pintia 原始题型值、problemId、questionNumber 和题目顺序，避免错题、漏题和题型误写。
 - 增加 `downloads` 权限，支持浏览器下载导出的 Markdown 文件。

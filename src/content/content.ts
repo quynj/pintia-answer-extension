@@ -129,8 +129,9 @@ import type { PintiaQuestionBankResult } from '../shared/types';
       api.extractProblemSetForReview(
         message.problemSet,
         message.detailRequestDelayMs,
-        message.includeSubmissions !== false,
-        message.includeProblemStatus === true
+        message.includeSubmissions !== false || message.includeStandardAnswers === true,
+        message.includeProblemStatus === true,
+        message.includeStandardAnswers === true
       )
         .then((result) => sendResponse({ result }))
         .catch((error) => sendResponse({

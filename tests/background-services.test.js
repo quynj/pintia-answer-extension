@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { createQuestionCacheService } from '../src/background/question-cache-service.ts';
+import { createReviewExportService } from '../src/background/review-export-service.ts';
 import { createUpdateCheckService } from '../src/background/update-check-service.ts';
 
 function createMemoryStorage(initial = {}) {
@@ -54,6 +55,26 @@ test('question cache rejects requests outside Pintia pages', async () => {
     }),
     /题目缓存仅可由 Pintia 页面访问/
   );
+});
+
+test('review export forwards the standard-answer request to the Pintia tab', async () => {
+  const requests = [];
+  const service = createReviewExportService(async (tabId, message) => {
+    assert.equal(tabId, 7);
+    requests.push(message);
+    return { result: { questions: [{ id: 'question-1', type: 'MULTIPLE_CHOICE' }] } };
+  });
+
+  await service.handleRequest({
+    tab: { id: 7, url: 'https://pintia.cn/problem-sets/1/exam/overview' }
+  }, {
+    type: 'export-review-problem-set',
+    problemSet: { id: 'set-1', name: '练习' },
+    detailRequestDelayMs: 0,
+    includeStandardAnswers: true
+  });
+
+  assert.equal(requests[0].includeStandardAnswers, true);
 });
 
 test('update check uses fresh stored results unless forced', async () => {

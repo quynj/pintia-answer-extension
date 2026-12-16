@@ -17,13 +17,13 @@ const answers = [
   ['*', 'list-style', 'font-family']
 ];
 
-function jsonResponse(data) {
+function jsonResponse(data, headers = {}) {
   return new Response(JSON.stringify(data), {
-    headers: { 'content-type': 'application/json' }
+    headers: { 'content-type': 'application/json', ...headers }
   });
 }
 
-async function extractWithEndpoint(collectionReturnsQuestions) {
+async function extractWithEndpoint(collectionReturnsQuestions, standardAnswersUnlocked = true) {
   const originals = new Map(
     ['fetch', 'location', 'chrome'].map((key) => [
       key,
@@ -46,6 +46,16 @@ async function extractWithEndpoint(collectionReturnsQuestions) {
     if (url.pathname.endsWith('/problem-summaries')) {
       return jsonResponse({ summaries: { [problemType]: { total: problemIds.length } } });
     }
+    if (url.pathname.endsWith('/exams')) {
+      return jsonResponse({
+        exam: {
+          endAt: standardAnswersUnlocked
+            ? '2026-01-01T00:00:00Z'
+            : '2027-01-01T00:00:00Z'
+        },
+        serverTime: '2026-06-01T00:00:00Z'
+      });
+    }
     if (url.pathname.endsWith('/exam-problems')) {
       return jsonResponse({
         total: collectionReturnsQuestions ? problemIds.length : 0,
@@ -67,6 +77,18 @@ async function extractWithEndpoint(collectionReturnsQuestions) {
           type: problemType,
           problemPoolIndex: index + 1
         }))
+      });
+    }
+    if (url.pathname.endsWith('/standard-answers')) {
+      return jsonResponse({
+        submissionDetailByProblemSetProblemId: {
+          [problemIds[0]]: {
+            problemSetProblemId: '0',
+            fillInTheBlankForProgrammingSubmissionDetail: {
+              answers: ['standard', 'standard', 'standard']
+            }
+          }
+        }
       });
     }
     if (/\/exam-problems\/[^/]+$/.test(url.pathname)) {
@@ -99,7 +121,7 @@ async function extractWithEndpoint(collectionReturnsQuestions) {
       id: problemSetId,
       name: '程序填空题测试',
       examId
-    }, 0);
+    }, 0, true, false, true);
     return { result, requestedUrls };
   } finally {
     for (const [key, descriptor] of originals) {
@@ -109,16 +131,33 @@ async function extractWithEndpoint(collectionReturnsQuestions) {
   }
 }
 
-test('extracts program fill questions from either endpoint and batches latest submissions', async () => {
+test('merges standard answers with program-fill submissions by problem ID', async () => {
   for (const collectionReturnsQuestions of [true, false]) {
     const { result, requestedUrls } = await extractWithEndpoint(collectionReturnsQuestions);
     const submissionRequests = requestedUrls.filter((url) => url.pathname.endsWith('/last-submissions'));
+    const standardAnswerRequests = requestedUrls.filter((url) => url.pathname.endsWith('/standard-answers'));
 
     assert.deepEqual(result.questions.map((question) => question.id), problemIds);
     assert.deepEqual(result.questions.map((question) => question.submission?.answer), answers);
+    assert.deepEqual(result.standardAnswerById, {
+      [problemIds[0]]: ['standard', 'standard', 'standard']
+    });
+    const answerPayload = reviewAnswerPayload(
+      problemSetId,
+      result.questions,
+      {},
+      result.standardAnswerById
+    );
+    assert.deepEqual(answerPayload.answers.map((item) => item.answer), [
+      ['standard', 'standard', 'standard'],
+      answers[1],
+      answers[2]
+    ]);
     assert.equal(submissionRequests.length, 1);
     assert.equal(submissionRequests[0].searchParams.get('problem_type'), problemType);
     assert.equal(submissionRequests[0].searchParams.has('problem_set_problem_id'), false);
+    assert.equal(standardAnswerRequests.length, 1);
+    assert.equal(standardAnswerRequests[0].searchParams.get('problem_type'), problemType);
 
     assert.equal(
       requestedUrls.some((url) => url.pathname.endsWith('/exam-problem-list')),
@@ -129,6 +168,14 @@ test('extracts program fill questions from either endpoint and batches latest su
       collectionReturnsQuestions ? 0 : problemIds.length
     );
   }
+});
+
+test('does not request standard answers before the submission deadline', async () => {
+  const { result, requestedUrls } = await extractWithEndpoint(true, false);
+
+  assert.equal(requestedUrls.some((url) => url.pathname.endsWith('/standard-answers')), false);
+  assert.deepEqual(result.standardAnswerById, {});
+  assert.deepEqual(result.questions.map((question) => question.submission?.answer), answers);
 });
 
 test('preserves permission-denied API errors and does not try an alternate question endpoint', async () => {
@@ -293,6 +340,7 @@ test('exports code completion submissions as code answers', async () => {
         Object.getOwnPropertyDescriptor(globalThis, key)
       ])
     );
+    const requestedUrls = [];
     const codeCompletionId = '2129889433092542464';
     const detail = {
       id: codeCompletionId,
@@ -311,8 +359,15 @@ test('exports code completion submissions as code answers', async () => {
     };
     globalThis.fetch = async (input) => {
       const url = new URL(String(input));
+      requestedUrls.push(url);
       if (url.pathname.endsWith('/problem-summaries')) {
         return jsonResponse({ summaries: { CODE_COMPLETION: { total: 1 } } });
+      }
+      if (url.pathname.endsWith('/exams')) {
+        return jsonResponse({
+          exam: { endAt: '2026-01-01T00:00:00Z' },
+          serverTime: '2026-06-01T00:00:00Z'
+        });
       }
       if (url.pathname.endsWith('/exam-problems')) return jsonResponse({ problemSetProblems: [] });
       if (url.pathname.endsWith('/exam-problem-list')) {
@@ -342,10 +397,11 @@ test('exports code completion submissions as code answers', async () => {
         id: problemSetId,
         name: '代码补全作业',
         examId
-      }, 0, true);
+      }, 0, true, false, true);
       const answerPayload = reviewAnswerPayload(problemSetId, result.questions);
 
       assert.equal(result.questions[0].submission.answer, 'class Rectangle {}');
+      assert.equal(requestedUrls.some((url) => url.pathname.endsWith('/standard-answers')), false);
       assert.deepEqual(answerPayload.answers, [{
         problemId: codeCompletionId,
         questionNumber: 1,

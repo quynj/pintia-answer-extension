@@ -170,15 +170,15 @@ export function createReviewExportPanel({
           skippedPermissionCount += 1;
         }
       }
-      setStatus(panel, 'Markdown 导出完成');
+      setStatus(panel, '题库 Markdown 导出完成');
       setLog(
         panel,
-        `Markdown 导出完成：成功 ${exportedCount} 套，因无权限跳过 ${skippedPermissionCount} 套。`,
+        `题库 Markdown 导出完成：成功 ${exportedCount} 套，因无权限跳过 ${skippedPermissionCount} 套。`,
         skippedPermissionCount ? 'warn' : 'success'
       );
     } catch (error) {
-      setStatus(panel, 'Markdown 导出未全部完成');
-      setLog(panel, `已导出 ${exportedCount} 个 Markdown 文件后失败：${errorMessage(error)}`, 'error');
+      setStatus(panel, '题库 Markdown 导出未全部完成');
+      setLog(panel, `已导出 ${exportedCount} 个题库 Markdown 文件后失败：${errorMessage(error)}`, 'error');
     }
   }
 
@@ -205,7 +205,8 @@ export function createReviewExportPanel({
             type: 'export-review-problem-set',
             problemSet,
             detailRequestDelayMs,
-            includeProblemStatus: true
+            includeProblemStatus: true,
+            includeStandardAnswers: true
           });
           if (!isQuestionBankResult(response.result) || typeof response.result.problemSetId !== 'string') {
             throw new Error('后台返回了无效的题目集答案数据。');
@@ -213,12 +214,13 @@ export function createReviewExportPanel({
           const payload = reviewAnswerPayload(
             response.result.problemSetId,
             response.result.questions,
-            response.result.problemStatusById
+            response.result.problemStatusById,
+            response.result.standardAnswerById
           );
           if (!payload.answers.length) {
-            throw new Error(`“${problemSet.name}”没有可导出的最近作答记录。`);
+            throw new Error(`“${problemSet.name}”没有可导出的答案。`);
           }
-          const filename = problemSetFilename(problemSet, '我的答案');
+          const filename = problemSetFilename(problemSet, '答案');
           downloadJson(filename, { problemSetId: payload.problemSetId, answers: payload.answers });
           exportedCount += 1;
           appendLog(

@@ -131,8 +131,8 @@
       "problemId": "2112023388872196122",
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE",
-      "answer": "B",
-      "problemStatus": "PROBLEM_WRONG_ANSWER"
+      "answer": "C",
+      "problemStatus": "PROBLEM_ACCEPTED"
     },
     {
       "problemId": "2112023388872196120",
@@ -241,10 +241,10 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
-        "D",
+        "A",
         "B",
-        "A"
+        "C",
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -253,20 +253,19 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "D",
-        "C",
+        "A",
         "B",
-        "A"
+        "C"
       ],
-      "problemStatus": "PROBLEM_WRONG_ANSWER"
+      "problemStatus": "PROBLEM_ACCEPTED"
     },
     {
       "problemId": "2112023388872196138",
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
-        "A"
+        "A",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -275,9 +274,9 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "D",
         "B",
-        "C"
+        "C",
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -297,9 +296,9 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
+        "A",
         "B",
         "C",
-        "A",
         "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
@@ -310,8 +309,8 @@
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
         "A",
-        "D",
-        "C"
+        "C",
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -320,21 +319,20 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "D",
         "A",
         "B",
         "C"
       ],
-      "problemStatus": "PROBLEM_WRONG_ANSWER"
+      "problemStatus": "PROBLEM_ACCEPTED"
     },
     {
       "problemId": "2112023388872196140",
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "D",
+        "A",
         "C",
-        "A"
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -343,9 +341,9 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
         "A",
-        "B"
+        "B",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -354,8 +352,8 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "B",
-        "A"
+        "A",
+        "B"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -375,8 +373,8 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "D",
-        "B"
+        "B",
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -385,8 +383,8 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
-        "A"
+        "A",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },

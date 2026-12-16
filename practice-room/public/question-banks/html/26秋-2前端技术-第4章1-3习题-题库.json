@@ -5,7 +5,7 @@
   "examId": "2115696657764687872",
   "source": "https://pintia.cn/problem-sets/2112023388838641664",
   "extraction": "api",
-  "exportedAt": "2026-12-01T07:20:51.700Z",
+  "exportedAt": "2026-12-16T15:25:18.913Z",
   "summaries": {
     "TRUE_OR_FALSE": {
       "total": 15,
@@ -162,7 +162,7 @@
         "solution": "",
         "problemSetId": "2112023388838641664",
         "problemId": "2112020587643355138",
-        "description": "在线性渐变中，渐变角度0deg对应to right。",
+        "description": "在CSS线性渐变中，角度0deg对应to right。",
         "problemPoolIndex": 1,
         "indexInProblemPool": 15,
         "authorOrganizationId": "972763327604785152",
@@ -824,7 +824,7 @@
         "solution": "",
         "problemSetId": "2112023388838641664",
         "problemId": "2112019780051091456",
-        "description": "当对块元素应用宽度属性width，并将左侧和右侧的外边距属性的值都设置为auto时，可实现的效果是（    ）。",
+        "description": "在CSS正常流中，普通非浮动、非定位块的指定宽度小于容器宽度，左右外边距均为auto。此时可实现（    ）。",
         "problemPoolIndex": 1,
         "indexInProblemPool": 10,
         "authorOrganizationId": "972763327604785152",
@@ -842,7 +842,7 @@
         "红色的浓度",
         "阴影模糊半径",
         "边框宽度",
-        "透明度，0.5表示半透明"
+        "半透明"
       ],
       "images": [],
       "score": 2,
@@ -858,7 +858,7 @@
               "红色的浓度",
               "阴影模糊半径",
               "边框宽度",
-              "透明度，0.5表示半透明"
+              "半透明"
             ],
             "maxDisplayChoicesPerLine": 1
           }
@@ -1130,7 +1130,7 @@
         "solution": "",
         "problemSetId": "2112023388838641664",
         "problemId": "2112019780067868672",
-        "description": "有代码如下：div{box-shadow:5px 5px 10px 2px#999 inset;}其中inset的作用是（    ）。",
+        "description": "在CSS中有代码如下：div{box-shadow:5px 5px 10px 2px#999 inset;}，其中inset的作用是（    ）。",
         "problemPoolIndex": 1,
         "indexInProblemPool": 17,
         "authorOrganizationId": "972763327604785152",
@@ -1181,7 +1181,7 @@
         "solution": "",
         "problemSetId": "2112023388838641664",
         "problemId": "2112019780046897153",
-        "description": "有代码如下：div{padding:10px 20px 30px 40px;}该div的左内边距是（    ）。",
+        "description": "在CSS中，div{padding:10px 20px 30px 40px;}设置的左内边距是（    ）。",
         "problemPoolIndex": 1,
         "indexInProblemPool": 9,
         "authorOrganizationId": "972763327604785152",
@@ -1852,7 +1852,7 @@
         "solution": "",
         "problemSetId": "2112023388838641664",
         "problemId": "2112021606876004354",
-        "description": "关于边框属性，下列说法正确的有（   ）。",
+        "description": "在CSS中，关于边框属性及其语法，下列说法正确的有（   ）。",
         "problemPoolIndex": 1,
         "indexInProblemPool": 7,
         "authorOrganizationId": "972763327604785152",
@@ -2216,7 +2216,7 @@
         "solution": "",
         "problemSetId": "2112023388838641664",
         "problemId": "2112021606871810050",
-        "description": "某盒子的CSS代码如下：\\\n.box{width:300px;height:200px;padding:0;border:0;margin:0;}在浏览器默认的盒模型模式下，下列说法正确的有（   ）。",
+        "description": "在CSS标准盒模型下，普通块应用.box{width:300px;height:200px;padding:0;border:0;margin:0;}，下列说法正确的有（   ）。",
         "problemPoolIndex": 1,
         "indexInProblemPool": 4,
         "authorOrganizationId": "972763327604785152",

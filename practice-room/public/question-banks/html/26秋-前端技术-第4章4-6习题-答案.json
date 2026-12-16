@@ -182,9 +182,9 @@
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
         "A",
+        "B",
         "C",
-        "D",
-        "B"
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -193,8 +193,8 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "D",
-        "B"
+        "B",
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -203,10 +203,10 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
         "A",
-        "D",
-        "B"
+        "B",
+        "C",
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -216,9 +216,9 @@
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
         "A",
+        "B",
         "C",
-        "D",
-        "B"
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -227,9 +227,9 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
+        "A",
         "C",
-        "D",
-        "A"
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -239,8 +239,8 @@
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
         "A",
-        "C",
-        "B"
+        "B",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -249,9 +249,9 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
+        "A",
         "B",
         "C",
-        "A",
         "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
@@ -271,9 +271,9 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
+        "A",
         "B",
-        "D",
-        "A"
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -282,8 +282,8 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
         "A",
+        "C",
         "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
@@ -293,8 +293,8 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
-        "A"
+        "A",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -325,8 +325,8 @@
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
         "A",
-        "C",
-        "B"
+        "B",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },

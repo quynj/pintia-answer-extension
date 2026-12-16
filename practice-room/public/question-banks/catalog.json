@@ -372,6 +372,18 @@
       "categoryIds": ["computer.organization"],
       "questionBankUrl": "计组/26秋26软工专升本《计算机组成原理》作业12-题库.json",
       "answerUrl": "计组/26秋26软工专升本《计算机组成原理》作业12-答案.json"
+    },
+    {
+      "id": "html-2116798998783086592",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-26软工(专升本)2班-前端技术-期中测试卷-题库.json",
+      "answerUrl": "html/26秋-26软工(专升本)2班-前端技术-期中测试卷-答案.json"
+    },
+    {
+      "id": "html-2129415739136200704",
+      "categoryIds": ["web.frontend"],
+      "questionBankUrl": "html/26秋-前端技术-第7章习题-题库.json",
+      "answerUrl": "html/26秋-前端技术-第7章习题-答案.json"
     }
   ]
 }

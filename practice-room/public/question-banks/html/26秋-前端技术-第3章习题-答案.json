@@ -82,8 +82,8 @@
       "problemId": "2102956374475214862",
       "questionNumber": 1,
       "type": "TRUE_OR_FALSE",
-      "answer": true,
-      "problemStatus": "PROBLEM_WRONG_ANSWER"
+      "answer": false,
+      "problemStatus": "PROBLEM_ACCEPTED"
     },
     {
       "problemId": "2102956374475214863",
@@ -405,10 +405,10 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "D",
         "A",
         "B",
-        "C"
+        "C",
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },

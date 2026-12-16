@@ -19,6 +19,7 @@ export function usePracticeSession(
   const practiceResponses = shallowRef(new Map<string, PracticeResponse>())
   const submittedQuestions = shallowRef(new Set<string>())
   const visibleAnswers = shallowRef(new Set<string>())
+  const isStudyMode = ref(false)
   const position = ref(0)
   const restoreOrder = shallowRef<PracticeQuestion[] | null>(null)
   const previewMode = ref<'single' | 'all'>('single')
@@ -260,6 +261,7 @@ export function usePracticeSession(
       practiceResponses: practiceResponses.value,
       submittedQuestions: submittedQuestions.value,
       visibleAnswers: visibleAnswers.value,
+      isStudyMode: isStudyMode.value,
       position: position.value,
       restoreOrder: restoreOrder.value,
       previewMode: previewMode.value,
@@ -275,6 +277,7 @@ export function usePracticeSession(
       practiceResponses.value = session.practiceResponses
       submittedQuestions.value = session.submittedQuestions
       visibleAnswers.value = session.visibleAnswers
+      isStudyMode.value = session.isStudyMode
       position.value = session.position
       restoreOrder.value = session.restoreOrder
       previewMode.value = session.previewMode
@@ -285,6 +288,7 @@ export function usePracticeSession(
       practiceResponses.value = new Map()
       submittedQuestions.value = new Set()
       visibleAnswers.value = new Set()
+      isStudyMode.value = false
       position.value = 0
       restoreOrder.value = null
       selectedTypes.value = [...new Set(selectedBank.questions.map((question) => question.type))]
@@ -360,6 +364,11 @@ export function usePracticeSession(
     const updated = new Map(practiceResponses.value)
     updated.set(key, response)
     practiceResponses.value = updated
+    if (immediateAnswerTypes.has(question.type) && hasPracticeResponse(response)) {
+      const visible = new Set(visibleAnswers.value)
+      visible.add(key)
+      visibleAnswers.value = visible
+    }
     if (answerRequiresSubmit(question)) {
       const submitted = new Set(submittedQuestions.value)
       submitted.delete(key)
@@ -406,10 +415,13 @@ export function usePracticeSession(
     const updated = new Set(submittedQuestions.value)
     updated.add(key)
     submittedQuestions.value = updated
+    const visible = new Set(visibleAnswers.value)
+    visible.add(key)
+    visibleAnswers.value = visible
   }
 
   function isAnswerVisible(question: PracticeQuestion): boolean {
-    return visibleAnswers.value.has(questionKey(question))
+    return isStudyMode.value || visibleAnswers.value.has(questionKey(question))
   }
 
   function toggleAnswerVisibility(question: PracticeQuestion): void {
@@ -418,6 +430,10 @@ export function usePracticeSession(
     if (updated.has(key)) updated.delete(key)
     else updated.add(key)
     visibleAnswers.value = updated
+  }
+
+  function toggleStudyMode(): void {
+    isStudyMode.value = !isStudyMode.value
   }
 
   function redoActiveSet(): void {
@@ -446,6 +462,7 @@ export function usePracticeSession(
     activeQuestions,
     submittedQuestions,
     visibleAnswers,
+    isStudyMode,
     position,
     previewMode,
     selectedTypes,
@@ -499,6 +516,7 @@ export function usePracticeSession(
     submitPracticeAnswer,
     isAnswerVisible,
     toggleAnswerVisibility,
+    toggleStudyMode,
     redoActiveSet,
     answerLines
   }

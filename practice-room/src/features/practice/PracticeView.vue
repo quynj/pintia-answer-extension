@@ -34,6 +34,7 @@ const {
   currentAnswerSubmitted,
   currentAnswerRequiresSubmit,
   canSubmitAnswer,
+  isStudyMode,
   answeredQuestionCount,
   questionProgressStatuses,
   questionProgressStatusNames,
@@ -69,6 +70,7 @@ const {
   submitPracticeAnswer,
   isAnswerVisible,
   toggleAnswerVisibility,
+  toggleStudyMode,
   redoActiveSet,
   answerLines
 } = props.model
@@ -190,6 +192,15 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
           <button class="icon-button preview-switch" type="button" :disabled="!hasQuestions" @click="previewMode === 'single' ? showAllQuestions() : (previewMode = 'single')">
             <span aria-hidden="true">{{ previewMode === 'single' ? '▤' : '▣' }}</span> {{ previewMode === 'single' ? '全部预览' : '单题练习' }}
           </button>
+          <button
+            class="icon-button study-mode-toggle"
+            :class="{ 'study-mode-active': isStudyMode }"
+            type="button"
+            :disabled="!hasQuestions"
+            :aria-pressed="isStudyMode"
+            :aria-label="isStudyMode ? '退出背题模式，恢复逐题答案显示状态' : '背题模式，显示本题组全部参考答案'"
+            @click="toggleStudyMode"
+          ><span class="study-mode-indicator" aria-hidden="true" />背题模式</button>
           <button class="icon-button shuffle-button" type="button" :disabled="!hasQuestions" @click="toggleShuffle">
             <span aria-hidden="true">⤨</span> {{ isShuffled ? '恢复顺序' : '打乱顺序' }}
           </button>
@@ -361,6 +372,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
           </div>
           <div class="overview-card-actions">
             <button
+              v-if="!isStudyMode"
               class="answer-toggle-link"
               type="button"
               :aria-expanded="isAnswerVisible(question)"
@@ -541,7 +553,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
             <span v-else>尚未导入这道题的答案。</span>
           </div>
         </section>
-        <div v-if="currentQuestion" class="question-card-actions">
+        <div v-if="currentQuestion && !isStudyMode" class="question-card-actions">
           <button
             class="answer-toggle-link"
             type="button"

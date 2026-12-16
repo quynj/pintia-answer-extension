@@ -320,6 +320,12 @@ select:disabled, .count-field:has(input:disabled) { opacity: .5; }
 .icon-button { min-height: 33px; padding: 0 10px; border: 1px solid var(--line-dark); background: transparent; cursor: pointer; font-size: 10px; transition: border-color .2s, color .2s; }
 .icon-button:not(:disabled):hover { border-color: var(--forest); color: var(--forest); }
 .icon-button span { padding-right: 3px; color: var(--accent); font-size: 15px; }
+.study-mode-toggle { min-width: 104px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; background: transparent; color: var(--ink); font-weight: 500; }
+.study-mode-toggle .study-mode-indicator { width: 6px; height: 6px; flex: 0 0 6px; padding: 0; border-radius: 50%; background: var(--line-dark); color: transparent; font-size: 0; transition: background .2s, box-shadow .2s; }
+.study-mode-toggle:not(:disabled):hover { transform: translateY(-1px); }
+.study-mode-toggle.study-mode-active { border-color: color-mix(in srgb, var(--forest) 65%, white); background: color-mix(in srgb, var(--forest) 8%, var(--card)); color: var(--forest); }
+.study-mode-toggle.study-mode-active .study-mode-indicator { background: var(--forest); box-shadow: 0 0 0 2px color-mix(in srgb, var(--forest) 13%, white); }
+.study-mode-toggle:focus-visible { outline: 2px solid var(--forest); outline-offset: 3px; }
 .question-card { position: relative; min-height: 420px; padding: clamp(23px, 4vw, 43px) clamp(22px, 5vw, 58px) 25px; border: 1px solid #e8e2d7; background: var(--card); box-shadow: 0 9px 28px rgba(53, 49, 37, .045); }
 .question-card::before { position: absolute; top: 0; left: 0; width: 47px; height: 3px; background: var(--accent); content: ""; }
 .question-meta { display: flex; align-items: center; gap: 10px; color: var(--muted); font-size: 10px; }

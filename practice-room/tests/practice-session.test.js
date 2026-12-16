@@ -109,6 +109,44 @@ test('shows answers independently of completion and restores their visibility', 
   assert.equal(session.isAnswerVisible(item), false)
 })
 
+test('reveals answers after answering and shows all active answers in study mode', () => {
+  const choiceQuestion = question('auto-choice', '单选题', 'SINGLE_CHOICE')
+  const writtenQuestion = question('auto-written', '主观题')
+  const unansweredQuestion = question('not-answered', '未作答题')
+  const activeBank = ref(bank('答案展示题库', [choiceQuestion, writtenQuestion, unansweredQuestion]))
+  const session = usePracticeSession(
+    computed(() => activeBank.value),
+    computed(() => new Map()),
+    () => {}
+  )
+  session.restoreSession(null, activeBank.value)
+
+  session.setPracticeResponse(choiceQuestion, 'A')
+  assert.equal(session.isAnswerVisible(choiceQuestion), true)
+  assert.equal(session.isAnswerVisible(unansweredQuestion), false)
+
+  session.setPracticeResponse(writtenQuestion, '我的作答')
+  assert.equal(session.isAnswerVisible(writtenQuestion), false)
+  session.submitPracticeAnswer(writtenQuestion)
+  assert.equal(session.isAnswerVisible(writtenQuestion), true)
+
+  session.toggleAnswerVisibility(choiceQuestion)
+  assert.equal(session.isAnswerVisible(choiceQuestion), false)
+  session.toggleStudyMode()
+  assert.equal(session.isAnswerVisible(choiceQuestion), true)
+  assert.equal(session.isAnswerVisible(unansweredQuestion), true)
+  const snapshot = session.captureSession()
+
+  session.toggleStudyMode()
+  assert.equal(session.isAnswerVisible(choiceQuestion), false)
+  assert.equal(session.isAnswerVisible(writtenQuestion), true)
+  assert.equal(session.isAnswerVisible(unansweredQuestion), false)
+
+  session.restoreSession(snapshot, activeBank.value)
+  assert.equal(session.isStudyMode.value, true)
+  assert.equal(session.isAnswerVisible(unansweredQuestion), true)
+})
+
 test('does not add blank inputs beyond the question blank count', () => {
   const item = { ...question('two-blanks', '填空题', 'FILL_IN_THE_BLANK'), blankCount: 2 }
   const activeBank = ref(bank('填空题库', item))

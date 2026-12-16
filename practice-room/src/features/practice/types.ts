@@ -16,6 +16,7 @@ export type PracticeSessionSnapshot = {
   practiceResponses: Map<string, PracticeResponse>
   submittedQuestions: Set<string>
   visibleAnswers: Set<string>
+  isStudyMode: boolean
   position: number
   restoreOrder: PracticeQuestion[] | null
   previewMode: 'single' | 'all'

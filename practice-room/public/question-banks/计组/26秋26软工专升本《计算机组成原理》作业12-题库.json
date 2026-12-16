@@ -1,0 +1,1037 @@
+{
+  "title": "26秋26软工专升本《计算机组成原理》作业12",
+  "problemSetName": "26秋26软工专升本《计算机组成原理》作业12",
+  "problemSetId": "2128504601011736576",
+  "examId": "2130479838191108096",
+  "source": "https://pintia.cn/problem-sets/2128504601011736576",
+  "extraction": "api",
+  "exportedAt": "2026-12-16T04:26:58.139Z",
+  "summaries": {
+    "MULTIPLE_CHOICE": {
+      "total": 20,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2128506069833637889",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当采用（__）对设备进行编址情况下，不需要专门的I/O指令。 @[](2) A. 单独编址法 B. 两者都是 C. 统一编址法 D. 两者都不是",
+      "content": "当采用（__）对设备进行编址情况下，不需要专门的I/O指令。   @[](2)\n\nA. 单独编址法\nB. 两者都是\nC. 统一编址法\nD. 两者都不是",
+      "title": "当采用（__）对设备进行编址情况下，不需要专门的I/O指令。   ",
+      "options": [
+        "单独编址法",
+        "两者都是",
+        "统一编址法",
+        "两者都不是"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069833637889",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "单独编址法",
+              "两者都是",
+              "统一编址法",
+              "两者都不是"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当采用（__）对设备进行编址情况下，不需要专门的I/O指令。   ",
+        "content": "当采用（__）对设备进行编址情况下，不需要专门的I/O指令。   @[](2)\n\nA. 单独编址法\nB. 两者都是\nC. 统一编址法\nD. 两者都不是\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "文世挺",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1264452301357400064",
+        "description": "当采用（__）对设备进行编址情况下，不需要专门的I/O指令。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "9",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069833637893",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "内部总线是用来连接（ ）。",
+      "content": "内部总线是用来连接（  ）。",
+      "title": "内部总线是用来连接（  ）。",
+      "options": [
+        "CPU内部各部件",
+        "CPU与I/O系统之间的连线",
+        "主板和键盘",
+        "CPU与存储器"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069833637893",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CPU内部各部件",
+              "CPU与I/O系统之间的连线",
+              "主板和键盘",
+              "CPU与存储器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "内部总线是用来连接（  ）。",
+        "content": "内部总线是用来连接（  ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1530368535539716100",
+        "description": "内部总线是用来连接（  ）。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069833637894",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于链式查询的优点,下列说法错误的是（ ）。",
+      "content": "关于链式查询的优点,下列说法错误的是（ ）。",
+      "title": "关于链式查询的优点,下列说法错误的是（ ）。",
+      "options": [
+        "不存在饥饿现象",
+        "结构简单",
+        "控制线少",
+        "容易扩充"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069833637894",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "不存在饥饿现象",
+              "结构简单",
+              "控制线少",
+              "容易扩充"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于链式查询的优点,下列说法错误的是（ ）。",
+        "content": "关于链式查询的优点,下列说法错误的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1530368535539716104",
+        "description": "关于链式查询的优点,下列说法错误的是（ ）。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069837832192",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "中断技术的关键是设备主动向（ ）报告中断请求。",
+      "content": "中断技术的关键是设备主动向（ ）报告中断请求。",
+      "title": "中断技术的关键是设备主动向（ ）报告中断请求。",
+      "options": [
+        "Cache",
+        "CPU",
+        "存储器",
+        "ALU"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069837832192",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Cache",
+              "CPU",
+              "存储器",
+              "ALU"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "中断技术的关键是设备主动向（ ）报告中断请求。",
+        "content": "中断技术的关键是设备主动向（ ）报告中断请求。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1530371826315137024",
+        "description": "中断技术的关键是设备主动向（ ）报告中断请求。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069837832193",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "数据传输控制方式不包括下列的（ ）。",
+      "content": "数据传输控制方式不包括下列的（ ）。",
+      "title": "数据传输控制方式不包括下列的（ ）。 ",
+      "options": [
+        "程序中断控制方式",
+        "间接存储器访问方式",
+        "程序控制方式",
+        "通道方式"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069837832193",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序中断控制方式",
+              "间接存储器访问方式",
+              "程序控制方式",
+              "通道方式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "数据传输控制方式不包括下列的（ ）。 ",
+        "content": "数据传输控制方式不包括下列的（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1530371826319331328",
+        "description": "数据传输控制方式不包括下列的（ ）。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069837832194",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下中断服务程序的流程正确的是（）。",
+      "content": "以下中断服务程序的流程正确的是（）。",
+      "title": "以下中断服务程序的流程正确的是（）。",
+      "options": [
+        "保护现场，中断服务，恢复现场，中断返回",
+        "保护现场，中断服务，中断返回，恢复现场",
+        "中断服务，保护现场，恢复现场，中断返回",
+        "中断服务，保护现场，中断返回，恢复现场"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069837832194",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "保护现场，中断服务，恢复现场，中断返回",
+              "保护现场，中断服务，中断返回，恢复现场",
+              "中断服务，保护现场，恢复现场，中断返回",
+              "中断服务，保护现场，中断返回，恢复现场"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下中断服务程序的流程正确的是（）。",
+        "content": "以下中断服务程序的流程正确的是（）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1530371826323525632",
+        "description": "以下中断服务程序的流程正确的是（）。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069837832195",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列选项中，属于输入设备的是（ ）。",
+      "content": "下列选项中，属于输入设备的是（ ）。",
+      "title": "下列选项中，属于输入设备的是( )。  ",
+      "options": [
+        "鼠标",
+        "显示屏",
+        "扬声器",
+        "打印机"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069837832195",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "鼠标",
+              "显示屏",
+              "扬声器",
+              "打印机"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列选项中，属于输入设备的是( )。  ",
+        "content": "下列选项中，属于输入设备的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1530371826323525633",
+        "description": "下列选项中，属于输入设备的是（ ）。",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069837832196",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "适合于高速设备的信息交换方式是（ ）。",
+      "content": "适合于高速设备的信息交换方式是（ ）。",
+      "title": "适合于高速设备的信息交换方式是（ ）。 ",
+      "options": [
+        "程序中断方式",
+        "无条件传送方式",
+        "程序查询方式",
+        "DMA方式"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069837832196",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序中断方式",
+              "无条件传送方式",
+              "程序查询方式",
+              "DMA方式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "适合于高速设备的信息交换方式是（ ）。 ",
+        "content": "适合于高速设备的信息交换方式是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1530371826323525635",
+        "description": "适合于高速设备的信息交换方式是（ ）。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069837832197",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "一次总线事务中，主设备只需要给出一个首地址，从设备就能从首地址开始的若干连续单元读出或写入多个数据。这种总线事务方式称为（ ）。",
+      "content": "一次总线事务中，主设备只需要给出一个首地址，从设备就能从首地址开始的若干连续单元读出或写入多个数据。这种总线事务方式称为（ ）。",
+      "title": "一次总线事务中，主设备只需要给出一个首地址，从设备就能从首地址开始的若干连续单元读出或写入多个数据。这种总线事务方式称为（ ）。",
+      "options": [
+        "并行传输",
+        "突发传输",
+        "串行传输",
+        "同步传输"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069837832197",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "并行传输",
+              "突发传输",
+              "串行传输",
+              "同步传输"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一次总线事务中，主设备只需要给出一个首地址，从设备就能从首地址开始的若干连续单元读出或写入多个数据。这种总线事务方式称为（ ）。",
+        "content": "一次总线事务中，主设备只需要给出一个首地址，从设备就能从首地址开始的若干连续单元读出或写入多个数据。这种总线事务方式称为（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘毅文",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1534160202050928640",
+        "description": "一次总线事务中，主设备只需要给出一个首地址，从设备就能从首地址开始的若干连续单元读出或写入多个数据。这种总线事务方式称为（ ）。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "31",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069837832198",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "主机与设备传送数据时，采用______，主机与设备是串行工作的。",
+      "content": "主机与设备传送数据时，采用______，主机与设备是串行工作的。",
+      "title": "主机与设备传送数据时，采用______，主机与设备是串行工作的。",
+      "options": [
+        "程序查询方式",
+        "中断方式",
+        "DMA 方式",
+        "通道"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069837832198",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序查询方式",
+              "中断方式\n",
+              "DMA 方式",
+              "通道\n"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "主机与设备传送数据时，采用______，主机与设备是串行工作的。",
+        "content": "主机与设备传送数据时，采用______，主机与设备是串行工作的。\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "林玉梅",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1587609917811359744",
+        "description": "主机与设备传送数据时，采用______，主机与设备是串行工作的。\n\n",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "969843494927183872",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128506069837832199",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "周期挪用方式常用于____方式的输入/输出中。",
+      "content": "周期挪用方式常用于____方式的输入/输出中。",
+      "title": "周期挪用方式常用于____方式的输入/输出中。",
+      "options": [
+        "DMA",
+        "中断",
+        "程序传送",
+        "通道"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128506069837832199",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "DMA  \n",
+              "中断　\n\n",
+              "程序传送　\n",
+              "通道\n\n\n\n"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "周期挪用方式常用于____方式的输入/输出中。",
+        "content": "周期挪用方式常用于____方式的输入/输出中。\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "林玉梅",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1587973351665070080",
+        "description": "周期挪用方式常用于____方式的输入/输出中。\n\n",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "969843494927183872",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128511356227743744",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列有关 I/O 接口的叙述中，错误的是（ ）。",
+      "content": "下列有关 I/O 接口的叙述中，错误的是（ ）。",
+      "title": "下列有关 I/O 接口的叙述中，错误的是 ____ 。",
+      "options": [
+        "状态端口和控制端口可以合用同一寄存器",
+        "I/O 接口中 CPU 可访问的寄存器，称为 I/O 端口",
+        "采用独立编址方式时，I/O 端口地址和主存地址可能相同",
+        "采用统一编址方式时，CPU 不能用访存指令访问 I/O 端口"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128511356227743744",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "状态端口和控制端口可以合用同一寄存器",
+              "I/O 接口中 CPU 可访问的寄存器，称为 I/O 端口",
+              "采用独立编址方式时，I/O 端口地址和主存地址可能相同",
+              "采用统一编址方式时，CPU 不能用访存指令访问 I/O 端口"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列有关 I/O 接口的叙述中，错误的是 ____ 。",
+        "content": "下列有关 I/O 接口的叙述中，错误的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "2128511312929943552",
+        "description": "下列有关 I/O 接口的叙述中，错误的是（ ）。",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128511356227743745",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列事件中，能引起外部中断的是（ ）。",
+      "content": "下列事件中，能引起外部中断的是（ ）。",
+      "title": "下列事件中，能引起外部中断的是 ____ 。",
+      "options": [
+        "键盘输入",
+        "除数为零",
+        "浮点运算下溢",
+        "访存故障"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128511356227743745",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "键盘输入",
+              "除数为零",
+              "浮点运算下溢",
+              "访存故障"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列事件中，能引起外部中断的是 ____ 。",
+        "content": "下列事件中，能引起外部中断的是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "2128511312938332160",
+        "description": "下列事件中，能引起外部中断的是（ ）。",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128511356227743746",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在采用中断 I/O 方式控制打印输出时，CPU 与打印控制接口的 I/O 端口之间交换的信息不可能是（ ）。",
+      "content": "在采用中断 I/O 方式控制打印输出时，CPU 与打印控制接口的 I/O 端口之间交换的信息不可能是（ ）。",
+      "title": "在采用中断 I/O 方式控制打印输出时，CPU 与打印控制接口的 I/O 端口之间交换的信息不可能是 ____ 。",
+      "options": [
+        "打印字符",
+        "主存地址",
+        "设备状态",
+        "控制命令"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128511356227743746",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "打印字符",
+              "主存地址",
+              "设备状态",
+              "控制命令"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在采用中断 I/O 方式控制打印输出时，CPU 与打印控制接口的 I/O 端口之间交换的信息不可能是 ____ 。",
+        "content": "在采用中断 I/O 方式控制打印输出时，CPU 与打印控制接口的 I/O 端口之间交换的信息不可能是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "2128511312938332161",
+        "description": "在采用中断 I/O 方式控制打印输出时，CPU 与打印控制接口的 I/O 端口之间交换的信息不可能是（ ）。",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128511356227743747",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "中断屏蔽字的作用是（ ）。",
+      "content": "中断屏蔽字的作用是（ ）。",
+      "title": "中断屏蔽字的作用是 ____ 。",
+      "options": [
+        "暂停外设对主存的访问",
+        "改变中断处理的优先级",
+        "暂停对某些中断源的响应",
+        "降低中断源的请求速度"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128511356227743747",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "暂停外设对主存的访问",
+              "改变中断处理的优先级",
+              "暂停对某些中断源的响应",
+              "降低中断源的请求速度"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "中断屏蔽字的作用是 ____ 。",
+        "content": "中断屏蔽字的作用是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "2128511312938332162",
+        "description": "中断屏蔽字的作用是（ ）。",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128511356231938048",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "单级中断系统中，CPU 一旦响应中断，首先应当（ ）。",
+      "content": "单级中断系统中，CPU 一旦响应中断，首先应当（ ）。",
+      "title": "单级中断系统中，CPU 一旦响应中断，首先应当 ____ 。",
+      "options": [
+        "关闭中断允许触发器",
+        "保存通用寄存器",
+        "开中断",
+        "恢复现场"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128511356231938048",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "关闭中断允许触发器",
+              "保存通用寄存器",
+              "开中断",
+              "恢复现场"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "单级中断系统中，CPU 一旦响应中断，首先应当 ____ 。",
+        "content": "单级中断系统中，CPU 一旦响应中断，首先应当（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "2128511312938332163",
+        "description": "单级中断系统中，CPU 一旦响应中断，首先应当（ ）。",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128511356231938049",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "采用周期挪用（周期窃取）方式实现 DMA 时，其特点是（ ）。",
+      "content": "采用周期挪用（周期窃取）方式实现 DMA 时，其特点是（ ）。",
+      "title": "采用周期挪用（周期窃取）方式实现 DMA 时，其特点是 ____ 。",
+      "options": [
+        "CPU 完全停止访存，直到整批数据传送结束",
+        "DMA 控制器占用一个或几个存储器周期，CPU 暂停访存但可继续执行不需要访存的指令",
+        "CPU 与 DMA 按固定时间片轮流使用总线",
+        "DMA 只在 CPU 不访存时才能传送数据"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128511356231938049",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "CPU 完全停止访存，直到整批数据传送结束",
+              "DMA 控制器占用一个或几个存储器周期，CPU 暂停访存但可继续执行不需要访存的指令",
+              "CPU 与 DMA 按固定时间片轮流使用总线",
+              "DMA 只在 CPU 不访存时才能传送数据"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "采用周期挪用（周期窃取）方式实现 DMA 时，其特点是 ____ 。",
+        "content": " 采用周期挪用（周期窃取）方式实现 DMA 时，其特点是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "2128511312938332164",
+        "description": " 采用周期挪用（周期窃取）方式实现 DMA 时，其特点是（ ）。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128511356231938050",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "采用统一编址方式时，进行 I/O 操作通常使用（ ）。",
+      "content": "采用统一编址方式时，进行 I/O 操作通常使用（ ）。",
+      "title": "采用统一编址方式时，进行 I/O 操作通常使用 ____ 。",
+      "options": [
+        "专用 I/O 指令",
+        "访存指令",
+        "中断指令",
+        "DMA 指令"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128511356231938050",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "专用 I/O 指令",
+              "访存指令",
+              "中断指令",
+              "DMA 指令"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "采用统一编址方式时，进行 I/O 操作通常使用 ____ 。",
+        "content": "采用统一编址方式时，进行 I/O 操作通常使用（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "2128511312938332165",
+        "description": "采用统一编址方式时，进行 I/O 操作通常使用（ ）。",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128511356231938051",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在程序查询方式中，CPU 的主要缺点是（ ）。",
+      "content": "在程序查询方式中，CPU 的主要缺点是（ ）。",
+      "title": "在程序查询方式中，CPU 的主要缺点是 ____ 。",
+      "options": [
+        "硬件结构过于复杂",
+        "CPU 需要不断查询设备状态，效率低",
+        "不能用于低速设备",
+        "必须使用 DMA 控制器"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128511356231938051",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "硬件结构过于复杂",
+              "CPU 需要不断查询设备状态，效率低",
+              "不能用于低速设备",
+              "必须使用 DMA 控制器"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在程序查询方式中，CPU 的主要缺点是 ____ 。",
+        "content": "在程序查询方式中，CPU 的主要缺点是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "2128511312938332166",
+        "description": "在程序查询方式中，CPU 的主要缺点是（ ）。",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2128511599744839680",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下哪种方式中，CPU的工作效率最高？",
+      "content": "以下哪种方式中，CPU的工作效率最高？",
+      "title": "以下哪种方式中，CPU的工作效率最高？",
+      "options": [
+        "程序查询方式",
+        "程序中断方式",
+        "DMA方式",
+        "统一编址方式"
+      ],
+      "images": [],
+      "score": 5,
+      "apiData": {
+        "id": "2128511599744839680",
+        "label": "",
+        "score": 5,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序查询方式",
+              "程序中断方式",
+              "DMA方式",
+              "统一编址方式"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下哪种方式中，CPU的工作效率最高？",
+        "content": "以下哪种方式中，CPU的工作效率最高？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zm",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2128504601011736576",
+        "problemId": "1987492896474603520",
+        "description": "以下哪种方式中，CPU的工作效率最高？",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

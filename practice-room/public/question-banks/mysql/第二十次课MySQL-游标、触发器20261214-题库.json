@@ -1,0 +1,937 @@
+{
+  "title": "第二十次课MySQL-游标、触发器20261214",
+  "problemSetName": "第二十次课MySQL-游标、触发器20261214",
+  "problemSetId": "2132315768209461248",
+  "examId": "2132371444676259840",
+  "source": "https://pintia.cn/problem-sets/2132315768209461248",
+  "extraction": "api",
+  "exportedAt": "2026-12-16T04:48:24.829Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 9,
+      "totalScore": 9
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 3,
+      "totalScore": 6
+    },
+    "FILL_IN_THE_BLANK": {
+      "total": 5,
+      "totalScore": 72
+    }
+  },
+  "questions": [
+    {
+      "id": "2132318602392526848",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "使用游标获取数据后，游标的内部指针就会向前移动，指向下一条记录。",
+      "content": "使用游标获取数据后，游标的内部指针就会向前移动，指向下一条记录。",
+      "title": "使用游标获取数据后，游标的内部指针就会向前移动，指向下一条记录。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132318602392526848",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "使用游标获取数据后，游标的内部指针就会向前移动，指向下一条记录。",
+        "content": "使用游标获取数据后，游标的内部指针就会向前移动，指向下一条记录。",
+        "type": "TRUE_OR_FALSE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1441286481180045312",
+        "description": "使用游标获取数据后，游标的内部指针就会向前移动，指向下一条记录。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132318602392526849",
+      "number": 2,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "这是一个判断题的样例。答案为T，分值为5分。",
+      "content": "这是一个判断题的样例。答案为T，分值为5分。",
+      "title": "游标定义后，只能使用一次，如果要重新使用就需要再次定义。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132318602392526849",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "游标定义后，只能使用一次，如果要重新使用就需要再次定义。",
+        "content": "这是一个判断题的样例。答案为T，分值为5分。",
+        "type": "TRUE_OR_FALSE",
+        "author": "数据库 课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1935375689288994816",
+        "description": "游标定义后，只能使用一次，如果要重新使用就需要再次定义。",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1495963379188445184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132318602392526850",
+      "number": 3,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "这是一个判断题的样例。答案为T，分值为5分。",
+      "content": "这是一个判断题的样例。答案为T，分值为5分。",
+      "title": "游标在使用中，一般会放在循环语句中。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132318602392526850",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "游标在使用中，一般会放在循环语句中。",
+        "content": "这是一个判断题的样例。答案为T，分值为5分。",
+        "type": "TRUE_OR_FALSE",
+        "author": "数据库 课程组",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1935375911176065024",
+        "description": "游标在使用中，一般会放在循环语句中。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1495963379188445184",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132318602396721152",
+      "number": 4,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "这是一个判断题的样例。答案为T，分值为5分。",
+      "content": "这是一个判断题的样例。答案为T，分值为5分。",
+      "title": "使用游标时，必须按 “声明游标→打开游标→读取数据→关闭游标” 的顺序操作；若游标使用后未关闭，会导致数据库连接资源泄漏。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132318602396721152",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "使用游标时，必须按 “声明游标→打开游标→读取数据→关闭游标” 的顺序操作；若游标使用后未关闭，会导致数据库连接资源泄漏。",
+        "content": "这是一个判断题的样例。答案为T，分值为5分。",
+        "type": "TRUE_OR_FALSE",
+        "author": "陈娟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1992592603020824576",
+        "description": "使用游标时，必须按 “声明游标→打开游标→使用游标→关闭游标” 的顺序操作；若游标使用后未关闭，会导致数据库连接资源泄漏。",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132318932207407104",
+      "number": 5,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "触发器主要是通过事件进行触发而被执行的，而存储过程可以通过存储过程名字而被直接调用. ~@[](1)",
+      "content": "触发器主要是通过事件进行触发而被执行的，而存储过程可以通过存储过程名字而被直接调用.\n~@[](1)",
+      "title": "触发器主要是通过事件进行触发而被执行的，而存储过程可以通过存储过程名字而被直接调用.",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132318932207407104",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "触发器主要是通过事件进行触发而被执行的，而存储过程可以通过存储过程名字而被直接调用.",
+        "content": "触发器主要是通过事件进行触发而被执行的，而存储过程可以通过存储过程名字而被直接调用.\n~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "康长青",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1335903872017317888",
+        "description": "触发器主要是通过事件进行触发而被执行的，而存储过程可以通过存储过程名字而被直接调用.",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1037012045755973632",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132318932207407105",
+      "number": 6,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "触发器必须手动触发才会执行。",
+      "content": "触发器必须手动触发才会执行。",
+      "title": "触发器必须手动触发才会执行。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132318932207407105",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "触发器必须手动触发才会执行。",
+        "content": "触发器必须手动触发才会执行。",
+        "type": "TRUE_OR_FALSE",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1441385824125571072",
+        "description": "触发器必须手动触发才会执行。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132318932207407106",
+      "number": 7,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "用户可以在基本表中定义基于查询操作的触发器。",
+      "content": "用户可以在基本表中定义基于查询操作的触发器。",
+      "title": "用户可以在基本表中定义基于查询操作的触发器。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132318932207407106",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "用户可以在基本表中定义基于查询操作的触发器。",
+        "content": "用户可以在基本表中定义基于查询操作的触发器。\t",
+        "type": "TRUE_OR_FALSE",
+        "author": "刘益玲",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1623227736322039808",
+        "description": "用户可以在基本表中定义基于查询操作的触发器。\t",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "46",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132318932211601408",
+      "number": 8,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "用户可以在视图中定义触发器（Trigger）。",
+      "content": "用户可以在视图中定义触发器（Trigger）。",
+      "title": "用户可以在视图中定义触发器（Trigger）。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132318932211601408",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "用户可以在视图中定义触发器（Trigger）。",
+        "content": " 用户可以在视图中定义触发器（Trigger）。  \t\t\t\t\t\t\t\t ",
+        "type": "TRUE_OR_FALSE",
+        "author": "刘益玲",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1623227736338817026",
+        "description": " 用户可以在视图中定义触发器（Trigger）。  \t\t\t\t\t\t\t\t ",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "46",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132318932211601409",
+      "number": 9,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "这是一个判断题的样例。答案为T，分值为5分。",
+      "content": "这是一个判断题的样例。答案为T，分值为5分。",
+      "title": "在BEFORE UPDATE触发器中，可通过NEW关键字修改即将更新的数据；INSERT触发器中同时支持NEW和OLD关键字来操",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132318932211601409",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在BEFORE UPDATE触发器中，可通过NEW关键字修改即将更新的数据；INSERT触发器中同时支持NEW和OLD关键字来操",
+        "content": "这是一个判断题的样例。答案为T，分值为5分。",
+        "type": "TRUE_OR_FALSE",
+        "author": "陈娟",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1992577488175452160",
+        "description": "在`BEFORE UPDATE`触发器中，可通过`NEW`关键字修改即将更新的数据；`INSERT`触发器中同时支持`NEW`和`OLD`关键字来操作数据。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132315768452288512",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在SQL中，用于指定异常处理的关键字是（ ）。",
+      "content": "在SQL中，用于指定异常处理的关键字是（ ）。",
+      "title": "在SQL中，用于指定异常处理的关键字是 ____ 。",
+      "options": [
+        "EXCEPTION",
+        "ERROR",
+        "DECLARE HANDLER",
+        "TRY...CATCH"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132315768452288512",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "EXCEPTION",
+              "ERROR",
+              "DECLARE HANDLER",
+              "TRY...CATCH"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在SQL中，用于指定异常处理的关键字是 ____ 。",
+        "content": "在SQL中，用于指定异常处理的关键字是（ ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "重庆财经-cyz",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1932986574367379456",
+        "description": "在SQL中，用于指定异常处理的关键字是（ ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1590982498048397312",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132315768452288513",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "数据库系统中，游标的作用是？",
+      "content": "数据库系统中，游标的作用是？",
+      "title": "数据库系统中，游标的作用是？",
+      "options": [
+        "提高安全性",
+        "逐行处理结果集",
+        "创建临时表",
+        "优化查询"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132315768452288513",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "提高安全性",
+              "逐行处理结果集",
+              "创建临时表",
+              "优化查询"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "数据库系统中，游标的作用是？",
+        "content": "数据库系统中，游标的作用是？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "cyz",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1933152574102257664",
+        "description": "数据库系统中，游标的作用是？",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "1590982498048397312",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132319381959454720",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在数据库中删除触发器使用（ ）。@[](1) A. ROLLBACK B. DROP C. DELALLOCATE D. DELETE",
+      "content": "在数据库中删除触发器使用（     ）。@[](1)  \n\nA. ROLLBACK\nB. DROP\nC. DELALLOCATE\nD. DELETE",
+      "title": "在数据库中删除触发器使用（     ）。  ",
+      "options": [
+        "ROLLBACK",
+        "DROP",
+        "DELALLOCATE",
+        "DELETE"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132319381959454720",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "ROLLBACK",
+              "DROP",
+              "DELALLOCATE",
+              "DELETE"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在数据库中删除触发器使用（     ）。  ",
+        "content": "在数据库中删除触发器使用（     ）。@[](1)  \n\nA. ROLLBACK\nB. DROP\nC. DELALLOCATE\nD. DELETE\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "裴冬梅",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1270163764370653184",
+        "description": "在数据库中删除触发器使用（     ）。",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "10",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132315768452288514",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "创建触发器 TRI_DEL，该触发器实现以下需求：在某租车管理系统中，如果在客户表\\ （USERS）中删除了客户编号（USERID），则自动删除租车记录（BORROWS）表中该顾客的所有租车记录。(所有的字母都大写) CREATE TRIGGER AFTER ON FOR EACH ROW\\ DELETE FROM WHERE USERID =; 填空位置：________、________、________、________",
+      "content": "创建触发器 TRI_DEL，该触发器实现以下需求：在某租车管理系统中，如果在客户表\\\n（USERS）中删除了客户编号（USERID），则自动删除租车记录（BORROWS）表中该顾客的所有租车记录。(所有的字母都大写)\n\nCREATE TRIGGER \n\nAFTER  \n\nON  \n\nFOR EACH ROW\\\nDELETE FROM  \n\nWHERE USERID =;\n\n填空位置：________、________、________、________",
+      "title": "创建触发器",
+      "options": [],
+      "images": [],
+      "score": 15,
+      "apiData": {
+        "id": "2132315768452288514",
+        "label": "",
+        "score": 15,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 10,
+            "blanks": [
+              {
+                "index": 125,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 133,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 139,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 168,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 185,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建触发器",
+        "content": "创建触发器 TRI_DEL，该触发器实现以下需求：在某租车管理系统中，如果在客户表\\\n（USERS）中删除了客户编号（USERID），则自动删除租车记录（BORROWS）表中该顾客的所有租车记录。(所有的字母都大写)\n\nCREATE TRIGGER \n\nAFTER \n\nON  \n\nFOR EACH ROW\\\nDELETE FROM  \n\nWHERE USERID =;",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1734225460553486336",
+        "description": "创建触发器 TRI_DEL，该触发器实现以下需求：在某租车管理系统中，如果在客户表\\\n（USERS）中删除了客户编号（USERID），则自动删除租车记录（BORROWS）表中该顾客的所有租车记录。(所有的字母都大写)\n\nCREATE TRIGGER \n\nAFTER  \n\nON  \n\nFOR EACH ROW\\\nDELETE FROM  \n\nWHERE USERID =;",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132315768452288515",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "创建触发器，当employees表中修改员工编号时，在salary表中同时修改员工编号。（字段名务必和题目中一致，其他关键字要么全部大写要么全部小写） CREATE tri_updateinfo AFTER ON employees FOR EACH ROW salary SET employeeID = WHERE employeeID = ; 填空位置：________、________、________、________",
+      "content": "创建触发器，当employees表中修改员工编号时，在salary表中同时修改员工编号。（字段名务必和题目中一致，其他关键字要么全部大写要么全部小写）\n\nCREATE  tri_updateinfo AFTER  ON employees FOR EACH ROW\n\n salary\n\nSET employeeID = \n\nWHERE employeeID = ;\n\n填空位置：________、________、________、________",
+      "title": "创建触发器",
+      "options": [],
+      "images": [],
+      "score": 15,
+      "apiData": {
+        "id": "2132315768452288515",
+        "label": "",
+        "score": 15,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 29,
+            "blanks": [
+              {
+                "index": 84,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 106,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 134,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 160,
+                "multipleLine": false,
+                "length": 14,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 181,
+                "multipleLine": false,
+                "length": 14,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建触发器",
+        "content": "创建触发器，当employees表中修改员工编号时，在salary表中同时修改员工编号。\n\nCREATE  tri_updateinfo AFRER  ON employees FOR EACH ROW\n\n salary\n\nSET employeeID = \n\nWHERE employeeID = ;",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1734230191774531584",
+        "description": "创建触发器，当employees表中修改员工编号时，在salary表中同时修改员工编号。（字段名务必和题目中一致，其他关键字要么全部大写要么全部小写）\n\nCREATE  tri_updateinfo AFTER  ON employees FOR EACH ROW\n\n salary\n\nSET employeeID = \n\nWHERE employeeID = ;",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132315768452288516",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "创建一个存储过程，该存储过程使用了游标来遍历employees表中的所有数据，并打印出这些员工的详细信息。（全部大写） DELIMITER \\$\\$ CREATE get_employee_details() BEGIN DECLARE done INT DEFAULT FALSE; DECLARE employee_id INT; DECLARE employee_name VARCHAR(255); DECLARE employee_salary FLOAT; DECLARE employee_cursor FOR SELECT id, name, salary FROM employees; DECLARE HANDLER FOR NOT FOUND SET done = ; employee_cursor; read_loop: LOOP employee_cursor INTO employee_id, employee_name, employee_salary; IF done THEN LEAVE read_loop; END IF; SELECT CONCAT('Employee ID: ', employee_id, 'Name: ', employee_name, 'Salary: ', employee_salary); END LOOP; employee_cursor; END\\$\\$ DELIMITER ;<br>",
+      "content": "创建一个存储过程，该存储过程使用了游标来遍历employees表中的所有数据，并打印出这些员工的详细信息。（全部大写）\n\nDELIMITER \\$\\$\n\nCREATE  get_employee_details()\n\nBEGIN\n\nDECLARE done INT DEFAULT FALSE;\n\nDECLARE employee_id INT;\n\nDECLARE employee_name VARCHAR(255);\n\nDECLARE employee_salary FLOAT;\n\nDECLARE employee_cursor FOR SELECT id, name, salary FROM employees;\n\nDECLARE  HANDLER FOR NOT FOUND SET done = ;\n\n employee_cursor;\n\nread_loop: LOOP\n\n employee_cursor INTO employee_id, employee_name, employee_salary;\n\nIF done THEN\n\nLEAVE read_loop;\n\nEND IF;\n\nSELECT CONCAT('Employee ID: ', employee_id, 'Name: ', employee_name, 'Salary: ', employee_salary);\n\nEND LOOP;\n\n employee_cursor;\n\nEND\\$\\$\n\nDELIMITER ;<br>",
+      "title": "创建一个包含游标的存储过程",
+      "options": [],
+      "images": [],
+      "score": 21,
+      "apiData": {
+        "id": "2132315768452288516",
+        "label": "",
+        "score": 21,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 9,
+            "blanks": [
+              {
+                "index": 84,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 268,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 321,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 355,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 358,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 394,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 614,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建一个包含游标的存储过程",
+        "content": "创建一个存储过程，该存储过程使用了游标来遍历employees表中的所有数据，并打印出这些员工的详细信息。（全部大写）\n\nDELIMITER \\$\\$\n\nCREATE  get_employee_details()\n\nBEGIN\n\nDECLARE done INT DEFAULT FALSE;\n\nDECLARE employee_id INT;\n\nDECLARE employee_name VARCHAR(255);\n\nDECLARE employee_salary FLOAT;\n\nDECLARE employee_cursor FOR SELECT id, name, salary FROM employees;\n\nDECLARE  HANDLER FOR NOT FOUND SET done = ;\n\n employee_cursor;\n\nread_loop: LOOP\n\n employee_cursor INTO employee_id, employee_name, employee_salary;\n\nIF done THEN\n\nLEAVE read_loop;\n\nEND IF;\n\nSELECT CONCAT('Employee ID: ', employee_id, 'Name: ', employee_name, 'Salary: ', employee_salary);\n\nEND LOOP;\n\n employee_cursor;\n\nEND\\$\\$\n\nDELIMITER ;<br>",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "1734232264201109504",
+        "description": "创建一个存储过程，该存储过程使用了游标来遍历employees表中的所有数据，并打印出这些员工的详细信息。（全部大写）\n\nDELIMITER \\$\\$\n\nCREATE  get_employee_details()\n\nBEGIN\n\nDECLARE done INT DEFAULT FALSE;\n\nDECLARE employee_id INT;\n\nDECLARE employee_name VARCHAR(255);\n\nDECLARE employee_salary FLOAT;\n\nDECLARE employee_cursor FOR SELECT id, name, salary FROM employees;\n\nDECLARE  HANDLER FOR NOT FOUND SET done = ;\n\n employee_cursor;\n\nread_loop: LOOP\n\n employee_cursor INTO employee_id, employee_name, employee_salary;\n\nIF done THEN\n\nLEAVE read_loop;\n\nEND IF;\n\nSELECT CONCAT('Employee ID: ', employee_id, 'Name: ', employee_name, 'Salary: ', employee_salary);\n\nEND LOOP;\n\n employee_cursor;\n\nEND\\$\\$\n\nDELIMITER ;<br>",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132316265847422976",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "先建表 emp_hi(empno INT PRIMARY KEY, ename VARCHAR(20))。补全存储过程： proc_copy_highsal()，用游标把 emp 中工资 ≥4000 的员工工号和姓名写入 emp_hi；游标取完时用 NOT FOUND 处理程序置结束标志，避免越界报错。 （答题时全部大写，如果答案是两个词则中间只能加一个空格） DELIMITER && CREATE PROCEDURE proc_copy_highsal() BEGIN DECLARE done INT DEFAULT 0; DECLARE v_no INT; DECLARE v_name VARCHAR(20); DECLARE cur SELECT empno,ename FROM emp WHERE sal >= 4000; DECLARE CONTINUE HANDLER FOR SET done = 1; cur; REPEAT cur INTO v_no,v_name; IF done = 0 THEN INSERT INTO emp_hi VALUES(v_no,v_name); END IF; UNTIL done = 1 END REPEAT; cur; END && DELIMITER ;<br>",
+      "content": "先建表 emp_hi(empno INT PRIMARY KEY, ename VARCHAR(20))。补全存储过程： proc_copy_highsal()，用游标把 emp 中工资 ≥4000 的员工工号和姓名写入 emp_hi；游标取完时用 NOT FOUND 处理程序置结束标志，避免越界报错。\n\n（答题时全部大写，如果答案是两个词则中间只能加一个空格）\n\nDELIMITER &&\r\nCREATE PROCEDURE proc_copy_highsal()\r\nBEGIN\r\n  DECLARE done INT DEFAULT 0;\r\n  DECLARE v_no INT;\r\n  DECLARE v_name VARCHAR(20);\r\n  DECLARE cur  SELECT empno,ename FROM emp WHERE sal >= 4000;\r\n  DECLARE CONTINUE HANDLER FOR  SET done = 1;\r\n   cur;\r\n  REPEAT\r\n     cur INTO v_no,v_name;\r\n    IF done = 0 THEN\r\n      INSERT INTO emp_hi VALUES(v_no,v_name);\r\n    END IF;\r\n    UNTIL done = 1\r\n  END REPEAT;\r\n   cur;\r\nEND &&\r\nDELIMITER ;<br>",
+      "title": "游标 + NOT FOUND 处理",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 15,
+      "apiData": {
+        "id": "2132316265847422976",
+        "label": "",
+        "score": 15,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 10,
+            "blanks": [
+              {
+                "index": 341,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 421,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 439,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 460,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 603,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "游标 + NOT FOUND 处理",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "2132102844354793472",
+        "description": " 先建表 emp_hi(empno INT PRIMARY KEY, ename VARCHAR(20))。补全存储过程： proc_copy_highsal()，用游标把 emp 中工资 ≥4000 的员工工号和姓名写入 emp_hi；游标取完时用 NOT FOUND 处理程序置结束标志，避免越界报错。\n\n（答题时全部大写，如果答案是两个词则中间只能加一个空格）\n\nDELIMITER &&\r\nCREATE PROCEDURE proc_copy_highsal()\r\nBEGIN\r\n  DECLARE done INT DEFAULT 0;\r\n  DECLARE v_no INT;\r\n  DECLARE v_name VARCHAR(20);\r\n  DECLARE cur  SELECT empno,ename FROM emp WHERE sal >= 4000;\r\n  DECLARE CONTINUE HANDLER FOR  SET done = 1;\r\n   cur;\r\n  REPEAT\r\n     cur INTO v_no,v_name;\r\n    IF done = 0 THEN\r\n      INSERT INTO emp_hi VALUES(v_no,v_name);\r\n    END IF;\r\n    UNTIL done = 1\r\n  END REPEAT;\r\n   cur;\r\nEND &&\r\nDELIMITER ;<br>",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132316350077435904",
+      "number": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "先建表 emp_log(empno INT, ename VARCHAR(20), sal DECIMAL(7,2))。 补全触发器，每当 emp 插入新员工，自动把新记录的关键字段写入 emp_log。 <br>DELIMITER && CREATE TRIGGER trig_emp_log \\___\\_①\\___\\_ INSERT ON emp FOR EACH ROW BEGIN INSERT INTO emp_log(empno,ename,sal) VALUES(\\___\\_②\\___\\_.empno, \\___\\_②\\___\\_.ename, \\___\\_②\\___\\_.sal); END && DELIMITER ; <br> 在此答题（全部大写）：① ②",
+      "content": "先建表 emp_log(empno INT, ename VARCHAR(20), sal DECIMAL(7,2))。\n\n补全触发器，每当 emp 插入新员工，自动把新记录的关键字段写入 emp_log。\n\n<br>DELIMITER &&\r\nCREATE TRIGGER trig_emp_log\r\n  \\___\\_①\\___\\_ INSERT ON emp FOR EACH ROW\r\nBEGIN\r\n  INSERT INTO emp_log(empno,ename,sal)\r\n  VALUES(\\___\\_②\\___\\_.empno, \\___\\_②\\___\\_.ename, \\___\\_②\\___\\_.sal);\r\nEND &&\r\nDELIMITER ;\n\n<br>\n\n在此答题（全部大写）：①\t②",
+      "title": "INSERT触发器",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 6,
+      "apiData": {
+        "id": "2132316350077435904",
+        "label": "",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3
+            ],
+            "blankLength": 5,
+            "blanks": [
+              {
+                "index": 354,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 356,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "INSERT触发器",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "辛勤芳",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132315768209461248",
+        "problemId": "2132103662927278080",
+        "description": "先建表 emp_log(empno INT, ename VARCHAR(20), sal DECIMAL(7,2))。\n\n补全触发器，每当 emp 插入新员工，自动把新记录的关键字段写入 emp_log。\n\n<br>DELIMITER &&\r\nCREATE TRIGGER trig_emp_log\r\n  \\___\\_①\\___\\_ INSERT ON emp FOR EACH ROW\r\nBEGIN\r\n  INSERT INTO emp_log(empno,ename,sal)\r\n  VALUES(\\___\\_②\\___\\_.empno, \\___\\_②\\___\\_.ename, \\___\\_②\\___\\_.sal);\r\nEND &&\r\nDELIMITER ;\n\n<br>\n\n在此答题（全部大写）：①\t②",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "title": "第十八次课MySQL-存储过程和函数20261207",
+  "problemSetName": "第十八次课MySQL-存储过程和函数20261207",
+  "problemSetId": "2129744706228944896",
+  "examId": "2129777539077619712",
+  "source": "https://pintia.cn/problem-sets/2129744706228944896",
+  "extraction": "api",
+  "exportedAt": "2026-12-16T04:48:27.050Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK": {
+      "total": 5,
+      "totalScore": 54
+    }
+  },
+  "questions": [
+    {
+      "id": "2129744706447048704",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "当自定义函数中的代码超过一行时，可使用和关键字包裹函数体。 填空位置：________、________",
+      "content": "当自定义函数中的代码超过一行时，可使用和关键字包裹函数体。\n\n填空位置：________、________",
+      "title": "当自定义函数中的代码超过一行时，可使用和关键字包裹函数体。",
+      "options": [],
+      "images": [],
+      "score": 6,
+      "apiData": {
+        "id": "2129744706447048704",
+        "label": "1",
+        "score": 6,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3
+            ],
+            "blankLength": 20,
+            "blanks": [
+              {
+                "index": 19,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              },
+              {
+                "index": 20,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当自定义函数中的代码超过一行时，可使用和关键字包裹函数体。",
+        "content": "当自定义函数中的代码超过一行时，可使用和关键字包裹函数体。\n\n\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129744706228944896",
+        "problemId": "1442047432880009216",
+        "description": "当自定义函数中的代码超过一行时，可使用和关键字包裹函数体。\n\n\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129744706447048705",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "删除自定义函数的语法格式如下： DROP [所有者名称.]函数名称[,…n] 填空位置：________",
+      "content": "删除自定义函数的语法格式如下：\n\nDROP  [所有者名称.]函数名称[,…n]\n\n填空位置：________",
+      "title": "删除自定义函数的语法格式如下：",
+      "options": [],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2129744706447048705",
+        "label": "3",
+        "score": 3,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3
+            ],
+            "blankLength": 20,
+            "blanks": [
+              {
+                "index": 22,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 0
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "删除自定义函数的语法格式如下：",
+        "content": "删除自定义函数的语法格式如下：\n\nDROP  [所有者名称.]函数名称[,…n]\n\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "冰冰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129744706228944896",
+        "problemId": "1442056407331364864",
+        "description": "删除自定义函数的语法格式如下：\n\nDROP  [所有者名称.]函数名称[,…n]\n\n",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "8",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129744706447048706",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "题目要求填写SQL语句， 1\\.创建一个从`students`表查询班级为“25计科1”班的学生资料的存储过程proc_1，其中包括学号、姓名、性别、出生年月等。 2\\.调用proc_1存储过程。 `students`表部分效果如下： ![image.png](https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")<br> 注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。 创建存储过程代码如下：<br>**CREATE** **proc_1** select \\* from students where ; ; **调用存储过程代码如下** **proc_1();** 填空位置：________、________",
+      "content": "题目要求填写SQL语句，\n\n1\\.创建一个从`students`表查询班级为“25计科1”班的学生资料的存储过程proc_1，其中包括学号、姓名、性别、出生年月等。\n\n2\\.调用proc_1存储过程。\n\n`students`表部分效果如下：\n\n![image.png](https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")<br>\n\n注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。\n\n创建存储过程代码如下：<br>**CREATE**    **proc_1**\n\n \n\nselect \\* from students where ;\n\n;\n\n**调用存储过程代码如下**\n\n  **proc_1();**\n\n填空位置：________、________",
+      "title": "创建不带参数的存储过程proc_1。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "markdownPath": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "location": "content",
+          "index": 122
+        },
+        {
+          "url": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "markdownPath": "https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png",
+          "location": "description",
+          "index": 122
+        }
+      ],
+      "score": 18,
+      "apiData": {
+        "id": "2129744706447048706",
+        "label": "4",
+        "score": 18,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 67,
+            "blanks": [
+              {
+                "index": 290,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 302,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 305,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 337,
+                "multipleLine": false,
+                "length": 17,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 340,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 359,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建不带参数的存储过程proc_1。",
+        "content": "题目要求填写SQL语句，\n\n1\\.创建一个从`students`表查询班级为“18计科1”班的学生资料的存储过程proc_1，其中包括学号、姓名、性别、出生年月等。\n\n2\\.调用proc_1存储过程。\n\n`students`表部分效果如下：\n\n![image.png](https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")<br>\n\n注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。\n\n创建存储过程代码如下：<br>**CREATE**    **proc_1**\n\n \n\nselect \\* from students where ;\n\n;\n\n**调用存储过程代码如下**\n\n  **proc_1();**",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129744706228944896",
+        "problemId": "1684810675257802752",
+        "description": "题目要求填写SQL语句，\n\n1\\.创建一个从`students`表查询班级为“25计科1”班的学生资料的存储过程proc_1，其中包括学号、姓名、性别、出生年月等。\n\n2\\.调用proc_1存储过程。\n\n`students`表部分效果如下：\n\n![image.png](https://images.ptausercontent.com/7848948f-81d2-45a2-b4dc-a96dfbe00450.png \"image.png\")<br>\n\n注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。\n\n创建存储过程代码如下：<br>**CREATE**    **proc_1**\n\n \n\nselect \\* from students where ;\n\n;\n\n**调用存储过程代码如下**\n\n  **proc_1();**",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129744706447048708",
+      "number": 4,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "根据学号和课程号更新成绩，选课表结构如下： **`sc`**表部分效果如下： ![image.png](https://images.ptausercontent.com/adceb54c-67e1-4194-a86b-784314d2b78c.png \"image.png\") 注意：填写时要么都小写，要么都大写，使用英文符号，单词之前最多加一个空格，不要有多余空格。 <br>SQL代码如下： ```sql CREATE update_score(IN p_sno CHAR(7), IN p_cno CHAR(7), p_score DECIMAL(4,1)) BEGIN SET score = WHERE sno = p_sno AND cno = p_cno; END; ```",
+      "content": "根据学号和课程号更新成绩，选课表结构如下：\n\n**`sc`**表部分效果如下：\n\n![image.png](https://images.ptausercontent.com/adceb54c-67e1-4194-a86b-784314d2b78c.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号，单词之前最多加一个空格，不要有多余空格。\n\n<br>SQL代码如下：\n\n```sql\nCREATE  update_score(IN p_sno CHAR(7), IN p_cno CHAR(7),  p_score DECIMAL(4,1))\nBEGIN\n     SET score =  WHERE sno = p_sno AND cno = p_cno;\nEND;\n```",
+      "title": "根据学号和课程号更新成绩。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        },
+        {
+          "url": "https://images.ptausercontent.com/adceb54c-67e1-4194-a86b-784314d2b78c.png",
+          "markdownPath": "https://images.ptausercontent.com/adceb54c-67e1-4194-a86b-784314d2b78c.png",
+          "location": "description",
+          "index": 41
+        }
+      ],
+      "score": 12,
+      "apiData": {
+        "id": "2129744706447048708",
+        "label": "5",
+        "score": 12,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 29,
+            "blanks": [
+              {
+                "index": 218,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 268,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 301,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 314,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "根据学号和课程号更新成绩。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129744706228944896",
+        "problemId": "1965958035157434368",
+        "description": "根据学号和课程号更新成绩，选课表结构如下：\n\n**`sc`**表部分效果如下：\n\n![image.png](https://images.ptausercontent.com/adceb54c-67e1-4194-a86b-784314d2b78c.png \"image.png\")\n\n注意：填写时要么都小写，要么都大写，使用英文符号，单词之前最多加一个空格，不要有多余空格。\n\n<br>SQL代码如下：\n\n```sql\nCREATE  update_score(IN p_sno CHAR(7), IN p_cno CHAR(7),  p_score DECIMAL(4,1))\nBEGIN\n     SET score =  WHERE sno = p_sno AND cno = p_cno;\nEND;\n```",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129744706447048707",
+      "number": 5,
+      "type": "FILL_IN_THE_BLANK",
+      "prompt": "创建一个函数fn_avg_score，通过avg_score返回某学生的平均分，代码如下： 注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。 ```sql CREATE fn_avg_score(p_sno CHAR(7)) BEGIN DECLARE avg_score DECIMAL(4,1); SELECT INTO avg_score FROM sc WHERE sno = p_sno; avg_score; END; ``` 调用该函数查询学号2401101的平均分，代码如下： ```sql fn_avg_score('2401101'); ``` <br> <br>",
+      "content": "创建一个函数fn_avg_score，通过avg_score返回某学生的平均分，代码如下：\n\n注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。\n\n```sql\nCREATE  fn_avg_score(p_sno CHAR(7)) \n\nBEGIN\n    DECLARE avg_score DECIMAL(4,1);\n\n    SELECT  INTO avg_score FROM sc WHERE sno = p_sno;\n\n     avg_score; \nEND;\n\n```\n\n调用该函数查询学号2401101的平均分，代码如下：\n\n```sql\n fn_avg_score('2401101');\n```\n\n<br>\n\n<br>",
+      "title": "创建一个函数fn_avg_score，通过avg_score返回某学生的平均分。",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 82
+        }
+      ],
+      "score": 15,
+      "apiData": {
+        "id": "2129744706447048707",
+        "label": "6",
+        "score": 15,
+        "problemConfig": {
+          "fillInTheBlankProblemConfig": {
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "blankLength": 128,
+            "blanks": [
+              {
+                "index": 96,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 126,
+                "multipleLine": false,
+                "length": 21,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 181,
+                "multipleLine": false,
+                "length": 11,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 229,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 288,
+                "multipleLine": false,
+                "length": 6,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ]
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "创建一个函数fn_avg_score，通过avg_score返回某学生的平均分。",
+        "content": "这是一道填空题模板，选中后，点击上方编辑器中 [添加填空] 按钮即可添加填空，被选中的文字将会被设为填空的默认答案，可在下方设置填空的答案及分数。\n\n添加填空按钮：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n",
+        "type": "FILL_IN_THE_BLANK",
+        "author": "邵煜",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129744706228944896",
+        "problemId": "1965950636111572992",
+        "description": "创建一个函数fn_avg_score，通过avg_score返回某学生的平均分，代码如下：\n\n注意：填写时要么都小写，要么都大写，使用英文符号，不要有多余空格。\n\n```sql\nCREATE  fn_avg_score(p_sno CHAR(7)) \n\nBEGIN\n    DECLARE avg_score DECIMAL(4,1);\n\n    SELECT  INTO avg_score FROM sc WHERE sno = p_sno;\n\n     avg_score; \nEND;\n\n```\n\n调用该函数查询学号2401101的平均分，代码如下：\n\n```sql\n fn_avg_score('2401101');\n```\n\n<br>\n\n<br>",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "146",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

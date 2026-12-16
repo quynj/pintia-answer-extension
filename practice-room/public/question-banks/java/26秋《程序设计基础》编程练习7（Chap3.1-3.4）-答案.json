@@ -1,0 +1,102 @@
+{
+  "problemSetId": "2129887988817522688",
+  "answers": [
+    {
+      "problemId": "2129888504632360960",
+      "questionNumber": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "side",
+        "Square",
+        "this.side",
+        "return side;",
+        "void",
+        "this.side",
+        "return side * side;",
+        "String",
+        "return \"Square: side=\"+side+\" area=\"+getArea();",
+        "new Square(x)"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2129888504636555264",
+      "questionNumber": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "this.r = r < 0 ? 0 : r;",
+        "return 2 * Math.PI * r;",
+        "return Math.PI * r * r;",
+        "Circle c = new Circle(r);System.out.printf(\"%.2f %.2f\",c.length(),c.area());"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2129888504636555265",
+      "questionNumber": 3,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "this.a = a<0?0:a;\nthis.b = b<0?0:b;",
+        "this.a = a<0?0:a;",
+        "this.b = b<0?0:b;",
+        "return (a<=0||b<=0) ?0:2*(a+b);",
+        "return (a<=0||b<=0) ?0:a*b;",
+        "new Rectangle(a,b);",
+        "new Rectangle();"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2129888504636555266",
+      "questionNumber": 4,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "private String name",
+        "return name",
+        "\"吃饭\"",
+        "new Person",
+        "p.eat()"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2129888504636555267",
+      "questionNumber": 5,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "answer": [
+        "import java.util.Scanner;",
+        "Box",
+        "full",
+        "int width,int height,int lenght",
+        "boolean",
+        "return width*height*lenght;",
+        "toString()",
+        "static",
+        "new Box(w,h,l);",
+        "true"
+      ],
+      "problemStatus": "PROBLEM_SUBMITTED"
+    },
+    {
+      "problemId": "2129889433092542466",
+      "questionNumber": 3,
+      "type": "CODE_COMPLETION",
+      "answer": "class Fruit{\n    public String name;\n    public int count;\n\n    public void showInfo(){\n        System.out.println(name+\"的数量是\"+count);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2129889825767485440",
+      "questionNumber": 1,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\nclass Circle{\n    private double r;\n    public void setR(double r){\n        this.r = r;\n    }\n    public double getR(){\n        return this.r;\n    }\n    \n    public void printArea(){\n        System.out.printf(\"%.2f%n\",Math.PI*(r*r));\n    }\n}\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        Circle c1 = new Circle();\n        c1.setR(sc.nextDouble());\n        c1.printArea();\n\n        Circle c2 = new Circle();\n        c2.setR(sc.nextDouble());\n        c2.printArea();\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2129889825767485441",
+      "questionNumber": 2,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\nclass Student{\n    private String name;\n    private String sex;\n    private String studentID;\n    private int age;\n    private String major;\n\n    public Student(){}\n    public Student(String name,String sex,String studentID,int age,String major){\n        this.name = name;\n        this.sex = sex;\n        this.studentID = studentID;\n        this.age = age;\n        this.major = major;\n    }\n\n    public void setName(String n){\n        name = n;\n    }\n    public String getName(){\n        return name;\n    }\n    public void setSex(String s){\n        sex = s;\n    }\n    public String getSex(){\n        return sex;\n    }\n    public void setStudentID(String sId){\n        studentID = sId;\n    }\n    public String getStudentID(){\n        return studentID;\n    }\n    public void setAge(int a){\n        age = a;\n    }\n    public int getAge(){\n        return age;\n    }\n    public void setMajor(String m){\n        major = m;\n    }\n    public String getMajor(){\n        return major;\n    }\n    public String toString(){\n        return String.format(\"姓名：%s，性别：%s，学号：%s,年龄：%d,专业：%s\",\n                             name,sex,studentID,age,major);\n    }\n    public void printInfo(){\n        System.out.println(toString());\n    }\n}\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        Student s = new Student();\n        s.setName(sc.next());\n        s.setSex(sc.next());\n        s.setAge(sc.nextInt());\n        s.setMajor(sc.next());\n        s.setStudentID(sc.next());\n        s.printInfo();\n\n        sc.close();\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

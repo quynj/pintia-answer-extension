@@ -6,7 +6,7 @@
       "questionNumber": 1,
       "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
       "answer": [
-        "ellipes",
+        "ellipse",
         "at",
         "auto",
         "no-repeat",
@@ -19,7 +19,7 @@
         "img",
         "img"
       ],
-      "problemStatus": "PROBLEM_WRONG_ANSWER"
+      "problemStatus": "PROBLEM_ACCEPTED"
     }
   ]
 }

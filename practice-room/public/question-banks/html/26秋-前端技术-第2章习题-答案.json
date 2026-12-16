@@ -297,10 +297,10 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
+        "A",
         "B",
-        "D",
         "C",
-        "A"
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -375,8 +375,8 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
         "B",
+        "C",
         "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
@@ -408,8 +408,8 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
-        "A"
+        "A",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -418,8 +418,8 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "C",
-        "B"
+        "B",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -429,8 +429,8 @@
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
         "A",
-        "C",
-        "B"
+        "B",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -451,8 +451,8 @@
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
         "A",
-        "C",
-        "B"
+        "B",
+        "C"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -462,8 +462,8 @@
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
         "A",
-        "C",
         "B",
+        "C",
         "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
@@ -484,9 +484,9 @@
       "questionNumber": 1,
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
-        "D",
+        "A",
         "C",
-        "A"
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     },
@@ -496,8 +496,8 @@
       "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
       "answer": [
         "A",
-        "D",
-        "C"
+        "C",
+        "D"
       ],
       "problemStatus": "PROBLEM_ACCEPTED"
     }

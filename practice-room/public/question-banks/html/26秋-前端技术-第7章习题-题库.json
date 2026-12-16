@@ -1,0 +1,2362 @@
+{
+  "title": "26秋-前端技术-第7章习题",
+  "problemSetName": "26秋-前端技术-第7章习题",
+  "problemSetId": "2129415739136200704",
+  "examId": "2130891688901865472",
+  "source": "https://pintia.cn/problem-sets/2129415739136200704",
+  "extraction": "api",
+  "exportedAt": "2026-12-16T15:25:00.915Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 16,
+      "totalScore": 32
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 23,
+      "totalScore": 46
+    },
+    "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER": {
+      "total": 11,
+      "totalScore": 22
+    }
+  },
+  "questions": [
+    {
+      "id": "2129415739165560841",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "translate() 方法中参数值的单位可以省略。【考核知识点：7-3.1 平移】",
+      "content": "translate() 方法中参数值的单位可以省略。【考核知识点：7-3.1 平移】",
+      "title": "项目7【考核知识点：7-3.1 平移】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560841",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.1 平移】",
+        "content": "translate() 方法中参数值的单位可以省略。【考核知识点：7-3.1 平移】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668697878530",
+        "description": "translate() 方法中参数值的单位可以省略。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560833",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< video> 标签在不同浏览器中显示的播放界面完全相同。【考核知识点：7-1.1 概述】",
+      "content": "< video> 标签在不同浏览器中显示的播放界面完全相同。【考核知识点：7-1.1 概述】",
+      "title": "项目7【考核知识点：7-1.1 概述】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560833",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.1 概述】",
+        "content": "< video> 标签在不同浏览器中显示的播放界面完全相同。【考核知识点：7-1.1 概述】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668689489920",
+        "description": "< video> 标签在不同浏览器中显示的播放界面完全相同。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560842",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "一个元素设置多种变形效果时，可以用空格把多个变形属性值隔开。【考核知识点：7-3.1 多种变形】",
+      "content": "一个元素设置多种变形效果时，可以用空格把多个变形属性值隔开。【考核知识点：7-3.1 多种变形】",
+      "title": "项目7【考核知识点：7-3.1 多种变形】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560842",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.1 多种变形】",
+        "content": "一个元素设置多种变形效果时，可以用空格把多个变形属性值隔开。【考核知识点：7-3.1 多种变形】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668697878531",
+        "description": "一个元素设置多种变形效果时，可以用空格把多个变形属性值隔开。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560839",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "transition-duration 不设置时，过渡效果会以 2 秒完成。【考核知识点：7-2.2 transition-duration】",
+      "content": "transition-duration 不设置时，过渡效果会以 2 秒完成。【考核知识点：7-2.2 transition-duration】",
+      "title": "项目7【考核知识点：7-2.2 transition-duration】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560839",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.2 transition-duration】",
+        "content": "transition-duration 不设置时，过渡效果会以 2 秒完成。【考核知识点：7-2.2 transition-duration】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668697878528",
+        "description": "transition-duration 不设置时，过渡效果会以 2 秒完成。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560832",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "HTML5 出现之前，视频音频通常通过第三方插件（如 Flash）嵌入网页。【考核知识点：7-1.1 概述】",
+      "content": "HTML5 出现之前，视频音频通常通过第三方插件（如 Flash）嵌入网页。【考核知识点：7-1.1 概述】",
+      "title": "项目7【考核知识点：7-1.1 概述】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560832",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.1 概述】",
+        "content": "HTML5 出现之前，视频音频通常通过第三方插件（如 Flash）嵌入网页。【考核知识点：7-1.1 概述】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668685295616",
+        "description": "HTML5 出现之前，视频音频通常通过第三方插件（如 Flash）嵌入网页。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560847",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "animation-direction 属性值为 alternate 时，动画只正向播放不逆向。【考核知识点：7-4.7 animation-direction】",
+      "content": "animation-direction 属性值为 alternate 时，动画只正向播放不逆向。【考核知识点：7-4.7 animation-direction】",
+      "title": "项目7【考核知识点：7-4.7 animation-direction】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560847",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-4.7 animation-direction】",
+        "content": "animation-direction 属性值为 alternate 时，动画只正向播放不逆向。【考核知识点：7-4.7 animation-direction】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668697878536",
+        "description": "animation-direction 属性值为 alternate 时，动画只正向播放不逆向。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560846",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "animation-iteration-count 属性值为 infinite 时表示动画循环播放。【考核知识点：7-4.6 iteration-count】",
+      "content": "animation-iteration-count 属性值为 infinite 时表示动画循环播放。【考核知识点：7-4.6 iteration-count】",
+      "title": "项目7【考核知识点：7-4.6 iteration-count】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560846",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-4.6 iteration-count】",
+        "content": "animation-iteration-count 属性值为 infinite 时表示动画循环播放。【考核知识点：7-4.6 iteration-count】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668697878535",
+        "description": "animation-iteration-count 属性值为 infinite 时表示动画循环播放。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560840",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "使用 transition 代替多个过渡属性时，多个属性用英文逗号分隔。【考核知识点：7-2.5 transition属性】",
+      "content": "使用 transition 代替多个过渡属性时，多个属性用英文逗号分隔。【考核知识点：7-2.5 transition属性】",
+      "title": "项目7【考核知识点：7-2.5 transition属性】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560840",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.5 transition属性】",
+        "content": "使用 transition 代替多个过渡属性时，多个属性用英文逗号分隔。【考核知识点：7-2.5 transition属性】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668697878529",
+        "description": "使用 transition 代替多个过渡属性时，多个属性用英文逗号分隔。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560834",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< audio> 标签和 < video> 标签一样都有 poster 属性。【考核知识点：7-1.3 嵌入音频】",
+      "content": "< audio> 标签和 < video> 标签一样都有 poster 属性。【考核知识点：7-1.3 嵌入音频】",
+      "title": "项目7【考核知识点：7-1.3 嵌入音频】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560834",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.3 嵌入音频】",
+        "content": "< audio> 标签和 < video> 标签一样都有 poster 属性。【考核知识点：7-1.3 嵌入音频】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668693684224",
+        "description": "< audio> 标签和 < video> 标签一样都有 poster 属性。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560838",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "并不是所有 CSS 属性都能应用过渡效果，只有值能转换为数字的属性才支持。【考核知识点：7-2.1 transition-property】",
+      "content": "并不是所有 CSS 属性都能应用过渡效果，只有值能转换为数字的属性才支持。【考核知识点：7-2.1 transition-property】",
+      "title": "项目7【考核知识点：7-2.1 transition-property】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560838",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.1 transition-property】",
+        "content": "并不是所有 CSS 属性都能应用过渡效果，只有值能转换为数字的属性才支持。【考核知识点：7-2.1 transition-property】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668693684228",
+        "description": "并不是所有 CSS 属性都能应用过渡效果，只有值能转换为数字的属性才支持。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560843",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "变形顺序不会影响最终的变形效果。【考核知识点：7-3.1 多种变形】",
+      "content": "变形顺序不会影响最终的变形效果。【考核知识点：7-3.1 多种变形】",
+      "title": "项目7【考核知识点：7-3.1 多种变形】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560843",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.1 多种变形】",
+        "content": "变形顺序不会影响最终的变形效果。【考核知识点：7-3.1 多种变形】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668697878532",
+        "description": "变形顺序不会影响最终的变形效果。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560845",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "animation-duration 属性的默认值是 1。【考核知识点：7-4.3 animation-duration】",
+      "content": "animation-duration 属性的默认值是 1。【考核知识点：7-4.3 animation-duration】",
+      "title": "项目7【考核知识点：7-4.3 animation-duration】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560845",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-4.3 animation-duration】",
+        "content": "animation-duration 属性的默认值是 1。【考核知识点：7-4.3 animation-duration】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668697878534",
+        "description": "animation-duration 属性的默认值是 1。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560837",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "为 video 设置 width 和 height 属性会改变视频的原始大小。【考核知识点：7-1.5 控制宽高】",
+      "content": "为 video 设置 width 和 height 属性会改变视频的原始大小。【考核知识点：7-1.5 控制宽高】",
+      "title": "项目7【考核知识点：7-1.5 控制宽高】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560837",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.5 控制宽高】",
+        "content": "为 video 设置 width 和 height 属性会改变视频的原始大小。【考核知识点：7-1.5 控制宽高】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668693684227",
+        "description": "为 video 设置 width 和 height 属性会改变视频的原始大小。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560836",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "< source> 标签可以为视频提供多个备用文件。【考核知识点：7-1.4 浏览器兼容】",
+      "content": "< source> 标签可以为视频提供多个备用文件。【考核知识点：7-1.4 浏览器兼容】",
+      "title": "项目7【考核知识点：7-1.4 浏览器兼容】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560836",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.4 浏览器兼容】",
+        "content": "< source> 标签可以为视频提供多个备用文件。【考核知识点：7-1.4 浏览器兼容】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668693684226",
+        "description": "< source> 标签可以为视频提供多个备用文件。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560844",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "perspective 属性的值越小，透视效果越突出。【考核知识点：7-3.3 perspective】",
+      "content": "perspective 属性的值越小，透视效果越突出。【考核知识点：7-3.3 perspective】",
+      "title": "项目7【考核知识点：7-3.3 perspective】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560844",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.3 perspective】",
+        "content": "perspective 属性的值越小，透视效果越突出。【考核知识点：7-3.3 perspective】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668697878533",
+        "description": "perspective 属性的值越小，透视效果越突出。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560835",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "现代浏览器允许带声音的自动播放，无需静音。【考核知识点：7-1.2 嵌入视频】",
+      "content": "现代浏览器允许带声音的自动播放，无需静音。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560835",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "现代浏览器允许带声音的自动播放，无需静音。【考核知识点：7-1.2 嵌入视频】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129185668693684225",
+        "description": "现代浏览器允许带声音的自动播放，无需静音。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560870",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于改变变形中心点的属性是（ ）。【考核知识点：7-3.2 transform-origin】",
+      "content": "用于改变变形中心点的属性是（   ）。【考核知识点：7-3.2 transform-origin】",
+      "title": "项目7【考核知识点：7-3.2 transform-origin】",
+      "options": [
+        "transform",
+        "transform-origin",
+        "perspective",
+        "transition"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560870",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "transform",
+              "transform-origin",
+              "perspective",
+              "transition"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.2 transform-origin】",
+        "content": "用于改变变形中心点的属性是（   ）。【考核知识点：7-3.2 transform-origin】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098354655233",
+        "description": "用于改变变形中心点的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 23,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560864",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于指定过渡效果延迟开始时间的属性是（ ）。【考核知识点：7-2.4 transition-delay】",
+      "content": "用于指定过渡效果延迟开始时间的属性是（   ）。【考核知识点：7-2.4 transition-delay】",
+      "title": "项目7【考核知识点：7-2.4 transition-delay】",
+      "options": [
+        "transition-property",
+        "transition-duration",
+        "transition-timing-function",
+        "transition-delay"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560864",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "transition-property",
+              "transition-duration",
+              "transition-timing-function",
+              "transition-delay"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.4 transition-delay】",
+        "content": "用于指定过渡效果延迟开始时间的属性是（   ）。【考核知识点：7-2.4 transition-delay】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098350460929",
+        "description": "用于指定过渡效果延迟开始时间的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560853",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于控制是否显示播放控件的属性是（ ）。【考核知识点：7-1.2 嵌入视频】",
+      "content": "用于控制是否显示播放控件的属性是（   ）。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [
+        "src",
+        "controls",
+        "autoplay",
+        "preload"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560853",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "src",
+              "controls",
+              "autoplay",
+              "preload"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "用于控制是否显示播放控件的属性是（   ）。【考核知识点：7-1.2 嵌入视频】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098325295108",
+        "description": "用于控制是否显示播放控件的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560868",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于实现元素倾斜的变形方法是（ ）。【考核知识点：7-3.1 倾斜】",
+      "content": "用于实现元素倾斜的变形方法是（   ）。【考核知识点：7-3.1 倾斜】",
+      "title": "项目7【考核知识点：7-3.1 倾斜】",
+      "options": [
+        "translate()",
+        "scale()",
+        "skew()",
+        "rotate()"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560868",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "translate()",
+              "scale()",
+              "skew()",
+              "rotate()"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.1 倾斜】",
+        "content": "用于实现元素倾斜的变形方法是（   ）。【考核知识点：7-3.1 倾斜】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098350460933",
+        "description": "用于实现元素倾斜的变形方法是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 21,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560866",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于实现元素平移的变形方法是（ ）。【考核知识点：7-3.1 平移】",
+      "content": "用于实现元素平移的变形方法是（   ）。【考核知识点：7-3.1 平移】",
+      "title": "项目7【考核知识点：7-3.1 平移】",
+      "options": [
+        "translate()",
+        "scale()",
+        "skew()",
+        "rotate()"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560866",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "translate()",
+              "scale()",
+              "skew()",
+              "rotate()"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.1 平移】",
+        "content": "用于实现元素平移的变形方法是（   ）。【考核知识点：7-3.1 平移】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098350460931",
+        "description": "用于实现元素平移的变形方法是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560862",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于指定过渡效果速度曲线的属性是（ ）。【考核知识点：7-2.3 transition-timing-function】",
+      "content": "用于指定过渡效果速度曲线的属性是（   ）。【考核知识点：7-2.3 transition-timing-function】",
+      "title": "项目7【考核知识点：7-2.3 transition-timing-function】",
+      "options": [
+        "transition-property",
+        "transition-duration",
+        "transition-timing-function",
+        "transition-delay"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560862",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "transition-property",
+              "transition-duration",
+              "transition-timing-function",
+              "transition-delay"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.3 transition-timing-function】",
+        "content": "用于指定过渡效果速度曲线的属性是（   ）。【考核知识点：7-2.3 transition-timing-function】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098346266629",
+        "description": "用于指定过渡效果速度曲线的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560858",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "< source> 标签中用于指定媒体文件类型和格式的属性是（ ）。【考核知识点：7-1.4 浏览器兼容】",
+      "content": "< source> 标签中用于指定媒体文件类型和格式的属性是（   ）。【考核知识点：7-1.4 浏览器兼容】",
+      "title": "项目7【考核知识点：7-1.4 浏览器兼容】",
+      "options": [
+        "src",
+        "media",
+        "type",
+        "format"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560858",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "src",
+              "media",
+              "type",
+              "format"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.4 浏览器兼容】",
+        "content": "< source> 标签中用于指定媒体文件类型和格式的属性是（   ）。【考核知识点：7-1.4 浏览器兼容】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098346266625",
+        "description": "< source> 标签中用于指定媒体文件类型和格式的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560861",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "transition-duration 属性的默认值是（ ）。【考核知识点：7-2.2 transition-duration】",
+      "content": "transition-duration 属性的默认值是（   ）。【考核知识点：7-2.2 transition-duration】",
+      "title": "项目7【考核知识点：7-2.2 transition-duration】",
+      "options": [
+        "0",
+        "1s",
+        "2s",
+        "none"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560861",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "0",
+              "1s",
+              "2s",
+              "none"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.2 transition-duration】",
+        "content": "transition-duration 属性的默认值是（   ）。【考核知识点：7-2.2 transition-duration】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098346266628",
+        "description": "transition-duration 属性的默认值是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560860",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于指定过渡效果持续时间的属性是（ ）。【考核知识点：7-2.2 transition-duration】",
+      "content": "用于指定过渡效果持续时间的属性是（   ）。【考核知识点：7-2.2 transition-duration】",
+      "title": "项目7【考核知识点：7-2.2 transition-duration】",
+      "options": [
+        "transition-property",
+        "transition-duration",
+        "transition-timing-function",
+        "transition-delay"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560860",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "transition-property",
+              "transition-duration",
+              "transition-timing-function",
+              "transition-delay"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.2 transition-duration】",
+        "content": "用于指定过渡效果持续时间的属性是（   ）。【考核知识点：7-2.2 transition-duration】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098346266627",
+        "description": "用于指定过渡效果持续时间的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560855",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当视频未加载完成时，用来链接一幅封面图显示的属性是（ ）。【考核知识点：7-1.2 嵌入视频】",
+      "content": "当视频未加载完成时，用来链接一幅封面图显示的属性是（   ）。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [
+        "loop",
+        "muted",
+        "autoplay",
+        "poster"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560855",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "loop",
+              "muted",
+              "autoplay",
+              "poster"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "当视频未加载完成时，用来链接一幅封面图显示的属性是（   ）。【考核知识点：7-1.2 嵌入视频】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098329489409",
+        "description": "当视频未加载完成时，用来链接一幅封面图显示的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560852",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于设置视频/音频文件路径的属性是（ ）。【考核知识点：7-1.2 嵌入视频】",
+      "content": "用于设置视频/音频文件路径的属性是（   ）。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [
+        "src",
+        "controls",
+        "loop",
+        "poster"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560852",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "src",
+              "controls",
+              "loop",
+              "poster"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "用于设置视频/音频文件路径的属性是（   ）。【考核知识点：7-1.2 嵌入视频】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098325295107",
+        "description": "用于设置视频/音频文件路径的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560867",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于实现元素缩放的变形方法是（ ）。【考核知识点：7-3.1 缩放】",
+      "content": "用于实现元素缩放的变形方法是（   ）。【考核知识点：7-3.1 缩放】",
+      "title": "项目7【考核知识点：7-3.1 缩放】",
+      "options": [
+        "translate()",
+        "scale()",
+        "skew()",
+        "rotate()"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560867",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "translate()",
+              "scale()",
+              "skew()",
+              "rotate()"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.1 缩放】",
+        "content": "用于实现元素缩放的变形方法是（   ）。【考核知识点：7-3.1 缩放】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098350460932",
+        "description": "用于实现元素缩放的变形方法是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560856",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "要配合 autoplay 实现自动播放，通常还需给视频加（ ）属性实现静音。【考核知识点：7-1.2 嵌入视频】",
+      "content": "要配合 autoplay 实现自动播放，通常还需给视频加（   ）属性实现静音。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [
+        "loop",
+        "muted",
+        "poster",
+        "controls"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560856",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "loop",
+              "muted",
+              "poster",
+              "controls"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "要配合 autoplay 实现自动播放，通常还需给视频加（   ）属性实现静音。【考核知识点：7-1.2 嵌入视频】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098329489410",
+        "description": "要配合 autoplay 实现自动播放，通常还需给视频加（   ）属性实现静音。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560857",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "为视频或音频提供多个备用文件以解决浏览器兼容性，应使用（ ）标签。【考核知识点：7-1.4 浏览器兼容】",
+      "content": "为视频或音频提供多个备用文件以解决浏览器兼容性，应使用（   ）标签。【考核知识点：7-1.4 浏览器兼容】",
+      "title": "项目7【考核知识点：7-1.4 浏览器兼容】",
+      "options": [
+        "< img>",
+        "< embed>",
+        "< track>",
+        "< source>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560857",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< img>",
+              "< embed>",
+              "< track>",
+              "< source>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.4 浏览器兼容】",
+        "content": "为视频或音频提供多个备用文件以解决浏览器兼容性，应使用（   ）标签。【考核知识点：7-1.4 浏览器兼容】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098346266624",
+        "description": "为视频或音频提供多个备用文件以解决浏览器兼容性，应使用（   ）标签。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560848",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在 HTML5 中，用于在页面中嵌入视频的标签是（ ）。【考核知识点：7-1.2 嵌入视频】",
+      "content": "在 HTML5 中，用于在页面中嵌入视频的标签是（   ）。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [
+        "< img>",
+        "< video>",
+        "< audio>",
+        "< source>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560848",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< img>",
+              "< video>",
+              "< audio>",
+              "< source>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "在 HTML5 中，用于在页面中嵌入视频的标签是（   ）。【考核知识点：7-1.2 嵌入视频】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098316906496",
+        "description": "在 HTML5 中，用于在页面中嵌入视频的标签是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560869",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于实现元素旋转的变形方法是（ ）。【考核知识点：7-3.1 旋转】",
+      "content": "用于实现元素旋转的变形方法是（   ）。【考核知识点：7-3.1 旋转】",
+      "title": "项目7【考核知识点：7-3.1 旋转】",
+      "options": [
+        "translate()",
+        "scale()",
+        "skew()",
+        "rotate()"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560869",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "translate()",
+              "scale()",
+              "skew()",
+              "rotate()"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.1 旋转】",
+        "content": "用于实现元素旋转的变形方法是（   ）。【考核知识点：7-3.1 旋转】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098354655232",
+        "description": "用于实现元素旋转的变形方法是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 22,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560851",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "< audio> 标签支持的音频格式不包括（ ）。【考核知识点：7-1.3 嵌入音频】",
+      "content": "< audio> 标签支持的音频格式不包括（   ）。【考核知识点：7-1.3 嵌入音频】",
+      "title": "项目7【考核知识点：7-1.3 嵌入音频】",
+      "options": [
+        "OGG",
+        "MP3",
+        "WAV",
+        "MP4"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560851",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "OGG",
+              "MP3",
+              "WAV",
+              "MP4"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.3 嵌入音频】",
+        "content": "< audio> 标签支持的音频格式不包括（   ）。【考核知识点：7-1.3 嵌入音频】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098325295106",
+        "description": "< audio> 标签支持的音频格式不包括（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560863",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "表示「开始至结束保持相同速度」的速度曲线取值是（ ）。【考核知识点：7-2.3 transition-timing-function】",
+      "content": "表示「开始至结束保持相同速度」的速度曲线取值是（   ）。【考核知识点：7-2.3 transition-timing-function】",
+      "title": "项目7【考核知识点：7-2.3 transition-timing-function】",
+      "options": [
+        "linear",
+        "ease-in",
+        "ease-out",
+        "ease-in-out"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560863",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "linear",
+              "ease-in",
+              "ease-out",
+              "ease-in-out"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.3 transition-timing-function】",
+        "content": "表示「开始至结束保持相同速度」的速度曲线取值是（   ）。【考核知识点：7-2.3 transition-timing-function】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098350460928",
+        "description": "表示「开始至结束保持相同速度」的速度曲线取值是（   ）。【考核知识点：7-2.3 transition-timing-function】",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560849",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在 HTML5 中，用于在页面中嵌入音频的标签是（ ）。【考核知识点：7-1.3 嵌入音频】",
+      "content": "在 HTML5 中，用于在页面中嵌入音频的标签是（   ）。【考核知识点：7-1.3 嵌入音频】",
+      "title": "项目7【考核知识点：7-1.3 嵌入音频】",
+      "options": [
+        "< img>",
+        "< video>",
+        "< audio>",
+        "< source>"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560849",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< img>",
+              "< video>",
+              "< audio>",
+              "< source>"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.3 嵌入音频】",
+        "content": "在 HTML5 中，用于在页面中嵌入音频的标签是（   ）。【考核知识点：7-1.3 嵌入音频】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098325295104",
+        "description": "在 HTML5 中，用于在页面中嵌入音频的标签是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560850",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "< video> 标签支持的视频格式不包括（ ）。【考核知识点：7-1.2 嵌入视频】",
+      "content": "< video> 标签支持的视频格式不包括（   ）。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [
+        "OGG",
+        "WebM",
+        "MP4",
+        "WAV"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560850",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "OGG",
+              "WebM",
+              "MP4",
+              "WAV"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "< video> 标签支持的视频格式不包括（   ）。【考核知识点：7-1.2 嵌入视频】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098325295105",
+        "description": "< video> 标签支持的视频格式不包括（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560854",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于让视频循环播放的属性是（ ）。【考核知识点：7-1.2 嵌入视频】",
+      "content": "用于让视频循环播放的属性是（   ）。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [
+        "muted",
+        "poster",
+        "loop",
+        "preload"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560854",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "muted",
+              "poster",
+              "loop",
+              "preload"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "用于让视频循环播放的属性是（   ）。【考核知识点：7-1.2 嵌入视频】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098329489408",
+        "description": "用于让视频循环播放的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560865",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "同时设置多个过渡属性的复合属性是（ ）。【考核知识点：7-2.5 transition属性】",
+      "content": "同时设置多个过渡属性的复合属性是（   ）。【考核知识点：7-2.5 transition属性】",
+      "title": "项目7【考核知识点：7-2.5 transition属性】",
+      "options": [
+        "transform",
+        "transition",
+        "animation",
+        "perspective"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560865",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "transform",
+              "transition",
+              "animation",
+              "perspective"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.5 transition属性】",
+        "content": "同时设置多个过渡属性的复合属性是（   ）。【考核知识点：7-2.5 transition属性】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098350460930",
+        "description": "同时设置多个过渡属性的复合属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560859",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "用于指定应用过渡效果的 CSS 属性名称的属性是（ ）。【考核知识点：7-2.1 transition-property】",
+      "content": "用于指定应用过渡效果的 CSS 属性名称的属性是（   ）。【考核知识点：7-2.1 transition-property】",
+      "title": "项目7【考核知识点：7-2.1 transition-property】",
+      "options": [
+        "transition-property",
+        "transition-duration",
+        "transition-timing-function",
+        "transition-delay"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560859",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "transition-property",
+              "transition-duration",
+              "transition-timing-function",
+              "transition-delay"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.1 transition-property】",
+        "content": "用于指定应用过渡效果的 CSS 属性名称的属性是（   ）。【考核知识点：7-2.1 transition-property】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129184098346266626",
+        "description": "用于指定应用过渡效果的 CSS 属性名称的属性是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560873",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "< video> 标签的常用属性包括（ ）。【考核知识点：7-1.2 嵌入视频】",
+      "content": "< video> 标签的常用属性包括（   ）。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [
+        "autoplay",
+        "loop",
+        "poster",
+        "muted"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560873",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "autoplay",
+              "loop",
+              "poster",
+              "muted"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "< video> 标签的常用属性包括（   ）。【考核知识点：7-1.2 嵌入视频】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669146386433",
+        "description": "< video> 标签的常用属性包括（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560875",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于 < source> 标签，下列说法正确的是（ ）。【考核知识点：7-1.4 浏览器兼容】",
+      "content": "关于 < source> 标签，下列说法正确的是（   ）。【考核知识点：7-1.4 浏览器兼容】",
+      "title": "项目7【考核知识点：7-1.4 浏览器兼容】",
+      "options": [
+        "可为 video 提供备用文件",
+        "只能用于 audio",
+        "用 type 指定媒体格式",
+        "可解决浏览器兼容问题"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560875",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "可为 video 提供备用文件",
+              "只能用于 audio",
+              "用 type 指定媒体格式",
+              "可解决浏览器兼容问题"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.4 浏览器兼容】",
+        "content": "关于 < source> 标签，下列说法正确的是（   ）。【考核知识点：7-1.4 浏览器兼容】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669150580737",
+        "description": "关于 < source> 标签，下列说法正确的是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560871",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "< video> 标签支持的视频格式包括（ ）。【考核知识点：7-1.2 嵌入视频】",
+      "content": "< video> 标签支持的视频格式包括（   ）。【考核知识点：7-1.2 嵌入视频】",
+      "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+      "options": [
+        "OGG",
+        "WebM",
+        "MP4",
+        "WAV"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560871",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "OGG",
+              "WebM",
+              "MP4",
+              "WAV"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.2 嵌入视频】",
+        "content": "< video> 标签支持的视频格式包括（   ）。【考核知识点：7-1.2 嵌入视频】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669137997824",
+        "description": "< video> 标签支持的视频格式包括（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560876",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "transition-property 属性的取值包括（ ）。【考核知识点：7-2.1 transition-property】",
+      "content": "transition-property 属性的取值包括（   ）。【考核知识点：7-2.1 transition-property】",
+      "title": "项目7【考核知识点：7-2.1 transition-property】",
+      "options": [
+        "none",
+        "all",
+        "property",
+        "infinite"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560876",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "none",
+              "all",
+              "property",
+              "infinite"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.1 transition-property】",
+        "content": "transition-property 属性的取值包括（   ）。【考核知识点：7-2.1 transition-property】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669150580738",
+        "description": "transition-property 属性的取值包括（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560882",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "animation 复合属性可以同时设置（ ）。【考核知识点：7-4.8 animation属性】",
+      "content": "animation 复合属性可以同时设置（   ）。【考核知识点：7-4.8 animation属性】",
+      "title": "项目7【考核知识点：7-4.8 animation属性】",
+      "options": [
+        "animation-name",
+        "animation-duration",
+        "animation-delay",
+        "animation-iteration-count"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560882",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "animation-name",
+              "animation-duration",
+              "animation-delay",
+              "animation-iteration-count"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-4.8 animation属性】",
+        "content": "animation 复合属性可以同时设置（   ）。【考核知识点：7-4.8 animation属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669163163648",
+        "description": "animation 复合属性可以同时设置（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560881",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "@keyframes 规则中关键帧选择器的取值可以是（ ）。【考核知识点：7-4.1 @keyframes】",
+      "content": "@keyframes 规则中关键帧选择器的取值可以是（   ）。【考核知识点：7-4.1 @keyframes】",
+      "title": "项目7【考核知识点：7-4.1 ____ keyframes】",
+      "options": [
+        "百分比值",
+        "from",
+        "to",
+        "infinite"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560881",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "百分比值",
+              "from",
+              "to",
+              "infinite"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-4.1 ____ keyframes】",
+        "content": "@keyframes 规则中关键帧选择器的取值可以是（   ）。【考核知识点：7-4.1 @keyframes】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669158969344",
+        "description": "@keyframes 规则中关键帧选择器的取值可以是（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560879",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "CSS3 中 2D 变形包括的效果有（ ）。【考核知识点：7-3.1 2D变形】",
+      "content": "CSS3 中 2D 变形包括的效果有（   ）。【考核知识点：7-3.1 2D变形】",
+      "title": "项目7【考核知识点：7-3.1 2D变形】",
+      "options": [
+        "平移",
+        "缩放",
+        "倾斜",
+        "旋转"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560879",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "平移",
+              "缩放",
+              "倾斜",
+              "旋转"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.1 2D变形】",
+        "content": "CSS3 中 2D 变形包括的效果有（   ）。【考核知识点：7-3.1 2D变形】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669154775042",
+        "description": "CSS3 中 2D 变形包括的效果有（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560872",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "< audio> 标签支持的音频格式包括（ ）。【考核知识点：7-1.3 嵌入音频】",
+      "content": "< audio> 标签支持的音频格式包括（   ）。【考核知识点：7-1.3 嵌入音频】",
+      "title": "项目7【考核知识点：7-1.3 嵌入音频】",
+      "options": [
+        "OGG",
+        "MP3",
+        "WAV",
+        "MP4"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560872",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "OGG",
+              "MP3",
+              "WAV",
+              "MP4"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-1.3 嵌入音频】",
+        "content": "< audio> 标签支持的音频格式包括（   ）。【考核知识点：7-1.3 嵌入音频】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669146386432",
+        "description": "< audio> 标签支持的音频格式包括（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560878",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "transition 复合属性可以同时设置（ ）。【考核知识点：7-2.5 transition属性】",
+      "content": "transition 复合属性可以同时设置（   ）。【考核知识点：7-2.5 transition属性】",
+      "title": "项目7【考核知识点：7-2.5 transition属性】",
+      "options": [
+        "transition-property",
+        "transition-duration",
+        "transition-timing-function",
+        "transition-delay"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560878",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "transition-property",
+              "transition-duration",
+              "transition-timing-function",
+              "transition-delay"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.5 transition属性】",
+        "content": "transition 复合属性可以同时设置（   ）。【考核知识点：7-2.5 transition属性】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669154775041",
+        "description": "transition 复合属性可以同时设置（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560880",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "transform 属性可以实现（ ）。【考核知识点：7-3.1 2D变形】",
+      "content": "transform 属性可以实现（   ）。【考核知识点：7-3.1 2D变形】",
+      "title": "项目7【考核知识点：7-3.1 2D变形】",
+      "options": [
+        "translate()",
+        "scale()",
+        "skew()",
+        "rotate()"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560880",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "translate()",
+              "scale()",
+              "skew()",
+              "rotate()"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-3.1 2D变形】",
+        "content": "transform 属性可以实现（   ）。【考核知识点：7-3.1 2D变形】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669154775043",
+        "description": "transform 属性可以实现（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129415739165560877",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "transition-timing-function 属性的取值包括（ ）。【考核知识点：7-2.3 timing-function】",
+      "content": "transition-timing-function 属性的取值包括（   ）。【考核知识点：7-2.3 timing-function】",
+      "title": "项目7【考核知识点：7-2.3 timing-function】",
+      "options": [
+        "linear",
+        "ease",
+        "ease-in-out",
+        "cubic-bezier()"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129415739165560877",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "linear",
+              "ease",
+              "ease-in-out",
+              "cubic-bezier()"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目7【考核知识点：7-2.3 timing-function】",
+        "content": "transition-timing-function 属性的取值包括（   ）。【考核知识点：7-2.3 timing-function】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129415739136200704",
+        "problemId": "2129186669154775040",
+        "description": "transition-timing-function 属性的取值包括（   ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

@@ -41,19 +41,38 @@ function createMarkdown(): MarkdownRenderer {
     const token = tokens[index]
     const language = token.info.trim().split(/\s+/)[0]?.toLowerCase() ?? ''
     const knownLanguage = language && hljs.getLanguage(language) ? language : ''
-    const highlighted = knownLanguage
-      ? hljs.highlight(token.content, { language: knownLanguage, ignoreIllegals: true })
-      : language
-        ? null
-        : hljs.highlightAuto(token.content)
     const languageLabel = language || 'Code'
-    const code = highlighted?.value ?? escapeHtml(token.content)
+    const code = highlightCode(token.content, language, knownLanguage)
     const languageClass = knownLanguage ? ` language-${escapeHtml(knownLanguage)}` : ''
 
     return `<div class="code-block"><div class="code-block-toolbar"><span class="code-block-language">${escapeHtml(languageLabel)}</span><div class="code-block-tools"><span class="code-block-status" role="status" aria-live="polite"></span><button type="button" class="code-block-button" data-code-action="copy" aria-label="复制代码" title="复制代码"><span aria-hidden="true">⧉</span><span data-code-label>复制</span></button><button type="button" class="code-block-button" data-code-action="format" aria-expanded="false" aria-label="调整代码格式" title="调整代码格式"><span aria-hidden="true">Aa</span><span>格式</span></button><button type="button" class="code-block-button" data-code-action="fullscreen" aria-label="全屏显示代码" title="全屏显示代码"><span aria-hidden="true">⛶</span><span data-code-label>全屏</span></button></div></div>${renderCodeFormatPanel()}<pre><code class="hljs${languageClass}">${code}</code></pre></div>\n`
   }
 
   return instance
+}
+
+export function highlightCode(code: string, language: string, knownLanguage: string): string {
+  const protectedMarkers = new Map<string, string>()
+  let markerId = 0
+  const protectedCode = code.replace(/\uE000(\d+)\uE001/g, (marker) => {
+    let placeholder = ''
+    do {
+      placeholder = `\uE100${[...String(markerId++)].map((digit) => String.fromCharCode(0xE200 + Number(digit))).join('')}\uE101`
+    } while (code.includes(placeholder))
+    protectedMarkers.set(placeholder, marker)
+    return placeholder
+  })
+  const highlighted = knownLanguage
+    ? hljs.highlight(protectedCode, { language: knownLanguage, ignoreIllegals: true })
+    : language
+      ? null
+      : hljs.highlightAuto(protectedCode)
+  let renderedCode = highlighted?.value ?? escapeHtml(protectedCode)
+
+  for (const [placeholder, marker] of protectedMarkers) {
+    renderedCode = renderedCode.replaceAll(placeholder, marker)
+  }
+  return renderedCode
 }
 
 export function normalizeMarkdownSource(source: string): string {

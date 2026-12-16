@@ -166,7 +166,29 @@ function inlineImageSources(text: string, value: unknown): { text: string; hasIm
   }
 }
 
-function inlineBlankPositions(value: unknown, textLength: number): number[] {
+function findUniqueContextPosition(source: string, target: string, index: number, before: boolean): number | null {
+  const maxLength = before ? index : source.length - index
+  for (let length = Math.min(64, maxLength); length > 0; length -= 1) {
+    const context = before ? source.slice(index - length, index) : source.slice(index, index + length)
+    const matchIndex = target.indexOf(context)
+    if (matchIndex === -1 || target.indexOf(context, matchIndex + 1) !== -1) continue
+    return before ? matchIndex + length : matchIndex
+  }
+  return null
+}
+
+function mapTextPosition(source: string, target: string, index: number): number | null {
+  if (source === target) return index
+
+  const before = findUniqueContextPosition(source, target, index, true)
+  const after = findUniqueContextPosition(source, target, index, false)
+  if (before !== null && after !== null && before <= after) return before
+  if (index === 0) return after
+  if (index === source.length) return before
+  return null
+}
+
+function inlineBlankPositions(value: unknown, targetText: string): number[] {
   if (!isRecord(value)) return []
   const apiData = isRecord(value.apiData) ? value.apiData : null
   const problemConfig = isRecord(apiData?.problemConfig)
@@ -180,12 +202,14 @@ function inlineBlankPositions(value: unknown, textLength: number): number[] {
   ].find(isRecord)
   if (!Array.isArray(fillInConfig?.blanks)) return []
 
+  const positionSource = nonEmptyString(apiData?.description) ?? targetText
   return fillInConfig.blanks.flatMap((blank) => {
     if (!isRecord(blank) || typeof blank.index !== 'number'
-      || !Number.isInteger(blank.index) || blank.index < 0 || blank.index > textLength) {
+      || !Number.isInteger(blank.index) || blank.index < 0 || blank.index > positionSource.length) {
       return []
     }
-    return [blank.index]
+    const position = mapTextPosition(positionSource, targetText, blank.index)
+    return position === null ? [] : [position]
   })
 }
 
@@ -194,7 +218,7 @@ function insertInlineBlankMarkers(text: string, positions: number[]): string {
   let cursor = 0
   for (const [index, position] of [...positions].sort((left, right) => left - right).entries()) {
     result += `${text.slice(cursor, position)}\uE000${index}\uE001`
-    cursor = position
+    cursor = position + (/^_{3,}/.exec(text.slice(position))?.[0].length ?? 0)
   }
   return result + text.slice(cursor)
 }
@@ -239,7 +263,7 @@ export function parseQuestionBank(input: unknown): QuestionBank {
     const isFillBlank = value.type === 'FILL_IN_THE_BLANK' || value.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'
     const isProgrammingFillBlank = value.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'
     const blankPositions = isFillBlank
-      ? inlineBlankPositions(value, rawContent.length)
+      ? inlineBlankPositions(value, rawContent)
       : []
     const visibleBlankCount = [...text.matchAll(/[【[]填空\d+[】\]]/gu)].length
     const explicitBlankCount = [...text.matchAll(/@\[\]\((\d+)\)/g)]
@@ -277,6 +301,13 @@ export function parseQuestionBank(input: unknown): QuestionBank {
       .replace(/&nbsp;/giu, ' ')
       .replace(/\u00a0/g, ' ')
       .replace(/\\(_{2,})\\_/g, '$1')
+    if (isProgrammingFillBlank) {
+      let blankIndex = [...text.matchAll(/\uE000\d+\uE001/g)].length
+      text = text.replace(/_{3,}/g, () => `\uE000${blankIndex++}\uE001`)
+      let renderedBlankIndex = 0
+      text = text.replace(/\uE000\d+\uE001/g, () => `\uE000${renderedBlankIndex++}\uE001`)
+      blankCount = Math.max(blankCount, renderedBlankIndex)
+    }
     if (value.type === 'FILL_IN_THE_BLANK' && !text.includes('\uE000')) {
       const underlineCount = [...text.matchAll(/_{3,}/g)].length
       if (underlineCount > 0 && underlineCount === blankCount) {

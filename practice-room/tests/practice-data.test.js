@@ -308,6 +308,49 @@ test('inserts programming blanks from their dedicated config when markers are ab
   assert.equal(bank.questions[0].text, '```java\nint result = \uE0000\uE001;\n```')
 })
 
+test('maps programming blanks from the API description and makes remaining underline placeholders interactive', () => {
+  const content = '```html\n________足球&nbsp;________篮球&nbsp;________游泳\n<textarea ="60"></textarea>\n<td ="2">________</td>\n```'
+  const description = '```html\n<input type="checkbox">足球&nbsp;<input type="checkbox">篮球&nbsp;<input type="checkbox">游泳\n<textarea ="60"></textarea>\n<td ="2"><input type="button"></td>\n```'
+  const bank = parseQuestionBank({
+    questions: [{
+      type: 'FILL_IN_THE_BLANK_FOR_PROGRAMMING',
+      content,
+      apiData: {
+        description,
+        problemConfig: {
+          fillInTheBlankForProgrammingProblemConfig: {
+            blanks: [
+              { index: description.indexOf('="60"') },
+              { index: description.indexOf('="2"') }
+            ]
+          }
+        }
+      }
+    }]
+  })
+
+  assert.equal(bank.questions[0].blankCount, 6)
+  assert.equal(bank.questions[0].text, [
+    '```html',
+    '\uE0000\uE001足球 \uE0001\uE001篮球 \uE0002\uE001游泳',
+    '<textarea \uE0003\uE001="60"></textarea>',
+    '<td \uE0004\uE001="2">\uE0005\uE001</td>',
+    '```'
+  ].join('\n'))
+})
+
+test('indexes programming underline placeholders from zero when no blank config exists', () => {
+  const bank = parseQuestionBank({
+    questions: [{
+      type: 'FILL_IN_THE_BLANK_FOR_PROGRAMMING',
+      content: '```java\nString value = ________;\n```'
+    }]
+  })
+
+  assert.equal(bank.questions[0].blankCount, 1)
+  assert.equal(bank.questions[0].text, '```java\nString value = \uE0000\uE001;\n```')
+})
+
 test('resolves Pintia image placeholders to their HTTPS sources', () => {
   const bank = parseQuestionBank({
     questions: [{

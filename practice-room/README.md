@@ -32,11 +32,17 @@ npm run typecheck
 npm run build
 ```
 
-`npm run build` 将静态页面输出到 `dist/`。从仓库根目录向 `main` 分支推送 `practice-room/` 或 Pages 工作流改动后，GitHub Actions 会运行测试、类型检查和构建，并将 `practice-room/dist/` 发布到本仓库的 GitHub Pages 项目站：
+`npm run build` 将静态页面输出到 `dist/`，生产资源基路径固定为 `/practice/`。向本仓库的 `main` 分支推送 `practice-room/` 或部署工作流改动后，GitHub Actions 会运行测试、类型检查和构建，再只替换 [`quynj/quynj.github.io`](https://github.com/quynj/quynj.github.io) 仓库 `main` 分支中的 `practice/` 目录。在线地址为：
 
-<https://quynj.github.io/pintia-answer-extension/>
+<https://quynj.github.io/practice/>
 
-首次部署前，在仓库 **Settings → Pages → Build and deployment → Source** 中选择 **GitHub Actions**。工作流使用本仓库的 `GITHUB_TOKEN` 和 Pages OIDC 权限，不需要另配跨仓库 PAT。
+首次部署前需要由仓库所有者完成：
+
+1. 创建一个仅能访问 `quynj/quynj.github.io` 的 fine-grained personal access token，并授予 **Contents → Read and write** 权限。
+2. 在本仓库的 **Settings → Secrets and variables → Actions** 中添加名为 `QUYNJ_GITHUB_IO_TOKEN` 的仓库 secret，值为上述 token。
+3. 在 `quynj/quynj.github.io` 的 **Settings → Pages** 中确认发布来源为 `main` 分支根目录。该仓库的主站工作流会保留 `practice/` 子目录，因此无需为刷题室另建 Pages 站点。
+
+本仓库原有的 GitHub Pages 发布已停用；如不希望旧地址继续可访问，在合并改动后到本仓库 **Settings → Pages** 取消发布旧站点。
 
 ## 使用范围
 

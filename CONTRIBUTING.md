@@ -34,6 +34,6 @@
 
 推送工作分支并向上游 `main` 创建 PR。说明改动目的、行为/数据兼容性、实际运行的检查及相关 Issue；界面变化可附截图。根据 CI 与审查意见在同一分支更新。
 
-扩展源码或构建产物变更需递增 `manifest.json` 版本，并在 `CHANGELOG.md` 添加中英文说明。合并后 Release 工作流负责构建和发布。刷题室 Pages 在其相关改动合并后部署。
+扩展源码或构建产物变更需递增 `manifest.json` 版本，并在 `CHANGELOG.md` 添加中英文说明。合并后 Release 工作流负责构建和发布。刷题室在其相关改动合并到 `main` 后构建，并同步到 `quynj.github.io` 仓库的 `practice/` 目录。
 
 coding agent 未获明确授权时不得创建提交或推送。不要绕过失败检查或审查要求。

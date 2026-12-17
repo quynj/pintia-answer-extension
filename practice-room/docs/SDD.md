@@ -61,6 +61,8 @@ Vue 3 + TypeScript + Vite，无服务端、路由或全局状态库；浏览器�
 
 视图发出操作意图，不重复实现 JSON 解析、校验、合并或本地存储。应用不写入 `sessionStorage`、Cookie 或服务端。
 
+生产构建的资源基路径固定为 `/practice/`，题库目录地址基于 Vite 的 `BASE_URL` 生成。源仓库的部署工作流在测试、类型检查和构建通过后，将 `dist/` 同步到 `quynj/quynj.github.io` 仓库 `main` 分支的 `practice/` 目录；同步只替换该子目录，不修改个人主页的根级构建产物或其他子项目。在线入口为 <https://quynj.github.io/practice/>。
+
 ## 数据契约
 
 所有输入顶层必须为 JSON 对象；未知额外字段可忽略。

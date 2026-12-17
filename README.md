@@ -96,7 +96,7 @@ npm run build
 - [Agent 工作约定](AGENTS.md)：代码修改边界与最小验证要求。
 - [更新日志](CHANGELOG.md)：已发布版本的变化。
 
-仓库还提供独立的[在线刷题室](https://quynj.github.io/pintia-answer-extension/)，可导入题库和答案 JSON。扩展的 Markdown 导出也可配合[题库转复习 Markdown skill](.agents/skills/pintia-review-markdown/SKILL.md)整理；安装和输入要求见该 skill。
+仓库还提供独立的[在线刷题室](https://quynj.github.io/practice/)，可导入题库和答案 JSON。扩展的 Markdown 导出也可配合[题库转复习 Markdown skill](.agents/skills/pintia-review-markdown/SKILL.md)整理；安装和输入要求见该 skill。
 
 ## 免责声明与许可证
 

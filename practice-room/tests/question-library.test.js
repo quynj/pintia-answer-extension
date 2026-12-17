@@ -68,7 +68,7 @@ test('loads platform banks and paired answers from a JSON catalog', async () => 
   assert.equal(library.bank.value?.title, '平台题库')
   assert.equal(library.answerMap.value.get('q-1')?.answer, 'A')
   assert.equal(library.isPlatformBankLoading.value, false)
-  assert.equal(notices.at(-1)?.isError, false)
+  assert.equal(notices.length, 0)
 })
 
 test('shows each platform bank as soon as it loads, without waiting for slower banks', async () => {
@@ -179,11 +179,40 @@ test('keeps selection outside the visible group and labels merged banks', async 
 
   library.toggleBanksSelection(keys.slice(2))
   assert.deepEqual(library.mergeSelection.value, keys.slice(0, 2))
+  const mergedKey = library.mergeSelectedBanks()
+
+  assert.equal(mergedKey, 'bank-3')
+  assert.equal(library.bankEntries.value[3].bank.title, '甲 + 乙')
+  assert.equal(library.bankEntries.value[3].bankFileName, '合并自：甲、乙')
+  assert.deepEqual(library.bankEntries.value[3].categories, [
+    { id: 'source.merged', name: '合并题集' }
+  ])
+
+  const legacySnapshot = library.exportRestorableBanks().find((snapshot) => snapshot.isMerged)
+  assert.ok(legacySnapshot)
+  legacySnapshot.categories = [{ id: 'source.merged', name: '合并' }]
+  const restoredLibrary = useQuestionLibrary(() => {})
+  restoredLibrary.restoreRestorableBanks([legacySnapshot])
+  assert.deepEqual(restoredLibrary.bankEntries.value[0].categories, [
+    { id: 'source.merged', name: '合并题集' }
+  ])
+})
+
+test('merges banks and builds the merged title in selection order', async () => {
+  const library = useQuestionLibrary(() => {})
+  await library.importFiles(['甲', '乙'].map((title) => new File([JSON.stringify({
+    title,
+    questions: [{ id: `${title}-q`, type: 'SUBJECTIVE', content: `${title}题` }]
+  })], `${title}.json`, { type: 'application/json' })))
+  const keys = library.bankEntries.value.map((entry) => entry.key)
+
+  library.toggleBanksSelection([keys[1], keys[0]])
   library.mergeSelectedBanks()
 
-  assert.deepEqual(library.bankEntries.value[3].categories, [
-    { id: 'source.merged', name: '合并' }
-  ])
+  const merged = library.bankEntries.value.at(-1)
+  assert.equal(merged.bank.title, '乙 + 甲')
+  assert.deepEqual(merged.bank.questions.map((question) => question.text), ['乙题', '甲题'])
+  assert.equal(merged.bankFileName, '合并自：乙、甲')
 })
 
 test('rejects catalog bank references to undefined categories', async () => {
@@ -204,4 +233,35 @@ test('rejects catalog bank references to undefined categories', async () => {
   assert.equal(library.bankEntries.value.length, 0)
   assert.equal(notices.at(-1)?.isError, true)
   assert.match(notices.at(-1)?.message, /未定义的分类：missing/)
+})
+
+test('exports and restores local banks with stable keys for browser persistence', async () => {
+  const sourceLibrary = useQuestionLibrary(() => {})
+  await sourceLibrary.importFiles([
+    new File([JSON.stringify({
+      title: '可恢复题库',
+      problemSetId: 'restore-set',
+      questions: [{ id: 'restore-q', type: 'SINGLE_CHOICE', content: '题目', options: ['甲', '乙'] }]
+    })], '可恢复题库.json', { type: 'application/json' }),
+    new File([JSON.stringify({
+      problemSetId: 'restore-set',
+      answers: [{ problemId: 'restore-q', questionNumber: 1, type: 'SINGLE_CHOICE', answer: 'A' }]
+    })], '可恢复题库-答案.json', { type: 'application/json' })
+  ])
+
+  const restoredLibrary = useQuestionLibrary(() => {})
+  const restoredCount = restoredLibrary.restoreRestorableBanks(sourceLibrary.exportRestorableBanks())
+  restoredLibrary.selectBank('bank-0')
+
+  assert.equal(restoredCount, 1)
+  assert.equal(restoredLibrary.bank.value?.title, '可恢复题库')
+  assert.equal(restoredLibrary.answerMap.value.get('restore-q')?.answer, 'A')
+
+  const nextKey = await restoredLibrary.importFiles([
+    new File([JSON.stringify({
+      title: '新题库',
+      questions: [{ id: 'new-q', type: 'SUBJECTIVE', content: '新题' }]
+    })], '新题库.json', { type: 'application/json' })
+  ])
+  assert.equal(nextKey, 'bank-1')
 })

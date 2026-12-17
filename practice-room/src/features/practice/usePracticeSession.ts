@@ -6,6 +6,7 @@ import {
   type PracticeQuestion,
   type QuestionBank
 } from '../common/practice-data.ts'
+import type { StoredPracticeSession } from '../common/practice-storage.ts'
 import type { PracticeResponse, PracticeSessionSnapshot, QuestionProgressStatus } from './types.ts'
 
 type SetNotice = (message: string, isError?: boolean) => void
@@ -40,11 +41,11 @@ export function usePracticeSession(
   }
 
   const statusNames: Record<string, string> = {
-    PROBLEM_ACCEPTED: '导入状态：通过',
-    PROBLEM_WRONG_ANSWER: '导入状态：未通过',
-    PROBLEM_PARTIALLY_CORRECT: '导入状态：部分正确',
-    PROBLEM_SUBMITTED: '导入状态：已提交',
-    PROBLEM_NO_ANSWER: '导入状态：未作答'
+    PROBLEM_ACCEPTED: '平台判定：通过',
+    PROBLEM_WRONG_ANSWER: '平台判定：未通过',
+    PROBLEM_PARTIALLY_CORRECT: '平台判定：部分正确',
+    PROBLEM_SUBMITTED: '平台判定：已提交',
+    PROBLEM_NO_ANSWER: '平台判定：未作答'
   }
 
   const immediateAnswerTypes = new Set(['MULTIPLE_CHOICE', 'SINGLE_CHOICE', 'TRUE_OR_FALSE', 'TRUE_FALSE'])
@@ -124,6 +125,12 @@ export function usePracticeSession(
   })
   const hasQuestions = computed(() => activeQuestions.value.length > 0)
   const isShuffled = computed(() => restoreOrder.value !== null)
+  const wrongQuestionCount = computed(() => {
+    if (!bank.value) return 0
+    return bank.value.questions.filter((question) =>
+      selectedTypes.value.includes(question.type) && isWrongQuestion(question)
+    ).length
+  })
   const visiblePosition = computed(() => {
     if (!currentQuestion.value) return '等待导入题库'
     return `${String(position.value + 1).padStart(2, '0')} / ${String(activeQuestions.value.length).padStart(2, '0')}`
@@ -131,6 +138,10 @@ export function usePracticeSession(
 
   function typeLabel(type: string): string {
     return typeNames[type] ?? type
+  }
+
+  function answerStatusLabel(status: string): string {
+    return statusNames[status] ?? `平台判定：${status}`
   }
 
   function toggleQuestionType(type: string): void {
@@ -242,6 +253,45 @@ export function usePracticeSession(
       || question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER'
   }
 
+  function isWrongQuestion(question: PracticeQuestion): boolean {
+    const status = questionProgressStatus(question)
+    return status === 'wrong'
+      || status === 'partial'
+      || questionAnswer(question)?.problemStatus === 'PROBLEM_WRONG_ANSWER'
+      || questionAnswer(question)?.problemStatus === 'PROBLEM_PARTIALLY_CORRECT'
+  }
+
+  function correctOptionValues(question: PracticeQuestion): Set<string> | null {
+    const answer = questionAnswer(question)
+    if (!answer || answer.problemStatus !== 'PROBLEM_ACCEPTED') return null
+    if (question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER') {
+      const values = answer.answer
+      if (!Array.isArray(values) || !values.every((value): value is string => typeof value === 'string')) {
+        return null
+      }
+      return new Set(values)
+    }
+    if (question.type === 'TRUE_OR_FALSE' || question.type === 'TRUE_FALSE') {
+      return typeof answer.answer === 'boolean' ? new Set([String(answer.answer)]) : null
+    }
+    if (immediateAnswerTypes.has(question.type)) {
+      return typeof answer.answer === 'string' ? new Set([answer.answer]) : null
+    }
+    return null
+  }
+
+  function optionFeedback(
+    question: PracticeQuestion,
+    value: string
+  ): 'correct' | 'wrong' | 'missed' | null {
+    if (!hasCompletedQuestion(question)) return null
+    const expected = correctOptionValues(question)
+    if (!expected) return null
+    const selected = isOptionSelected(question, value)
+    if (expected.has(value)) return selected ? 'correct' : 'missed'
+    return selected ? 'wrong' : null
+  }
+
   function questionAnswer(question: PracticeQuestion): AnswerItem | null {
     return question.id ? answerMap.value.get(question.id) ?? null : null
   }
@@ -267,6 +317,56 @@ export function usePracticeSession(
       previewMode: previewMode.value,
       selectedTypes: [...selectedTypes.value],
       requestedCount: requestedCount.value
+    }
+  }
+
+  function serializeSession(snapshot: PracticeSessionSnapshot): StoredPracticeSession {
+    return {
+      activeQuestionKeys: snapshot.activeQuestions.map(questionKey),
+      responses: [...snapshot.practiceResponses],
+      submittedQuestionKeys: [...snapshot.submittedQuestions],
+      visibleAnswerKeys: [...snapshot.visibleAnswers],
+      isStudyMode: snapshot.isStudyMode,
+      position: snapshot.position,
+      restoreOrderKeys: snapshot.restoreOrder?.map(questionKey) ?? null,
+      previewMode: snapshot.previewMode,
+      selectedTypes: [...snapshot.selectedTypes],
+      requestedCount: snapshot.requestedCount
+    }
+  }
+
+  function restoreStoredSession(
+    stored: StoredPracticeSession,
+    selectedBank: QuestionBank
+  ): PracticeSessionSnapshot | null {
+    const questionsByKey = new Map(
+      selectedBank.questions.map((question) => [questionKey(question), question])
+    )
+    const active = stored.activeQuestionKeys
+      .map((key) => questionsByKey.get(key))
+      .filter((question): question is PracticeQuestion => question !== undefined)
+    if (active.length === 0) return null
+
+    const orderedCandidates = stored.restoreOrderKeys
+      ?.map((key) => questionsByKey.get(key))
+      .filter((question): question is PracticeQuestion => question !== undefined) ?? []
+    const ordered = stored.restoreOrderKeys
+      && orderedCandidates.length === stored.restoreOrderKeys.length
+      && orderedCandidates.length > 0
+      ? orderedCandidates
+      : null
+    const availableKeys = new Set(questionsByKey.keys())
+    return {
+      activeQuestions: active,
+      practiceResponses: new Map(stored.responses.filter(([key]) => availableKeys.has(key))),
+      submittedQuestions: new Set(stored.submittedQuestionKeys.filter((key) => availableKeys.has(key))),
+      visibleAnswers: new Set(stored.visibleAnswerKeys.filter((key) => availableKeys.has(key))),
+      isStudyMode: stored.isStudyMode,
+      position: Math.min(stored.position, active.length - 1),
+      restoreOrder: ordered,
+      previewMode: stored.previewMode,
+      selectedTypes: [...stored.selectedTypes],
+      requestedCount: Math.max(1, stored.requestedCount)
     }
   }
 
@@ -301,12 +401,12 @@ export function usePracticeSession(
     if (!bank.value) return
     const eligible = bank.value.questions.filter(
       (question) => selectedTypes.value.includes(question.type)
-        && (!wrongOnly || questionAnswer(question)?.problemStatus === 'PROBLEM_WRONG_ANSWER')
+        && (!wrongOnly || isWrongQuestion(question))
     )
     if (eligible.length === 0) {
       setNotice(
         wrongOnly
-          ? '当前题型筛选下没有平台标记为“未通过”的错题。'
+          ? '当前题型筛选下还没有错题；答错会自动收录，平台标记未通过的题也会加入。'
           : '当前筛选条件下没有可组卷的题目。',
         true
       )
@@ -319,9 +419,6 @@ export function usePracticeSession(
     activeQuestions.value = randomQuestionSet(eligible, count)
     position.value = 0
     restoreOrder.value = null
-    setNotice(wrongOnly
-      ? `已从错题中随机抽取 ${activeQuestions.value.length} 道题。`
-      : `已随机抽取 ${activeQuestions.value.length} 道题。`)
   }
 
   function toggleShuffle(): void {
@@ -329,21 +426,11 @@ export function usePracticeSession(
     if (restoreOrder.value) {
       activeQuestions.value = restoreOrder.value
       restoreOrder.value = null
-      setNotice('已恢复当前题组顺序。')
     } else {
       restoreOrder.value = [...activeQuestions.value]
       activeQuestions.value = shuffleQuestions(activeQuestions.value)
-      setNotice('当前题目已重新打乱。')
     }
     position.value = 0
-  }
-
-  function resetSet(): void {
-    if (!bank.value) return
-    activeQuestions.value = [...bank.value.questions]
-    position.value = 0
-    restoreOrder.value = null
-    setNotice('已返回完整题库。')
   }
 
   function moveQuestion(delta: number): void {
@@ -445,7 +532,6 @@ export function usePracticeSession(
       [...submittedQuestions.value].filter((key) => !activeKeys.has(key))
     )
     position.value = 0
-    setNotice('当前题组的作答记录已清空，可以开始二刷。')
   }
 
   function answerLines(answer: AnswerItem | null): string[] {
@@ -486,8 +572,10 @@ export function usePracticeSession(
     activeTotalScore,
     hasQuestions,
     isShuffled,
+    wrongQuestionCount,
     visiblePosition,
     typeLabel,
+    answerStatusLabel,
     toggleQuestionType,
     responseFor,
     responseLines,
@@ -497,13 +585,16 @@ export function usePracticeSession(
     isCodeQuestion,
     hasCompletedQuestion,
     questionProgressStatus,
+    isWrongQuestion,
+    optionFeedback,
     questionAnswer,
     questionKey,
     captureSession,
+    serializeSession,
+    restoreStoredSession,
     restoreSession,
     generateSet,
     toggleShuffle,
-    resetSet,
     moveQuestion,
     reviewQuestion,
     showAllQuestions,

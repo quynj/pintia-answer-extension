@@ -4,13 +4,14 @@ export interface PracticeQuestion {
   id: string | null
   key: string
   number: number
+  sourceNumber: number
   type: string
   text: string
   options: string[]
   blankCount: number
   score: number | null
   imageUrls: string[]
-  pintiaUrl: string | null
+  sourceUrl: string | null
 }
 
 export interface QuestionBank {
@@ -32,6 +33,15 @@ export interface MergedQuestionBank {
   bank: QuestionBank
   answers: Map<string, AnswerItem>
   duplicateCount: number
+}
+
+function mergedBankTitle(sources: readonly { bank: QuestionBank }[]): string {
+  const titles = sources
+    .map((source) => source.bank.title.trim())
+    .filter(Boolean)
+  if (titles.length === 0) return '未命名合并题集'
+  if (titles.length <= 2) return titles.join(' + ')
+  return `${titles[0]} 等 ${titles.length} 套`
 }
 
 function isRecord(value: unknown): value is Record<string, unknown> {
@@ -223,22 +233,26 @@ function insertInlineBlankMarkers(text: string, positions: number[]): string {
   return result + text.slice(cursor)
 }
 
-function pintiaProblemSetUrl(source: unknown, problemSetId: string | null): string | null {
+function sourceQuestionSetUrl(source: unknown, problemSetId: string | null): string | null {
+  const explicitSource = typeof source === 'string' && source.trim() ? source : null
+  let url: URL
   try {
-    const url = new URL(typeof source === 'string'
-      ? source
-      : `https://pintia.cn/problem-sets/${encodeURIComponent(problemSetId ?? '')}`)
-    if (url.protocol !== 'https:' || !['pintia.cn', 'www.pintia.cn'].includes(url.hostname)) return null
-
-    const sourceSetId = /^\/problem-sets\/([^/]+)(?:\/problems\/[^/]+)?\/?$/.exec(url.pathname)?.[1]
-    const setId = problemSetId?.trim() || sourceSetId || null
-    if (!setId || (sourceSetId && sourceSetId !== setId)) return null
-
-    const path = `/problem-sets/${encodeURIComponent(setId)}`
-    return `https://${url.hostname}${path}`
+    url = new URL(explicitSource
+      ?? `https://pintia.cn/problem-sets/${encodeURIComponent(problemSetId ?? '')}`)
   } catch {
     return null
   }
+  if (url.protocol !== 'https:' || url.username || url.password) return null
+
+  const hostname = url.hostname.toLowerCase()
+  if (hostname === 'pintia.cn' || hostname === 'www.pintia.cn') {
+    const sourceSetId = /^\/problem-sets\/([^/]+)(?:\/problems\/[^/]+)?\/?$/.exec(url.pathname)?.[1]
+    const setId = problemSetId?.trim() || sourceSetId || null
+    if (!setId || (sourceSetId && sourceSetId !== setId)) return null
+    return `https://${hostname}/problem-sets/${encodeURIComponent(setId)}`
+  }
+
+  return explicitSource ? url.href : null
 }
 
 export function parseQuestionBank(input: unknown): QuestionBank {
@@ -342,13 +356,14 @@ export function parseQuestionBank(input: unknown): QuestionBank {
       id: parseId(value.id) ?? parseId(value.problemId),
       key: `question-${index + 1}`,
       number,
+      sourceNumber: number,
       type: value.type,
       text,
       options,
       blankCount,
       score,
       imageUrls,
-      pintiaUrl: pintiaProblemSetUrl(input.source, questionProblemSetId)
+      sourceUrl: sourceQuestionSetUrl(input.source, questionProblemSetId)
     }
   })
 
@@ -479,7 +494,7 @@ export function mergeQuestionBanks(
 
   return {
     bank: {
-      title: `合并题库（${sources.length} 份）`,
+      title: mergedBankTitle(sources),
       problemSetId: null,
       questions,
       totalScore

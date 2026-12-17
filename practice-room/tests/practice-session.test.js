@@ -8,13 +8,14 @@ function question(id, text, type = 'SUBJECTIVE') {
     id,
     key: `question-${id}`,
     number: 1,
+    sourceNumber: 1,
     type,
     text,
     options: [],
     blankCount: 0,
     score: null,
     imageUrls: [],
-    pintiaUrl: null
+    sourceUrl: null
   }
 }
 
@@ -198,7 +199,7 @@ test('redo clears only the current set responses and completion state', () => {
   assert.equal(session.responseFor(outsideQuestion), '题组外答案')
   assert.equal(session.hasCompletedQuestion(outsideQuestion), true)
   assert.equal(session.position.value, 0)
-  assert.match(notices[0], /二刷/)
+  assert.equal(notices.length, 0)
 })
 
 test('reports progress using imported answer statuses conservatively', () => {
@@ -254,4 +255,93 @@ test('reports progress using imported answer statuses conservatively', () => {
 
   session.setPracticeResponse(rejectedQuestion, 'A')
   assert.equal(session.questionProgressStatus(rejectedQuestion), 'unjudged')
+})
+
+test('auto-collects wrong and partial questions into an exportable-style wrong set', () => {
+  const userWrong = question('user-wrong', '答错题', 'SINGLE_CHOICE')
+  const platformWrong = question('platform-wrong', '平台未通过题', 'SINGLE_CHOICE')
+  const partial = question('partial-answer', '部分正确题', 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER')
+  const correct = question('correct-answer', '正确题', 'SINGLE_CHOICE')
+  const activeBank = ref(bank('错题池', [userWrong, platformWrong, partial, correct]))
+  const answers = ref(new Map([
+    ['user-wrong', { problemId: 'user-wrong', questionNumber: 1, type: 'SINGLE_CHOICE', answer: 'A', problemStatus: 'PROBLEM_ACCEPTED' }],
+    ['platform-wrong', { problemId: 'platform-wrong', questionNumber: 2, type: 'SINGLE_CHOICE', answer: 'B', problemStatus: 'PROBLEM_WRONG_ANSWER' }],
+    ['partial-answer', { problemId: 'partial-answer', questionNumber: 3, type: 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER', answer: ['A', 'B'], problemStatus: 'PROBLEM_PARTIALLY_CORRECT' }],
+    ['correct-answer', { problemId: 'correct-answer', questionNumber: 4, type: 'SINGLE_CHOICE', answer: 'A', problemStatus: 'PROBLEM_ACCEPTED' }]
+  ]))
+  const session = usePracticeSession(
+    computed(() => activeBank.value),
+    computed(() => answers.value),
+    () => {}
+  )
+  session.restoreSession(null, activeBank.value)
+
+  session.setPracticeResponse(userWrong, 'B')
+  session.submitPracticeAnswer(partial)
+  session.setPracticeResponse(partial, ['B', 'A'])
+  session.submitPracticeAnswer(partial)
+  session.setPracticeResponse(correct, 'A')
+
+  assert.equal(session.questionProgressStatus(userWrong), 'wrong')
+  assert.equal(session.questionProgressStatus(partial), 'partial')
+  assert.equal(session.wrongQuestionCount.value, 3)
+
+  session.generateSet(true)
+  assert.deepEqual(
+    new Set(session.activeQuestions.value.map((item) => item.id)),
+    new Set(['user-wrong', 'platform-wrong', 'partial-answer'])
+  )
+})
+
+test('marks selected and expected options without treating a failed platform answer as standard', () => {
+  const accepted = question('accepted-option', '通过答案', 'SINGLE_CHOICE')
+  const rejected = question('rejected-option', '未通过答案', 'SINGLE_CHOICE')
+  const activeBank = ref(bank('选项反馈', [accepted, rejected]))
+  const answers = ref(new Map([
+    ['accepted-option', { problemId: 'accepted-option', questionNumber: 1, type: 'SINGLE_CHOICE', answer: 'A', problemStatus: 'PROBLEM_ACCEPTED' }],
+    ['rejected-option', { problemId: 'rejected-option', questionNumber: 2, type: 'SINGLE_CHOICE', answer: 'B', problemStatus: 'PROBLEM_WRONG_ANSWER' }]
+  ]))
+  const session = usePracticeSession(
+    computed(() => activeBank.value),
+    computed(() => answers.value),
+    () => {}
+  )
+  session.restoreSession(null, activeBank.value)
+  session.setPracticeResponse(accepted, 'B')
+  session.setPracticeResponse(rejected, 'B')
+
+  assert.equal(session.statusNames.PROBLEM_ACCEPTED, '平台判定：通过')
+  assert.equal(session.optionFeedback(accepted, 'A'), 'missed')
+  assert.equal(session.optionFeedback(accepted, 'B'), 'wrong')
+  assert.equal(session.optionFeedback(rejected, 'B'), null)
+})
+
+test('round-trips a session through compact browser storage data', () => {
+  const firstQuestion = question('persist-1', '第一题', 'SINGLE_CHOICE')
+  const secondQuestion = question('persist-2', '第二题', 'SUBJECTIVE')
+  const activeBank = ref(bank('持久化题库', [firstQuestion, secondQuestion]))
+  const session = usePracticeSession(
+    computed(() => activeBank.value),
+    computed(() => new Map()),
+    () => {}
+  )
+  session.restoreSession(null, activeBank.value)
+  session.setPracticeResponse(firstQuestion, 'A')
+  session.setPracticeResponse(secondQuestion, '需要保存的文字')
+  session.submitPracticeAnswer(secondQuestion)
+  session.toggleShuffle()
+  session.position.value = 1
+  session.showAllQuestions()
+
+  const stored = session.serializeSession(session.captureSession())
+  const activeKeys = session.activeQuestions.value.map((item) => item.id)
+  const restored = session.restoreStoredSession(stored, activeBank.value)
+
+  assert.ok(restored)
+  assert.deepEqual(restored.activeQuestions.map((item) => item.id), activeKeys)
+  assert.equal(restored.practiceResponses.get('id:persist-2'), '需要保存的文字')
+  assert.equal(restored.submittedQuestions.has('id:persist-2'), true)
+  assert.equal(restored.position, 1)
+  assert.equal(restored.previewMode, 'all')
+  assert.deepEqual(restored.restoreOrder?.map((item) => item.id), ['persist-1', 'persist-2'])
 })

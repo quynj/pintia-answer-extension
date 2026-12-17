@@ -6,6 +6,7 @@ import {
   type AnswerItem,
   type QuestionBank
 } from '../common/practice-data.ts'
+import type { StoredBankSnapshot } from '../common/practice-storage.ts'
 import type { PracticeSessionSnapshot } from '../practice/types.ts'
 import {
   loadQuestionBankCatalog,
@@ -109,9 +110,49 @@ export function useQuestionLibrary(setNotice: SetNotice) {
       : entry)
   }
 
+  function exportRestorableBanks(): StoredBankSnapshot[] {
+    return bankEntries.value
+      .filter((entry) => !entry.isPlatformBank)
+      .map((entry) => ({
+        key: entry.key,
+        bank: entry.bank,
+        answers: [...entry.answers],
+        bankFileName: entry.bankFileName,
+        answerFileName: entry.answerFileName,
+        categories: entry.categories.map((category) => ({ ...category })),
+        isMerged: entry.isMerged
+      }))
+  }
+
+  function restoreRestorableBanks(snapshots: readonly StoredBankSnapshot[]): number {
+    const existingKeys = new Set(bankEntries.value.map((entry) => entry.key))
+    const restored = snapshots
+      .filter((snapshot) => !existingKeys.has(snapshot.key))
+      .map((snapshot): BankEntry => ({
+        key: snapshot.key,
+        bank: snapshot.bank,
+        bankFileName: snapshot.bankFileName,
+        answerFileName: snapshot.answerFileName,
+        answers: new Map(snapshot.answers),
+        categories: snapshot.categories.map((category) => category.id === MERGED_BANK_CATEGORY.id
+          ? { ...MERGED_BANK_CATEGORY }
+          : { ...category }),
+        isMerged: snapshot.isMerged,
+        isPlatformBank: false,
+        session: null
+      }))
+    if (restored.length === 0) return 0
+
+    bankEntries.value = [...bankEntries.value, ...restored]
+    for (const entry of restored) {
+      const match = /^bank-(\d+)$/.exec(entry.key)
+      if (match) nextBankKey = Math.max(nextBankKey, Number(match[1]) + 1)
+    }
+    return restored.length
+  }
+
   async function loadPlatformBanks(catalogUrl: string, fetcher: typeof fetch = fetch): Promise<void> {
     isPlatformBankLoading.value = true
-    const addedKeys = new Set<string>()
     const catalogOrder = new Map<string, number>()
     try {
       const { failures } = await loadQuestionBankCatalog(catalogUrl, fetcher, (platformBank, index) => {
@@ -120,7 +161,6 @@ export function useQuestionLibrary(setNotice: SetNotice) {
 
         const platformEntries = bankEntries.value.filter((entry) => entry.isPlatformBank)
         if (!platformEntries.some((entry) => entry.key === key)) {
-          addedKeys.add(key)
           platformEntries.push({
             key,
             bank: platformBank.bank,
@@ -144,11 +184,9 @@ export function useQuestionLibrary(setNotice: SetNotice) {
         ]
       })
 
-      const messages = [
-        addedKeys.size ? `已载入本平台题库 ${addedKeys.size} 份，配套答案按题目 ID 关联。` : '',
-        failures.length ? `部分平台题库载入失败：${failures.join('；')}` : ''
-      ].filter(Boolean)
-      if (messages.length > 0) setNotice(messages.join(' '), failures.length > 0)
+      if (failures.length > 0) {
+        setNotice(`部分平台题库载入失败：${failures.join('；')}`, true)
+      }
     } catch (error) {
       setNotice(
         `本平台题库目录读取失败：${error instanceof Error ? error.message : '未知错误。'}`,
@@ -262,12 +300,15 @@ export function useQuestionLibrary(setNotice: SetNotice) {
     }
   }
 
-  function mergeSelectedBanks(): void {
-    const selectedKeys = new Set(mergeSelection.value)
-    const selectedEntries = bankEntries.value.filter((entry) => selectedKeys.has(entry.key))
+  function mergeSelectedBanks(): string | null {
+    const entriesByKey = new Map(bankEntries.value.map((entry) => [entry.key, entry]))
+    const selectedEntries = mergeSelection.value.flatMap((key) => {
+      const entry = entriesByKey.get(key)
+      return entry ? [entry] : []
+    })
     if (selectedEntries.length < 2) {
       setNotice('请至少勾选两个题库再合并。', true)
-      return
+      return null
     }
 
     try {
@@ -276,10 +317,15 @@ export function useQuestionLibrary(setNotice: SetNotice) {
         answers: entry.answers
       })))
       const key = `bank-${nextBankKey++}`
+      const sourceTitles = selectedEntries
+        .map((entry) => entry.bank.title.trim())
+        .filter(Boolean)
       bankEntries.value = [...bankEntries.value, {
         key,
         bank: merged.bank,
-        bankFileName: `合并自 ${selectedEntries.length} 个题库`,
+        bankFileName: sourceTitles.length > 0
+          ? `合并自：${sourceTitles.join('、')}`
+          : `合并自 ${selectedEntries.length} 套题集`,
         answerFileName: `合并 ${merged.answers.size} 条答案`,
         answers: merged.answers,
         categories: [MERGED_BANK_CATEGORY],
@@ -289,10 +335,12 @@ export function useQuestionLibrary(setNotice: SetNotice) {
       }]
       mergeSelection.value = []
       setNotice(
-        `已合并 ${selectedEntries.length} 个题库。${merged.duplicateCount ? `按 problemId 去重 ${merged.duplicateCount} 道重复题。` : ''}`
+        `已合并为「${merged.bank.title}」。${merged.duplicateCount ? `按 problemId 去重 ${merged.duplicateCount} 道重复题。` : ''}`
       )
+      return key
     } catch (error) {
       setNotice(error instanceof Error ? error.message : '题库合并失败。', true)
+      return null
     }
   }
 
@@ -317,6 +365,8 @@ export function useQuestionLibrary(setNotice: SetNotice) {
     matchedAnswerCount,
     selectBank,
     updateSession,
+    exportRestorableBanks,
+    restoreRestorableBanks,
     loadPlatformBanks,
     importFiles,
     handleAnswerChange,

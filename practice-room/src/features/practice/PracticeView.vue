@@ -1,8 +1,10 @@
 <script setup lang="ts">
-import { defineAsyncComponent, ref } from 'vue'
+import { computed, defineAsyncComponent, onMounted, onUnmounted, ref } from 'vue'
 import MarkdownContent from '../../components/MarkdownContent.vue'
 import { codeAsMarkdown, normalizeMarkdownSource } from '../../utils/markdown'
 import type { PracticeQuestion } from '../common/practice-data'
+import ProgramFillWorkbench from './ProgramFillWorkbench.vue'
+import QuestionMeta from './QuestionMeta.vue'
 import { usePracticeSession } from './usePracticeSession'
 
 const CodeEditor = defineAsyncComponent(() => import('../../components/CodeEditor.vue'))
@@ -11,7 +13,6 @@ const props = defineProps<{
   model: ReturnType<typeof usePracticeSession>
 }>()
 const emit = defineEmits<{
-  'return-to-library': []
   notice: [message: string, isError?: boolean]
 }>()
 
@@ -23,7 +24,6 @@ const {
   previewMode,
   selectedTypes,
   requestedCount,
-  statusNames,
   questionTypes,
   questionTypeCounts,
   currentQuestion,
@@ -40,11 +40,11 @@ const {
   questionProgressStatusNames,
   questionProgressStatusSymbols,
   questionProgressStatusCounts,
-  activeTotalScore,
   hasQuestions,
   isShuffled,
-  visiblePosition,
+  wrongQuestionCount,
   typeLabel,
+  answerStatusLabel,
   responseFor,
   responseLines,
   blankCountFor,
@@ -52,12 +52,13 @@ const {
   canSubmitQuestion,
   isCodeQuestion,
   questionProgressStatus,
+  isWrongQuestion,
+  optionFeedback,
   questionAnswer,
   questionKey,
   toggleQuestionType,
   generateSet,
   toggleShuffle,
-  resetSet,
   moveQuestion,
   reviewQuestion,
   showAllQuestions,
@@ -76,8 +77,42 @@ const {
 } = props.model
 
 const progressDialog = ref<HTMLDialogElement | null>(null)
+const progressFilter = ref<'all' | 'wrong'>('all')
+const narrowLayout = typeof window === 'undefined'
+  ? null
+  : window.matchMedia('(max-width: 680px)')
+const settingsExpanded = ref(!narrowLayout?.matches)
 
-function openProgressDialog(): void {
+function syncSettingsForViewport(event: MediaQueryListEvent): void {
+  settingsExpanded.value = !event.matches
+}
+
+onMounted(() => {
+  narrowLayout?.addEventListener('change', syncSettingsForViewport)
+})
+
+onUnmounted(() => {
+  narrowLayout?.removeEventListener('change', syncSettingsForViewport)
+})
+
+type AnswerFeedback = {
+  status: 'correct' | 'wrong' | 'partial' | 'unjudged' | 'manual'
+  label: string
+  symbol: string
+  detail?: string
+}
+
+const progressEntries = computed(() => activeQuestions.value
+  .map((question, index) => ({
+    question,
+    index,
+    status: questionProgressStatus(question)
+  }))
+  .filter((entry) => progressFilter.value === 'all' || isWrongQuestion(entry.question)))
+const wrongProgressCount = computed(() => activeQuestions.value.filter(isWrongQuestion).length)
+
+function openProgressDialog(filter: 'all' | 'wrong' = 'all'): void {
+  progressFilter.value = filter
   if (progressDialog.value && !progressDialog.value.open) progressDialog.value.showModal()
 }
 
@@ -88,6 +123,58 @@ function closeProgressDialog(): void {
 function reviewFromProgress(index: number): void {
   closeProgressDialog()
   reviewQuestion(index)
+}
+
+function feedbackFor(question: PracticeQuestion): AnswerFeedback | null {
+  const status = questionProgressStatus(question)
+  if (status === 'unanswered' || status === 'in-progress') return null
+  const answer = questionAnswer(question)
+  if (status === 'correct') {
+    return {
+      status,
+      label: '回答正确',
+      symbol: '✓'
+    }
+  }
+  if (status === 'wrong') {
+    const answerCanHighlightCorrectOption = answer?.problemStatus === 'PROBLEM_ACCEPTED'
+    return {
+      status,
+      label: '回答错误',
+      symbol: '×',
+      ...(answerCanHighlightCorrectOption ? {} : { detail: '当前记录不能标出标准答案' })
+    }
+  }
+  if (status === 'partial') {
+    return {
+      status,
+      label: '部分正确',
+      symbol: '◐'
+    }
+  }
+  if (status === 'unjudged') {
+    return {
+      status,
+      label: '待核对',
+      symbol: '?',
+      detail: '暂无自动判分依据'
+    }
+  }
+  return {
+    status: 'manual',
+    label: '已提交',
+    symbol: '文'
+  }
+}
+
+function optionChoiceClass(question: PracticeQuestion, value: string): Record<string, boolean> {
+  const feedback = optionFeedback(question, value)
+  return {
+    'option-selected': isOptionSelected(question, value),
+    'option-correct': feedback === 'correct',
+    'option-wrong': feedback === 'wrong',
+    'option-missed': feedback === 'missed'
+  }
 }
 
 function questionClipboardText(question: PracticeQuestion): string {
@@ -108,6 +195,25 @@ function hasInlineBlanks(question: PracticeQuestion): boolean {
   return /\uE000\d+\uE001/.test(question.text)
 }
 
+function isProgramFillQuestion(question: PracticeQuestion): boolean {
+  return question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'
+}
+
+function selectedOptionCount(question: PracticeQuestion): number {
+  return responseLines(responseFor(question)).filter((value) => value.trim().length > 0).length
+}
+
+function submitActionLabel(question: PracticeQuestion): string {
+  if (submittedQuestions.value.has(questionKey(question))) return '更新本题作答'
+  if (question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER') {
+    const selectedCount = selectedOptionCount(question)
+    return selectedCount > 0
+      ? `提交本题（已选 ${selectedCount} 项）`
+      : '选择选项后提交'
+  }
+  return '提交本题作答'
+}
+
 function codeResponseFor(question: PracticeQuestion): string {
   const response = responseFor(question)
   return typeof response === 'string' ? response : ''
@@ -124,29 +230,73 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
 </script>
 
 <template>
-  <section class="session-heading">
-    <div>
-      <p class="eyebrow"><span class="eyebrow-line" />02 / STUDY SESSION</p>
-      <h1>{{ bank?.title ?? '专注练习' }}<em>。</em></h1>
-      <p class="intro-text">一题一题作答，也可以切换到全题总览，完成后直接挑题二刷。</p>
+  <section
+    class="practice-workspace"
+    :class="{ 'settings-collapsed': !settingsExpanded }"
+    aria-label="刷题区域"
+  >
+    <div class="practice-toolbar">
+      <button
+        class="settings-toggle"
+        type="button"
+        :aria-expanded="settingsExpanded"
+        aria-controls="practice-settings-panel"
+        @click="settingsExpanded = !settingsExpanded"
+      >
+        <span>组题设置</span>
+        <i class="settings-chevron" aria-hidden="true">⌄</i>
+      </button>
+      <div class="toolbar-actions">
+        <button
+          class="completion-score-button"
+          type="button"
+          :disabled="!hasQuestions"
+          :aria-label="`查看全部题目做题进度：已完成 ${answeredQuestionCount} 道，共 ${activeQuestions.length} 道`"
+          @click="openProgressDialog()"
+        >
+          <span class="completion-score-label">进度</span>
+          <strong>{{ answeredQuestionCount }} / {{ activeQuestions.length }}</strong>
+        </button>
+        <button
+          class="icon-button preview-switch"
+          type="button"
+          :disabled="!hasQuestions"
+          :aria-label="previewMode === 'single' ? '切换到全题总览' : '切换到单题专注'"
+          @click="previewMode === 'single' ? showAllQuestions() : (previewMode = 'single')"
+        >
+          <span aria-hidden="true">{{ previewMode === 'single' ? '▤' : '▣' }}</span>
+          <span class="control-label">{{ previewMode === 'single' ? '全题总览' : '单题专注' }}</span>
+        </button>
+        <button
+          class="icon-button study-mode-toggle"
+          :class="{ 'study-mode-active': isStudyMode }"
+          type="button"
+          :disabled="!hasQuestions"
+          :aria-pressed="isStudyMode"
+          :aria-label="isStudyMode ? '退出背题模式，恢复逐题答案显示状态' : '背题模式，显示本题组全部参考答案'"
+          @click="toggleStudyMode"
+        ><span class="study-mode-indicator" aria-hidden="true" /><span class="control-label">背题模式</span></button>
+        <button class="icon-button shuffle-button" type="button" :disabled="!hasQuestions" @click="toggleShuffle">
+          <span aria-hidden="true">⤨</span><span class="control-label">{{ isShuffled ? '恢复顺序' : '打乱顺序' }}</span>
+        </button>
+        <button
+          class="icon-button redo-set-control"
+          type="button"
+          :disabled="!hasQuestions"
+          aria-label="重做本题集"
+          title="重做本题集"
+          @click="redoActiveSet"
+        ><span aria-hidden="true">↻</span></button>
+      </div>
     </div>
-    <div class="session-index">
-      <span>SESSION</span>
-      <strong>{{ String(activeQuestions.length).padStart(2, '0') }}</strong>
-      <small>题目 · {{ answeredQuestionCount }} 已完成</small>
-    </div>
-  </section>
 
-  <section class="practice-workspace" aria-label="刷题区域">
-    <aside class="practice-rail" aria-label="练习设置">
-      <section class="rail-section">
-        <p class="section-kicker">01 / SESSION</p>
-        <h2>本轮练习</h2>
-        <p class="active-bank-name">{{ bank?.title }}</p>
-        <p class="bank-summary">{{ bank?.questions.length }} 道题 · 已完成 {{ answeredQuestionCount }} 道</p>
-      </section>
+    <aside
+      v-if="settingsExpanded"
+      id="practice-settings-panel"
+      class="practice-rail"
+      aria-label="组题设置"
+    >
       <section class="rail-section build-section">
-        <p class="section-kicker">02 / BUILD A SET</p>
         <h2>随机组题</h2>
         <span class="field-label">题目类型</span>
         <div class="type-filter-list">
@@ -162,92 +312,36 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
           <span>道</span>
         </div>
         <button class="button button-dark" type="button" :disabled="!bank" @click="() => generateSet()">生成随机题组 <span aria-hidden="true">↗</span></button>
-        <button class="button button-outline wrong-set-button" type="button" :disabled="!bank" @click="() => generateSet(true)">生成错题题组 <span aria-hidden="true">↗</span></button>
-        <button class="text-button" type="button" :disabled="!bank" @click="resetSet">返回完整题库</button>
+        <button class="button button-outline wrong-set-button" type="button" :disabled="!bank" @click="() => generateSet(true)">
+          生成错题题组 <small v-if="bank">({{ wrongQuestionCount }})</small> <span aria-hidden="true">↗</span>
+        </button>
       </section>
-      <button class="library-back" type="button" @click="emit('return-to-library')"><span aria-hidden="true">←</span> 切换题库</button>
     </aside>
 
     <section class="practice-area">
-      <div class="practice-toolbar">
-        <div>
-          <p class="section-kicker">{{ previewMode === 'single' ? 'SINGLE QUESTION' : 'QUESTION OVERVIEW' }}</p>
-          <span class="question-position">{{ previewMode === 'single' ? visiblePosition : `全部 ${activeQuestions.length} 道题` }}</span>
-        </div>
-        <div class="toolbar-actions">
-          <div class="total-score">
-            <span>当前题组分</span>
-            <strong>{{ activeTotalScore === null ? '未提供' : `${activeTotalScore} 分` }}</strong>
-          </div>
-          <button
-            class="total-score completion-score completion-score-button"
-            type="button"
-            :disabled="!hasQuestions"
-            :aria-label="`查看全部题目做题进度：已完成 ${answeredQuestionCount} 道，共 ${activeQuestions.length} 道`"
-            @click="openProgressDialog"
-          >
-            <span>完成进度 <i aria-hidden="true">↗</i></span>
-            <strong>{{ answeredQuestionCount }} / {{ activeQuestions.length }}</strong>
-          </button>
-          <button class="icon-button preview-switch" type="button" :disabled="!hasQuestions" @click="previewMode === 'single' ? showAllQuestions() : (previewMode = 'single')">
-            <span aria-hidden="true">{{ previewMode === 'single' ? '▤' : '▣' }}</span> {{ previewMode === 'single' ? '全部预览' : '单题练习' }}
-          </button>
-          <button
-            class="icon-button study-mode-toggle"
-            :class="{ 'study-mode-active': isStudyMode }"
-            type="button"
-            :disabled="!hasQuestions"
-            :aria-pressed="isStudyMode"
-            :aria-label="isStudyMode ? '退出背题模式，恢复逐题答案显示状态' : '背题模式，显示本题组全部参考答案'"
-            @click="toggleStudyMode"
-          ><span class="study-mode-indicator" aria-hidden="true" />背题模式</button>
-          <button class="icon-button shuffle-button" type="button" :disabled="!hasQuestions" @click="toggleShuffle">
-            <span aria-hidden="true">⤨</span> {{ isShuffled ? '恢复顺序' : '打乱顺序' }}
-          </button>
-          <button class="icon-button redo-set-control" type="button" :disabled="!hasQuestions" @click="redoActiveSet">
-            重做本题集 <span aria-hidden="true">↻</span>
-          </button>
-        </div>
-      </div>
-
       <section v-if="previewMode === 'all'" class="question-overview" aria-label="全部题目总览">
-        <div class="overview-heading">
-          <div>
-            <p class="section-kicker">ROUND OVERVIEW</p>
-            <h2>全部题目，<em>逐题预览。</em></h2>
-          </div>
-        </div>
-        <div class="overview-progress">
-          <span>已完成 <strong>{{ answeredQuestionCount }}</strong> / {{ activeQuestions.length }}</span>
-          <span>可在完成进度中查看本轮题目状态</span>
-        </div>
         <article v-for="(question, index) in activeQuestions" :key="questionKey(question)" class="overview-card">
-          <div class="question-meta">
-            <span>本轮第 {{ index + 1 }} 题</span>
-            <span class="meta-divider" aria-hidden="true" />
-            <span>题库编号 {{ question.number }}</span>
-            <span class="meta-divider" aria-hidden="true" />
-            <span>{{ typeLabel(question.type) }}</span>
-            <a
-              v-if="question.pintiaUrl"
-              class="pintia-link"
-              :href="question.pintiaUrl"
-              target="_blank"
-              rel="noopener noreferrer"
-            >Pintia 查看 <span aria-hidden="true">↗</span></a>
-            <span class="score-pill">分值 <strong>{{ question.score === null ? '未提供' : `${question.score} 分` }}</strong></span>
-            <button
-              class="copy-question-button"
-              type="button"
-              aria-label="复制题干和选项"
-              title="复制题干和选项"
-              @click="copyQuestion(question)"
-            ><span aria-hidden="true">⧉</span>复制题干</button>
-          </div>
-          <div class="question-text">
+          <QuestionMeta
+            :question="question"
+            :position="index + 1"
+            :total="activeQuestions.length"
+            :type-name="typeLabel(question.type)"
+            @copy="copyQuestion"
+          />
+          <ProgramFillWorkbench
+            v-if="isProgramFillQuestion(question)"
+            :question="question"
+            :responses="responseLines(responseFor(question))"
+            :submitted="submittedQuestions.has(questionKey(question))"
+            :default-code-expanded="false"
+            :sticky-actions="false"
+            @blank-input="(blankIndex, value) => setBlankResponseValue(question, blankIndex, value)"
+            @submit="submitPracticeAnswer(question)"
+          />
+          <div v-else class="question-text">
             <MarkdownContent
               :content="question.text"
-              :interactive-blanks="question.type === 'FILL_IN_THE_BLANK' || question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"
+              :interactive-blanks="question.type === 'FILL_IN_THE_BLANK'"
               :blank-values="responseLines(responseFor(question))"
               @blank-input="(index, value) => setBlankResponseValue(question, index, value)"
             />
@@ -269,7 +363,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
                 v-for="(option, optionIndex) in question.options"
                 :key="`${optionIndex}-${option}`"
                 class="option-choice"
-                :class="{ 'option-selected': isOptionSelected(question, String.fromCharCode(65 + optionIndex)) }"
+                :class="optionChoiceClass(question, String.fromCharCode(65 + optionIndex))"
               >
                 <input
                   v-if="question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER'"
@@ -293,7 +387,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
                 v-for="option in [{ value: 'true', label: '正确' }, { value: 'false', label: '错误' }]"
                 :key="option.value"
                 class="boolean-choice"
-                :class="{ 'option-selected': responseFor(question) === option.value }"
+                :class="optionChoiceClass(question, option.value)"
               >
                 <input
                   type="radio"
@@ -320,12 +414,8 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
                 >
               </label>
             </div>
-            <p v-else-if="question.type === 'FILL_IN_THE_BLANK' && hasInlineBlanks(question)" class="inline-blank-note">
-              请直接在题干中的空格填写。
-            </p>
-            <p v-else-if="question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'" class="inline-blank-note">
-              请直接在题干代码空位中作答。
-            </p>
+            <template v-else-if="question.type === 'FILL_IN_THE_BLANK' && hasInlineBlanks(question)"></template>
+            <template v-else-if="question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"></template>
             <div v-else-if="isCodeQuestion(question)" class="response-field long-response">
               <span>编写代码</span>
               <CodeEditor
@@ -348,18 +438,35 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
               />
             </label>
 
-            <div v-if="answerRequiresSubmit(question)" class="response-actions">
+            <div
+              v-if="answerRequiresSubmit(question) && !isProgramFillQuestion(question)"
+              class="response-actions"
+              :class="{ 'multiple-choice-actions': question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER' }"
+            >
               <button
                 class="button button-dark submit-answer"
                 type="button"
                 :disabled="!canSubmitQuestion(question)"
                 @click="submitPracticeAnswer(question)"
-              >{{ submittedQuestions.has(questionKey(question)) ? '更新本题作答' : '提交本题作答' }} <span aria-hidden="true">↗</span></button>
+              >{{ submitActionLabel(question) }} <span aria-hidden="true">↗</span></button>
             </div>
+
+            <section
+              v-if="feedbackFor(question)"
+              class="response-feedback"
+              :class="`feedback-${feedbackFor(question)?.status}`"
+              role="status"
+            >
+              <span class="response-feedback-symbol" aria-hidden="true">{{ feedbackFor(question)?.symbol }}</span>
+              <span>
+                <strong>{{ feedbackFor(question)?.label }}</strong>
+                <small v-if="feedbackFor(question)?.detail">{{ feedbackFor(question)?.detail }}</small>
+              </span>
+            </section>
 
           </section>
           <div v-if="isAnswerVisible(question)" class="answer-panel overview-answer">
-            <div class="answer-heading"><span>REFERENCE ANSWER</span><span>{{ questionAnswer(question)?.problemStatus ? statusNames[questionAnswer(question)?.problemStatus ?? ''] ?? questionAnswer(question)?.problemStatus : '' }}</span></div>
+            <div class="answer-heading"><span>REFERENCE ANSWER</span><span>{{ questionAnswer(question)?.problemStatus ? answerStatusLabel(questionAnswer(question)?.problemStatus ?? '') : '' }}</span></div>
             <div class="answer-text">
               <template v-if="questionAnswer(question)">
                 <MarkdownContent v-if="isCodeQuestion(question)" :content="codeAsMarkdown(answerLines(questionAnswer(question)).join('\n'))" />
@@ -385,44 +492,34 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
 
       <template v-else>
       <article class="question-card">
-        <div class="question-meta">
-          <span>{{ currentQuestion ? `第 ${currentQuestion.number} 题` : '—' }}</span>
-          <span class="meta-divider" aria-hidden="true" />
-          <span>{{ currentQuestion ? typeLabel(currentQuestion.type) : '—' }}</span>
-          <span
-            v-if="currentQuestion"
-            class="progress-status-tag"
-            :class="`progress-${questionProgressStatus(currentQuestion)}`"
-          >{{ questionProgressStatusNames[questionProgressStatus(currentQuestion)] }}</span>
-          <a
-            v-if="currentQuestion?.pintiaUrl"
-            class="pintia-link"
-            :href="currentQuestion.pintiaUrl"
-            target="_blank"
-            rel="noopener noreferrer"
-          >Pintia 查看 <span aria-hidden="true">↗</span></a>
-          <span class="score-pill">
-            分值 <strong>{{ currentQuestion?.score === null || !currentQuestion ? '未提供' : `${currentQuestion.score} 分` }}</strong>
-          </span>
-          <button
-            v-if="currentQuestion"
-            class="copy-question-button"
-            type="button"
-            aria-label="复制题干和选项"
-            title="复制题干和选项"
-            @click="copyQuestion(currentQuestion)"
-          ><span aria-hidden="true">⧉</span>复制题干</button>
-        </div>
+        <QuestionMeta
+          v-if="currentQuestion"
+          :question="currentQuestion"
+          :position="position + 1"
+          :total="activeQuestions.length"
+          :type-name="typeLabel(currentQuestion.type)"
+          @copy="copyQuestion"
+        />
+        <div v-else class="question-meta">—</div>
 
-        <div class="question-text">
+        <ProgramFillWorkbench
+          v-if="currentQuestion && isProgramFillQuestion(currentQuestion)"
+          :key="questionKey(currentQuestion)"
+          :question="currentQuestion"
+          :responses="currentPracticeAnswers"
+          :submitted="currentAnswerSubmitted"
+          @blank-input="(index, value) => setBlankResponseValue(currentQuestion, index, value)"
+          @submit="submitPracticeAnswer(currentQuestion)"
+        />
+        <div v-else class="question-text">
           <MarkdownContent
             v-if="currentQuestion"
             :content="currentQuestion.text"
-            :interactive-blanks="currentQuestion.type === 'FILL_IN_THE_BLANK' || currentQuestion.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"
+            :interactive-blanks="currentQuestion.type === 'FILL_IN_THE_BLANK'"
             :blank-values="currentPracticeAnswers"
             @blank-input="(index, value) => setBlankResponseValue(currentQuestion, index, value)"
           />
-          <span v-else>从左侧导入题库 JSON，开始一轮专注练习。</span>
+          <span v-else>暂无题目。</span>
         </div>
 
         <section v-if="currentQuestion" class="answer-workbench" aria-label="本题作答">
@@ -431,7 +528,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
               v-for="(option, index) in currentQuestion.options"
               :key="`${index}-${option}`"
               class="option-choice"
-              :class="{ 'option-selected': isOptionSelected(currentQuestion, String.fromCharCode(65 + index)) }"
+              :class="optionChoiceClass(currentQuestion, String.fromCharCode(65 + index))"
             >
               <input
                 v-if="currentQuestion.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER'"
@@ -456,7 +553,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
               v-for="option in [{ value: 'true', label: '正确' }, { value: 'false', label: '错误' }]"
               :key="option.value"
               class="boolean-choice"
-              :class="{ 'option-selected': currentPracticeResponse === option.value }"
+              :class="optionChoiceClass(currentQuestion, option.value)"
             >
               <input
                 type="radio"
@@ -484,12 +581,8 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
               >
             </label>
           </div>
-          <p v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK' && hasInlineBlanks(currentQuestion)" class="inline-blank-note">
-            请直接在题干中的空格填写。
-          </p>
-          <p v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'" class="inline-blank-note">
-            请直接在题干代码空位中作答。
-          </p>
+          <template v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK' && hasInlineBlanks(currentQuestion)"></template>
+          <template v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"></template>
 
           <div v-else-if="isCodeQuestion(currentQuestion)" class="response-field long-response">
             <span>编写代码</span>
@@ -525,23 +618,40 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
             >
           </div>
 
-          <div v-if="currentAnswerRequiresSubmit" class="response-actions">
+          <div
+            v-if="currentAnswerRequiresSubmit && !isProgramFillQuestion(currentQuestion)"
+            class="response-actions"
+            :class="{ 'multiple-choice-actions': currentQuestion.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER' }"
+          >
             <button
               class="button button-dark submit-answer"
               type="button"
               :disabled="!canSubmitAnswer"
               @click="submitPracticeAnswer(currentQuestion)"
             >
-              {{ currentAnswerSubmitted ? '更新本题作答' : '提交本题作答' }} <span aria-hidden="true">↗</span>
+              {{ submitActionLabel(currentQuestion) }} <span aria-hidden="true">↗</span>
             </button>
           </div>
+
+          <section
+            v-if="feedbackFor(currentQuestion)"
+            class="response-feedback"
+            :class="`feedback-${feedbackFor(currentQuestion)?.status}`"
+            role="status"
+          >
+            <span class="response-feedback-symbol" aria-hidden="true">{{ feedbackFor(currentQuestion)?.symbol }}</span>
+            <span>
+              <strong>{{ feedbackFor(currentQuestion)?.label }}</strong>
+              <small v-if="feedbackFor(currentQuestion)?.detail">{{ feedbackFor(currentQuestion)?.detail }}</small>
+            </span>
+          </section>
 
         </section>
 
         <section v-if="currentQuestion && isAnswerVisible(currentQuestion)" class="answer-panel" aria-label="参考答案">
           <div class="answer-heading">
             <span>REFERENCE ANSWER</span>
-            <span>{{ currentAnswer?.problemStatus ? statusNames[currentAnswer.problemStatus] ?? currentAnswer.problemStatus : '' }}</span>
+            <span>{{ currentAnswer?.problemStatus ? answerStatusLabel(currentAnswer.problemStatus) : '' }}</span>
           </div>
           <div class="answer-text">
             <template v-if="currentAnswer">
@@ -589,14 +699,28 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
     <div class="progress-dialog-content">
       <header class="progress-dialog-heading">
         <div>
-          <p class="section-kicker">ROUND PROGRESS</p>
           <h2 id="progress-dialog-title">本轮做题进度</h2>
         </div>
         <button class="progress-dialog-close" type="button" aria-label="关闭进度窗口" @click="closeProgressDialog">×</button>
       </header>
       <div class="overview-progress">
         <span>已完成 <strong>{{ answeredQuestionCount }}</strong> / {{ activeQuestions.length }}</span>
-        <span>{{ answeredQuestionCount === activeQuestions.length ? '本轮已完成 · 可开始二刷' : '点击题号可进入对应题目' }}</span>
+      </div>
+      <div class="progress-filter-row" role="group" aria-label="筛选做题进度">
+        <button
+          class="progress-filter-button"
+          :class="{ 'progress-filter-active': progressFilter === 'all' }"
+          type="button"
+          :aria-pressed="progressFilter === 'all'"
+          @click="progressFilter = 'all'"
+        >全部 <strong>{{ activeQuestions.length }}</strong></button>
+        <button
+          class="progress-filter-button progress-filter-wrong"
+          :class="{ 'progress-filter-active': progressFilter === 'wrong' }"
+          type="button"
+          :aria-pressed="progressFilter === 'wrong'"
+          @click="progressFilter = 'wrong'"
+        >错题 <strong>{{ wrongProgressCount }}</strong></button>
       </div>
       <div class="progress-status-summary" aria-label="本轮判定统计">
         <span
@@ -612,16 +736,16 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
       </div>
       <nav class="question-number-grid" aria-label="题目状态导航">
         <button
-          v-for="(question, index) in activeQuestions"
-          :key="questionKey(question)"
+          v-for="entry in progressEntries"
+          :key="questionKey(entry.question)"
           class="question-number-button"
-          :class="`progress-${questionProgressStatus(question)}`"
+          :class="`progress-${entry.status}`"
           type="button"
-          :aria-label="`本轮第 ${index + 1} 题（题库编号 ${question.number}，${typeLabel(question.type)}）：${questionProgressStatusNames[questionProgressStatus(question)]}`"
-          @click="reviewFromProgress(index)"
-        >{{ index + 1 }}</button>
+          :aria-label="`本轮第 ${entry.index + 1} 题（题库编号 ${entry.question.number}，${typeLabel(entry.question.type)}）：${questionProgressStatusNames[entry.status]}`"
+          @click="reviewFromProgress(entry.index)"
+        >{{ entry.index + 1 }}</button>
       </nav>
-      <p class="progress-dialog-note">题号使用本轮顺序；题目状态仅基于当前作答和已导入的评测记录。</p>
+      <p v-if="progressEntries.length === 0" class="progress-empty">暂无错题</p>
     </div>
   </dialog>
 

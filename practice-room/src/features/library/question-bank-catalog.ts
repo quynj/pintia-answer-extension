@@ -18,7 +18,7 @@ export type BankCategory = {
 }
 
 export const LOCAL_IMPORT_CATEGORY: BankCategory = { id: 'source.local-import', name: '本地导入' }
-export const MERGED_BANK_CATEGORY: BankCategory = { id: 'source.merged', name: '合并' }
+export const MERGED_BANK_CATEGORY: BankCategory = { id: 'source.merged', name: '合并题集' }
 export const UNCATEGORIZED_BANK_CATEGORY: BankCategory = { id: 'source.uncategorized', name: '未分类' }
 
 type CatalogRecord = {

@@ -26,17 +26,41 @@ test('parses the exported bank shape and reads summary score', () => {
   assert.equal(bank.totalScore, 4)
 })
 
-test('builds a Pintia problem-set link from the exported ID', () => {
+test('builds a normalized Pintia source link from the exported ID', () => {
   const bank = parseQuestionBank({
     problemSetId: 'set-1',
-    source: 'https://pintia.cn/problem-sets/set-1',
+    source: 'https://www.pintia.cn/problem-sets/set-1/problems/problem-1',
     questions: [{
       type: 'SUBJECTIVE',
       content: '题目',
       apiData: { problemSetId: 'set-1', problemId: 'problem-1' }
     }]
   })
-  assert.equal(bank.questions[0].pintiaUrl, 'https://pintia.cn/problem-sets/set-1')
+  assert.equal(bank.questions[0].sourceUrl, 'https://www.pintia.cn/problem-sets/set-1')
+  assert.equal(bank.questions[0].sourceNumber, 1)
+})
+
+test('preserves a safe original-set link from another platform', () => {
+  const bank = parseQuestionBank({
+    problemSetId: 'course-42',
+    source: 'https://mooc1.chaoxing.com/work/view?id=42',
+    questions: [{
+      number: 17,
+      type: 'SINGLE_CHOICE',
+      content: '题目',
+      options: ['甲', '乙']
+    }]
+  })
+  assert.equal(bank.questions[0].sourceUrl, 'https://mooc1.chaoxing.com/work/view?id=42')
+  assert.equal(bank.questions[0].sourceNumber, 17)
+})
+
+test('ignores unsafe original-set links', () => {
+  const bank = parseQuestionBank({
+    source: 'http://example.test/work/42',
+    questions: [{ type: 'SUBJECTIVE', content: '题目' }]
+  })
+  assert.equal(bank.questions[0].sourceUrl, null)
 })
 
 test('preserves Markdown image syntax and only accepts HTTPS image fields', () => {
@@ -466,7 +490,7 @@ test('merges question banks in order, deduplicates IDs, and keeps first matching
     title: '第二份',
     questions: [
       { id: 'q-1', number: 8, type: 'MULTIPLE_CHOICE', content: '重复题', options: ['乙'], score: 8 },
-      { id: 'q-3', number: 3, type: 'MULTIPLE_CHOICE', content: '新增题', options: ['丙'], score: 4 },
+      { id: 'q-3', number: 12, type: 'MULTIPLE_CHOICE', content: '新增题', options: ['丙'], score: 4 },
       { number: 2, type: 'SUBJECTIVE', content: '另一道无 ID 的题目', score: 5 }
     ]
   })
@@ -478,7 +502,7 @@ test('merges question banks in order, deduplicates IDs, and keeps first matching
     problemSetId: null,
     answers: [
       { questionNumber: 8, problemId: 'q-1', type: 'MULTIPLE_CHOICE', answer: 'B' },
-      { questionNumber: 3, problemId: 'q-3', type: 'MULTIPLE_CHOICE', answer: 'A' }
+      { questionNumber: 12, problemId: 'q-3', type: 'MULTIPLE_CHOICE', answer: 'A' }
     ]
   }, null)
 
@@ -486,18 +510,29 @@ test('merges question banks in order, deduplicates IDs, and keeps first matching
     { bank: firstBank, answers: firstAnswers },
     { bank: secondBank, answers: secondAnswers }
   ])
-  assert.equal(merged.bank.title, '合并题库（2 份）')
+  assert.equal(merged.bank.title, '第一份 + 第二份')
   assert.equal(merged.bank.problemSetId, null)
   assert.deepEqual(merged.bank.questions.map((question) => question.text), [
     '原题', '无 ID 的题目', '新增题', '另一道无 ID 的题目'
   ])
   assert.deepEqual(merged.bank.questions.map((question) => question.number), [1, 2, 3, 4])
+  assert.deepEqual(merged.bank.questions.map((question) => question.sourceNumber), [1, 2, 12, 2])
   assert.equal(merged.bank.questions[1].key === merged.bank.questions[3].key, false)
   assert.equal(merged.bank.totalScore, 14)
   assert.equal(merged.duplicateCount, 1)
   assert.equal(merged.answers.get('q-1')?.answer, 'A')
   assert.equal(merged.answers.get('q-3')?.answer, 'A')
   assert.throws(() => mergeQuestionBanks([{ bank: firstBank, answers: firstAnswers }]), /至少选择两个题库/)
+})
+
+test('names larger merged banks with the first source and total source count', () => {
+  const banks = ['甲题集', '乙题集', '丙题集'].map((title, index) => parseQuestionBank({
+    title,
+    questions: [{ id: `q-${index}`, type: 'SUBJECTIVE', content: title }]
+  }))
+  const merged = mergeQuestionBanks(banks.map((bank) => ({ bank, answers: new Map() })))
+
+  assert.equal(merged.bank.title, '甲题集 等 3 套')
 })
 
 test('shuffles a copy and creates a bounded random selection', () => {

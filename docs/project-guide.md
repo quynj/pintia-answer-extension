@@ -1,6 +1,6 @@
 # 项目导览
 
-本文只介绍仓库根目录的 Chrome/Edge 扩展。用户行为以[产品规格](./product-specification.md)为准，字段格式见对应[契约](./README.md)。个人刷题室是独立项目，见 [`practice-room/`](../practice-room/) 和其 [SDD](../practice-room/docs/SDD.md)。
+本文只介绍仓库根目录的 Chrome/Edge 扩展。用户行为以[产品规格](./product-specification.md)为准，字段格式见对应[契约](./README.md)。
 
 ## 架构与目录
 
@@ -27,7 +27,6 @@ src/
 scripts/            构建和测试入口
 tests/              扩展回归测试
 dist/               生成目录，不手工编辑
-practice-room/      独立 Vue/Vite 应用，有自己的依赖和验证命令
 ```
 
 不要为了目录对称跨运行上下文移动代码。按稳定职责拆分模块，并通过窄接口组合；不要仅为满足文件行数阈值机械拆分。只有确实被多个上下文复用的无副作用代码才放入 `src/shared/`；新增入口或移动静态资源前检查 `manifest.json`、`scripts/build.mjs` 和所有引用方。

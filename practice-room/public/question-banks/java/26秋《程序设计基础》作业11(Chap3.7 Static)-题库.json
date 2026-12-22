@@ -1,0 +1,1614 @@
+{
+  "title": "26秋《程序设计基础》作业11(Chap3.7 Static)",
+  "problemSetName": "26秋《程序设计基础》作业11(Chap3.7 Static)",
+  "problemSetId": "2133734575307575296",
+  "examId": "2133738138066853888",
+  "source": "https://pintia.cn/problem-sets/2133734575307575296",
+  "extraction": "api",
+  "exportedAt": "2026-12-18T09:11:42.639Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 21,
+      "totalScore": 36
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 16,
+      "totalScore": 64
+    }
+  },
+  "questions": [
+    {
+      "id": "2133734575332741120",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "用static修饰的变量是类变量。 ~@[](1)",
+      "content": "用static修饰的变量是类变量。  ~@[](1)",
+      "title": "用static修饰的变量是类变量。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2133734575332741120",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "用static修饰的变量是类变量。",
+        "content": "用static修饰的变量是类变量。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "2525",
+        "description": "用static修饰的变量是类变量。  ",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741121",
+      "number": 2,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "一个类的非静态方法可以访问静态成员变量。 ~@[](1)",
+      "content": "一个类的非静态方法可以访问静态成员变量。  ~@[](1)",
+      "title": "一个类的非静态方法可以访问静态成员变量。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2133734575332741121",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个类的非静态方法可以访问静态成员变量。",
+        "content": "一个类的非静态方法可以访问静态成员变量。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "2573",
+        "description": "一个类的非静态方法可以访问静态成员变量。  ",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741122",
+      "number": 3,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "一个类的静态方法不可以访问该类的非静态成员变量。 ~@[](1)",
+      "content": "一个类的静态方法不可以访问该类的非静态成员变量。  ~@[](1)",
+      "title": "一个类的静态方法不可以访问该类的非静态成员变量。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2133734575332741122",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个类的静态方法不可以访问该类的非静态成员变量。",
+        "content": "一个类的静态方法不可以访问该类的非静态成员变量。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "2574",
+        "description": "一个类的静态方法不可以访问该类的非静态成员变量。  ",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741123",
+      "number": 4,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "实例变量只能通过对象名访问，类变量既可以通过某个对象名也可以通过类名来访问。 ~@[](1)",
+      "content": "实例变量只能通过对象名访问，类变量既可以通过某个对象名也可以通过类名来访问。  ~@[](1)",
+      "title": "实例变量只能通过对象名访问，类变量既可以通过某个对象名也可以通过类名来访问。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2133734575332741123",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "实例变量只能通过对象名访问，类变量既可以通过某个对象名也可以通过类名来访问。",
+        "content": "实例变量只能通过对象名访问，类变量既可以通过某个对象名也可以通过类名来访问。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "2575",
+        "description": "实例变量只能通过对象名访问，类变量既可以通过某个对象名也可以通过类名来访问。  ",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741124",
+      "number": 5,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "类变量可以被一个类的多个实例对象所共享。 ~@[](1)",
+      "content": "类变量可以被一个类的多个实例对象所共享。  ~@[](1)",
+      "title": "类变量可以被一个类的多个实例对象所共享。  ",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2133734575332741124",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类变量可以被一个类的多个实例对象所共享。  ",
+        "content": "类变量可以被一个类的多个实例对象所共享。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "顾慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1177942197964394496",
+        "description": "类变量可以被一个类的多个实例对象所共享。  ",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "10",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741125",
+      "number": 6,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "无论是实例变量还是局部变量，都可以使用public修饰符进行修饰。",
+      "content": "无论是实例变量还是局部变量，都可以使用public修饰符进行修饰。",
+      "title": "无论是实例变量还是局部变量，都可以使用public修饰符进行修饰。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2133734575332741125",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "无论是实例变量还是局部变量，都可以使用public修饰符进行修饰。",
+        "content": "无论是实例变量还是局部变量，都可以使用public修饰符进行修饰。",
+        "type": "TRUE_OR_FALSE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1398465690665979904",
+        "description": "无论是实例变量还是局部变量，都可以使用public修饰符进行修饰。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741126",
+      "number": 7,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "以下程序会出现编译错误： ``` public class F { int i = 0; static String s = \"hello\"; void imethod() { System.out.println(s); } static void smethod() { System.out.println(s); } } ```",
+      "content": "以下程序会出现编译错误：\n```\npublic class F {    \n    int i = 0;\n    static String s = \"hello\";\n    void imethod() {\n        System.out.println(s);\n    }\n    static void smethod() {\n        System.out.println(s);\n    }\n}\n```",
+      "title": "以下程序会出现编译错误：",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741126",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下程序会出现编译错误：",
+        "content": "以下程序会出现编译错误：\n```\npublic class F {    \n    int i = 0;\n    static String s = \"hello\";\n    void imethod() {\n        System.out.println(s);\n    }\n    static void smethod() {\n        System.out.println(s);\n    }\n}\n```",
+        "type": "TRUE_OR_FALSE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1398468366145392640",
+        "description": "以下程序会出现编译错误：\n```\npublic class F {    \n    int i = 0;\n    static String s = \"hello\";\n    void imethod() {\n        System.out.println(s);\n    }\n    static void smethod() {\n        System.out.println(s);\n    }\n}\n```",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741127",
+      "number": 8,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "类变量属于类和所有的对象所共享。利用类来引用类变量，对类变量的值做了改变，再利用对象来引用类变量，它们的值是相等的。",
+      "content": "类变量属于类和所有的对象所共享。利用类来引用类变量，对类变量的值做了改变，再利用对象来引用类变量，它们的值是相等的。",
+      "title": "类变量属于类和所有的对象所共享。利用类来引用类变量，对类变量的值做了改变，再利用对象来引用类变量，它们的值是相等的。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741127",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类变量属于类和所有的对象所共享。利用类来引用类变量，对类变量的值做了改变，再利用对象来引用类变量，它们的值是相等的。",
+        "content": "类变量属于类和所有的对象所共享。利用类来引用类变量，对类变量的值做了改变，再利用对象来引用类变量，它们的值是相等的。",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1412046397371305984",
+        "description": "类变量属于类和所有的对象所共享。利用类来引用类变量，对类变量的值做了改变，再利用对象来引用类变量，它们的值是相等的。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741128",
+      "number": 9,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "实例变量是属于对象的。一个类的多个对象对实例变量可以设置不同的值。",
+      "content": "实例变量是属于对象的。一个类的多个对象对实例变量可以设置不同的值。",
+      "title": "实例变量是属于对象的。一个类的多个对象对实例变量可以设置不同的值。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741128",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "实例变量是属于对象的。一个类的多个对象对实例变量可以设置不同的值。",
+        "content": "实例变量是属于对象的。一个类的多个对象对实例变量可以设置不同的值。",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1412046753367035904",
+        "description": "实例变量是属于对象的。一个类的多个对象对实例变量可以设置不同的值。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741129",
+      "number": 10,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "静态方法中能直接调用非静态方法和非静态成员变量。",
+      "content": "静态方法中能直接调用非静态方法和非静态成员变量。",
+      "title": "静态方法中能直接调用非静态方法和非静态成员变量。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741129",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "静态方法中能直接调用非静态方法和非静态成员变量。",
+        "content": "静态方法中能直接调用非静态方法和非静态成员变量。\n",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1424188702342770688",
+        "description": "静态方法中能直接调用非静态方法和非静态成员变量。\n",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741130",
+      "number": 11,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "非静态的成员变量（实例变量）能被静态方法（类方法）和非静态方法（实例方法）所直接使用。",
+      "content": "非静态的成员变量（实例变量）能被静态方法（类方法）和非静态方法（实例方法）所直接使用。",
+      "title": "static--非静态的成员变量（实例变量）能被静态方法（类方法）和非静态方法（实例方法）所直接使用。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741130",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "static--非静态的成员变量（实例变量）能被静态方法（类方法）和非静态方法（实例方法）所直接使用。",
+        "content": "非静态的成员变量（实例变量）能被静态方法（类方法）和非静态方法（实例方法）所直接使用。\n  ",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1424197448099889152",
+        "description": "非静态的成员变量（实例变量）能被静态方法（类方法）和非静态方法（实例方法）所直接使用。\n  ",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741131",
+      "number": 12,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "静态的成员（类变量和类方法）能被静态方法（类方法）和非静态方法（实例方法）所直接调用。",
+      "content": "静态的成员（类变量和类方法）能被静态方法（类方法）和非静态方法（实例方法）所直接调用。",
+      "title": "static--非静态的成员方法（实例方法）能被静态方法（类方法）和非静态方法（实例方法）所直接调用。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741131",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "static--非静态的成员方法（实例方法）能被静态方法（类方法）和非静态方法（实例方法）所直接调用。",
+        "content": "静态的成员（类变量和类方法）能被静态方法（类方法）和非静态方法（实例方法）所直接调用。\n",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1424197828951080960",
+        "description": "静态的成员（类变量和类方法）能被静态方法（类方法）和非静态方法（实例方法）所直接调用。\n",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741132",
+      "number": 13,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，静态方法中没有this关键字。",
+      "content": "Java中，静态方法中没有this关键字。",
+      "title": "Java中，静态方法中没有this关键字。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741132",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，静态方法中没有this关键字。",
+        "content": "Java中，静态方法中没有this关键字。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1462728106300370944",
+        "description": "Java中，静态方法中没有this关键字。",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741133",
+      "number": 14,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，类的静态代码块只在类的.class加载到内存的时候执行1次。",
+      "content": "Java中，类的静态代码块只在类的.class加载到内存的时候执行1次。",
+      "title": "Java中，类的静态代码块只在类的.class加载到内存的时候执行1次。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741133",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，类的静态代码块只在类的.class加载到内存的时候执行1次。",
+        "content": "Java中，类的静态代码块只在类的.class加载到内存的时候执行1次。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1462730473172221952",
+        "description": "Java中，类的静态代码块只在类的.class加载到内存的时候执行1次。",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741134",
+      "number": 15,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "static修饰的属性和方法，称为静态成员。静态成员可以使用“类名.静态成员”的形式调用。",
+      "content": "static修饰的属性和方法，称为静态成员。静态成员可以使用“类名.静态成员”的形式调用。",
+      "title": "static修饰的属性和方法，称为静态成员。静态成员可以使用“类名.静态成员”的形式调用。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741134",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "static修饰的属性和方法，称为静态成员。静态成员可以使用“类名.静态成员”的形式调用。",
+        "content": "static修饰的属性和方法，称为静态成员。静态成员可以使用“类名.静态成员”的形式调用。",
+        "type": "TRUE_OR_FALSE",
+        "author": "顾慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1464862861502812160",
+        "description": "static修饰的属性和方法，称为静态成员。静态成员可以使用“类名.静态成员”的形式调用。",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "10",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741135",
+      "number": 16,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在实例方法中可以调用静态方法或引用一个静态变量。",
+      "content": "在实例方法中可以调用静态方法或引用一个静态变量。",
+      "title": "在实例方法中可以调用静态方法或引用一个静态变量。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741135",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在实例方法中可以调用静态方法或引用一个静态变量。",
+        "content": "在实例方法中可以调用静态方法或引用一个静态变量。",
+        "type": "TRUE_OR_FALSE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1528908965747277824",
+        "description": "在实例方法中可以调用静态方法或引用一个静态变量。",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741136",
+      "number": 17,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "static关键字可以修饰成员变量,也可以修饰局部变量。",
+      "content": "static关键字可以修饰成员变量,也可以修饰局部变量。",
+      "title": "static关键字可以修饰成员变量,也可以修饰局部变量。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741136",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "static关键字可以修饰成员变量,也可以修饰局部变量。",
+        "content": "static关键字可以修饰成员变量,也可以修饰局部变量。",
+        "type": "TRUE_OR_FALSE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1601587051198431232",
+        "description": "static关键字可以修饰成员变量,也可以修饰局部变量。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741137",
+      "number": 18,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，静态方法只能访问静态的成员变量和静态的成员方法。",
+      "content": "Java中，静态方法只能访问静态的成员变量和静态的成员方法。",
+      "title": "Java中，静态方法只能访问静态的成员变量和静态的成员方法。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741137",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，静态方法只能访问静态的成员变量和静态的成员方法。",
+        "content": "Java中，静态方法只能访问静态的成员变量和静态的成员方法。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1635868831111905280",
+        "description": "Java中，静态方法只能访问静态的成员变量和静态的成员方法。",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741138",
+      "number": 19,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，静态的成员方法不能访问非静态的成员。",
+      "content": "Java中，静态的成员方法不能访问非静态的成员。",
+      "title": "Java中，静态的成员方法不能访问非静态的成员。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741138",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，静态的成员方法不能访问非静态的成员。",
+        "content": "Java中，静态的成员方法不能访问非静态的成员。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1635869938496241664",
+        "description": "Java中，静态的成员方法不能访问非静态的成员。",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741139",
+      "number": 20,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，类的静态代码块优先于类的其它成员（包括main(String\\[\\] args)方法）执行。",
+      "content": "Java中，类的静态代码块优先于类的其它成员（包括main(String\\[\\] args)方法）执行。",
+      "title": "Java中，类的静态代码块优先于类的其它成员（包括main (String[] args) 方法）执行。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741139",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，类的静态代码块优先于类的其它成员（包括main (String[] args) 方法）执行。",
+        "content": "Java中，类的静态代码块优先于类的其它成员（包括main(String\\[\\] args)方法）执行。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1636536294568820736",
+        "description": "Java中，类的静态代码块优先于类的其它成员（包括main(String\\[\\] args)方法）执行。",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741140",
+      "number": 21,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，主类的静态代码块优先于主方法（main方法）执行。",
+      "content": "Java中，主类的静态代码块优先于主方法（main方法）执行。",
+      "title": "Java中，主类的静态代码块优先于主方法（main方法）执行。",
+      "options": [],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2133734575332741140",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，主类的静态代码块优先于主方法（main方法）执行。",
+        "content": "Java中，主类的静态代码块优先于主方法（main方法）执行。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1772801889055408128",
+        "description": "Java中，主类的静态代码块优先于主方法（main方法）执行。",
+        "problemPoolIndex": 21,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741141",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "若需要定义一个类属性或类方法，应使用哪种修饰符？（ ） @[](2) A. static B. package C. private D. public",
+      "content": "若需要定义一个类属性或类方法，应使用哪种修饰符？（      ） @[](2)\nA. static          \nB. package         \nC. private             \nD. public",
+      "title": "若需要定义一个类属性或类方法，应使用哪种修饰符？（      ） ",
+      "options": [
+        "static",
+        "package",
+        "private",
+        "public"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575332741141",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "static",
+              "package",
+              "private",
+              "public"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "若需要定义一个类属性或类方法，应使用哪种修饰符？（      ） ",
+        "content": "若需要定义一个类属性或类方法，应使用哪种修饰符？（      ） @[](2)\nA. static          \nB. package         \nC. private             \nD. public",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "2736",
+        "description": "若需要定义一个类属性或类方法，应使用哪种修饰符？（      ）",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741142",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "假设类A有如下定义，且a是A类的一个实例，则必定错误的选项是（ ）。 @[](2) <pre> class A { int i; static String s; void method1() { } static void method2() { } } </pre> A. System.out.println(a.i)； B. a.method1(); C. A.method1(); D. A.method2() ;",
+      "content": "假设类A有如下定义，且a是A类的一个实例，则必定错误的选项是（   ）。 @[](2)\n<pre>\nclass  A { \n      int  i; \n      static  String  s; \n       void  method1() {   } \n       static  void  method2()  {   } \n} \n</pre>\nA. System.out.println(a.i)；\nB. a.method1();  \nC. A.method1();   \nD. A.method2() ;",
+      "title": "假设类A有如下定义，且a是A类的一个实例，则必定错误的选项是（   ）。",
+      "options": [
+        "System.out.println(a.i)；",
+        "a.method1();",
+        "A.method1();",
+        "A.method2() ;"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575332741142",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "System.out.println(a.i)；",
+              "a.method1();",
+              "A.method1();",
+              "A.method2() ;"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "假设类A有如下定义，且a是A类的一个实例，则必定错误的选项是（   ）。",
+        "content": "假设类A有如下定义，且a是A类的一个实例，则必定错误的选项是（   ）。 @[](2)\n<pre>\nclass  A { \n      int  i; \n      static  String  s; \n       void  method1() {   } \n       static  void  method2()  {   } \n} \n</pre>\nA. System.out.println(a.i)；\nB. a.method1();  \nC. A.method1();   \nD. A.method2() ;",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "2742",
+        "description": "假设类A有如下定义，且a是A类的一个实例，则必定错误的选项是（   ）。\n<pre>\nclass  A {\n      int  i;\n      static  String  s;\n       void  method1() {   }\n       static  void  method2()  {   }\n}\n</pre>",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741143",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中用什么关键字修饰的方法可以直接通过类名来调用？（ ） @[](2) A. static B. final C. private D. void",
+      "content": "在Java中用什么关键字修饰的方法可以直接通过类名来调用？（     ） @[](2)\nA. static         \nB. final       \nC. private              \nD. void",
+      "title": "在Java中用什么关键字修饰的方法可以直接通过类名来调用？（     ）",
+      "options": [
+        "static",
+        "final",
+        "private",
+        "void"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575332741143",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "static",
+              "final",
+              "private",
+              "void"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java中用什么关键字修饰的方法可以直接通过类名来调用？（     ）",
+        "content": "在Java中用什么关键字修饰的方法可以直接通过类名来调用？（     ） @[](2)\nA. static         \nB. final       \nC. private              \nD. void",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "2754",
+        "description": "在Java中用什么关键字修饰的方法可以直接通过类名来调用？（     ）",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575332741144",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面代码的输出的结果是()。 @[](1) class Person { static String country=\"A城市\" ; } public class Test public static void main(String args[]) { Person p1=new Person(); Person p2=new Person(); p1.country=\"B城市\"; p2.country=\"C城市\"; System.out.println(p1.country); System.out.println(p2.country); } } A. B城市 C城市 B. B城市 B城市 C. A城市 C城市 D. C城市 C城市",
+      "content": "下面代码的输出的结果是()。    @[](1)  \nclass Person   \n{\t static String country=\"A城市\" ;  \n}  \npublic class Test  \npublic static void main(String args[])  \n\t{  \n\t\tPerson p1=new Person();  \n\t\tPerson p2=new Person();  \n\t\tp1.country=\"B城市\";  \n\t\tp2.country=\"C城市\";  \n\t\tSystem.out.println(p1.country);  \n\t\tSystem.out.println(p2.country);  \n\t}\t  \n}  \n\nA. B城市  \nC城市\nB. B城市  \nB城市\nC. A城市   \nC城市\nD. C城市   \nC城市",
+      "title": "下面代码的输出的结果是()。      ",
+      "options": [
+        "B城市 C城市",
+        "B城市 B城市",
+        "A城市 C城市",
+        "C城市 C城市"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575332741144",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "B城市\nC城市",
+              "B城市\nB城市",
+              "A城市\nC城市",
+              "C城市\nC城市"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面代码的输出的结果是()。      ",
+        "content": "下面代码的输出的结果是()。    @[](1)  \nclass Person   \n{\t static String country=\"A城市\" ;  \n}  \npublic class Test  \npublic static void main(String args[])  \n\t{  \n\t\tPerson p1=new Person();  \n\t\tPerson p2=new Person();  \n\t\tp1.country=\"B城市\";  \n\t\tp2.country=\"C城市\";  \n\t\tSystem.out.println(p1.country);  \n\t\tSystem.out.println(p2.country);  \n\t}\t  \n}  \n\nA. B城市  \nC城市\nB. B城市  \nB城市\nC. A城市   \nC城市\nD. C城市   \nC城市\n\n\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "孙晨霞",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1078120936464855040",
+        "description": "下面代码的输出的结果是()。\nclass Person\n{\t static String country=\"A城市\" ;\n}\npublic class Test\npublic static void main(String args[])\n\t{\n\t\tPerson p1=new Person();\n\t\tPerson p2=new Person();\n\t\tp1.country=\"B城市\";\n\t\tp2.country=\"C城市\";\n\t\tSystem.out.println(p1.country);\n\t\tSystem.out.println(p2.country);\n\t}\n}",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575336935424",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "已知代码： ``` class Person{ private static String country=\"A城市\" ; String name; public static void sFun(String c){ System.out.println(\"name=\"+name); fun(c);} public void fun(String c ){ name=\"name1\"; country=c; } } ``` 关于static，下面描述错误的是 () 。 @[](1) A. 上述代码在编译时出错，因为在static方法sFun中访问了非static变量name B. 上述代码在编译时出错，因为在static方法sFun中访问了非static方法fun() C. sFun方法正确 D. fun方法正确",
+      "content": "已知代码：\n```\nclass Person{\n\tprivate static String country=\"A城市\" ;\n\tString name;\n\tpublic static void sFun(String c){\n\t\tSystem.out.println(\"name=\"+name);\n\t\tfun(c);}\n\tpublic void fun(String c ){\n\t\tname=\"name1\";\n\t\tcountry=c;\n\t}\n}\n```\n关于static，下面描述错误的是 () 。   @[](1)\n\nA. 上述代码在编译时出错，因为在static方法sFun中访问了非static变量name\nB. 上述代码在编译时出错，因为在static方法sFun中访问了非static方法fun()\nC. sFun方法正确\nD. fun方法正确",
+      "title": "已知代码：",
+      "options": [
+        "上述代码在编译时出错，因为在static方法sFun中访问了非static变量name",
+        "上述代码在编译时出错，因为在static方法sFun中访问了非static方法fun()",
+        "sFun方法正确",
+        "fun方法正确"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575336935424",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "上述代码在编译时出错，因为在static方法sFun中访问了非static变量name",
+              "上述代码在编译时出错，因为在static方法sFun中访问了非static方法fun()",
+              "sFun方法正确",
+              "fun方法正确"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "已知代码：",
+        "content": "已知代码：\n```\nclass Person{\n\tprivate static String country=\"A城市\" ;\n\tString name;\n\tpublic static void sFun(String c){\n\t\tSystem.out.println(\"name=\"+name);\n\t\tfun(c);}\n\tpublic void fun(String c ){\n\t\tname=\"name1\";\n\t\tcountry=c;\n\t}\n}\n```\n关于static，下面描述错误的是 () 。   @[](1)\n\nA. 上述代码在编译时出错，因为在static方法sFun中访问了非static变量name\nB. 上述代码在编译时出错，因为在static方法sFun中访问了非static方法fun()\nC. sFun方法正确\nD. fun方法正确\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘永福",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1142440789720915968",
+        "description": "已知代码：\n```\nclass Person{\n\tprivate static String country=\"A城市\" ;\n\tString name;\n\tpublic static void sFun(String c){\n\t\tSystem.out.println(\"name=\"+name);\n\t\tfun(c);}\n\tpublic void fun(String c ){\n\t\tname=\"name1\";\n\t\tcountry=c;\n\t}\n}\n```\n关于static，下面描述错误的是 () 。",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575336935425",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面（ ）修饰符修饰的变量是所有同一个类生成的对象共享的。 @[](2) A. public B. private C. static D. final",
+      "content": "下面（  ）修饰符修饰的变量是所有同一个类生成的对象共享的。   @[](2)\n\nA. public\nB. private\nC. static\nD. final",
+      "title": "下面（  ）修饰符修饰的变量是所有同一个类生成的对象共享的。   ",
+      "options": [
+        "public",
+        "private",
+        "static",
+        "final"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575336935425",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "public",
+              "private",
+              "static",
+              "final"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面（  ）修饰符修饰的变量是所有同一个类生成的对象共享的。   ",
+        "content": "下面（  ）修饰符修饰的变量是所有同一个类生成的对象共享的。   @[](2)\n\nA. public\nB. private\nC. static\nD. final\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1235102940126162944",
+        "description": "下面（  ）修饰符修饰的变量是所有同一个类生成的对象共享的。",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575336935426",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在main方法中第二条println语句的输出是什么？ @[](2) ``` public class Foo { int i; static int s; public static void main(String[] args) { Foo f1 = new Foo(); System.out.println(\"f1.i is \" + f1.i + \" f1.s is \" + f1.s); Foo f2 = new Foo(); System.out.println(\"f2.i is \" + f2.i + \" f2.s is \" + f2.s); Foo f3 = new Foo(); System.out.println(\"f3.i is \" + f3.i + \" f3.s is \" + f3.s); } public Foo() { i++; s++; } } ``` A. f2.i is 1 f2.s is 1 B. f2.i is 1 f2.s is 2 C. f2.i is 2 f2.s is 2 D. f2.i is 2 f2.s is 1",
+      "content": "在main方法中第二条println语句的输出是什么？   @[](2)\n```\npublic class Foo {\n  int i;\n  static int s;\n\n  public static void main(String[] args) {\n    Foo f1 = new Foo();\n    System.out.println(\"f1.i is \" + f1.i + \" f1.s is \" + f1.s);\n    Foo f2 = new Foo();\n    System.out.println(\"f2.i is \" + f2.i + \" f2.s is \" + f2.s);\n    Foo f3 = new Foo();\n    System.out.println(\"f3.i is \" + f3.i + \" f3.s is \" + f3.s);\n  }\n\n  public Foo() {\n    i++;\n    s++;\n  }\n}\n```\n\nA. f2.i is 1 f2.s is 1\nB. f2.i is 1 f2.s is 2\nC. f2.i is 2 f2.s is 2\nD. f2.i is 2 f2.s is 1",
+      "title": "在main方法中第二条println语句的输出是什么？   ",
+      "options": [
+        "f2.i is 1 f2.s is 1",
+        "f2.i is 1 f2.s is 2",
+        "f2.i is 2 f2.s is 2",
+        "f2.i is 2 f2.s is 1"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575336935426",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "f2.i is 1 f2.s is 1",
+              "f2.i is 1 f2.s is 2",
+              "f2.i is 2 f2.s is 2",
+              "f2.i is 2 f2.s is 1 "
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在main方法中第二条println语句的输出是什么？   ",
+        "content": "在main方法中第二条println语句的输出是什么？   @[](2)\n```\npublic class Foo {\n  int i;\n  static int s;\n\n  public static void main(String[] args) {\n    Foo f1 = new Foo();\n    System.out.println(\"f1.i is \" + f1.i + \" f1.s is \" + f1.s);\n    Foo f2 = new Foo();\n    System.out.println(\"f2.i is \" + f2.i + \" f2.s is \" + f2.s);\n    Foo f3 = new Foo();\n    System.out.println(\"f3.i is \" + f3.i + \" f3.s is \" + f3.s);\n  }\n\n  public Foo() {\n    i++;\n    s++;\n  }\n}\n```\n\nA. f2.i is 1 f2.s is 1\nB. f2.i is 1 f2.s is 2\nC. f2.i is 2 f2.s is 2\nD. f2.i is 2 f2.s is 1 \n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1247858832048013312",
+        "description": "在main方法中第二条println语句的输出是什么？   \n```\npublic class Foo {\n  int i;\n  static int s;\n\n  public static void main(String[] args) {\n    Foo f1 = new Foo();\n    System.out.println(\"f1.i is \" + f1.i + \" f1.s is \" + f1.s);\n    Foo f2 = new Foo();\n    System.out.println(\"f2.i is \" + f2.i + \" f2.s is \" + f2.s);\n    Foo f3 = new Foo();\n    System.out.println(\"f3.i is \" + f3.i + \" f3.s is \" + f3.s);\n  }\n\n  public Foo() {\n    i++;\n    s++;\n  }\n}\n```\n\n",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575336935427",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "分析如下代码： @[](2) ``` public class Test { private int t; public static void main(String[] args) { int x; System.out.println(t); } } ``` A. 变量t没有初始化，所以会引起错误。 B. 变量t是私有的，因此不能在main方法中访问。 C. t是非静态的，不能在静态的main方法中引用。 D. 变量x没有初始化，所以会引起错误。",
+      "content": "分析如下代码：   @[](2)\n```\npublic class Test {\n  private int t;\n\n  public static void main(String[] args) {\n    int x;\n    System.out.println(t);\n  }\n}\n```\n\nA. 变量t没有初始化，所以会引起错误。\nB. 变量t是私有的，因此不能在main方法中访问。\nC. t是非静态的，不能在静态的main方法中引用。\nD. 变量x没有初始化，所以会引起错误。",
+      "title": "分析如下代码：   ",
+      "options": [
+        "变量t没有初始化，所以会引起错误。",
+        "变量t是私有的，因此不能在main方法中访问。",
+        "t是非静态的，不能在静态的main方法中引用。",
+        "变量x没有初始化，所以会引起错误。"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575336935427",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "变量t没有初始化，所以会引起错误。",
+              "变量t是私有的，因此不能在main方法中访问。",
+              "t是非静态的，不能在静态的main方法中引用。",
+              "变量x没有初始化，所以会引起错误。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "分析如下代码：   ",
+        "content": "分析如下代码：   @[](2)\n```\npublic class Test {\n  private int t;\n\n  public static void main(String[] args) {\n    int x;\n    System.out.println(t);\n  }\n}\n```\n\nA. 变量t没有初始化，所以会引起错误。\nB. 变量t是私有的，因此不能在main方法中访问。\nC. t是非静态的，不能在静态的main方法中引用。\nD. 变量x没有初始化，所以会引起错误。\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1247861671059144704",
+        "description": "分析如下代码：   \n```\npublic class Test {\n  private int t;\n\n  public static void main(String[] args) {\n    int x;\n    System.out.println(t);\n  }\n}\n```\n\n",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575341129728",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "当编译运行下列代码时，运行结果是什么？ ``` public class Main{ int arr[]=new int[10]; public static void main(String args[]){ System.out.println(arr[1]); } } ``` @[](2) A. 编译错误 B. 编译正确，但运行时出现异常 C. 输出0 D. 输出null",
+      "content": "当编译运行下列代码时，运行结果是什么？\n```\npublic class Main{\n  int arr[]=new int[10];\n  public static void main(String args[]){\n     System.out.println(arr[1]);\n  }\n}\n```\n@[](2)\n\nA. 编译错误\nB. 编译正确，但运行时出现异常\nC. 输出0\nD. 输出null",
+      "title": "当编译运行下列代码时，运行结果是什么？```public class Main{  int arr[]=new int[10];",
+      "options": [
+        "编译错误",
+        "编译正确，但运行时出现异常",
+        "输出0",
+        "输出null"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575341129728",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "编译错误",
+              "编译正确，但运行时出现异常",
+              "输出0",
+              "输出null"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "当编译运行下列代码时，运行结果是什么？```public class Main{  int arr[]=new int[10];",
+        "content": "当编译运行下列代码时，运行结果是什么？\n```\npublic class Main{\n  int arr[]=new int[10];\n  public static void main(String args[]){\n     System.out.println(arr[1]);\n  }\n}\n```\n@[](2)\n\nA. 编译错误\nB. 编译正确，但运行时出现异常\nC. 输出0\nD. 输出null",
+        "type": "MULTIPLE_CHOICE",
+        "author": "李妙妍",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1329240224399216640",
+        "description": "当编译运行下列代码时，运行结果是什么？\n```\npublic class Main{\n  int arr[]=new int[10];\n  public static void main(String args[]){\n     System.out.println(arr[1]);\n  }\n}\n```",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "263",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575341129729",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下描述哪句是错误的？( )。",
+      "content": "以下描述哪句是错误的？( )。",
+      "title": "以下描述哪句是错误的？( )。",
+      "options": [
+        "静态变量被类中的所有对象所共享，可以直接使用类名访问静态变量。",
+        "无需创建类的实例就可以调用静态方法。",
+        "静态方法中可以访问实例变量。",
+        "实例方法中可以访问静态变量。"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575341129729",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "静态变量被类中的所有对象所共享，可以直接使用类名访问静态变量。",
+              "无需创建类的实例就可以调用静态方法。",
+              "静态方法中可以访问实例变量。",
+              "实例方法中可以访问静态变量。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下描述哪句是错误的？( )。",
+        "content": "以下描述哪句是错误的？( )。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "郑珺",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1331737717192314880",
+        "description": "以下描述哪句是错误的？( )。",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575341129730",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "如果要定义一个静态变量或静态方法，应使用哪种修饰符？",
+      "content": "如果要定义一个静态变量或静态方法，应使用哪种修饰符？",
+      "title": "如果要定义一个静态变量或静态方法，应使用哪种修饰符？",
+      "options": [
+        "static",
+        "final",
+        "abstract",
+        "private"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575341129730",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "static",
+              "final",
+              "abstract",
+              "private"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "如果要定义一个静态变量或静态方法，应使用哪种修饰符？",
+        "content": "如果要定义一个静态变量或静态方法，应使用哪种修饰符？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "郑珺",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1400069970959572992",
+        "description": "如果要定义一个静态变量或静态方法，应使用哪种修饰符？",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575341129731",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于以下代码的说明，正确的是（ ）。 ``` class Main { static int x = 10; static { x += 5; System.out.println(\"x=\" + x); } public static void main(String args[ ]) { System.out.println(\"x=\" + x); } static { x /= 3; System.out.println(\"x=\" + x); } } ```",
+      "content": "关于以下代码的说明，正确的是（ ）。\n```\nclass Main {\n\tstatic int x = 10;\n\tstatic {\n\t\tx += 5;\n\t\tSystem.out.println(\"x=\" + x);\n\t}\n\tpublic static void main(String args[ ])\n\t{\n\t\tSystem.out.println(\"x=\" + x);\n\t}\n\tstatic {\n\t\tx /= 3;\n\t\tSystem.out.println(\"x=\" + x);\n\t}\n}\n```",
+      "title": "static变量、方法、静态代码块--关于以下代码的说明，正确的是（ ）。",
+      "options": [
+        "不能通过编译，因为缺少方法名和返回类型",
+        "不能通过编译，因为只能有一个静态初始化器",
+        "编译通过，执行结果为： ``` x=15 x=5 x=5 ```",
+        "编译通过，执行结果为： ``` x=3 x=8 x=8 ```"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575341129731",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "不能通过编译，因为缺少方法名和返回类型\n",
+              "不能通过编译，因为只能有一个静态初始化器",
+              "编译通过，执行结果为：\n```\nx=15\nx=5\nx=5\n```\n",
+              "编译通过，执行结果为：\n```\nx=3\nx=8\nx=8\n```"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "static变量、方法、静态代码块--关于以下代码的说明，正确的是（ ）。",
+        "content": "关于以下代码的说明，正确的是（ ）。\n```\nclass Main {\n\tstatic int x = 10;\n\tstatic {\n\t\tx += 5;\n\t\tSystem.out.println(\"x=\" + x);\n\t}\n\tpublic static void main(String args[ ])\n\t{\n\t\tSystem.out.println(\"x=\" + x);\n\t}\n\tstatic {\n\t\tx /= 3;\n\t\tSystem.out.println(\"x=\" + x);\n\t}\n}\n```",
+        "type": "MULTIPLE_CHOICE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1424200041257697280",
+        "description": "关于以下代码的说明，正确的是（ ）。\n```\nclass Main {\n\tstatic int x = 10;\n\tstatic {\n\t\tx += 5;\n\t\tSystem.out.println(\"x=\" + x);\n\t}\n\tpublic static void main(String args[ ])\n\t{\n\t\tSystem.out.println(\"x=\" + x);\n\t}\n\tstatic {\n\t\tx /= 3;\n\t\tSystem.out.println(\"x=\" + x);\n\t}\n}\n```",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575341129732",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中为类A的一个无参数无返回值的方法method书写方法头，使得使用类名A作为前缀就可以调用 它，该方法头的形式应该为？",
+      "content": "在Java中为类A的一个无参数无返回值的方法method书写方法头，使得使用类名A作为前缀就可以调用\n它，该方法头的形式应该为？",
+      "title": "Java中的类方法",
+      "options": [
+        "static void method( )",
+        "public void method( )",
+        "final void method( )",
+        "abstract void method( )"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575341129732",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "static void method( )",
+              "public void method( )",
+              "final void method( )",
+              "abstract void method( )"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中的类方法",
+        "content": "在Java中为类A的一个无参数无返回值的方法method书写方法头，使得使用类名A作为前缀就可以调用\n它，该方法头的形式应该为？\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1601007785989632000",
+        "description": "在Java中为类A的一个无参数无返回值的方法method书写方法头，使得使用类名A作为前缀就可以调用\n它，该方法头的形式应该为？\n\n",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575341129733",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Java中，有以下代码，划线部分可替换为下列调用语句选项，哪一个调用语句是错误的？ ``` class A{ int i; static String s; void method1() { } static void method2() { } public static void main(String[] args){ A a=new A(); ________________//替换为某选项语句 } } ```",
+      "content": "Java中，有以下代码，划线部分可替换为下列调用语句选项，哪一个调用语句是错误的？\n```\nclass A{\n\tint i;\n\tstatic String s;\n\tvoid method1() { }\n\tstatic void method2() { }\n\tpublic static void main(String[] args){\n\t    A a=new A();\n\t    ________________//替换为某选项语句\n\t}\n}\n\n\n\n```",
+      "title": "Java中的成员访问",
+      "options": [
+        "System.out.println(a.i);",
+        "a.method1();",
+        "A.method1();",
+        "A.method2()"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575341129733",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "System.out.println(a.i);",
+              "a.method1();",
+              "A.method1();",
+              "A.method2()"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中的成员访问",
+        "content": "Java中，有以下代码，划线部分可替换为下列调用语句选项，哪一个调用语句是错误的？\n```\nclass A{\n\tint i;\n\tstatic String s;\n\tvoid method1() { }\n\tstatic void method2() { }\n\tpublic static void main(String[] args){\n\t    A a=new A();\n\t    ________________//替换为某选项语句\n\t}\n}\n\n\n\n```\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1601026518401417216",
+        "description": "Java中，有以下代码，划线部分可替换为下列调用语句选项，哪一个调用语句是错误的？\n```\nclass A{\n\tint i;\n\tstatic String s;\n\tvoid method1() { }\n\tstatic void method2() { }\n\tpublic static void main(String[] args){\n\t    A a=new A();\n\t    ________________//替换为某选项语句\n\t}\n}\n\n\n\n```\n",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575341129734",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中，给出如下代码: ``` class Test{ private int m; public static void fun() { //some code ... } } ``` 如何修改成员变量m的定义，让m可被函数fun()直接访问，以下选项正确的是?",
+      "content": "在Java中，给出如下代码:\n```\nclass Test{\n\tprivate int m;\n\tpublic static void fun() {\n　　　　//some code ...\n　 }\n}\n\n```\n如何修改成员变量m的定义，让m可被函数fun()直接访问，以下选项正确的是?",
+      "title": "Java中访问修饰符",
+      "options": [
+        "将private int m 改为protected int m",
+        "将private int m 改为 public int m",
+        "将private int m 改为 static int m",
+        "将private int m 改为 int m"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575341129734",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "将private int m 改为protected int m",
+              "将private int m 改为 public int m",
+              "将private int m 改为 static int m",
+              "将private int m 改为 int m"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中访问修饰符",
+        "content": "在Java中，给出如下代码:\n```\nclass Test{\n\tprivate int m;\n\tpublic static void fun() {\n　　　　//some code ...\n　 }\n}\n\n```\n如何修改成员变量m的定义，让m可被函数fun()直接访问，以下选项正确的是?\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1601032910608781312",
+        "description": "在Java中，给出如下代码:\n```\nclass Test{\n\tprivate int m;\n\tpublic static void fun() {\n　　　　//some code ...\n　 }\n}\n\n```\n如何修改成员变量m的定义，让m可被函数fun()直接访问，以下选项正确的是?\n\n",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133734575341129735",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于以下Java程序代码，编译运行时，以下叙述哪项是正确的？ ``` public class Person{ int arr[] = new int[10]; public static void main(String a[]) { System.out.println(arr[1]); } } ```",
+      "content": "关于以下Java程序代码，编译运行时，以下叙述哪项是正确的？\n```\npublic class Person{\n\tint arr[] = new int[10];\n\tpublic static void main(String a[]) {\n\t\tSystem.out.println(arr[1]);\n\t}\n}\n```",
+      "title": "关于以下Java程序代码，编译运行时，以下叙述哪项是正确的？",
+      "options": [
+        "编译时出错。",
+        "编译时正确而运行时出错。",
+        "编译正确，运行输出0。",
+        "编译正确，运行输出null。"
+      ],
+      "images": [],
+      "score": 4,
+      "apiData": {
+        "id": "2133734575341129735",
+        "label": "",
+        "score": 4,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "编译时出错。",
+              "编译时正确而运行时出错。",
+              "编译正确，运行输出0。",
+              "编译正确，运行输出null。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于以下Java程序代码，编译运行时，以下叙述哪项是正确的？",
+        "content": "关于以下Java程序代码，编译运行时，以下叙述哪项是正确的？\n```\npublic class Person{\n\tint arr[] = new int[10];\n\tpublic static void main(String a[]) {\n\t\tSystem.out.println(arr[1]);\n\t}\n}\n```",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133734575307575296",
+        "problemId": "1601402444675022848",
+        "description": "关于以下Java程序代码，编译运行时，以下叙述哪项是正确的？\n```\npublic class Person{\n\tint arr[] = new int[10];\n\tpublic static void main(String a[]) {\n\t\tSystem.out.println(arr[1]);\n\t}\n}\n```",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

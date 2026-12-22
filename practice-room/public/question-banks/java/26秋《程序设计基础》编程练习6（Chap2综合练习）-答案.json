@@ -1,0 +1,75 @@
+{
+  "problemSetId": "2123667775432646656",
+  "answers": [
+    {
+      "problemId": "2123668960267776000",
+      "questionNumber": 1,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        double w = sc.nextDouble();\n        double h = sc.nextDouble();\n        sc.close();\n        if(w < 0 || w>727 || h <0 || h>2.72) {\n            System.out.println(\"input out of range\");\n            return;\n        }\n        double bmi = w/(h*h);\n        String str = \"\";\n        if(bmi<18.5){\n            str = \"thin\";\n        }else if(bmi>=18.5 && bmi < 24){\n            str = \"fit\";\n        }else if(bmi >= 24 && bmi < 28){\n            str = \"overweight\";\n        }else {\n           str = \"fat\";\n        }\n        System.out.println(str);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2123668960267776002",
+      "questionNumber": 2,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        double a = sc.nextDouble();\n        double b = sc.nextDouble();\n        double c = sc.nextDouble();\n        sc.close();\n        if(a+b>c&&a+c>b&&b+c>a){\n            System.out.println(a+b+c);\n        }else{\n            System.out.println(\"Invalid input\");\n        }\n        \n\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2123668960267776003",
+      "questionNumber": 3,
+      "type": "PROGRAMMING",
+      "answer": "public class Main {\n    public static void main(String[] args) {\n        for(int g = 0; g <= 20; g++){\n            for(int m = 0; m <= 33; m++){\n                int x = 100 - g - m;\n                if(x >= 0 && 5 * g + 3 * m + x / 3.0 == 100){\n                    System.out.println(\"公鸡:\" + g + \"母鸡:\" + m + \"小鸡:\" + x);\n                }\n            }\n        }\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2123671444118757376",
+      "questionNumber": 4,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        sc.close();\n        int sum = 0;\n        for(int i = 1;i<=n;i++){\n            int x = 1;\n            for(int j =1;j<=i;j++){\n                x *= j;\n            }\n            sum += x;\n        }\n        System.out.println(sum);\n        \n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2123671444122951680",
+      "questionNumber": 5,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        int n;\n        int little = 0;\n        int larger = 0;\n        int sum = 0;\n        int count = 0;\n        while(true) {\n            n = sc.nextInt();\n            if(n==0) break;\n            count++;\n            sum += n;\n            if(n<0){\n                little++;\n            }else {\n                larger++;\n            }\n        }\n        System.out.println(larger);\n        System.out.println(little);\n        System.out.println(sum);\n        if(count > 0){\n            System.out.printf(\"%.2f\",(double)sum/count);\n        }else {\n            System.out.printf(\"%.2f\",0.0);\n        }\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2123671444122951682",
+      "questionNumber": 6,
+      "type": "PROGRAMMING",
+      "answer": "public class Main {\n    public static void main(String[] args) {\n        int peach = 1;\n        for(int i = 9; i >= 1; i--){\n            peach = (peach + 1) * 2;\n        }\n        System.out.println(\"第一天共摘了\" + peach + \"个桃子\");\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2123671444122951683",
+      "questionNumber": 7,
+      "type": "PROGRAMMING",
+      "answer": "\nimport java.util.Scanner;\npublic class Main{\n    public static void main(String[] args){\n        Scanner sc = new Scanner(System.in);\n        String str = sc.next();\n        sc.close();\n        boolean flag = false;\n        if(str.equals(new StringBuilder(str).reverse().toString())){\n            flag = true;\n        }\n        System.out.println(str+(flag?\" 是回文数\":\" 不是回文数\"));\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2123672818512216064",
+      "questionNumber": 8,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.*;\nimport java.io.PrintWriter;\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        PrintWriter pw = new PrintWriter(System.out);\n        int n = sc.nextInt();\n        boolean[] vis = new boolean[100001];\n        List<Integer> res = new ArrayList<>();\n        for (int i = 0; i < n; i++) {\n            int x = sc.nextInt();\n            if (!vis[x]) {\n                vis[x] = true;\n                res.add(x);\n            }\n        }\n        for (int i = 0; i < res.size(); i++) {\n            if (i > 0) pw.print(\" \");\n            pw.print(res.get(i));\n        }\n        pw.flush();\n        sc.close();\n    }\n}\n",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2123672818512216065",
+      "questionNumber": 9,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main {\n    public static int[] add(int arr[],int []arr2){\n        int[] res = new int[arr.length];\n        for(int i = 0; i < arr.length; i++){\n            res[i] = arr[i] + arr2[i];\n        }\n        return res;\n    }\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int len = sc.nextInt();\n        int[] a = new int[len];\n        int[] b = new int[len];\n        for(int i = 0; i < len; i++){\n            a[i] = sc.nextInt();\n        }\n        for(int i = 0; i < len; i++){\n            b[i] = sc.nextInt();\n        }\n        int[] ans = add(a,b);\n        for(int num : ans){\n            System.out.println(num);\n        }\n        sc.close();\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2123672818512216066",
+      "questionNumber": 10,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        int n = sc.nextInt();\n        int[][] mat = new int[n][n];\n        for(int i = 0; i < n; i++){\n            for(int j = 0; j < n; j++){\n                mat[i][j] = sc.nextInt();\n            }\n        }\n        for(int j = 0; j < n; j++){\n            for(int i = 0; i < n; i++){\n                if(i > 0) System.out.print(\" \");\n                System.out.print(mat[i][j]);\n            }\n            System.out.println();\n        }\n        sc.close();\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "problemSetId": "2133740889601548288",
+  "answers": [
+    {
+      "problemId": "2133741552557428736",
+      "questionNumber": 1,
+      "type": "CODE_COMPLETION",
+      "answer": "class Conversion {\n    private static double N = 0.621;\n    public static double getMile(double k){\n        return k*N;\n    }\n\n    public static double getKilometer(double m){\n        return m/N;\n    }\n\n    \n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2133742268583866368",
+      "questionNumber": 1,
+      "type": "PROGRAMMING",
+      "answer": "class Book{\n    String bookName;\n    double price;\n    static int bookId;\n    static int ceShu;\n    \n    public Book(String bookName,double price){\n        this.bookName = bookName;\n        this.price = price;\n        bookId++;\n        ceShu++;\n        info();\n    }\n\n    private void info(){\n        System.out.println(\"书名：\"+bookName+\", 书号：\"+bookId+\", 书价：\"+price);\n    }\n}\n\npublic class Main{\n    public static void main(String args[]){\n        Book[] bookArr = new Book[]{\n            new Book(\"Java程序设计\",34.5),\n            new Book(\"数据结构\",44.8),\n            new Book(\"C++程序设计\",35.0)\n        };\n        System.out.println(\"图书总册数为：\"+Book.ceShu);\n        \n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

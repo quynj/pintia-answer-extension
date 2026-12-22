@@ -1,0 +1,900 @@
+{
+  "title": "26秋《程序设计基础》编程练习6（Chap2综合练习）",
+  "problemSetName": "26秋《程序设计基础》编程练习6（Chap2综合练习）",
+  "problemSetId": "2123667775432646656",
+  "examId": "2123674749259857920",
+  "source": "https://pintia.cn/problem-sets/2123667775432646656",
+  "extraction": "api",
+  "exportedAt": "2026-12-18T09:11:47.176Z",
+  "summaries": {
+    "PROGRAMMING": {
+      "total": 10,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2123668960267776000",
+      "apiData": {
+        "author": "蔡轲",
+        "authorOrganizationId": "21",
+        "compiler": "NO_COMPILER",
+        "content": "体重是反映和衡量一个人健康状况的重要标志之一，过胖和过瘦都不利于健康，BMI（身体质量指数）计算方法：体重（以千克为单位）除以身高（以米为单位）的平方。中国成人正常的BMI应在18.5-24之间，如果小于18.5为体重不足，如果大于等于24为超重，大于等于28为肥胖。请编写程序，测算身体状态。\n\n### 输入格式:\n\n两个数值：体重（以千克为单位），身高(以米为单位），数值间以空格分隔。例如：65.5 1.75。\n注意：体重的世界纪录是727公斤，身高的世界纪录是2.72米。输入数据上限不得超过纪录，下限不得小于等于0；\n\n\n### 输出格式:\n\n输入数值超出范围            ：输出“input out of range”。例如：-2 3或者125 5。\nBMI小于18.5                   ：输出“thin”。\nBMI大于等于18.5小于24 ：输出“fit”。\nBMI大于等于24小于28    ：输出“overweight”。\nBMII大于等于28              ：输出“fat”。\n\n### 输入样例0:\n\n在这里给出一组输入。例如：\n\n```in\n-2  8\n```\n\n### 输出样例0:\n\n在这里给出相应的输出。例如：\n\n```out\ninput out of range\n```\n\n### 输入样例1:\n\n在这里给出一组输入。例如：\n\n```in\n70 1.75\n```\n\n### 输出样例1:\n\n在这里给出相应的输出。例如：\n\n```out\nfit\n```",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "体重是反映和衡量一个人健康状况的重要标志之一，过胖和过瘦都不利于健康，BMI（身体质量指数）计算方法：体重（以千克为单位）除以身高（以米为单位）的平方。中国成人正常的BMI应在18.5-24之间，如果小于18.5为体重不足，如果大于等于24为超重，大于等于28为肥胖。请编写程序，测算身体状态。\n\n### 输入格式:\n\n两个数值：体重（以千克为单位），身高(以米为单位），数值间以空格分隔。例如：65.5 1.75。\n注意：体重的世界纪录是727公斤，身高的世界纪录是2.72米。输入数据上限不得超过纪录，下限不得小于等于0；\n\n\n### 输出格式:\n\n输入数值超出范围            ：输出“input out of range”。例如：-2 3或者125 5。\nBMI小于18.5                   ：输出“thin”。\nBMI大于等于18.5小于24 ：输出“fit”。\nBMI大于等于24小于28    ：输出“overweight”。\nBMII大于等于28              ：输出“fat”。\n\n### 输入样例0:\n\n在这里给出一组输入。例如：\n\n```in\n-2  8\n```\n\n### 输出样例0:\n\n在这里给出相应的输出。例如：\n\n```out\ninput out of range\n```\n\n### 输入样例1:\n\n在这里给出一组输入。例如：\n\n```in\n70 1.75\n```\n\n### 输出样例1:\n\n在这里给出相应的输出。例如：\n\n```out\nfit\n```",
+        "difficulty": 0,
+        "examLabel": "7-1",
+        "hideFromExaminee": false,
+        "id": "2123668960267776000",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 1,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "case0": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              },
+              "case1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              },
+              "case10": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              },
+              "case2": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              },
+              "case3": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              },
+              "case4": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              },
+              "case5": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              },
+              "case6": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              },
+              "case7": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              },
+              "case9": {
+                "hint": "",
+                "isPublic": false,
+                "score": 1,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 20,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "-2  8",
+                "name": "",
+                "output": "input out of range"
+              },
+              {
+                "input": "70 1.75",
+                "name": "",
+                "output": "fit"
+              },
+              {
+                "input": "-2  8",
+                "name": "",
+                "output": "input out of range"
+              },
+              {
+                "input": "70 1.75",
+                "name": "",
+                "output": "fit"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1491035500395905024",
+        "problemPoolIndex": 1,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "身体质量指数（BMI）测算",
+        "type": "PROGRAMMING"
+      },
+      "content": "体重是反映和衡量一个人健康状况的重要标志之一，过胖和过瘦都不利于健康，BMI（身体质量指数）计算方法：体重（以千克为单位）除以身高（以米为单位）的平方。中国成人正常的BMI应在18.5-24之间，如果小于18.5为体重不足，如果大于等于24为超重，大于等于28为肥胖。请编写程序，测算身体状态。\n\n### 输入格式:\n\n两个数值：体重（以千克为单位），身高(以米为单位），数值间以空格分隔。例如：65.5 1.75。\n注意：体重的世界纪录是727公斤，身高的世界纪录是2.72米。输入数据上限不得超过纪录，下限不得小于等于0；\n\n\n### 输出格式:\n\n输入数值超出范围            ：输出“input out of range”。例如：-2 3或者125 5。\nBMI小于18.5                   ：输出“thin”。\nBMI大于等于18.5小于24 ：输出“fit”。\nBMI大于等于24小于28    ：输出“overweight”。\nBMII大于等于28              ：输出“fat”。\n\n### 输入样例0:\n\n在这里给出一组输入。例如：\n\n```in\n-2  8\n```\n\n### 输出样例0:\n\n在这里给出相应的输出。例如：\n\n```out\ninput out of range\n```\n\n### 输入样例1:\n\n在这里给出一组输入。例如：\n\n```in\n70 1.75\n```\n\n### 输出样例1:\n\n在这里给出相应的输出。例如：\n\n```out\nfit\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 1,
+      "options": [],
+      "prompt": "体重是反映和衡量一个人健康状况的重要标志之一，过胖和过瘦都不利于健康，BMI（身体质量指数）计算方法：体重（以千克为单位）除以身高（以米为单位）的平方。中国成人正常的BMI应在18.5-24之间，如果小于18.5为体重不足，如果大于等于24为超重，大于等于28为肥胖。请编写程序，测算身体状态。\n\n### 输入格式:\n\n两个数值：体重（以千克为单位），身高(以米为单位），数值间以空格分隔。例如：65.5 1.75。\n注意：体重的世界纪录是727公斤，身高的世界纪录是2.72米。输入数据上限不得超过纪录，下限不得小于等于0；\n\n\n### 输出格式:\n\n输入数值超出范围            ：输出“input out of range”。例如：-2 3或者125 5。\nBMI小于18.5                   ：输出“thin”。\nBMI大于等于18.5小于24 ：输出“fit”。\nBMI大于等于24小于28    ：输出“overweight”。\nBMII大于等于28              ：输出“fat”。\n\n### 输入样例0:\n\n在这里给出一组输入。例如：\n\n```in\n-2  8\n```\n\n### 输出样例0:\n\n在这里给出相应的输出。例如：\n\n```out\ninput out of range\n```\n\n### 输入样例1:\n\n在这里给出一组输入。例如：\n\n```in\n70 1.75\n```\n\n### 输出样例1:\n\n在这里给出相应的输出。例如：\n\n```out\nfit\n```",
+      "score": 10,
+      "title": "身体质量指数（BMI）测算",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2123668960267776002",
+      "apiData": {
+        "author": "万静",
+        "authorOrganizationId": "223",
+        "compiler": "NO_COMPILER",
+        "content": "这是一个编程题模板。\n\n编写程序，读入三角形的三条边，如果输入值合法就计算这个三角形的周长;否则，显示这些输入值不合法。如果任意两条边的和都大于第三条边，那么输入值是合法的。\n\n### 输入格式:\n\n输入在一行中给出三角形的三条边，用空格分隔。\n\n### 输出格式:\n\n如果输入的三条边，能够构成一个合法的三角形，则输出三角形的周长。否则，输出 Invalid  input。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n3.4 5 6\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n14.4\n```",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "这是一个编程题模板。\n\n编写程序，读入三角形的三条边，如果输入值合法就计算这个三角形的周长;否则，显示这些输入值不合法。如果任意两条边的和都大于第三条边，那么输入值是合法的。\n\n### 输入格式:\n\n输入在一行中给出三角形的三条边，用空格分隔。\n\n### 输出格式:\n\n如果输入的三条边，能够构成一个合法的三角形，则输出三角形的周长。否则，输出 Invalid  input。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n3.4 5 6\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n14.4\n```",
+        "difficulty": 0,
+        "examLabel": "7-2",
+        "hideFromExaminee": false,
+        "id": "2123668960267776002",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 2,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 4,
+                "showHint": false
+              },
+              "2": {
+                "hint": "",
+                "isPublic": false,
+                "score": 2,
+                "showHint": false
+              },
+              "3": {
+                "hint": "",
+                "isPublic": false,
+                "score": 4,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "3.4 5 6\n",
+                "name": "",
+                "output": "14.4\n"
+              },
+              {
+                "input": "3.4 5 6\n",
+                "name": "",
+                "output": "14.4\n"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1761687987814789120",
+        "problemPoolIndex": 2,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "Java程序设计-选择-计算三角形周长",
+        "type": "PROGRAMMING"
+      },
+      "content": "这是一个编程题模板。\n\n编写程序，读入三角形的三条边，如果输入值合法就计算这个三角形的周长;否则，显示这些输入值不合法。如果任意两条边的和都大于第三条边，那么输入值是合法的。\n\n### 输入格式:\n\n输入在一行中给出三角形的三条边，用空格分隔。\n\n### 输出格式:\n\n如果输入的三条边，能够构成一个合法的三角形，则输出三角形的周长。否则，输出 Invalid  input。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n3.4 5 6\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n14.4\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 2,
+      "options": [],
+      "prompt": "这是一个编程题模板。\n\n编写程序，读入三角形的三条边，如果输入值合法就计算这个三角形的周长;否则，显示这些输入值不合法。如果任意两条边的和都大于第三条边，那么输入值是合法的。\n\n### 输入格式:\n\n输入在一行中给出三角形的三条边，用空格分隔。\n\n### 输出格式:\n\n如果输入的三条边，能够构成一个合法的三角形，则输出三角形的周长。否则，输出 Invalid  input。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n3.4 5 6\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n14.4\n```",
+      "score": 10,
+      "title": "Java程序设计-选择-计算三角形周长",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2123668960267776003",
+      "apiData": {
+        "author": "徐丹",
+        "authorOrganizationId": "173",
+        "compiler": "NO_COMPILER",
+        "content": "这是一个编程题模板。\n\n请在这里写题目描述。例如：本题目要求读入2个整数A和B，然后输出它们的和。\n\n### 输入格式:\n\n请在这里写输入格式。例如：输入在一行中给出2个绝对值不超过1000的整数A和B。\n\n### 输出格式:\n\n请在这里描述输出格式。例如：对每一组输入，在一行中输出A+B的值。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n18 -299\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n-281\n```\n",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "![image.png](~/857b6f11-e482-4c4d-a552-65d4db151f21.png \"image.png\")\n\n### 输出格式:\n\n输出购买公鸡、母鸡、小鸡的数量，如果有多种购买方式，则全部输出。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n公鸡:0母鸡:25小鸡:75\n公鸡:4母鸡:18小鸡:78\n公鸡:8母鸡:11小鸡:81\n公鸡:12母鸡:4小鸡:84\n```",
+        "difficulty": 0,
+        "examLabel": "7-3",
+        "hideFromExaminee": false,
+        "id": "2123668960267776003",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 3,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "ceshi": {
+                "hint": "",
+                "isPublic": false,
+                "score": 10,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "\n",
+                "name": "",
+                "output": "公鸡:0母鸡:25小鸡:75\n公鸡:4母鸡:18小鸡:78\n公鸡:8母鸡:11小鸡:81\n公鸡:12母鸡:4小鸡:84"
+              },
+              {
+                "input": "\n",
+                "name": "",
+                "output": "公鸡:0母鸡:25小鸡:75\n公鸡:4母鸡:18小鸡:78\n公鸡:8母鸡:11小鸡:81\n公鸡:12母鸡:4小鸡:84"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1833048414294679552",
+        "problemPoolIndex": 3,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "百鸡百钱",
+        "type": "PROGRAMMING"
+      },
+      "content": "![image.png](~/857b6f11-e482-4c4d-a552-65d4db151f21.png \"image.png\")\n\n### 输出格式:\n\n输出购买公鸡、母鸡、小鸡的数量，如果有多种购买方式，则全部输出。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n公鸡:0母鸡:25小鸡:75\n公鸡:4母鸡:18小鸡:78\n公鸡:8母鸡:11小鸡:81\n公鸡:12母鸡:4小鸡:84\n```",
+      "hasStatement": true,
+      "images": [
+        {
+          "index": 0,
+          "location": "description",
+          "markdownPath": "~/857b6f11-e482-4c4d-a552-65d4db151f21.png",
+          "url": "https://images.ptausercontent.com/857b6f11-e482-4c4d-a552-65d4db151f21.png"
+        }
+      ],
+      "number": 3,
+      "options": [],
+      "prompt": "![image.png](~/857b6f11-e482-4c4d-a552-65d4db151f21.png \"image.png\")\n\n### 输出格式:\n\n输出购买公鸡、母鸡、小鸡的数量，如果有多种购买方式，则全部输出。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n公鸡:0母鸡:25小鸡:75\n公鸡:4母鸡:18小鸡:78\n公鸡:8母鸡:11小鸡:81\n公鸡:12母鸡:4小鸡:84\n```",
+      "score": 10,
+      "title": "百鸡百钱",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2123671444118757376",
+      "apiData": {
+        "author": "郑珺",
+        "authorOrganizationId": "17",
+        "compiler": "NO_COMPILER",
+        "content": "求前n（1<n<12）个整数的阶乘的和（即求1!+2!+3!+...+n!）。\n\n### 输入格式:\n\n输入有一行：整数n。\n\n### 输出格式:\n\n输出有一行：阶乘的和。\n\n### 输入样例:\n\n```in\n5\n```\n\n### 输出样例:\n\n```out\n153\n```\n",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "求前n（1<n<12）个整数的阶乘的和（即求1!+2!+3!+...+n!）。\n\n### 输入格式:\n\n输入有一行：整数n。\n\n### 输出格式:\n\n输出有一行：阶乘的和。\n\n### 输入样例:\n\n```in\n5\n```\n\n### 输出样例:\n\n```out\n153\n```\n",
+        "difficulty": 0,
+        "examLabel": "7-4",
+        "hideFromExaminee": false,
+        "id": "2123671444118757376",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 4,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 4,
+                "showHint": false
+              },
+              "5": {
+                "hint": "",
+                "isPublic": false,
+                "score": 3,
+                "showHint": false
+              },
+              "11": {
+                "hint": "",
+                "isPublic": false,
+                "score": 3,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "5\n",
+                "name": "",
+                "output": "153\n"
+              },
+              {
+                "input": "5\n",
+                "name": "",
+                "output": "153\n"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1310084862737768448",
+        "problemPoolIndex": 4,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "求阶乘的和",
+        "type": "PROGRAMMING"
+      },
+      "content": "求前n（1<n<12）个整数的阶乘的和（即求1!+2!+3!+...+n!）。\n\n### 输入格式:\n\n输入有一行：整数n。\n\n### 输出格式:\n\n输出有一行：阶乘的和。\n\n### 输入样例:\n\n```in\n5\n```\n\n### 输出样例:\n\n```out\n153\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 4,
+      "options": [],
+      "prompt": "求前n（1<n<12）个整数的阶乘的和（即求1!+2!+3!+...+n!）。\n\n### 输入格式:\n\n输入有一行：整数n。\n\n### 输出格式:\n\n输出有一行：阶乘的和。\n\n### 输入样例:\n\n```in\n5\n```\n\n### 输出样例:\n\n```out\n153\n```",
+      "score": 10,
+      "title": "求阶乘的和",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2123671444122951680",
+      "apiData": {
+        "author": "周雪芹",
+        "authorOrganizationId": "77",
+        "compiler": "NO_COMPILER",
+        "content": "输入若干个（1个以上）整数，以0结束，统计读入的正数以及负数的数量，并计算输入的数值的总和及平均值（不对0计数）。\n\n### 输入格式:\n输入若干个（1个以上）正整数，以0结束。\n\n### 输出格式:\n\n第1行输出正整数的个数； 第2行输出负整数的个数； 第3行输出这些输入值的总和（不对0计数）； 第4行输出这些输入值的平均值（保留小数点后2位）。\n\n\n### 输入样例1:\n\n```in\n1 2 3 -1 -2 -3 0\n```\n\n### 输出样例1:\n\n```out\n3\n3\n0\n0.00\n```\n### 输入样例2:\n\n\n\n```in\n1 2  0 3 -1 -2 -3\n```\n\n### 输出样例2:\n\n```out\n2\n0\n3\n1.50\n```",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "输入若干个（1个以上）整数，以0结束，统计读入的正数以及负数的数量，并计算输入的数值的总和及平均值（不对0计数）。\n\n### 输入格式:\n输入若干个（1个以上）正整数，以0结束。\n\n### 输出格式:\n\n第1行输出正整数的个数； 第2行输出负整数的个数； 第3行输出这些输入值的总和（不对0计数）； 第4行输出这些输入值的平均值（保留小数点后2位）。\n\n\n### 输入样例1:\n\n```in\n1 2 3 -1 -2 -3 0\n```\n\n### 输出样例1:\n\n```out\n3\n3\n0\n0.00\n```\n### 输入样例2:\n\n\n\n```in\n1 2  0 3 -1 -2 -3\n```\n\n### 输出样例2:\n\n```out\n2\n0\n3\n1.50\n```",
+        "difficulty": 0,
+        "examLabel": "7-5",
+        "hideFromExaminee": false,
+        "id": "2123671444122951680",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 5,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "0": {
+                "hint": "",
+                "isPublic": false,
+                "score": 3,
+                "showHint": false
+              },
+              "1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 3,
+                "showHint": false
+              },
+              "2": {
+                "hint": "",
+                "isPublic": false,
+                "score": 4,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "1 2 3 -1 -2 -3 0",
+                "name": "",
+                "output": "3\n3\n0\n0.00"
+              },
+              {
+                "input": "1 2  0 3 -1 -2 -3",
+                "name": "",
+                "output": "2\n0\n3\n1.50"
+              },
+              {
+                "input": "1 2 3 -1 -2 -3 0",
+                "name": "",
+                "output": "3\n3\n0\n0.00"
+              },
+              {
+                "input": "1 2  0 3 -1 -2 -3",
+                "name": "",
+                "output": "2\n0\n3\n1.50"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1377233713130807296",
+        "problemPoolIndex": 5,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "sdut-循环-7-统计正数和负数的个数（II）",
+        "type": "PROGRAMMING"
+      },
+      "content": "输入若干个（1个以上）整数，以0结束，统计读入的正数以及负数的数量，并计算输入的数值的总和及平均值（不对0计数）。\n\n### 输入格式:\n输入若干个（1个以上）正整数，以0结束。\n\n### 输出格式:\n\n第1行输出正整数的个数； 第2行输出负整数的个数； 第3行输出这些输入值的总和（不对0计数）； 第4行输出这些输入值的平均值（保留小数点后2位）。\n\n\n### 输入样例1:\n\n```in\n1 2 3 -1 -2 -3 0\n```\n\n### 输出样例1:\n\n```out\n3\n3\n0\n0.00\n```\n### 输入样例2:\n\n\n\n```in\n1 2  0 3 -1 -2 -3\n```\n\n### 输出样例2:\n\n```out\n2\n0\n3\n1.50\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 5,
+      "options": [],
+      "prompt": "输入若干个（1个以上）整数，以0结束，统计读入的正数以及负数的数量，并计算输入的数值的总和及平均值（不对0计数）。\n\n### 输入格式:\n输入若干个（1个以上）正整数，以0结束。\n\n### 输出格式:\n\n第1行输出正整数的个数； 第2行输出负整数的个数； 第3行输出这些输入值的总和（不对0计数）； 第4行输出这些输入值的平均值（保留小数点后2位）。\n\n\n### 输入样例1:\n\n```in\n1 2 3 -1 -2 -3 0\n```\n\n### 输出样例1:\n\n```out\n3\n3\n0\n0.00\n```\n### 输入样例2:\n\n\n\n```in\n1 2  0 3 -1 -2 -3\n```\n\n### 输出样例2:\n\n```out\n2\n0\n3\n1.50\n```",
+      "score": 10,
+      "title": "sdut-循环-7-统计正数和负数的个数（II）",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2123671444122951682",
+      "apiData": {
+        "author": "吴光生",
+        "authorOrganizationId": "974911818648657920",
+        "compiler": "NO_COMPILER",
+        "content": "猴子吃桃问题：猴子第一天摘下若干个桃子，当即吃了一半，还不过瘾，又多吃了一个。第二天早上又将剩下的桃子吃掉一半，又多吃了一个。以后每天早上都吃了前一天剩下的一半零一个。到第10天早上想再吃时（还没吃），见只剩下一个桃子了。求第一天共摘了多少。<br />\n请注意：含有main方法的类（class）的名字必须命名为Main，否则调试不成功。\n\n### 输入格式:\n\n不需要输入。\n\n### 输出格式:\n\n输出：第一天共摘了多少个桃子\n\n### 输入样例:\n\n\n```in\n\n```\n\n### 输出样例:\n\n\n```out\n第一天共摘了1534个桃子\n```\n",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "猴子吃桃问题：猴子第一天摘下若干个桃子，当即吃了一半，还不过瘾，又多吃了一个。第二天早上又将剩下的桃子吃掉一半，又多吃了一个。以后每天早上都吃了前一天剩下的一半零一个。到第10天早上想再吃时（还没吃），见只剩下一个桃子了。求第一天共摘了多少。<br />\n请注意：含有main方法的类（class）的名字必须命名为Main，否则调试不成功。\n\n### 输入格式:\n\n不需要输入。\n\n### 输出格式:\n\n输出：第一天共摘了多少个桃子\n\n### 输入样例:\n\n\n```in\n\n```\n\n### 输出样例:\n\n\n```out\n第一天共摘了1534个桃子\n```\n",
+        "difficulty": 0,
+        "examLabel": "7-6",
+        "hideFromExaminee": false,
+        "id": "2123671444122951682",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 6,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "test": {
+                "hint": "",
+                "isPublic": false,
+                "score": 10,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "",
+                "name": "",
+                "output": "第一天共摘了1534个桃子"
+              },
+              {
+                "input": "",
+                "name": "",
+                "output": "第一天共摘了1534个桃子"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1506476303002648576",
+        "problemPoolIndex": 6,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "猴子吃桃问题",
+        "type": "PROGRAMMING"
+      },
+      "content": "猴子吃桃问题：猴子第一天摘下若干个桃子，当即吃了一半，还不过瘾，又多吃了一个。第二天早上又将剩下的桃子吃掉一半，又多吃了一个。以后每天早上都吃了前一天剩下的一半零一个。到第10天早上想再吃时（还没吃），见只剩下一个桃子了。求第一天共摘了多少。<br />\n请注意：含有main方法的类（class）的名字必须命名为Main，否则调试不成功。\n\n### 输入格式:\n\n不需要输入。\n\n### 输出格式:\n\n输出：第一天共摘了多少个桃子\n\n### 输入样例:\n\n\n```in\n\n```\n\n### 输出样例:\n\n\n```out\n第一天共摘了1534个桃子\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 6,
+      "options": [],
+      "prompt": "猴子吃桃问题：猴子第一天摘下若干个桃子，当即吃了一半，还不过瘾，又多吃了一个。第二天早上又将剩下的桃子吃掉一半，又多吃了一个。以后每天早上都吃了前一天剩下的一半零一个。到第10天早上想再吃时（还没吃），见只剩下一个桃子了。求第一天共摘了多少。<br />\n请注意：含有main方法的类（class）的名字必须命名为Main，否则调试不成功。\n\n### 输入格式:\n\n不需要输入。\n\n### 输出格式:\n\n输出：第一天共摘了多少个桃子\n\n### 输入样例:\n\n\n```in\n\n```\n\n### 输出样例:\n\n\n```out\n第一天共摘了1534个桃子\n```",
+      "score": 10,
+      "title": "猴子吃桃问题",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2123671444122951683",
+      "apiData": {
+        "author": "殷伟凤",
+        "authorOrganizationId": "17",
+        "compiler": "NO_COMPILER",
+        "content": "如果一个数与它的反转数相等，则该数为回文数。输入一个数，判断是否为回文数。\n\n### 输入格式:\n\n输入一个数\n\n### 输出格式:\n\n若XX是回文数，则输出“XX 是回文数”，若不是，则输出“XX 不是回文数”\n\n### 输入样例1:\n```in\n6234326\n```\n\n### 输出样例1:\n```out\n6234326 是回文数\n```\n### 输入样例2:\n```in\n123456\n```\n\n### 输出样例2:\n```out\n123456 不是回文数\n```\n\n",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "如果一个数与它的反转数相等，则该数为回文数。输入一个数，判断是否为回文数。\n\n### 输入格式:\n\n输入一个数\n\n### 输出格式:\n\n若XX是回文数，则输出“XX 是回文数”，若不是，则输出“XX 不是回文数”\n\n### 输入样例1:\n```in\n6234326\n```\n\n### 输出样例1:\n```out\n6234326 是回文数\n```\n### 输入样例2:\n```in\n123456\n```\n\n### 输出样例2:\n```out\n123456 不是回文数\n```\n\n",
+        "difficulty": 0,
+        "examLabel": "7-7",
+        "hideFromExaminee": false,
+        "id": "2123671444122951683",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 7,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "test1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 5,
+                "showHint": false
+              },
+              "test2": {
+                "hint": "",
+                "isPublic": false,
+                "score": 5,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "6234326",
+                "name": "",
+                "output": "6234326 是回文数"
+              },
+              {
+                "input": "123456",
+                "name": "",
+                "output": "123456 不是回文数"
+              },
+              {
+                "input": "6234326",
+                "name": "",
+                "output": "6234326 是回文数"
+              },
+              {
+                "input": "123456",
+                "name": "",
+                "output": "123456 不是回文数"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1565170433064497152",
+        "problemPoolIndex": 7,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "判断一个数是否为回文数",
+        "type": "PROGRAMMING"
+      },
+      "content": "如果一个数与它的反转数相等，则该数为回文数。输入一个数，判断是否为回文数。\n\n### 输入格式:\n\n输入一个数\n\n### 输出格式:\n\n若XX是回文数，则输出“XX 是回文数”，若不是，则输出“XX 不是回文数”\n\n### 输入样例1:\n```in\n6234326\n```\n\n### 输出样例1:\n```out\n6234326 是回文数\n```\n### 输入样例2:\n```in\n123456\n```\n\n### 输出样例2:\n```out\n123456 不是回文数\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 7,
+      "options": [],
+      "prompt": "如果一个数与它的反转数相等，则该数为回文数。输入一个数，判断是否为回文数。\n\n### 输入格式:\n\n输入一个数\n\n### 输出格式:\n\n若XX是回文数，则输出“XX 是回文数”，若不是，则输出“XX 不是回文数”\n\n### 输入样例1:\n```in\n6234326\n```\n\n### 输出样例1:\n```out\n6234326 是回文数\n```\n### 输入样例2:\n```in\n123456\n```\n\n### 输出样例2:\n```out\n123456 不是回文数\n```",
+      "score": 10,
+      "title": "判断一个数是否为回文数",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2123672818512216064",
+      "apiData": {
+        "author": "翁恺",
+        "authorOrganizationId": "1",
+        "compiler": "NO_COMPILER",
+        "content": "在一大堆数据中找出重复的是一件经常要做的事情。现在，我们要处理许多整数，在这些整数中，可能存在重复的数据。\n\n你要写一个程序来做这件事情，读入数据，检查是否有重复的数据。如果有，去掉所有重复的数字。最后按照输入顺序输出没有重复数字的数据。所有重复的数字只保留第一次出现的那份。\n\n### 输入格式:\n\n你的程序首先会读到一个正整数 n，1$$\\le$$n$$\\le$$100000。\n然后是 n 个整数，这些整数的范围是 [1, 100000]。\n\n### 输出格式:\n\n在一行中按照输入顺序输出去除重复之后的数据。每两个数据之间有一个空格，行首尾不得有多余空格。\n\n### 输入样例:\n\n```in\n5\n1 2 2 1 4\n```\n\n### 输出样例:\n\n```out\n1 2 4\n```\n\n",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "在一大堆数据中找出重复的是一件经常要做的事情。现在，我们要处理许多整数，在这些整数中，可能存在重复的数据。\n\n你要写一个程序来做这件事情，读入数据，检查是否有重复的数据。如果有，去掉所有重复的数字。最后按照输入顺序输出没有重复数字的数据。所有重复的数字只保留第一次出现的那份。\n\n### 输入格式:\n\n你的程序首先会读到一个正整数 n，1$$\\leqslant $$n$$\\leqslant$$100000。\n然后是 n 个整数，这些整数的范围是 [1, 100000]。\n\n### 输出格式:\n\n在一行中按照输入顺序输出去除重复之后的数据。每两个数据之间有一个空格，行尾不得有多余空格。\n\n### 输入样例:\n\n```in\n5\n1 2 2 1 4\n```\n\n### 输出样例:\n\n```out\n1 2 4\n```\n\n",
+        "difficulty": 0,
+        "examLabel": "7-8",
+        "hideFromExaminee": false,
+        "id": "2123672818512216064",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 8,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "0": {
+                "hint": "",
+                "isPublic": false,
+                "score": 2,
+                "showHint": false
+              },
+              "1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 2,
+                "showHint": false
+              },
+              "2": {
+                "hint": "",
+                "isPublic": false,
+                "score": 2,
+                "showHint": false
+              },
+              "3": {
+                "hint": "",
+                "isPublic": false,
+                "score": 2,
+                "showHint": false
+              },
+              "4": {
+                "hint": "",
+                "isPublic": false,
+                "score": 2,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "5\n1 2 2 1 4",
+                "name": "",
+                "output": "1 2 4\n"
+              },
+              {
+                "input": "5\n1 2 2 1 4",
+                "name": "",
+                "output": "1 2 4\n"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 153600,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 1500,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "933532884123369472",
+        "problemPoolIndex": 8,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "去掉重复的数据",
+        "type": "PROGRAMMING"
+      },
+      "content": "在一大堆数据中找出重复的是一件经常要做的事情。现在，我们要处理许多整数，在这些整数中，可能存在重复的数据。\n\n你要写一个程序来做这件事情，读入数据，检查是否有重复的数据。如果有，去掉所有重复的数字。最后按照输入顺序输出没有重复数字的数据。所有重复的数字只保留第一次出现的那份。\n\n### 输入格式:\n\n你的程序首先会读到一个正整数 n，1$$\\leqslant $$n$$\\leqslant$$100000。\n然后是 n 个整数，这些整数的范围是 [1, 100000]。\n\n### 输出格式:\n\n在一行中按照输入顺序输出去除重复之后的数据。每两个数据之间有一个空格，行尾不得有多余空格。\n\n### 输入样例:\n\n```in\n5\n1 2 2 1 4\n```\n\n### 输出样例:\n\n```out\n1 2 4\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 8,
+      "options": [],
+      "prompt": "在一大堆数据中找出重复的是一件经常要做的事情。现在，我们要处理许多整数，在这些整数中，可能存在重复的数据。\n\n你要写一个程序来做这件事情，读入数据，检查是否有重复的数据。如果有，去掉所有重复的数字。最后按照输入顺序输出没有重复数字的数据。所有重复的数字只保留第一次出现的那份。\n\n### 输入格式:\n\n你的程序首先会读到一个正整数 n，1$$\\leqslant $$n$$\\leqslant$$100000。\n然后是 n 个整数，这些整数的范围是 [1, 100000]。\n\n### 输出格式:\n\n在一行中按照输入顺序输出去除重复之后的数据。每两个数据之间有一个空格，行尾不得有多余空格。\n\n### 输入样例:\n\n```in\n5\n1 2 2 1 4\n```\n\n### 输出样例:\n\n```out\n1 2 4\n```",
+      "score": 10,
+      "title": "去掉重复的数据",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2123672818512216065",
+      "apiData": {
+        "author": "Ami",
+        "authorOrganizationId": "99",
+        "compiler": "NO_COMPILER",
+        "content": "1.本题目要求得的两个向量的和，每一个向量通过一个一维数组表示，具体要求为：<br/>\n1在Main类中.创建一个方法，方法功能为求两个一维数组之和得到求和数组并返回。方法声明为：<br/>\n     public static  int[] add(int arr[],int []arr2)<br/>\n2.在main方法中创建两个一维数组，一维数组的长度通过键盘得到，数组的元素通过键盘输入。<br/>\n3.调用add方法得到两个一维数组之和，并输出这个一维数组的值。\n\n\n### 输入格式:\n\n第一行输入数组的元素个数\n第二行输入第一个数组的各个元素 中间以空格隔开\n第三行输入第二个数组的各个元素 中间以空格隔开\n### 输出格式:\n\n输出求和数组的各个元素，每行输出一个元素。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n4\n1 2 3 4\n5 6 7 8\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n6\n8\n10\n12\n```\n",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "1.本题目要求得的两个向量的和，每一个向量通过一个一维数组表示，具体要求为：<br/>\n1在Main类中.创建一个方法，方法功能为求两个一维数组之和得到求和数组并返回。方法声明为：<br/>\n     public static  int[] add(int arr[],int []arr2)<br/>\n2.在main方法中创建两个一维数组，一维数组的长度通过键盘得到，数组的元素通过键盘输入。<br/>\n3.调用add方法得到两个一维数组之和，并输出这个一维数组的值。\n\n\n### 输入格式:\n\n第一行输入数组的元素个数\n第二行输入第一个数组的各个元素 中间以空格隔开\n第三行输入第二个数组的各个元素 中间以空格隔开\n### 输出格式:\n\n输出求和数组的各个元素，每行输出一个元素。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n4\n1 2 3 4\n5 6 7 8\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n6\n8\n10\n12\n```\n",
+        "difficulty": 0,
+        "examLabel": "7-9",
+        "hideFromExaminee": false,
+        "id": "2123672818512216065",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 9,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "test1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 10,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "4\n1 2 3 4\n5 6 7 8\n",
+                "name": "",
+                "output": "6\n8\n10\n12\n"
+              },
+              {
+                "input": "4\n1 2 3 4\n5 6 7 8\n",
+                "name": "",
+                "output": "6\n8\n10\n12\n"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1315849972051927040",
+        "problemPoolIndex": 9,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "两个一维数组相加求和",
+        "type": "PROGRAMMING"
+      },
+      "content": "1.本题目要求得的两个向量的和，每一个向量通过一个一维数组表示，具体要求为：<br/>\n1在Main类中.创建一个方法，方法功能为求两个一维数组之和得到求和数组并返回。方法声明为：<br/>\n     public static  int[] add(int arr[],int []arr2)<br/>\n2.在main方法中创建两个一维数组，一维数组的长度通过键盘得到，数组的元素通过键盘输入。<br/>\n3.调用add方法得到两个一维数组之和，并输出这个一维数组的值。\n\n\n### 输入格式:\n\n第一行输入数组的元素个数\n第二行输入第一个数组的各个元素 中间以空格隔开\n第三行输入第二个数组的各个元素 中间以空格隔开\n### 输出格式:\n\n输出求和数组的各个元素，每行输出一个元素。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n4\n1 2 3 4\n5 6 7 8\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n6\n8\n10\n12\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 9,
+      "options": [],
+      "prompt": "1.本题目要求得的两个向量的和，每一个向量通过一个一维数组表示，具体要求为：<br/>\n1在Main类中.创建一个方法，方法功能为求两个一维数组之和得到求和数组并返回。方法声明为：<br/>\n     public static  int[] add(int arr[],int []arr2)<br/>\n2.在main方法中创建两个一维数组，一维数组的长度通过键盘得到，数组的元素通过键盘输入。<br/>\n3.调用add方法得到两个一维数组之和，并输出这个一维数组的值。\n\n\n### 输入格式:\n\n第一行输入数组的元素个数\n第二行输入第一个数组的各个元素 中间以空格隔开\n第三行输入第二个数组的各个元素 中间以空格隔开\n### 输出格式:\n\n输出求和数组的各个元素，每行输出一个元素。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n4\n1 2 3 4\n5 6 7 8\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n6\n8\n10\n12\n```",
+      "score": 10,
+      "title": "两个一维数组相加求和",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2123672818512216066",
+      "apiData": {
+        "author": "Ma",
+        "authorOrganizationId": "153",
+        "compiler": "NO_COMPILER",
+        "content": "在数学中，矩阵（Matrix）是一个按照长方阵列排列的复数或实数集合，最早来自于方程组的系数及常数所构成的方阵。\n\n矩阵的转置是矩阵的一种运算，设A为m×n阶矩阵（即m行n列），第i 行j 列的元素是a(i,j)，把m×n矩阵A的行换成同序数的列得到一个n×m矩阵，此矩阵叫做A的转置矩阵。\n\n### 输入格式:\n\nN；//矩阵的行数\n....\n....//矩阵中的元素\n\n\n### 输入样例:\n\n```in\n4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n```\n\n### 输出样例:\n\n\n```out\n1 1 1 1\n2 2 2 2\n3 3 3 3\n4 4 4 4\n\n```\n",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "在数学中，矩阵（Matrix）是一个按照长方阵列排列的复数或实数集合，最早来自于方程组的系数及常数所构成的方阵。\n\n矩阵的转置是矩阵的一种运算，设A为m×n阶矩阵（即m行n列），第i 行j 列的元素是a(i,j)，把m×n矩阵A的行换成同序数的列得到一个n×m矩阵，此矩阵叫做A的转置矩阵。\n\n### 输入格式:\n\nN；//矩阵的行数\n....\n....//矩阵中的元素\n\n\n### 输入样例:\n\n```in\n4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n```\n\n### 输出样例:\n\n\n```out\n1 1 1 1\n2 2 2 2\n3 3 3 3\n4 4 4 4\n\n```\n",
+        "difficulty": 0,
+        "examLabel": "7-10",
+        "hideFromExaminee": false,
+        "id": "2123672818512216066",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 10,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 5,
+                "showHint": false
+              },
+              "2": {
+                "hint": "",
+                "isPublic": false,
+                "score": 5,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n1 2 3 4",
+                "name": "",
+                "output": "1 1 1 1\n2 2 2 2\n3 3 3 3\n4 4 4 4\n"
+              },
+              {
+                "input": "4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n1 2 3 4",
+                "name": "",
+                "output": "1 1 1 1\n2 2 2 2\n3 3 3 3\n4 4 4 4\n"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1577969250425511936",
+        "problemPoolIndex": 10,
+        "problemSetId": "2123667775432646656",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 10,
+        "solution": "",
+        "title": "矩阵转置运算",
+        "type": "PROGRAMMING"
+      },
+      "content": "在数学中，矩阵（Matrix）是一个按照长方阵列排列的复数或实数集合，最早来自于方程组的系数及常数所构成的方阵。\n\n矩阵的转置是矩阵的一种运算，设A为m×n阶矩阵（即m行n列），第i 行j 列的元素是a(i,j)，把m×n矩阵A的行换成同序数的列得到一个n×m矩阵，此矩阵叫做A的转置矩阵。\n\n### 输入格式:\n\nN；//矩阵的行数\n....\n....//矩阵中的元素\n\n\n### 输入样例:\n\n```in\n4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n```\n\n### 输出样例:\n\n\n```out\n1 1 1 1\n2 2 2 2\n3 3 3 3\n4 4 4 4\n\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 10,
+      "options": [],
+      "prompt": "在数学中，矩阵（Matrix）是一个按照长方阵列排列的复数或实数集合，最早来自于方程组的系数及常数所构成的方阵。\n\n矩阵的转置是矩阵的一种运算，设A为m×n阶矩阵（即m行n列），第i 行j 列的元素是a(i,j)，把m×n矩阵A的行换成同序数的列得到一个n×m矩阵，此矩阵叫做A的转置矩阵。\n\n### 输入格式:\n\nN；//矩阵的行数\n....\n....//矩阵中的元素\n\n\n### 输入样例:\n\n```in\n4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n1 2 3 4\n```\n\n### 输出样例:\n\n\n```out\n1 1 1 1\n2 2 2 2\n3 3 3 3\n4 4 4 4\n\n```",
+      "score": 10,
+      "title": "矩阵转置运算",
+      "type": "PROGRAMMING"
+    }
+  ]
+}

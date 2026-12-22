@@ -1,0 +1,557 @@
+{
+  "title": "26秋-前端技术-第7章程序填空题",
+  "problemSetName": "26秋-前端技术-第7章程序填空题",
+  "problemSetId": "2129903174146289664",
+  "examId": "2133387243615494144",
+  "source": "https://pintia.cn/problem-sets/2129903174146289664",
+  "extraction": "api",
+  "exportedAt": "2026-12-18T09:13:43.682Z",
+  "summaries": {
+    "FILL_IN_THE_BLANK_FOR_PROGRAMMING": {
+      "total": 3,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2129903174171455488",
+      "number": 1,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“视频8”网站内容模块“最热视频”部分的HTML与配套CSS。要求：①用h2标题“最热视频”；②用video标签嵌入视频，设置controls控件；③视频靠左浮动、宽792px、高448px；④用a标签嵌套img添加5张图片，图片靠左浮动、溢出隐藏；⑤鼠标悬停图片时用transform实现放大动画；⑥模块宽1200px居中、底部3px灰色分隔线。<br>页面效果图：![chapter07_3.png](~/7fecd7b9-08fc-4d19-9383-bd6f8a05c24f.png \"chapter07_3.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <!DOCTYPE html> <html> <head> <meta charset=\"utf-8\"> <title>视频8 · 内容模块·观影达人制作</title> <style> body,ul,li,ol,dl,dd,dt,p,h1,h2,h3,h4,h5,h6,form,img,video { margin:0; padding:0; border:0; list-style:none; outline:none; } body { font-family: \"微软雅黑\", Arial, Helvetica, sans-serif; font-size:14px; background:#282828; } /* 让观影达人区版心1200px居中、底部分隔线 */ .share { :1200px; height:850px; margin:0 auto; :3px #ccc; } .share h2 { text-align:center; color:#eee; font-size:36px; font-weight:normal; line-height:100px; } /* 让达人链接相对定位、左浮动、溢出隐藏 */ .share a { float:left; position:; width:592px; height:343px; margin:0 0 16px 16px; :hidden; } .share a:nth-of-type(1), .share a:nth-of-type(3) { margin-left:0; } .share a img { display:block; } /* 让浮层绝对定位、初始在左侧外、带平滑过渡 */ .share a .cur { width:296px; height:345px; background:rgba(255,255,255,0); position:absolute; left:-296px; top:0; text-align:center; :all 0.5s ease-in 0s; } .share a:hover .cur { position:absolute; left:0; top:0; background:rgba(255,255,255,0.5); } /* 让第2、3个达人的浮层初始停在右侧 */ .share a:nth-of-type(2) .cur, .share a:nth-of-type(3) .cur { position:absolute; left:592px; top:0; } .share a:nth-of-type(2):hover .cur, .share a:nth-of-type(3):hover .cur { position:absolute; left:296px; top:0; } .share a .cur img { padding:70px 0 15px 125px; } .share a .cur p { padding:10px 0 15px 0; } /* 让订阅按钮成为蓝色圆角块 */ .share .cur { :block; width:75px; height:30px; background:#2fade7; :5px; margin:30px 0 0 110px; color:#fff; line-height:30px; } </style> </head> <body> <div class=\"share\"> <h2>观影达人</h2> <a href=\"#\"> ![](<../images/pic07.jpg>) <div class=\"cur\"> ![](<../images/pic01.png>) <h3>nosay</h3> <p>视频: 34 订阅粉丝: 30112</p> <span>订阅</span> </div> </a> <a href=\"#\"> ![](<../images/pic08.jpg>) <div class=\"cur\"> ![](<../images/pic02.png>) <h3>nosay</h3> <p>视频: 34 订阅粉丝: 30112</p> <span>订阅</span> </div> </a> <a href=\"#\"> ![](<../images/pic09.jpg>) <div class=\"cur\"> ![](<../images/pic03.png>) <h3>nosay</h3> <p>视频: 34 订阅粉丝: 30112</p> <span>订阅</span> </div> </a> <a href=\"#\"> ![](<../images/pic10.jpg>) <div class=\"cur\"> ![](<../images/pic04.png>) <h3>nosay</h3> <p>视频: 34 订阅粉丝: 30112</p> <span>订阅</span> </div> </a> </div> </body> </html> ``` 填空位置：________、________、________、________、________、________、________、________",
+      "content": "下面是“视频8”网站内容模块“最热视频”部分的HTML与配套CSS。要求：①用h2标题“最热视频”；②用video标签嵌入视频，设置controls控件；③视频靠左浮动、宽792px、高448px；④用a标签嵌套img添加5张图片，图片靠左浮动、溢出隐藏；⑤鼠标悬停图片时用transform实现放大动画；⑥模块宽1200px居中、底部3px灰色分隔线。<br>页面效果图：![chapter07_3.png](~/7fecd7b9-08fc-4d19-9383-bd6f8a05c24f.png \"chapter07_3.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>视频8 · 内容模块·观影达人制作</title>\n  <style>\n    body,ul,li,ol,dl,dd,dt,p,h1,h2,h3,h4,h5,h6,form,img,video { margin:0; padding:0; border:0; list-style:none; outline:none; }\n    body { font-family: \"微软雅黑\", Arial, Helvetica, sans-serif; font-size:14px; background:#282828; }\n    /* 让观影达人区版心1200px居中、底部分隔线 */\n    .share { :1200px; height:850px; margin:0 auto; :3px  #ccc; }\n    .share h2 { text-align:center; color:#eee; font-size:36px; font-weight:normal; line-height:100px; }\n    /* 让达人链接相对定位、左浮动、溢出隐藏 */\n    .share a { float:left; position:; width:592px; height:343px; margin:0 0 16px 16px; :hidden; }\n    .share a:nth-of-type(1), .share a:nth-of-type(3) { margin-left:0; }\n    .share a img { display:block; }\n    /* 让浮层绝对定位、初始在左侧外、带平滑过渡 */\n    .share a .cur { width:296px; height:345px; background:rgba(255,255,255,0); position:absolute; left:-296px; top:0; text-align:center; :all 0.5s ease-in 0s; }\n    .share a:hover .cur { position:absolute; left:0; top:0; background:rgba(255,255,255,0.5); }\n    /* 让第2、3个达人的浮层初始停在右侧 */\n    .share a:nth-of-type(2) .cur, .share a:nth-of-type(3) .cur { position:absolute; left:592px; top:0; }\n    .share a:nth-of-type(2):hover .cur, .share a:nth-of-type(3):hover .cur { position:absolute; left:296px; top:0; }\n    .share a .cur img { padding:70px 0 15px 125px; }\n    .share a .cur p { padding:10px 0 15px 0; }\n    /* 让订阅按钮成为蓝色圆角块 */\n    .share  .cur  { :block; width:75px; height:30px; background:#2fade7; :5px; margin:30px 0 0 110px; color:#fff; line-height:30px; }\n  </style>\n</head>\n<body>\n<div class=\"share\">\n  <h2>观影达人</h2>\n  <a href=\"#\">\n    ![](<../images/pic07.jpg>)\n    <div class=\"cur\">\n      ![](<../images/pic01.png>)\n      <h3>nosay</h3>\n      <p>视频: 34 订阅粉丝: 30112</p>\n      <span>订阅</span>\n    </div>\n  </a>\n  <a href=\"#\">\n    ![](<../images/pic08.jpg>)\n    <div class=\"cur\">\n      ![](<../images/pic02.png>)\n      <h3>nosay</h3>\n      <p>视频: 34 订阅粉丝: 30112</p>\n      <span>订阅</span>\n    </div>\n  </a>\n  <a href=\"#\">\n    ![](<../images/pic09.jpg>)\n    <div class=\"cur\">\n      ![](<../images/pic03.png>)\n      <h3>nosay</h3>\n      <p>视频: 34 订阅粉丝: 30112</p>\n      <span>订阅</span>\n    </div>\n  </a>\n  <a href=\"#\">\n    ![](<../images/pic10.jpg>)\n    <div class=\"cur\">\n      ![](<../images/pic04.png>)\n      <h3>nosay</h3>\n      <p>视频: 34 订阅粉丝: 30112</p>\n      <span>订阅</span>\n    </div>\n  </a>\n</div>\n</body>\n</html>\n```\n\n填空位置：________、________、________、________、________、________、________、________",
+      "title": "chapter07程序填空题3-视频8｜内容模块·观影达人制作",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/7fecd7b9-08fc-4d19-9383-bd6f8a05c24f.png",
+          "markdownPath": "~/7fecd7b9-08fc-4d19-9383-bd6f8a05c24f.png",
+          "location": "description",
+          "index": 187
+        },
+        {
+          "url": "https://pintia.cn/images/pic07.jpg",
+          "markdownPath": "../images/pic07.jpg",
+          "location": "description",
+          "index": 1975
+        },
+        {
+          "url": "https://pintia.cn/images/pic01.png",
+          "markdownPath": "../images/pic01.png",
+          "location": "description",
+          "index": 2030
+        },
+        {
+          "url": "https://pintia.cn/images/pic08.jpg",
+          "markdownPath": "../images/pic08.jpg",
+          "location": "description",
+          "index": 2169
+        },
+        {
+          "url": "https://pintia.cn/images/pic02.png",
+          "markdownPath": "../images/pic02.png",
+          "location": "description",
+          "index": 2224
+        },
+        {
+          "url": "https://pintia.cn/images/pic09.jpg",
+          "markdownPath": "../images/pic09.jpg",
+          "location": "description",
+          "index": 2363
+        },
+        {
+          "url": "https://pintia.cn/images/pic03.png",
+          "markdownPath": "../images/pic03.png",
+          "location": "description",
+          "index": 2418
+        },
+        {
+          "url": "https://pintia.cn/images/pic10.jpg",
+          "markdownPath": "../images/pic10.jpg",
+          "location": "description",
+          "index": 2557
+        },
+        {
+          "url": "https://pintia.cn/images/pic04.png",
+          "markdownPath": "../images/pic04.png",
+          "location": "description",
+          "index": 2612
+        }
+      ],
+      "score": 30,
+      "apiData": {
+        "id": "2129903174171455488",
+        "label": "",
+        "score": 30,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 13,
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "cases": {
+              "chapter07_3": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 708,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 746,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 751,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 929,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 980,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1267,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1771,
+                "multipleLine": false,
+                "length": 1,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1777,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1780,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1833,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter07程序填空题3-视频8｜内容模块·观影达人制作",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129903174146289664",
+        "problemId": "2129899206889750528",
+        "description": "下面是“视频8”网站内容模块“最热视频”部分的HTML与配套CSS。要求：①用h2标题“最热视频”；②用video标签嵌入视频，设置controls控件；③视频靠左浮动、宽792px、高448px；④用a标签嵌套img添加5张图片，图片靠左浮动、溢出隐藏；⑤鼠标悬停图片时用transform实现放大动画；⑥模块宽1200px居中、底部3px灰色分隔线。<br>页面效果图：![chapter07_3.png](~/7fecd7b9-08fc-4d19-9383-bd6f8a05c24f.png \"chapter07_3.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>视频8 · 内容模块·观影达人制作</title>\n  <style>\n    body,ul,li,ol,dl,dd,dt,p,h1,h2,h3,h4,h5,h6,form,img,video { margin:0; padding:0; border:0; list-style:none; outline:none; }\n    body { font-family: \"微软雅黑\", Arial, Helvetica, sans-serif; font-size:14px; background:#282828; }\n    /* 让观影达人区版心1200px居中、底部分隔线 */\n    .share { :1200px; height:850px; margin:0 auto; :3px  #ccc; }\n    .share h2 { text-align:center; color:#eee; font-size:36px; font-weight:normal; line-height:100px; }\n    /* 让达人链接相对定位、左浮动、溢出隐藏 */\n    .share a { float:left; position:; width:592px; height:343px; margin:0 0 16px 16px; :hidden; }\n    .share a:nth-of-type(1), .share a:nth-of-type(3) { margin-left:0; }\n    .share a img { display:block; }\n    /* 让浮层绝对定位、初始在左侧外、带平滑过渡 */\n    .share a .cur { width:296px; height:345px; background:rgba(255,255,255,0); position:absolute; left:-296px; top:0; text-align:center; :all 0.5s ease-in 0s; }\n    .share a:hover .cur { position:absolute; left:0; top:0; background:rgba(255,255,255,0.5); }\n    /* 让第2、3个达人的浮层初始停在右侧 */\n    .share a:nth-of-type(2) .cur, .share a:nth-of-type(3) .cur { position:absolute; left:592px; top:0; }\n    .share a:nth-of-type(2):hover .cur, .share a:nth-of-type(3):hover .cur { position:absolute; left:296px; top:0; }\n    .share a .cur img { padding:70px 0 15px 125px; }\n    .share a .cur p { padding:10px 0 15px 0; }\n    /* 让订阅按钮成为蓝色圆角块 */\n    .share  .cur  { :block; width:75px; height:30px; background:#2fade7; :5px; margin:30px 0 0 110px; color:#fff; line-height:30px; }\n  </style>\n</head>\n<body>\n<div class=\"share\">\n  <h2>观影达人</h2>\n  <a href=\"#\">\n    <img src=\"../images/pic07.jpg\">\n    <div class=\"cur\">\n      <img src=\"../images/pic01.png\">\n      <h3>nosay</h3>\n      <p>视频: 34 订阅粉丝: 30112</p>\n      <span>订阅</span>\n    </div>\n  </a>\n  <a href=\"#\">\n    <img src=\"../images/pic08.jpg\">\n    <div class=\"cur\">\n      <img src=\"../images/pic02.png\">\n      <h3>nosay</h3>\n      <p>视频: 34 订阅粉丝: 30112</p>\n      <span>订阅</span>\n    </div>\n  </a>\n  <a href=\"#\">\n    <img src=\"../images/pic09.jpg\">\n    <div class=\"cur\">\n      <img src=\"../images/pic03.png\">\n      <h3>nosay</h3>\n      <p>视频: 34 订阅粉丝: 30112</p>\n      <span>订阅</span>\n    </div>\n  </a>\n  <a href=\"#\">\n    <img src=\"../images/pic10.jpg\">\n    <div class=\"cur\">\n      <img src=\"../images/pic04.png\">\n      <h3>nosay</h3>\n      <p>视频: 34 订阅粉丝: 30112</p>\n      <span>订阅</span>\n    </div>\n  </a>\n</div>\n</body>\n</html>\n```",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129903174171455489",
+      "number": 2,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“视频8”网站banner模块的HTML与配套CSS。要求：①banner外层div的class为banner，通栏显示、高720px、相对定位、溢出隐藏、文字居中；②banner图片绝对定位、left:50%、用transform平移实现水平居中；③文本绝对定位居中、初始透明，用transition过渡；④鼠标进入页面时文本淡入；⑤三个切换按钮用float排成一行，当前按钮橙色；⑥向下箭头为圆框锚点，悬停时阴影变色。<br>页面效果图： ![chapter07_2.png](~/4b0a4f98-b12c-491f-b842-759b00a62b80.png \"chapter07_2.png\")<br>答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <!DOCTYPE html> <html> <head> <meta charset=\"utf-8\"> <title>视频8 · banner 模块制作</title> <style> body,ul,li,ol,dl,dd,dt,p,h1,h2,h3,h4,h5,h6,form,img,video { margin:0; padding:0; border:0; list-style:none; outline:none; } body { font-family: \"微软雅黑\", Arial, Helvetica, sans-serif; font-size:14px; background:#282828; } /* 让banner通栏、高720px、相对定位、溢出隐藏、文字居中 */ .banner { :100%; height:720px; position:; color:#fff; :hidden; :center; } /* 让图片绝对定位并用translate(-50%,0)水平居中 */ .banner .ban { position:absolute; top:0; left:50%; transform:translate(-50%,0); } #button { position:absolute; left:50%; top:90%; margin-left:-62px; z-index:9999; } #button .but { float:left; width:28px; height:1px; border:1px solid #d6d6d6; margin-right:20px; } #button li { cursor:pointer; } #button .current { background:#F90; float:left; width:28px; height:1px; border:1px solid #F90; margin-right:20px; } /* 让文本绝对定位居中、初始透明、带平滑过渡 */ .banner p { width:715px; position:absolute; top:50%; left:50%; font-size:20px; opacity:0; transform:translate(-50%,-50%); :all 0.8s ease-in 0s; } /* 鼠标进入页面时文本淡入 */ body:hover .banner p { :1; } .banner .ty2 { position:absolute; top:400px; left:50%; font-size:20px; opacity:0; transform:translate(-50%,0); transition:all 0.8s ease-in 0s; } body:hover .banner .ty2 { top:400px; opacity:1; } /* 把向下箭头做成圆框 */ . { width:40px; height:30px; padding-top:10px; :20px; box-shadow:0 0 0 1px #fff inset; text-align:center; position:absolute; top:500px; left:50%; z-index:99999; opacity:0; transform:translate(-50%,0); transition:all 0.8s ease-in 0s; } body:hover .sanjiao { top:500px; opacity:1; } /* 悬停时圆框阴影变为蓝色 */ .sanjiao: { box-shadow:0 0 0 20px #2fade7 inset; } </style> </head> <body> <div class=\"banner\"> <div class=\"banner_pic\"> <div class=\"current\">![](<../images/banner.jpg>)</div> </div> <p>迅速发现最新影视快讯|尽享国内外优秀视频资源|分享观影心得结识新朋友</p> <p class=\"ty2\">观看最新视频</p> <ol id=\"button\"> <li class=\"current\"></li> <li class=\"but\"></li> <li class=\"but\"></li> </ol> <a href=\"#con\" class=\"sanjiao\"> ![](<../images/jiantou.png>) </a> </div> <!-- banner模块结束位置 --> </body> </html> ``` 填空位置：________、________、________、________、________、________、________",
+      "content": "下面是“视频8”网站banner模块的HTML与配套CSS。要求：①banner外层div的class为banner，通栏显示、高720px、相对定位、溢出隐藏、文字居中；②banner图片绝对定位、left:50%、用transform平移实现水平居中；③文本绝对定位居中、初始透明，用transition过渡；④鼠标进入页面时文本淡入；⑤三个切换按钮用float排成一行，当前按钮橙色；⑥向下箭头为圆框锚点，悬停时阴影变色。<br>页面效果图：\n\n![chapter07_2.png](~/4b0a4f98-b12c-491f-b842-759b00a62b80.png \"chapter07_2.png\")<br>答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>视频8 · banner 模块制作</title>\n  <style>\n    body,ul,li,ol,dl,dd,dt,p,h1,h2,h3,h4,h5,h6,form,img,video { margin:0; padding:0; border:0; list-style:none; outline:none; }\n    body { font-family: \"微软雅黑\", Arial, Helvetica, sans-serif; font-size:14px; background:#282828; }\n    /* 让banner通栏、高720px、相对定位、溢出隐藏、文字居中 */\n    .banner { :100%; height:720px; position:; color:#fff; :hidden; :center; }\n    /* 让图片绝对定位并用translate(-50%,0)水平居中 */\n    .banner .ban { position:absolute; top:0; left:50%; transform:translate(-50%,0); }\n    #button { position:absolute; left:50%; top:90%; margin-left:-62px; z-index:9999; }\n    #button .but { float:left; width:28px; height:1px; border:1px solid #d6d6d6; margin-right:20px; }\n    #button li { cursor:pointer; }\n    #button .current { background:#F90; float:left; width:28px; height:1px; border:1px solid #F90; margin-right:20px; }\n    /* 让文本绝对定位居中、初始透明、带平滑过渡 */\n    .banner p { width:715px; position:absolute; top:50%; left:50%; font-size:20px; opacity:0; transform:translate(-50%,-50%); :all 0.8s ease-in 0s; }\n    /* 鼠标进入页面时文本淡入 */\n    body:hover .banner p { :1; }\n    .banner .ty2 { position:absolute; top:400px; left:50%; font-size:20px; opacity:0; transform:translate(-50%,0); transition:all 0.8s ease-in 0s; }\n    body:hover .banner .ty2 { top:400px; opacity:1; }\n    /* 把向下箭头做成圆框 */\n    . { width:40px; height:30px; padding-top:10px; :20px; box-shadow:0 0 0 1px #fff inset; text-align:center; position:absolute; top:500px; left:50%; z-index:99999; opacity:0; transform:translate(-50%,0); transition:all 0.8s ease-in 0s; }\n    body:hover .sanjiao { top:500px; opacity:1; }\n    /* 悬停时圆框阴影变为蓝色 */\n    .sanjiao: { box-shadow:0 0 0 20px #2fade7 inset; }\n  </style>\n</head>\n<body>\n<div class=\"banner\">\n  <div class=\"banner_pic\">\n    <div class=\"current\">![](<../images/banner.jpg>)</div>\n  </div>\n  <p>迅速发现最新影视快讯|尽享国内外优秀视频资源|分享观影心得结识新朋友</p>\n  <p class=\"ty2\">观看最新视频</p>\n  <ol id=\"button\">\n    <li class=\"current\"></li>\n    <li class=\"but\"></li>\n    <li class=\"but\"></li>\n  </ol>\n  <a href=\"#con\" class=\"sanjiao\">\n    ![](<../images/jiantou.png>)\n  </a>\n</div>\n<!-- banner模块结束位置 -->\n</body>\n</html>\n```\n\n填空位置：________、________、________、________、________、________、________",
+      "title": "chapter07程序填空题2-视频8｜横幅与淡入效果",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/4b0a4f98-b12c-491f-b842-759b00a62b80.png",
+          "markdownPath": "~/4b0a4f98-b12c-491f-b842-759b00a62b80.png",
+          "location": "description",
+          "index": 226
+        },
+        {
+          "url": "https://pintia.cn/images/banner.jpg",
+          "markdownPath": "../images/banner.jpg",
+          "location": "description",
+          "index": 2220
+        },
+        {
+          "url": "https://pintia.cn/images/jiantou.png",
+          "markdownPath": "../images/jiantou.png",
+          "location": "description",
+          "index": 2482
+        }
+      ],
+      "score": 30,
+      "apiData": {
+        "id": "2129903174171455489",
+        "label": "",
+        "score": 30,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 13,
+            "scores": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ],
+            "cases": {
+              "chapter07_2": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 761,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 791,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 805,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 814,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1453,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1526,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1760,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1806,
+                "multipleLine": false,
+                "length": 13,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2079,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 2232,
+                "multipleLine": false,
+                "length": 3,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter07程序填空题2-视频8｜横幅与淡入效果",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129903174146289664",
+        "problemId": "2129892068368908288",
+        "description": "下面是“视频8”网站banner模块的HTML与配套CSS。要求：①banner外层div的class为banner，通栏显示、高720px、相对定位、溢出隐藏、文字居中；②banner图片绝对定位、left:50%、用transform平移实现水平居中；③文本绝对定位居中、初始透明，用transition过渡；④鼠标进入页面时文本淡入；⑤三个切换按钮用float排成一行，当前按钮橙色；⑥向下箭头为圆框锚点，悬停时阴影变色。<br>页面效果图：\n\n![chapter07_2.png](~/4b0a4f98-b12c-491f-b842-759b00a62b80.png \"chapter07_2.png\")<br>答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>视频8 · banner 模块制作</title>\n  <style>\n    body,ul,li,ol,dl,dd,dt,p,h1,h2,h3,h4,h5,h6,form,img,video { margin:0; padding:0; border:0; list-style:none; outline:none; }\n    body { font-family: \"微软雅黑\", Arial, Helvetica, sans-serif; font-size:14px; background:#282828; }\n    /* 让banner通栏、高720px、相对定位、溢出隐藏、文字居中 */\n    .banner { :100%; height:720px; position:; color:#fff; :hidden; :center; }\n    /* 让图片绝对定位并用translate(-50%,0)水平居中 */\n    .banner .ban { position:absolute; top:0; left:50%; transform:translate(-50%,0); }\n    #button { position:absolute; left:50%; top:90%; margin-left:-62px; z-index:9999; }\n    #button .but { float:left; width:28px; height:1px; border:1px solid #d6d6d6; margin-right:20px; }\n    #button li { cursor:pointer; }\n    #button .current { background:#F90; float:left; width:28px; height:1px; border:1px solid #F90; margin-right:20px; }\n    /* 让文本绝对定位居中、初始透明、带平滑过渡 */\n    .banner p { width:715px; position:absolute; top:50%; left:50%; font-size:20px; opacity:0; transform:translate(-50%,-50%); :all 0.8s ease-in 0s; }\n    /* 鼠标进入页面时文本淡入 */\n    body:hover .banner p { :1; }\n    .banner .ty2 { position:absolute; top:400px; left:50%; font-size:20px; opacity:0; transform:translate(-50%,0); transition:all 0.8s ease-in 0s; }\n    body:hover .banner .ty2 { top:400px; opacity:1; }\n    /* 把向下箭头做成圆框 */\n    . { width:40px; height:30px; padding-top:10px; :20px; box-shadow:0 0 0 1px #fff inset; text-align:center; position:absolute; top:500px; left:50%; z-index:99999; opacity:0; transform:translate(-50%,0); transition:all 0.8s ease-in 0s; }\n    body:hover .sanjiao { top:500px; opacity:1; }\n    /* 悬停时圆框阴影变为蓝色 */\n    .sanjiao: { box-shadow:0 0 0 20px #2fade7 inset; }\n  </style>\n</head>\n<body>\n<div class=\"banner\">\n  <div class=\"banner_pic\">\n    <div class=\"current\"><img class=\"\" src=\"../images/banner.jpg\"></div>\n  </div>\n  <p>迅速发现最新影视快讯|尽享国内外优秀视频资源|分享观影心得结识新朋友</p>\n  <p class=\"ty2\">观看最新视频</p>\n  <ol id=\"button\">\n    <li class=\"current\"></li>\n    <li class=\"but\"></li>\n    <li class=\"but\"></li>\n  </ol>\n  <a href=\"#con\" class=\"sanjiao\">\n    <img src=\"../images/jiantou.png\" alt=\"\">\n  </a>\n</div>\n<!-- banner模块结束位置 -->\n</body>\n</html>\n```",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129903174175649792",
+      "number": 3,
+      "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+      "prompt": "下面是“视频8”网站导航模块的HTML与配套CSS。要求：①导航外层div的id为nav，内层div的class为nav_in；②导航通栏显示且绝对定位、背景半透明、层级10；③左侧用ul搭建Logo与菜单（第一个li的a用背景图显示Logo），右侧用ol搭建4个字体图标；④图标为32px圆框，用box-shadow做细边框，圆角16px；⑤鼠标悬停图标时圆框向内填充白色，用transition实现box-shadow过渡。<br>页面效果图： ![chapter07_1.png](~/6a421de4-80f1-4f77-b86d-e004ff081ef4.png \"chapter07_1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。 样例程序： ```c++ <!DOCTYPE html> <html> <head> <meta charset=\"utf-8\"> <title>视频8 · 导航模块</title> <style> body,ul,li,ol,dl,dd,dt,p,h1,h2,h3,h4,h5,h6,form,img,video { margin:0; padding:0; border:0; list-style:none; outline:none; } body { font-family: \"微软雅黑\", Arial, Helvetica, sans-serif; font-size:14px; background:#282828; } a { color:#333; text-decoration:none; } @font-face { font-family:\"freshskin\"; src:url(\"../fonts/iconfont.ttf\"); } /* 导航通栏、绝对定位、半透明白底、层级10 */ #nav { width:; height:55px; position:; background:(255,255,255,0.8); :10; } #nav .nav_in { width:1200px; margin:0 auto; } #nav ul { float:left; } #nav ul li { float:left; margin-right:50px; font-size:18px; height:55px; line-height:55px; } /* 用Logo背景图撑起品牌标志区 */ #nav ul :first-child a { :inline-block; height:55px; width:118px; background:url(../images/LOGO.png) no-repeat center left; } /* 让右侧图标列表使用字体图标并靠右 */ #nav .nav_in ol { float:right; width:300px; height:55px; font-family:\"\"; } /* 把每个图标做成32px圆框，加内阴影细边框与过渡 */ #nav .nav_in ol li { float:left; width:32px; height:32px; line-height:32px; text-align:center; color:#333; box-shadow:0 0 0 1px #333 inset; transition: 0.5s ease 0s; border-radius:16px; margin:10px 0 0 30px; cursor:pointer; } /* 悬停时圆框向内填充白色 */ #nav .nav_in ol li:hover { box-shadow:0 0 0 px #fff ; color:#333; } </style> </head> <body> <!-- 导航模块开始位置 --> <div id=\"nav\"> <div class=\"nav_in\"> <ul> <li><a href=\"#\"></a></li> <li><a href=\"#\">个人中心</a></li> <li><a href=\"#\">视频播放</a></li> </ul> <ol> <li>&#xe65e;</li> <li>&#xe608;</li> <li>&#xf012a;</li> <li>&#xe68e;</li> </ol> </div> </div> <!-- 导航模块结束位置 --> </body> </html> ``` 填空位置：________、________",
+      "content": "下面是“视频8”网站导航模块的HTML与配套CSS。要求：①导航外层div的id为nav，内层div的class为nav_in；②导航通栏显示且绝对定位、背景半透明、层级10；③左侧用ul搭建Logo与菜单（第一个li的a用背景图显示Logo），右侧用ol搭建4个字体图标；④图标为32px圆框，用box-shadow做细边框，圆角16px；⑤鼠标悬停图标时圆框向内填充白色，用transition实现box-shadow过渡。<br>页面效果图：\n\n![chapter07_1.png](~/6a421de4-80f1-4f77-b86d-e004ff081ef4.png \"chapter07_1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>视频8 · 导航模块</title>\n  <style>\n    body,ul,li,ol,dl,dd,dt,p,h1,h2,h3,h4,h5,h6,form,img,video { margin:0; padding:0; border:0; list-style:none; outline:none; }\n    body { font-family: \"微软雅黑\", Arial, Helvetica, sans-serif; font-size:14px; background:#282828; }\n    a { color:#333; text-decoration:none; }\n    @font-face { font-family:\"freshskin\"; src:url(\"../fonts/iconfont.ttf\"); }\n    /* 导航通栏、绝对定位、半透明白底、层级10 */\n    #nav { width:; height:55px; position:; background:(255,255,255,0.8); :10; }\n    #nav .nav_in { width:1200px; margin:0 auto; }\n    #nav ul { float:left; }\n    #nav ul li { float:left; margin-right:50px; font-size:18px; height:55px; line-height:55px; }\n    /* 用Logo背景图撑起品牌标志区 */\n    #nav ul :first-child a { :inline-block; height:55px; width:118px; background:url(../images/LOGO.png) no-repeat center left; }\n    /* 让右侧图标列表使用字体图标并靠右 */\n    #nav .nav_in ol { float:right; width:300px; height:55px; font-family:\"\"; }\n    /* 把每个图标做成32px圆框，加内阴影细边框与过渡 */\n    #nav .nav_in ol li { float:left; width:32px; height:32px; line-height:32px; text-align:center; color:#333; box-shadow:0 0 0 1px #333 inset; transition: 0.5s ease 0s; border-radius:16px; margin:10px 0 0 30px; cursor:pointer; }\n    /* 悬停时圆框向内填充白色 */\n    #nav .nav_in ol li:hover { box-shadow:0 0 0 px #fff ; color:#333; }\n  </style>\n</head>\n<body>\n<!-- 导航模块开始位置 -->\n<div id=\"nav\">\n  <div class=\"nav_in\">\n    <ul>\n      <li><a href=\"#\"></a></li>\n      <li><a href=\"#\">个人中心</a></li>\n      <li><a href=\"#\">视频播放</a></li>\n    </ul>\n    <ol>\n      <li>&#xe65e;</li>\n      <li>&#xe608;</li>\n      <li>&#xf012a;</li>\n      <li>&#xe68e;</li>\n    </ol>\n  </div>\n</div>\n<!-- 导航模块结束位置 -->\n</body>\n</html>\n\n```\n\n填空位置：________、________",
+      "title": "chapter07程序填空题1-视频8｜导航与图标效果",
+      "options": [],
+      "images": [
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-inline.png",
+          "location": "content",
+          "index": 142
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/add-blank-block.png",
+          "location": "content",
+          "index": 238
+        },
+        {
+          "url": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "markdownPath": "https://static.pintia.cn/assets/problems/file-conversion.png",
+          "location": "content",
+          "index": 510
+        },
+        {
+          "url": "https://images.ptausercontent.com/6a421de4-80f1-4f77-b86d-e004ff081ef4.png",
+          "markdownPath": "~/6a421de4-80f1-4f77-b86d-e004ff081ef4.png",
+          "location": "description",
+          "index": 226
+        }
+      ],
+      "score": 40,
+      "apiData": {
+        "id": "2129903174175649792",
+        "label": "",
+        "score": 40,
+        "problemConfig": {
+          "fillInTheBlankForProgrammingProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "blankLength": 10,
+            "scores": [
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4,
+              4
+            ],
+            "cases": {
+              "chapter07_1": {
+                "hint": "",
+                "showHint": false,
+                "score": 100,
+                "isPublic": false
+              }
+            },
+            "blanks": [
+              {
+                "index": 864,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 888,
+                "multipleLine": false,
+                "length": 8,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 901,
+                "multipleLine": false,
+                "length": 4,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 920,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1140,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1157,
+                "multipleLine": false,
+                "length": 7,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1359,
+                "multipleLine": false,
+                "length": 9,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1554,
+                "multipleLine": false,
+                "length": 10,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1699,
+                "multipleLine": false,
+                "length": 2,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              },
+              {
+                "index": 1707,
+                "multipleLine": false,
+                "length": 5,
+                "choices": {},
+                "maxDisplayChoicesPerLine": 1
+              }
+            ],
+            "tools": []
+          },
+          "solutionVisible": false,
+          "answerVisible": true
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "chapter07程序填空题1-视频8｜导航与图标效果",
+        "content": "这是程序填空题模板。\n在这里填写题目要求，例如：本题目要求打印“Hello World!”。\n\n在代码中设置填空并填写正确答案，选择一段代码，点击上方编辑器的 **[添加填空]** 按钮或 **[添加多行填空]** 按钮即可成功添加填空，可在下方设置填空答案及分数。\n\n[添加填空]：![add-blank-inline.png](https://static.pintia.cn/assets/problems/add-blank-inline.png)\n[添加多行填空]：![add-blank-block.png](https://static.pintia.cn/assets/problems/add-blank-block.png)\n\n样例程序：\n```c++\n#include <stdio.h>\n\nint main()\n{\n  printf(\"\");\n\n}\n```\n上方是一段具有两个代码填空的程序代码，点击 **[复制内容]** 按钮（所见即所得），或选中全部代码后点击 **[生成评测代码]** 按钮（Markdown），即可得到一段用于评测的代码，并填入下方评测代码中使用。\n [生成评测代码]: ![file-conversion.png](https://static.pintia.cn/assets/problems/file-conversion.png)\n***注：***创建题目后需自行设置与评测代码对应的测试数据*（默认无）*\n",
+        "type": "FILL_IN_THE_BLANK_FOR_PROGRAMMING",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "PYTHON3",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129903174146289664",
+        "problemId": "2129839827207929856",
+        "description": "下面是“视频8”网站导航模块的HTML与配套CSS。要求：①导航外层div的id为nav，内层div的class为nav_in；②导航通栏显示且绝对定位、背景半透明、层级10；③左侧用ul搭建Logo与菜单（第一个li的a用背景图显示Logo），右侧用ol搭建4个字体图标；④图标为32px圆框，用box-shadow做细边框，圆角16px；⑤鼠标悬停图标时圆框向内填充白色，用transition实现box-shadow过渡。<br>页面效果图：\n\n![chapter07_1.png](~/6a421de4-80f1-4f77-b86d-e004ff081ef4.png \"chapter07_1.png\")答题约定：请依次在代码填空处填入正确内容；答案请按课堂讲授的写法填写（英文小写、属性值不带多余空格）。\n\n样例程序：\n\n```c++\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <title>视频8 · 导航模块</title>\n  <style>\n    body,ul,li,ol,dl,dd,dt,p,h1,h2,h3,h4,h5,h6,form,img,video { margin:0; padding:0; border:0; list-style:none; outline:none; }\n    body { font-family: \"微软雅黑\", Arial, Helvetica, sans-serif; font-size:14px; background:#282828; }\n    a { color:#333; text-decoration:none; }\n    @font-face { font-family:\"freshskin\"; src:url(\"../fonts/iconfont.ttf\"); }\n    /* 导航通栏、绝对定位、半透明白底、层级10 */\n    #nav { width:; height:55px; position:; background:(255,255,255,0.8); :10; }\n    #nav .nav_in { width:1200px; margin:0 auto; }\n    #nav ul { float:left; }\n    #nav ul li { float:left; margin-right:50px; font-size:18px; height:55px; line-height:55px; }\n    /* 用Logo背景图撑起品牌标志区 */\n    #nav ul :first-child a { :inline-block; height:55px; width:118px; background:url(../images/LOGO.png) no-repeat center left; }\n    /* 让右侧图标列表使用字体图标并靠右 */\n    #nav .nav_in ol { float:right; width:300px; height:55px; font-family:\"\"; }\n    /* 把每个图标做成32px圆框，加内阴影细边框与过渡 */\n    #nav .nav_in ol li { float:left; width:32px; height:32px; line-height:32px; text-align:center; color:#333; box-shadow:0 0 0 1px #333 inset; transition: 0.5s ease 0s; border-radius:16px; margin:10px 0 0 30px; cursor:pointer; }\n    /* 悬停时圆框向内填充白色 */\n    #nav .nav_in ol li:hover { box-shadow:0 0 0 px #fff ; color:#333; }\n  </style>\n</head>\n<body>\n<!-- 导航模块开始位置 -->\n<div id=\"nav\">\n  <div class=\"nav_in\">\n    <ul>\n      <li><a href=\"#\"></a></li>\n      <li><a href=\"#\">个人中心</a></li>\n      <li><a href=\"#\">视频播放</a></li>\n    </ul>\n    <ol>\n      <li>&#xe65e;</li>\n      <li>&#xe608;</li>\n      <li>&#xf012a;</li>\n      <li>&#xe68e;</li>\n    </ol>\n  </div>\n</div>\n<!-- 导航模块结束位置 -->\n</body>\n</html>\n\n```",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

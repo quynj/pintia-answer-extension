@@ -17,6 +17,18 @@
 
 当前项目没有后端 API。题库可由平台目录或用户导入，练习进度、当前题库、题号、选项与文字作答会自动保存到当前浏览器的 `localStorage`；应用状态控制在 4 MiB 以内。目录载入层、浏览器存储与练习逻辑分离，未来数据源可以提供兼容的清单和 JSON 格式。更完整的系统规格与开发约定见 [SDD](./docs/SDD.md) 和 [AGENTS.md](./AGENTS.md)；可供扩展导出与刷题室复用的题干清洗规范见[仓库文档](../docs/pintia-question-cleaning-rules.md)。
 
+用户导入支持通用 JSON v1 与旧 Pintia JSON。通用题库使用 `schemaVersion: 1` 和 `kind: "question-bank"`，独立答案使用 `kind: "answers"`；混合题库文件可同时包含题库和答案。通用答案按 `questionId` 精确配对，不使用题号、文件名或题库标题兜底；旧 Pintia 答案继续按 `problemSetId`、文件名和标题配对。通用题型包括单选、多选、判断、普通填空、程序填空、编程、SQL 编程、代码补全和主观题；代码补全使用代码编辑器并需人工核对。
+
+## 通用 JSON Agent Skill
+
+[`plugin/`](./plugin/) 对外提供 `quynj-question-bank-converter` Agent Skill，可把 Markdown、纯文本、HTML 或 PDF 导出的文本整理成通用题库、答案或混合 JSON。Skill 随附通用契约与题库、答案、混合三种模板，可独立安装；它只读取用户提供的文档，不访问隐藏答案或执行代码。
+
+从 GitHub 仓库安装（递归发现仓库内的 Skill，并安装到所有检测到的 Agent）：
+
+```bash
+npx skills add https://github.com/quynj/pintia-answer-extension --skill quynj-question-bank-converter --full-depth --agent '*' --yes
+```
+
 ## 本地开发
 
 需要 Node.js 22.18 或更新版本。

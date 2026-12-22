@@ -3,10 +3,11 @@ import type { PracticeResponse } from '../practice/types.ts'
 import type { ExamEvaluationStatus } from './types.ts'
 
 const manualTypes = new Set([
-  'PROGRAMMING',
-  'SQL_PROGRAMMING',
-  'SUBJECTIVE',
-  'FILL_IN_THE_BLANK_FOR_PROGRAMMING'
+  'programming',
+  'sql-programming',
+  'code-completion',
+  'subjective',
+  'programming-fill-in-the-blank'
 ])
 
 export function hasExamResponse(response: PracticeResponse | null | undefined): boolean {
@@ -23,31 +24,29 @@ export function evaluateExamQuestion(
   if (manualTypes.has(question.type)) return 'manual'
 
   const expected = answer?.answer
-  const status = answer?.problemStatus
-  if (status !== 'PROBLEM_ACCEPTED'
-    && status !== 'PROBLEM_PARTIALLY_CORRECT'
-    && status !== 'PROBLEM_WRONG_ANSWER') {
+  const status = answer?.status
+  if (status !== 'accepted'
+    && status !== 'partially-correct'
+    && status !== 'wrong') {
     return 'unjudged'
   }
 
   const matches = responseMatches(question, response, expected)
-  if (status === 'PROBLEM_ACCEPTED') {
+  if (status === 'accepted') {
     if (matches === true) return 'correct'
     if (matches === false && supportsDefinitiveMismatch(question.type)) return 'wrong'
     return 'unjudged'
   }
-  if (status === 'PROBLEM_PARTIALLY_CORRECT') {
+  if (status === 'partially-correct') {
     return matches === true ? 'partial' : 'unjudged'
   }
   return matches === true ? 'wrong' : 'unjudged'
 }
 
 function supportsDefinitiveMismatch(type: string): boolean {
-  return type === 'SINGLE_CHOICE'
-    || type === 'MULTIPLE_CHOICE'
-    || type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER'
-    || type === 'TRUE_OR_FALSE'
-    || type === 'TRUE_FALSE'
+  return type === 'single-choice'
+    || type === 'multiple-choice'
+    || type === 'true-false'
 }
 
 function responseMatches(
@@ -55,13 +54,13 @@ function responseMatches(
   response: PracticeResponse,
   expected: unknown
 ): boolean | null {
-  if (question.type === 'TRUE_OR_FALSE' || question.type === 'TRUE_FALSE') {
+  if (question.type === 'true-false') {
     return typeof response === 'string' && typeof expected === 'boolean'
       ? response === String(expected)
       : null
   }
 
-  if (question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER') {
+  if (question.type === 'multiple-choice') {
     if (!Array.isArray(response) || !Array.isArray(expected)) return null
     if (!expected.every((item): item is string => typeof item === 'string')) return null
     const expectedValues = new Set(expected)
@@ -69,14 +68,14 @@ function responseMatches(
       && response.every((value) => expectedValues.has(value))
   }
 
-  if (question.type === 'FILL_IN_THE_BLANK') {
+  if (question.type === 'fill-in-the-blank') {
     if (!Array.isArray(response) || !Array.isArray(expected)) return null
     if (!expected.every((item): item is string => typeof item === 'string')) return null
     return response.length === expected.length
       && response.every((value, index) => value.trim() === expected[index]?.trim())
   }
 
-  if (question.type === 'SINGLE_CHOICE' || question.type === 'MULTIPLE_CHOICE') {
+  if (question.type === 'single-choice') {
     return typeof response === 'string' && typeof expected === 'string'
       ? response === expected
       : null

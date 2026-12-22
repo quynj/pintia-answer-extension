@@ -54,7 +54,8 @@ Vue 3 + TypeScript + Vite，无服务端、路由或全局状态库；浏览器�
 | `src/features/library/` | 题库目录载入、文件解析/配对、列表和合并。 |
 | `src/features/practice/` | 练习视图、题组、作答和会话状态。 |
 | `src/features/exam/` | 独立考试会话、考试设置、限时计时、交卷核对和结果视图。 |
-| `src/features/common/practice-data.ts` | 跨功能题库/答案解析、校验、规范化与合并。 |
+| `src/features/import/` | 通用 JSON 严格解析、格式检测、统一调度及旧 Pintia 适配。 |
+| `src/features/common/practice-data.ts` | 纯领域类型、合并、去重、随机抽题。 |
 | `src/features/common/practice-storage.ts` | 版本化本地状态校验、容量控制和读写结果。 |
 | `src/components/`、`src/utils/` | 共享展示组件与通用 Markdown 能力。 |
 | `src/styles/`、`public/question-banks/` | 全局样式、静态题库目录和数据。 |
@@ -73,13 +74,16 @@ Vue 3 + TypeScript + Vite，无服务端、路由或全局状态库；浏览器�
 
 ### 题库文件
 
-必须含非空 `questions` 数组。每题必须有非空字符串 `type`，并有可用题干字段或有效 HTTPS 图片。
+通用平台无关格式的权威契约见[通用题库与答案 JSON 数据契约](./general-json-contract.md)。通用解析器只读取 `schemaVersion`、`kind` 与通用字段；旧 Pintia 字段仅由 `src/features/import/adapters/pintia.ts` 清洗并映射到统一领域模型。格式检测与调度统一由 `src/features/import/pipeline.ts` 完成。
 
-- 题目 ID 从 `id` 或 `problemId` 读取，答案按该 ID 关联；题号优先取 `number`、`questionNumber`，否则按位置生成。
-- 顶层 `source` 可为原题集地址；优先级高于根据 `problemSetId` 构造的 Pintia 地址。Pintia 地址归一化到题集页面，其他平台的 HTTPS 地址原样保留。合并题库重排当前题号时保留原题号。
-- 题干候选顺序为 `content`、`apiData.description`、`prompt`、`title`；Pintia 模板、填空标记、图片和选项按共享规则处理。
+通用题库必须含非空 `questions` 数组，并使用固定通用题型。旧 Pintia 题库仍由适配器兼容。每题必须有可用题干字段或有效 HTTPS 图片。
+
+- 通用题目 ID 使用 `id`，答案通过 `questionId` 精确关联；旧 Pintia 题目从 `id` 或 `problemId` 映射，答案仍按旧 `problemId` 配对。
+- 通用题号缺失时按位置生成，`sourceNumber` 缺失时回退为 `number`。旧 Pintia 题号兼容 `number`、`questionNumber`。
+- 通用题目链接优先使用题目 `sourceUrl`，缺失时回退顶层 `sourceUrl`。旧 Pintia 顶层 `source` 可为原题集地址；优先级高于根据 `problemSetId` 构造的 Pintia 地址。Pintia 地址归一化到题集页面，其他平台保留导入的安全地址。合并题库重排当前题号时保留原题号。
+- 通用题干直接使用 `prompt`；旧 Pintia 题干候选顺序为 `content`、`apiData.description`、`prompt`、`title`，模板、填空标记、图片和选项仅在适配器中处理。
 - 图片只导入 HTTPS URL；Pintia 链接只接受受支持域名和题集路径。
-- 总分优先使用摘要提供值；否则仅在题目分值均有效时汇总。
+- 通用总分可由顶层 `totalScore` 提供；缺失时仅在题目分值均有效时汇总。旧 Pintia 总分优先使用摘要提供值。
 
 题干清洗的跨项目规则只维护在[仓库清洗规则](../../docs/pintia-question-cleaning-rules.md)。
 

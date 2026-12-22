@@ -1,15 +1,16 @@
 import {
-  parseAnswerFile,
-  parseQuestionBank,
   type AnswerItem,
   type QuestionBank
 } from '../common/practice-data.ts'
+import { validateGeneralAnswers } from '../import/contracts.ts'
+import { parseImport } from '../import/pipeline.ts'
 
 export type PlatformQuestionBank = {
   id: string
   bank: QuestionBank
   answers: Map<string, AnswerItem>
   categories: BankCategory[]
+  pairing: { format: 'general' } | { format: 'pintia'; problemSetId: string | null }
 }
 
 export type BankCategory = {
@@ -160,9 +161,33 @@ export async function loadQuestionBankCatalog(
         fetchJson(record.questionBankUrl, fetcher),
         fetchJson(record.answerUrl, fetcher)
       ])
-      const bank = parseQuestionBank(questionBankJson)
-      const answers = parseAnswerFile(answerJson, bank.problemSetId)
-      loadedBank = { id: record.id, bank, answers, categories: record.categories }
+      const parsedBank = parseImport(questionBankJson)
+      if (parsedBank.kind !== 'question-bank') {
+        throw new Error('题库地址没有返回 question-bank。')
+      }
+      const expectedProblemSetId = parsedBank.pairing.format === 'pintia'
+        ? parsedBank.pairing.problemSetId
+        : null
+      const parsedAnswers = parseImport(answerJson, expectedProblemSetId)
+      if (parsedAnswers.kind !== 'answers') {
+        throw new Error('答案地址没有返回 answers。')
+      }
+      const answerItems = [...parsedBank.answers, ...parsedAnswers.answers]
+      if (parsedBank.pairing.format === 'general'
+        && parsedAnswers.pairing.format === 'general') {
+        validateGeneralAnswers(answerItems, parsedBank.bank.questions)
+      }
+      const answers = new Map(answerItems.map((answer) => [answer.questionId, answer]))
+      if (answers.size !== answerItems.length) {
+        throw new Error('题库和答案文件中存在重复 questionId。')
+      }
+      loadedBank = {
+        id: record.id,
+        bank: parsedBank.bank,
+        answers,
+        categories: record.categories,
+        pairing: parsedBank.pairing
+      }
     } catch (error) {
       failures[index] = `${record.id}：${error instanceof Error ? error.message : '载入失败。'}`
       return

@@ -337,7 +337,7 @@ function formatSeconds(seconds: number): string {
         >
           <div class="bank-card-top">
             <span class="bank-index">{{ String(pageStartIndex + index + 1).padStart(2, '0') }}</span>
-            <span class="bank-identity">{{ entry.isPlatformBank ? 'PLATFORM BANK' : entry.bank.problemSetId ? `ID ${entry.bank.problemSetId}` : 'LOCAL BANK' }}</span>
+            <span class="bank-identity">{{ entry.isPlatformBank ? 'PLATFORM BANK' : entry.pairing.format === 'pintia' && entry.pairing.problemSetId ? `ID ${entry.pairing.problemSetId}` : 'LOCAL BANK' }}</span>
             <span v-if="entry.key === activeBankKey" class="active-bank-tag">最近练习</span>
             <label v-if="isMergeMode" class="bank-select">
               <input v-model="mergeSelection" type="checkbox" :value="entry.key">

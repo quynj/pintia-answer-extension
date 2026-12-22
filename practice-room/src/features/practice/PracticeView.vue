@@ -137,7 +137,7 @@ function feedbackFor(question: PracticeQuestion): AnswerFeedback | null {
     }
   }
   if (status === 'wrong') {
-    const answerCanHighlightCorrectOption = answer?.problemStatus === 'PROBLEM_ACCEPTED'
+    const answerCanHighlightCorrectOption = answer?.status === 'accepted'
     return {
       status,
       label: '回答错误',
@@ -196,7 +196,7 @@ function hasInlineBlanks(question: PracticeQuestion): boolean {
 }
 
 function isProgramFillQuestion(question: PracticeQuestion): boolean {
-  return question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'
+  return question.type === 'programming-fill-in-the-blank'
 }
 
 function selectedOptionCount(question: PracticeQuestion): number {
@@ -205,7 +205,7 @@ function selectedOptionCount(question: PracticeQuestion): number {
 
 function submitActionLabel(question: PracticeQuestion): string {
   if (submittedQuestions.value.has(questionKey(question))) return '更新本题作答'
-  if (question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER') {
+  if (question.type === 'multiple-choice') {
     const selectedCount = selectedOptionCount(question)
     return selectedCount > 0
       ? `提交本题（已选 ${selectedCount} 项）`
@@ -341,7 +341,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
           <div v-else class="question-text">
             <MarkdownContent
               :content="question.text"
-              :interactive-blanks="question.type === 'FILL_IN_THE_BLANK'"
+              :interactive-blanks="question.type === 'fill-in-the-blank'"
               :blank-values="responseLines(responseFor(question))"
               @blank-input="(index, value) => setBlankResponseValue(question, index, value)"
             />
@@ -366,7 +366,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
                 :class="optionChoiceClass(question, String.fromCharCode(65 + optionIndex))"
               >
                 <input
-                  v-if="question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER'"
+                  v-if="question.type === 'multiple-choice'"
                   type="checkbox"
                   :checked="isOptionSelected(question, String.fromCharCode(65 + optionIndex))"
                   @change="toggleOption(question, String.fromCharCode(65 + optionIndex), $event)"
@@ -382,7 +382,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
                 <MarkdownContent :content="option" />
               </label>
             </div>
-            <div v-else-if="question.type === 'TRUE_OR_FALSE' || question.type === 'TRUE_FALSE'" class="boolean-options">
+            <div v-else-if="question.type === 'true-false'" class="boolean-options">
               <label
                 v-for="option in [{ value: 'true', label: '正确' }, { value: 'false', label: '错误' }]"
                 :key="option.value"
@@ -400,7 +400,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
               </label>
             </div>
             <div
-              v-else-if="question.type === 'FILL_IN_THE_BLANK' && !hasInlineBlanks(question)"
+              v-else-if="question.type === 'fill-in-the-blank' && !hasInlineBlanks(question)"
               class="blank-fields"
             >
               <label v-for="blankIndex in blankCountFor(question)" :key="blankIndex" class="response-field">
@@ -414,8 +414,8 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
                 >
               </label>
             </div>
-            <template v-else-if="question.type === 'FILL_IN_THE_BLANK' && hasInlineBlanks(question)"></template>
-            <template v-else-if="question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"></template>
+            <template v-else-if="question.type === 'fill-in-the-blank' && hasInlineBlanks(question)"></template>
+            <template v-else-if="question.type === 'programming-fill-in-the-blank'"></template>
             <div v-else-if="isCodeQuestion(question)" class="response-field long-response">
               <span>编写代码</span>
               <CodeEditor
@@ -423,7 +423,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
                 :model-value="codeResponseFor(question)"
                 :label="`第 ${question.number} 题代码答案`"
                 :rows="5"
-                :initial-language="question.type === 'SQL_PROGRAMMING' ? 'sql' : 'cpp'"
+                :initial-language="question.language ?? (question.type === 'sql-programming' ? 'sql' : 'cpp')"
                 @update:model-value="value => setPracticeResponse(question, value)"
               />
             </div>
@@ -441,7 +441,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
             <div
               v-if="answerRequiresSubmit(question) && !isProgramFillQuestion(question)"
               class="response-actions"
-              :class="{ 'multiple-choice-actions': question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER' }"
+              :class="{ 'multiple-choice-actions': question.type === 'multiple-choice' }"
             >
               <button
                 class="button button-dark submit-answer"
@@ -466,7 +466,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
 
           </section>
           <div v-if="isAnswerVisible(question)" class="answer-panel overview-answer">
-            <div class="answer-heading"><span>REFERENCE ANSWER</span><span>{{ questionAnswer(question)?.problemStatus ? answerStatusLabel(questionAnswer(question)?.problemStatus ?? '') : '' }}</span></div>
+            <div class="answer-heading"><span>REFERENCE ANSWER</span><span>{{ questionAnswer(question)?.status ? answerStatusLabel(questionAnswer(question)?.status ?? '', questionAnswer(question)?.rawStatus) : '' }}</span></div>
             <div class="answer-text">
               <template v-if="questionAnswer(question)">
                 <MarkdownContent v-if="isCodeQuestion(question)" :content="codeAsMarkdown(answerLines(questionAnswer(question)).join('\n'))" />
@@ -515,7 +515,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
           <MarkdownContent
             v-if="currentQuestion"
             :content="currentQuestion.text"
-            :interactive-blanks="currentQuestion.type === 'FILL_IN_THE_BLANK'"
+            :interactive-blanks="currentQuestion.type === 'fill-in-the-blank'"
             :blank-values="currentPracticeAnswers"
             @blank-input="(index, value) => setBlankResponseValue(currentQuestion, index, value)"
           />
@@ -531,7 +531,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
               :class="optionChoiceClass(currentQuestion, String.fromCharCode(65 + index))"
             >
               <input
-                v-if="currentQuestion.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER'"
+                v-if="currentQuestion.type === 'multiple-choice'"
                 type="checkbox"
                 :checked="isOptionSelected(currentQuestion, String.fromCharCode(65 + index))"
                 @change="toggleOption(currentQuestion, String.fromCharCode(65 + index), $event)"
@@ -548,7 +548,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
             </label>
           </div>
 
-          <div v-else-if="currentQuestion.type === 'TRUE_OR_FALSE' || currentQuestion.type === 'TRUE_FALSE'" class="boolean-options">
+          <div v-else-if="currentQuestion.type === 'true-false'" class="boolean-options">
             <label
               v-for="option in [{ value: 'true', label: '正确' }, { value: 'false', label: '错误' }]"
               :key="option.value"
@@ -567,7 +567,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
           </div>
 
           <div
-            v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK' && !hasInlineBlanks(currentQuestion)"
+            v-else-if="currentQuestion.type === 'fill-in-the-blank' && !hasInlineBlanks(currentQuestion)"
             class="blank-fields"
           >
             <label v-for="index in currentBlankCount" :key="index" class="response-field">
@@ -581,17 +581,17 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
               >
             </label>
           </div>
-          <template v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK' && hasInlineBlanks(currentQuestion)"></template>
-          <template v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'"></template>
+          <template v-else-if="currentQuestion.type === 'fill-in-the-blank' && hasInlineBlanks(currentQuestion)"></template>
+          <template v-else-if="currentQuestion.type === 'programming-fill-in-the-blank'"></template>
 
           <div v-else-if="isCodeQuestion(currentQuestion)" class="response-field long-response">
             <span>编写代码</span>
             <CodeEditor
               :key="questionKey(currentQuestion)"
               :model-value="typeof currentPracticeResponse === 'string' ? currentPracticeResponse : ''"
-              :label="currentQuestion.type === 'SQL_PROGRAMMING' ? 'SQL 代码答案' : '代码答案'"
+              :label="currentQuestion.type === 'sql-programming' ? 'SQL 代码答案' : '代码答案'"
               :rows="7"
-              :initial-language="currentQuestion.type === 'SQL_PROGRAMMING' ? 'sql' : 'cpp'"
+              :initial-language="currentQuestion.language ?? (currentQuestion.type === 'sql-programming' ? 'sql' : 'cpp')"
               @update:model-value="value => setPracticeResponse(currentQuestion, value)"
             />
           </div>
@@ -621,7 +621,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
           <div
             v-if="currentAnswerRequiresSubmit && !isProgramFillQuestion(currentQuestion)"
             class="response-actions"
-            :class="{ 'multiple-choice-actions': currentQuestion.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER' }"
+            :class="{ 'multiple-choice-actions': currentQuestion.type === 'multiple-choice' }"
           >
             <button
               class="button button-dark submit-answer"
@@ -651,7 +651,7 @@ async function copyQuestion(question: PracticeQuestion): Promise<void> {
         <section v-if="currentQuestion && isAnswerVisible(currentQuestion)" class="answer-panel" aria-label="参考答案">
           <div class="answer-heading">
             <span>REFERENCE ANSWER</span>
-            <span>{{ currentAnswer?.problemStatus ? answerStatusLabel(currentAnswer.problemStatus) : '' }}</span>
+            <span>{{ currentAnswer?.status ? answerStatusLabel(currentAnswer.status, currentAnswer.rawStatus) : '' }}</span>
           </div>
           <div class="answer-text">
             <template v-if="currentAnswer">

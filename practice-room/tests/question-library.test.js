@@ -32,6 +32,83 @@ test('imports and pairs bank and answer files before returning the new bank key'
   assert.equal(notices.at(-1)?.isError, false)
 })
 
+test('pairs general answers by questionId without filename fallback', async () => {
+  const notices = []
+  const library = useQuestionLibrary((message, isError = false) => notices.push({ message, isError }))
+  const bank = {
+    schemaVersion: 1,
+    kind: 'question-bank',
+    title: '通用题库',
+    questions: [{ id: 'q-1', type: 'single-choice', prompt: '题干', options: ['甲', '乙'] }]
+  }
+  const answers = {
+    schemaVersion: 1,
+    kind: 'answers',
+    answers: [{ questionId: 'q-1', answer: 'A' }]
+  }
+
+  const key = await library.importFiles([
+    new File([JSON.stringify(bank)], '通用题库.json', { type: 'application/json' }),
+    new File([JSON.stringify(answers)], '通用题库-答案.json', { type: 'application/json' })
+  ])
+  library.selectBank(key)
+  assert.equal(library.answerMap.value.get('q-1')?.answer, 'A')
+
+  const unmatched = {
+    schemaVersion: 1,
+    kind: 'answers',
+    answers: [{ questionId: 'missing', answer: 'A' }]
+  }
+  await library.importFiles([
+    new File([JSON.stringify(unmatched)], '通用题库-答案.json', { type: 'application/json' })
+  ])
+  assert.match(notices.at(-1)?.message ?? '', /未能自动配对/)
+})
+
+test('reports ambiguous general answer matches and mismatched questionIds', async () => {
+  const notices = []
+  const library = useQuestionLibrary((message, isError = false) => notices.push({ message, isError }))
+  const bank = {
+    schemaVersion: 1,
+    kind: 'question-bank',
+    title: '题库',
+    questions: [{ id: 'q-1', type: 'single-choice', prompt: '题干', options: ['甲', '乙'] }]
+  }
+  await library.importFiles([
+    new File([JSON.stringify(bank)], '一.json', { type: 'application/json' }),
+    new File([JSON.stringify(bank)], '二.json', { type: 'application/json' })
+  ])
+  await library.importFiles([
+    new File([JSON.stringify({
+      schemaVersion: 1,
+      kind: 'answers',
+      answers: [
+        { questionId: 'q-1', answer: 'A' },
+        { questionId: 'missing', answer: 'A' }
+      ]
+    })], 'answers.json', { type: 'application/json' })
+  ])
+  assert.match(notices.at(-1)?.message ?? '', /匹配到多个题库/)
+
+  const mismatchNotices = []
+  const mismatchLibrary = useQuestionLibrary((message, isError = false) =>
+    mismatchNotices.push({ message, isError }))
+  await mismatchLibrary.importFiles([
+    new File([JSON.stringify(bank)], '一.json', { type: 'application/json' })
+  ])
+  await mismatchLibrary.importFiles([
+    new File([JSON.stringify({
+      schemaVersion: 1,
+      kind: 'answers',
+      answers: [
+        { questionId: 'q-1', answer: 'A' },
+        { questionId: 'missing', answer: 'A' }
+      ]
+    })], 'answers.json', { type: 'application/json' })
+  ])
+  assert.match(mismatchNotices.at(-1)?.message ?? '', /questionId 不匹配/)
+})
+
 test('loads platform banks and paired answers from a JSON catalog', async () => {
   const notices = []
   const library = useQuestionLibrary((message, isError = false) => notices.push({ message, isError }))
@@ -69,6 +146,43 @@ test('loads platform banks and paired answers from a JSON catalog', async () => 
   assert.equal(library.answerMap.value.get('q-1')?.answer, 'A')
   assert.equal(library.isPlatformBankLoading.value, false)
   assert.equal(notices.length, 0)
+})
+
+test('loads general platform banks and answers through the unified pipeline', async () => {
+  const library = useQuestionLibrary(() => {})
+  const resources = new Map([
+    ['https://example.test/catalog.json', {
+      categories: [{ id: 'language.java', name: 'Java' }],
+      banks: [{
+        id: 'general',
+        categoryIds: ['language.java'],
+        questionBankUrl: 'general.json',
+        answerUrl: 'general-answers.json'
+      }]
+    }],
+    ['https://example.test/general.json', {
+      schemaVersion: 1,
+      kind: 'question-bank',
+      title: '通用平台题库',
+      questions: [{ id: 'q-1', type: 'single-choice', prompt: '题干', options: ['甲', '乙'] }]
+    }],
+    ['https://example.test/general-answers.json', {
+      schemaVersion: 1,
+      kind: 'answers',
+      answers: [{ questionId: 'q-1', answer: 'A' }]
+    }]
+  ])
+  const fetcher = async (url) => new Response(JSON.stringify(resources.get(url)), { status: 200 })
+
+  await library.loadPlatformBanks('https://example.test/catalog.json', fetcher)
+  assert.equal(library.bankEntries.value.length, 1)
+  assert.equal(library.bankEntries.value[0].bank.title, '通用平台题库')
+  assert.equal(library.answerMap.value.size, 0)
+  library.selectBank('platform-general')
+  assert.equal(library.answerMap.value.get('q-1')?.answer, 'A')
+  assert.deepEqual(library.bankEntries.value[0].categories, [
+    { id: 'language.java', name: 'Java' }
+  ])
 })
 
 test('shows each platform bank as soon as it loads, without waiting for slower banks', async () => {

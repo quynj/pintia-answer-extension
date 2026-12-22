@@ -91,6 +91,45 @@ test('saves and restores the current bank, position, and responses', () => {
   assert.equal(restored?.importedBanks[0].bank.title, '本地题库')
 })
 
+test('round-trips a general-format stored bank', () => {
+  const storage = memoryStorage()
+  const state = storedState([storedBank('bank-0', '通用题库')])
+  const snapshot = state.importedBanks[0]
+  snapshot.bank = {
+    title: '通用题库',
+    questions: [{
+      id: 'bank-0-question',
+      key: 'question-1',
+      number: 1,
+      sourceNumber: 1,
+      type: 'single-choice',
+      text: '题目',
+      options: ['甲', '乙'],
+      blankCount: 0,
+      score: 2,
+      imageUrls: [],
+      sourceUrl: null,
+      language: null
+    }],
+    totalScore: 2,
+    categories: [{ id: 'source.local-import', name: '本地导入' }]
+  }
+  snapshot.answers = [['bank-0-question', {
+    questionId: 'bank-0-question',
+    answer: 'A',
+    status: 'accepted',
+    sourceKind: 'standard'
+  }]]
+  snapshot.pairing = { format: 'general' }
+
+  saveStoredPracticeState(storage, state)
+  const restored = readStoredPracticeState(storage)
+
+  assert.equal(restored?.importedBanks[0].bank.questions[0].type, 'single-choice')
+  assert.equal(restored?.importedBanks[0].answers[0][1].sourceKind, 'standard')
+  assert.deepEqual(restored?.importedBanks[0].pairing, { format: 'general' })
+})
+
 test('migrates saved question fields without discarding existing progress', () => {
   const storage = memoryStorage()
   const state = storedState([storedBank('bank-0', '旧版题库')])
@@ -108,6 +147,12 @@ test('migrates saved question fields without discarding existing progress', () =
     restored?.importedBanks[0].bank.questions[0].sourceUrl,
     'https://pintia.cn/problem-sets/legacy-set'
   )
+  assert.equal(restored?.importedBanks[0].bank.questions[0].type, 'single-choice')
+  assert.equal(restored?.importedBanks[0].bank.questions[0].language, null)
+  assert.equal(restored?.importedBanks[0].answers[0][1].questionId, 'bank-0-question')
+  assert.equal(restored?.importedBanks[0].answers[0][1].status, 'accepted')
+  assert.equal(restored?.importedBanks[0].pairing.format, 'pintia')
+  assert.equal(restored?.importedBanks[0].pairing.problemSetId, 'bank-0-set')
 })
 
 test('ignores corrupted browser state instead of hydrating malformed data', () => {

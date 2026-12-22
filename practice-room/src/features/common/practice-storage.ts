@@ -1,4 +1,11 @@
-import type { AnswerItem, QuestionBank } from './practice-data.ts'
+import type {
+  AnswerItem,
+  AnswerStatus,
+  AnswerSourceKind,
+  QuestionBank,
+  QuestionLanguage,
+  QuestionType
+} from './practice-data.ts'
 
 export const PRACTICE_STORAGE_KEY = 'pintia-practice-room:state:v1'
 export const PRACTICE_STORAGE_LIMIT_BYTES = 4 * 1024 * 1024
@@ -35,6 +42,7 @@ export type StoredBankSnapshot = {
   answerFileName: string
   categories: Array<{ id: string; name: string }>
   isMerged: boolean
+  pairing: { format: 'general' } | { format: 'pintia'; problemSetId: string | null }
 }
 
 export type StoredPracticeState = {
@@ -112,6 +120,42 @@ function isFiniteNumber(value: unknown): value is number {
   return typeof value === 'number' && Number.isFinite(value)
 }
 
+function isQuestionType(value: unknown): value is QuestionType {
+  return typeof value === 'string' && [
+    'single-choice',
+    'multiple-choice',
+    'true-false',
+    'fill-in-the-blank',
+    'programming-fill-in-the-blank',
+    'programming',
+    'sql-programming',
+    'code-completion',
+    'subjective'
+  ].includes(value)
+}
+
+function isAnswerStatus(value: unknown): value is AnswerStatus {
+  return typeof value === 'string' && [
+    'accepted',
+    'partially-correct',
+    'wrong',
+    'submitted',
+    'not-answered',
+    'pending',
+    'unknown'
+  ].includes(value)
+}
+
+function isAnswerSourceKind(value: unknown): value is AnswerSourceKind {
+  return typeof value === 'string'
+    && ['standard', 'user', 'mixed', 'unknown'].includes(value)
+}
+
+function isQuestionLanguage(value: unknown): value is QuestionLanguage {
+  return typeof value === 'string'
+    && ['cpp', 'java', 'python', 'javascript', 'typescript', 'sql', 'html', 'css', 'json'].includes(value)
+}
+
 function isSafeHttpsUrl(value: unknown): value is string {
   if (typeof value !== 'string') return false
   try {
@@ -128,23 +172,28 @@ function isNullableHttpsUrl(value: unknown): value is string | null {
 
 function isStoredQuestion(value: unknown): boolean {
   if (!isRecord(value)) return false
-  if (value.id !== null && typeof value.id !== 'string') return false
+  if (typeof value.id !== 'string') return false
   if (typeof value.key !== 'string' || !value.key) return false
-  if (!isFiniteNumber(value.number) || typeof value.type !== 'string' || !value.type.trim()) return false
+  if (!isFiniteNumber(value.number) || !isQuestionType(value.type)) return false
   if (!isFiniteNumber(value.sourceNumber)) return false
   if (typeof value.text !== 'string') return false
   if (!isStringArray(value.options)) return false
   if (!isNonNegativeInteger(value.blankCount)) return false
   if (value.score !== null && !isFiniteNumber(value.score)) return false
   if (!Array.isArray(value.imageUrls) || !value.imageUrls.every(isSafeHttpsUrl)) return false
-  return isNullableHttpsUrl(value.sourceUrl)
+  if (!isNullableHttpsUrl(value.sourceUrl)) return false
+  return value.language === null || isQuestionLanguage(value.language)
 }
 
 function isStoredQuestionBank(value: unknown): value is QuestionBank {
   if (!isRecord(value)) return false
   if (typeof value.title !== 'string' || !value.title.trim()) return false
-  if (value.problemSetId !== null && typeof value.problemSetId !== 'string') return false
   if (!Array.isArray(value.questions) || !value.questions.every(isStoredQuestion)) return false
+  if (!Array.isArray(value.categories)
+    || !value.categories.every((category) =>
+      isRecord(category) && typeof category.id === 'string' && typeof category.name === 'string')) {
+    return false
+  }
   return value.totalScore === null || isFiniteNumber(value.totalScore)
 }
 
@@ -157,11 +206,11 @@ function isJsonValue(value: unknown): boolean {
 
 function isStoredAnswerItem(value: unknown): value is AnswerItem {
   if (!isRecord(value)) return false
-  if (typeof value.problemId !== 'string' || !value.problemId) return false
-  if (value.questionNumber !== null && !isFiniteNumber(value.questionNumber)) return false
-  if (typeof value.type !== 'string' || !value.type.trim()) return false
+  if (typeof value.questionId !== 'string' || !value.questionId) return false
   if (!isJsonValue(value.answer)) return false
-  return value.problemStatus === undefined || typeof value.problemStatus === 'string'
+  if (!isAnswerSourceKind(value.sourceKind)) return false
+  if (value.status !== undefined && !isAnswerStatus(value.status)) return false
+  return value.rawStatus === undefined || typeof value.rawStatus === 'string'
 }
 
 function isStoredBankSnapshot(value: unknown): value is StoredBankSnapshot {
@@ -173,14 +222,18 @@ function isStoredBankSnapshot(value: unknown): value is StoredBankSnapshot {
     Array.isArray(entry)
       && entry.length === 2
       && typeof entry[0] === 'string'
-      && entry[0] === (isRecord(entry[1]) ? entry[1].problemId : null)
+    && entry[0] === (isRecord(entry[1]) ? entry[1].questionId : null)
       && isStoredAnswerItem(entry[1])
   )) return false
   if (typeof value.bankFileName !== 'string' || typeof value.answerFileName !== 'string') return false
   if (!Array.isArray(value.categories) || !value.categories.every((category) =>
     isRecord(category) && typeof category.id === 'string' && typeof category.name === 'string'
   )) return false
-  return typeof value.isMerged === 'boolean'
+  if (typeof value.isMerged !== 'boolean') return false
+  if (!isRecord(value.pairing)) return false
+  if (value.pairing.format === 'general') return true
+  return value.pairing.format === 'pintia'
+    && (value.pairing.problemSetId === null || typeof value.pairing.problemSetId === 'string')
 }
 
 function isStoredPracticeState(value: unknown): value is StoredPracticeState {
@@ -196,15 +249,81 @@ function isStoredPracticeState(value: unknown): value is StoredPracticeState {
   return Array.isArray(value.importedBanks) && value.importedBanks.every(isStoredBankSnapshot)
 }
 
+function mapLegacyQuestionType(value: unknown): QuestionType | null {
+  if (isQuestionType(value)) return value
+  if (typeof value !== 'string') return null
+  const legacyTypes: Record<string, QuestionType> = {
+    SINGLE_CHOICE: 'single-choice',
+    MULTIPLE_CHOICE: 'single-choice',
+    MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER: 'multiple-choice',
+    TRUE_OR_FALSE: 'true-false',
+    TRUE_FALSE: 'true-false',
+    FILL_IN_THE_BLANK: 'fill-in-the-blank',
+    FILL_IN_THE_BLANK_FOR_PROGRAMMING: 'programming-fill-in-the-blank',
+    PROGRAMMING: 'programming',
+    SQL_PROGRAMMING: 'sql-programming',
+    CODE_COMPLETION: 'code-completion',
+    SUBJECTIVE: 'subjective'
+  }
+  return legacyTypes[value] ?? null
+}
+
 function migrateStoredQuestion(value: unknown): unknown {
   if (!isRecord(value)) return value
   const migrated = { ...value }
+  const type = mapLegacyQuestionType(migrated.type)
+  if (type) migrated.type = type
+  if (typeof migrated.id !== 'string' || !migrated.id) {
+    migrated.id = typeof migrated.problemId === 'string' && migrated.problemId
+      ? migrated.problemId
+      : ''
+  }
+  delete migrated.problemId
   if (!('sourceNumber' in migrated) && isFiniteNumber(migrated.number)) {
     migrated.sourceNumber = migrated.number
   }
   if (!('sourceUrl' in migrated) && 'pintiaUrl' in migrated) {
     migrated.sourceUrl = migrated.pintiaUrl
     delete migrated.pintiaUrl
+  }
+  if (!('language' in migrated)) {
+    migrated.language = migrated.type === 'sql-programming' ? 'sql' : null
+  }
+  return migrated
+}
+
+function migrateStoredStatus(value: unknown): { status: AnswerStatus; rawStatus?: string } | null {
+  if (typeof value !== 'string') return null
+  const statuses: Record<string, AnswerStatus> = {
+    PROBLEM_ACCEPTED: 'accepted',
+    PROBLEM_PARTIALLY_CORRECT: 'partially-correct',
+    PROBLEM_WRONG_ANSWER: 'wrong',
+    PROBLEM_SUBMITTED: 'submitted',
+    PROBLEM_NOT_ANSWERED: 'not-answered',
+    PROBLEM_NO_ANSWER: 'not-answered',
+    PROBLEM_PENDING: 'pending'
+  }
+  const status = statuses[value]
+  return status ? { status } : { status: 'unknown', rawStatus: value }
+}
+
+function migrateStoredAnswer(value: unknown): unknown {
+  if (!isRecord(value)) return value
+  const migrated = { ...value }
+  if (typeof migrated.questionId !== 'string' || !migrated.questionId) {
+    migrated.questionId = migrated.problemId
+  }
+  delete migrated.problemId
+  delete migrated.questionNumber
+  delete migrated.type
+  if (!('sourceKind' in migrated)) migrated.sourceKind = 'unknown'
+  if (!isAnswerStatus(migrated.status)) {
+    const status = migrateStoredStatus(migrated.problemStatus)
+    delete migrated.problemStatus
+    if (status) {
+      migrated.status = status.status
+      if (status.rawStatus) migrated.rawStatus = status.rawStatus
+    }
   }
   return migrated
 }
@@ -213,13 +332,34 @@ function migrateStoredBankSnapshot(value: unknown): unknown {
   if (!isRecord(value) || !isRecord(value.bank) || !Array.isArray(value.bank.questions)) {
     return value
   }
-  return {
+  const oldProblemSetId = value.bank.problemSetId
+  const pairing = isRecord(value.pairing)
+    ? value.pairing
+    : {
+      format: 'pintia',
+      problemSetId: typeof oldProblemSetId === 'string' ? oldProblemSetId : null
+    }
+  const migrated = {
     ...value,
     bank: {
       ...value.bank,
-      questions: value.bank.questions.map(migrateStoredQuestion)
-    }
+      questions: value.bank.questions.map(migrateStoredQuestion),
+      categories: Array.isArray(value.bank.categories) ? value.bank.categories : []
+    },
+    answers: Array.isArray(value.answers)
+      ? value.answers.map((entry) => {
+        if (!Array.isArray(entry) || entry.length !== 2) return entry
+        const answer = migrateStoredAnswer(entry[1])
+        const questionId = isRecord(answer) && typeof answer.questionId === 'string'
+          ? answer.questionId
+          : entry[0]
+        return [questionId, answer]
+      })
+      : value.answers,
+    pairing
   }
+  if ('problemSetId' in migrated.bank) delete migrated.bank.problemSetId
+  return migrated
 }
 
 function migrateStoredPracticeState(value: unknown): unknown {

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "kind": "question-bank",
+  "title": "{{题库标题}}",
+  "categories": [
+    {
+      "id": "{{分类 ID}}",
+      "name": "{{分类名称}}"
+    }
+  ],
+  "sourceUrl": "https://example.com/question-bank",
+  "questions": [
+    {
+      "id": "q-001",
+      "number": 1,
+      "sourceNumber": 1,
+      "type": "single-choice",
+      "prompt": "{{题干}}",
+      "options": ["{{选项 A}}", "{{选项 B}}"],
+      "score": 2,
+      "sourceUrl": "https://example.com/question/q-001"
+    }
+  ]
+}

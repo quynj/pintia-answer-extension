@@ -1,11 +1,11 @@
 import { computed, ref, shallowRef } from 'vue'
 import {
   mergeQuestionBanks,
-  parseAnswerFile,
-  parseQuestionBank,
   type AnswerItem,
   type QuestionBank
 } from '../common/practice-data.ts'
+import { validateGeneralAnswers } from '../import/contracts.ts'
+import { parseImport } from '../import/pipeline.ts'
 import type { StoredBankSnapshot } from '../common/practice-storage.ts'
 import type { PracticeSessionSnapshot } from '../practice/types.ts'
 import {
@@ -25,12 +25,13 @@ export type BankEntry = {
   isMerged: boolean
   isPlatformBank: boolean
   session: PracticeSessionSnapshot | null
+  pairing: { format: 'general' } | { format: 'pintia'; problemSetId: string | null }
 }
 
 type ImportedAnswerFile = {
   fileName: string
-  problemSetId: string | null
   answers: Map<string, AnswerItem>
+  pairing: { format: 'general' } | { format: 'pintia'; problemSetId: string | null }
 }
 
 type SetNotice = (message: string, isError?: boolean) => void
@@ -49,10 +50,6 @@ export function useQuestionLibrary(setNotice: SetNotice) {
   })
   let nextBankKey = 0
 
-  function isRecord(value: unknown): value is Record<string, unknown> {
-    return typeof value === 'object' && value !== null && !Array.isArray(value)
-  }
-
   async function readJsonFile(file: File): Promise<unknown> {
     try {
       const parsed: unknown = JSON.parse(await file.text())
@@ -60,12 +57,6 @@ export function useQuestionLibrary(setNotice: SetNotice) {
     } catch {
       throw new Error('文件不是有效的 JSON，请检查文件内容。')
     }
-  }
-
-  function getProblemSetId(value: unknown): string | null {
-    if (!isRecord(value)) return null
-    const problemSetId = value.problemSetId
-    return typeof problemSetId === 'string' && problemSetId.trim() ? problemSetId : null
   }
 
   function normalizedFileStem(value: string): string {
@@ -79,8 +70,18 @@ export function useQuestionLibrary(setNotice: SetNotice) {
 
   function findAnswerBankMatches(answerFile: ImportedAnswerFile): BankEntry[] {
     const entries = bankEntries.value
-    if (answerFile.problemSetId) {
-      const idMatches = entries.filter((entry) => entry.bank.problemSetId === answerFile.problemSetId)
+    if (answerFile.pairing.format === 'general') {
+      const answerIds = new Set([...answerFile.answers.keys()])
+      return entries.filter((entry) =>
+        entry.bank.questions.some((question) => answerIds.has(question.id))
+      )
+    }
+
+    const { problemSetId } = answerFile.pairing
+    if (problemSetId) {
+      const idMatches = entries.filter((entry) =>
+        entry.pairing.format === 'pintia' && entry.pairing.problemSetId === problemSetId
+      )
       if (idMatches.length > 0) {
         if (idMatches.length === 1) return idMatches
         const answerStem = normalizedFileStem(answerFile.fileName)
@@ -94,7 +95,9 @@ export function useQuestionLibrary(setNotice: SetNotice) {
     const answerStem = normalizedFileStem(answerFile.fileName)
     if (!answerStem) return []
     return entries.filter((entry) => {
-      if (answerFile.problemSetId && entry.bank.problemSetId) return false
+      if (problemSetId && entry.pairing.format === 'pintia' && entry.pairing.problemSetId) {
+        return false
+      }
       return answerStem === normalizedFileStem(entry.bankFileName)
         || answerStem === normalizedFileStem(entry.bank.title)
     })
@@ -120,7 +123,8 @@ export function useQuestionLibrary(setNotice: SetNotice) {
         bankFileName: entry.bankFileName,
         answerFileName: entry.answerFileName,
         categories: entry.categories.map((category) => ({ ...category })),
-        isMerged: entry.isMerged
+        isMerged: entry.isMerged,
+        pairing: entry.pairing
       }))
   }
 
@@ -139,7 +143,8 @@ export function useQuestionLibrary(setNotice: SetNotice) {
           : { ...category }),
         isMerged: snapshot.isMerged,
         isPlatformBank: false,
-        session: null
+        session: null,
+        pairing: snapshot.pairing
       }))
     if (restored.length === 0) return 0
 
@@ -170,7 +175,8 @@ export function useQuestionLibrary(setNotice: SetNotice) {
             categories: platformBank.categories,
             isMerged: false,
             isPlatformBank: true,
-            session: null
+            session: null,
+            pairing: platformBank.pairing
           })
         }
 
@@ -206,31 +212,29 @@ export function useQuestionLibrary(setNotice: SetNotice) {
     for (const file of files) {
       try {
         const json = await readJsonFile(file)
-        if (!isRecord(json)) {
-          throw new Error('JSON 顶层必须是对象。')
-        }
-        if (Array.isArray(json.questions)) {
-          const loadedBank = parseQuestionBank(json)
+        const parsed = parseImport(json)
+        if (parsed.kind === 'question-bank') {
           const key = `bank-${nextBankKey++}`
           newEntries.push({
             key,
-            bank: loadedBank,
+            bank: parsed.bank,
             bankFileName: file.name,
             answerFileName: '',
-            answers: new Map(),
-            categories: [LOCAL_IMPORT_CATEGORY],
+            answers: new Map(parsed.answers.map((answer) => [answer.questionId, answer])),
+            categories: parsed.bank.categories.length > 0
+              ? parsed.bank.categories
+              : [LOCAL_IMPORT_CATEGORY],
             isMerged: false,
             isPlatformBank: false,
-            session: null
-          })
-        } else if (Array.isArray(json.answers)) {
-          importedAnswers.push({
-            fileName: file.name,
-            problemSetId: getProblemSetId(json),
-            answers: parseAnswerFile(json, null)
+            session: null,
+            pairing: parsed.pairing
           })
         } else {
-          throw new Error('无法识别文件类型；需要题库的 questions 或答案的 answers 数组。')
+          importedAnswers.push({
+            fileName: file.name,
+            answers: new Map(parsed.answers.map((answer) => [answer.questionId, answer])),
+            pairing: parsed.pairing
+          })
         }
       } catch (error) {
         failures.push(`${file.name}: ${error instanceof Error ? error.message : '文件导入失败。'}`)
@@ -256,6 +260,14 @@ export function useQuestionLibrary(setNotice: SetNotice) {
       }
 
       pairedBankKeys.add(entry.key)
+      if (answerFile.pairing.format === 'general') {
+        try {
+          validateGeneralAnswers([...answerFile.answers.values()], entry.bank.questions)
+        } catch (error) {
+          failures.push(`${answerFile.fileName}: ${error instanceof Error ? error.message : '答案配对失败。'}`)
+          continue
+        }
+      }
       pairedAnswerCount += 1
       bankEntries.value = bankEntries.value.map((item) => item.key === entry.key
         ? { ...item, answers: answerFile.answers, answerFileName: answerFile.fileName }
@@ -286,7 +298,15 @@ export function useQuestionLibrary(setNotice: SetNotice) {
     input.value = ''
 
     try {
-      const loadedAnswers = parseAnswerFile(await readJsonFile(file), entry.bank.problemSetId)
+      const expectedProblemSetId = entry.pairing.format === 'pintia'
+        ? entry.pairing.problemSetId
+        : null
+      const parsed = parseImport(await readJsonFile(file), expectedProblemSetId)
+      if (parsed.kind !== 'answers') throw new Error('请选择答案 JSON 文件。')
+      if (parsed.pairing.format === 'general') {
+        validateGeneralAnswers(parsed.answers, entry.bank.questions)
+      }
+      const loadedAnswers = new Map(parsed.answers.map((answer) => [answer.questionId, answer]))
       bankEntries.value = bankEntries.value.map((item) => item.key === bankKey
         ? { ...item, answers: loadedAnswers, answerFileName: file.name }
         : item)
@@ -331,11 +351,12 @@ export function useQuestionLibrary(setNotice: SetNotice) {
         categories: [MERGED_BANK_CATEGORY],
         isMerged: true,
         isPlatformBank: false,
-        session: null
+        session: null,
+        pairing: { format: 'general' }
       }]
       mergeSelection.value = []
       setNotice(
-        `已合并为「${merged.bank.title}」。${merged.duplicateCount ? `按 problemId 去重 ${merged.duplicateCount} 道重复题。` : ''}`
+        `已合并为「${merged.bank.title}」。${merged.duplicateCount ? `按 questionId 去重 ${merged.duplicateCount} 道重复题。` : ''}`
       )
       return key
     } catch (error) {

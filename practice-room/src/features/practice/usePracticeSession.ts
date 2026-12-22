@@ -28,28 +28,35 @@ export function usePracticeSession(
   const requestedCount = ref(10)
 
   const typeNames: Record<string, string> = {
-    MULTIPLE_CHOICE: '单选题',
-    SINGLE_CHOICE: '单选题',
-    MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER: '多选题',
-    TRUE_OR_FALSE: '判断题',
-    TRUE_FALSE: '判断题',
-    FILL_IN_THE_BLANK: '填空题',
-    FILL_IN_THE_BLANK_FOR_PROGRAMMING: '程序填空',
-    PROGRAMMING: '编程题',
-    SQL_PROGRAMMING: 'SQL 编程',
-    SUBJECTIVE: '主观题'
+    'single-choice': '单选题',
+    'multiple-choice': '多选题',
+    'true-false': '判断题',
+    'fill-in-the-blank': '填空题',
+    'programming-fill-in-the-blank': '程序填空',
+    programming: '编程题',
+    'sql-programming': 'SQL 编程',
+    'code-completion': '代码补全',
+    subjective: '主观题'
   }
 
   const statusNames: Record<string, string> = {
-    PROBLEM_ACCEPTED: '平台判定：通过',
-    PROBLEM_WRONG_ANSWER: '平台判定：未通过',
-    PROBLEM_PARTIALLY_CORRECT: '平台判定：部分正确',
-    PROBLEM_SUBMITTED: '平台判定：已提交',
-    PROBLEM_NO_ANSWER: '平台判定：未作答'
+    accepted: '判定：通过',
+    wrong: '判定：未通过',
+    'partially-correct': '判定：部分正确',
+    submitted: '判定：已提交',
+    'not-answered': '判定：未作答',
+    pending: '判定：待判定',
+    unknown: '非权威状态'
   }
 
-  const immediateAnswerTypes = new Set(['MULTIPLE_CHOICE', 'SINGLE_CHOICE', 'TRUE_OR_FALSE', 'TRUE_FALSE'])
-  const manualReviewTypes = new Set(['PROGRAMMING', 'SQL_PROGRAMMING', 'SUBJECTIVE', 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'])
+  const immediateAnswerTypes = new Set(['single-choice', 'true-false'])
+  const manualReviewTypes = new Set([
+    'programming',
+    'sql-programming',
+    'code-completion',
+    'subjective',
+    'programming-fill-in-the-blank'
+  ])
   const questionProgressStatuses: QuestionProgressStatus[] = [
     'unanswered',
     'in-progress',
@@ -140,8 +147,9 @@ export function usePracticeSession(
     return typeNames[type] ?? type
   }
 
-  function answerStatusLabel(status: string): string {
-    return statusNames[status] ?? `平台判定：${status}`
+  function answerStatusLabel(status: string, rawStatus?: string): string {
+    if (status === 'unknown' && rawStatus) return `非权威状态：${rawStatus}`
+    return statusNames[status] ?? `判定：${status}`
   }
 
   function toggleQuestionType(type: string): void {
@@ -184,7 +192,9 @@ export function usePracticeSession(
   }
 
   function isCodeQuestion(question: PracticeQuestion | null): boolean {
-    return question?.type === 'PROGRAMMING' || question?.type === 'SQL_PROGRAMMING'
+    return question?.type === 'programming'
+      || question?.type === 'sql-programming'
+      || question?.type === 'code-completion'
   }
 
   function hasCompletedQuestion(question: PracticeQuestion): boolean {
@@ -201,16 +211,16 @@ export function usePracticeSession(
     if (manualReviewTypes.has(question.type)) return 'manual'
 
     const answer = questionAnswer(question)
-    const status = answer?.problemStatus
+    const status = answer?.status
     const matchesImportedAnswer = answer ? responseMatchesAnswer(question, response, answer) : null
-    if (status === 'PROBLEM_PARTIALLY_CORRECT') {
+    if (status === 'partially-correct') {
       return matchesImportedAnswer === true ? 'partial' : 'unjudged'
     }
-    if (status === 'PROBLEM_ACCEPTED') {
+    if (status === 'accepted') {
       if (matchesImportedAnswer === true) return 'correct'
       if (matchesImportedAnswer === false && canClassifyMismatch(question)) return 'wrong'
     }
-    if (status === 'PROBLEM_WRONG_ANSWER' && matchesImportedAnswer === true) return 'wrong'
+    if (status === 'wrong' && matchesImportedAnswer === true) return 'wrong'
     return 'unjudged'
   }
 
@@ -220,7 +230,7 @@ export function usePracticeSession(
     answer: AnswerItem
   ): boolean | null {
     if (immediateAnswerTypes.has(question.type)) {
-      if (question.type === 'TRUE_OR_FALSE' || question.type === 'TRUE_FALSE') {
+      if (question.type === 'true-false') {
         return typeof response === 'string' && typeof answer.answer === 'boolean'
           ? response === String(answer.answer)
           : null
@@ -229,7 +239,7 @@ export function usePracticeSession(
         ? response === answer.answer
         : null
     }
-    if (question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER') {
+    if (question.type === 'multiple-choice') {
       const expectedAnswers = answer.answer
       if (!Array.isArray(response) || !Array.isArray(expectedAnswers)) return null
       const expectedValues = expectedAnswers.filter((value): value is string => typeof value === 'string')
@@ -237,7 +247,7 @@ export function usePracticeSession(
       const expected = new Set(expectedValues)
       return response.length === expected.size && response.every((value) => expected.has(value))
     }
-    if (question.type === 'FILL_IN_THE_BLANK') {
+    if (question.type === 'fill-in-the-blank') {
       const expectedAnswers = answer.answer
       if (!Array.isArray(response) || !Array.isArray(expectedAnswers)) return null
       const expectedValues = expectedAnswers.filter((value): value is string => typeof value === 'string')
@@ -250,28 +260,28 @@ export function usePracticeSession(
 
   function canClassifyMismatch(question: PracticeQuestion): boolean {
     return immediateAnswerTypes.has(question.type)
-      || question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER'
+      || question.type === 'multiple-choice'
   }
 
   function isWrongQuestion(question: PracticeQuestion): boolean {
     const status = questionProgressStatus(question)
     return status === 'wrong'
       || status === 'partial'
-      || questionAnswer(question)?.problemStatus === 'PROBLEM_WRONG_ANSWER'
-      || questionAnswer(question)?.problemStatus === 'PROBLEM_PARTIALLY_CORRECT'
+      || questionAnswer(question)?.status === 'wrong'
+      || questionAnswer(question)?.status === 'partially-correct'
   }
 
   function correctOptionValues(question: PracticeQuestion): Set<string> | null {
     const answer = questionAnswer(question)
-    if (!answer || answer.problemStatus !== 'PROBLEM_ACCEPTED') return null
-    if (question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER') {
+    if (!answer || answer.status !== 'accepted') return null
+    if (question.type === 'multiple-choice') {
       const values = answer.answer
       if (!Array.isArray(values) || !values.every((value): value is string => typeof value === 'string')) {
         return null
       }
       return new Set(values)
     }
-    if (question.type === 'TRUE_OR_FALSE' || question.type === 'TRUE_FALSE') {
+    if (question.type === 'true-false') {
       return typeof answer.answer === 'boolean' ? new Set([String(answer.answer)]) : null
     }
     if (immediateAnswerTypes.has(question.type)) {

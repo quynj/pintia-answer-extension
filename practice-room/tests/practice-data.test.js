@@ -1,12 +1,23 @@
 import assert from 'node:assert/strict'
 import test from 'node:test'
 import {
-  parseAnswerFile,
   mergeQuestionBanks,
-  parseQuestionBank,
   randomQuestionSet,
   shuffleQuestions
 } from '../src/features/common/practice-data.ts'
+import {
+  parsePintiaAnswerFile,
+  parsePintiaQuestionBank
+} from '../src/features/import/adapters/pintia.ts'
+
+function parseQuestionBank(input) {
+  const parsed = parsePintiaQuestionBank(input)
+  return { ...parsed.bank, problemSetId: parsed.problemSetId }
+}
+
+function parseAnswerFile(input, expectedProblemSetId) {
+  return parsePintiaAnswerFile(input, expectedProblemSetId).answers
+}
 
 const bankFixture = {
   title: '示例题集',
@@ -478,6 +489,19 @@ test('rejects duplicate answer IDs and unsupported answer shapes', () => {
   }, null), /单选答案必须是非空字符串/)
 })
 
+test('keeps old multiple-choice answer arrays', () => {
+  const answers = parseAnswerFile({
+    problemSetId: null,
+    answers: [{
+      questionNumber: 1,
+      problemId: 'q-1',
+      type: 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER',
+      answer: ['A', 'C']
+    }]
+  }, null)
+  assert.deepEqual(answers.get('q-1')?.answer, ['A', 'C'])
+})
+
 test('merges question banks in order, deduplicates IDs, and keeps first matching answers', () => {
   const firstBank = parseQuestionBank({
     title: '第一份',
@@ -511,7 +535,6 @@ test('merges question banks in order, deduplicates IDs, and keeps first matching
     { bank: secondBank, answers: secondAnswers }
   ])
   assert.equal(merged.bank.title, '第一份 + 第二份')
-  assert.equal(merged.bank.problemSetId, null)
   assert.deepEqual(merged.bank.questions.map((question) => question.text), [
     '原题', '无 ID 的题目', '新增题', '另一道无 ID 的题目'
   ])

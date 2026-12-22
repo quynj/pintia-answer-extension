@@ -50,24 +50,25 @@ const submitDialog = ref<HTMLDialogElement | null>(null)
 const selectedPaletteType = ref('')
 
 const typeNames: Record<string, string> = {
-  MULTIPLE_CHOICE: '单选题',
-  SINGLE_CHOICE: '单选题',
-  MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER: '多选题',
-  TRUE_OR_FALSE: '判断题',
-  TRUE_FALSE: '判断题',
-  FILL_IN_THE_BLANK: '填空题',
-  FILL_IN_THE_BLANK_FOR_PROGRAMMING: '程序填空',
-  PROGRAMMING: '编程题',
-  SQL_PROGRAMMING: 'SQL 编程',
-  SUBJECTIVE: '主观题'
+  'single-choice': '单选题',
+  'multiple-choice': '多选题',
+  'true-false': '判断题',
+  'fill-in-the-blank': '填空题',
+  'programming-fill-in-the-blank': '程序填空',
+  programming: '编程题',
+  'sql-programming': 'SQL 编程',
+  'code-completion': '代码补全',
+  subjective: '主观题'
 }
 
 const answerStatusNames: Record<string, string> = {
-  PROBLEM_ACCEPTED: '平台判定：通过',
-  PROBLEM_WRONG_ANSWER: '平台判定：未通过',
-  PROBLEM_PARTIALLY_CORRECT: '平台判定：部分正确',
-  PROBLEM_SUBMITTED: '平台判定：已提交',
-  PROBLEM_NO_ANSWER: '平台判定：未作答'
+  accepted: '判定：通过',
+  wrong: '判定：未通过',
+  'partially-correct': '判定：部分正确',
+  submitted: '判定：已提交',
+  'not-answered': '判定：未作答',
+  pending: '判定：待判定',
+  unknown: '非权威状态'
 }
 
 const evaluationLabels: Record<ExamEvaluationStatus, string> = {
@@ -161,16 +162,19 @@ function typeLabel(type: string): string {
   return typeNames[type] ?? type
 }
 
-function answerStatusLabel(status: string): string {
-  return answerStatusNames[status] ?? `平台判定：${status}`
+function answerStatusLabel(status: string, rawStatus?: string): string {
+  if (status === 'unknown' && rawStatus) return `非权威状态：${rawStatus}`
+  return answerStatusNames[status] ?? `判定：${status}`
 }
 
 function isProgramFillQuestion(question: PracticeQuestion): boolean {
-  return question.type === 'FILL_IN_THE_BLANK_FOR_PROGRAMMING'
+  return question.type === 'programming-fill-in-the-blank'
 }
 
 function isCodeQuestion(question: PracticeQuestion): boolean {
-  return question.type === 'PROGRAMMING' || question.type === 'SQL_PROGRAMMING'
+  return question.type === 'programming'
+    || question.type === 'sql-programming'
+    || question.type === 'code-completion'
 }
 
 function hasInlineBlanks(question: PracticeQuestion): boolean {
@@ -196,7 +200,7 @@ function answerLines(question: PracticeQuestion): string[] {
 function responseLinesForDisplay(question: PracticeQuestion): string[] {
   const response = responseFor(question)
   if (!hasExamResponse(response)) return ['未作答']
-  if (question.type === 'TRUE_OR_FALSE' || question.type === 'TRUE_FALSE') {
+  if (question.type === 'true-false') {
     return [response === 'true' ? '正确' : response === 'false' ? '错误' : String(response)]
   }
   if (Array.isArray(response)) {
@@ -219,9 +223,9 @@ function copyQuestion(question: PracticeQuestion): void {
 }
 
 function correctOptionValues(question: PracticeQuestion): Set<string> | null {
-  if (questionAnswer(question)?.problemStatus !== 'PROBLEM_ACCEPTED') return null
+  if (questionAnswer(question)?.status !== 'accepted') return null
   const answer = questionAnswer(question)?.answer
-  if (question.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER') {
+  if (question.type === 'multiple-choice') {
     return Array.isArray(answer) && answer.every((value): value is string => typeof value === 'string')
       ? new Set(answer)
       : null
@@ -375,7 +379,7 @@ function confirmSubmit(): void {
         <div v-else class="question-text">
           <MarkdownContent
             :content="currentQuestion.text"
-            :interactive-blanks="currentQuestion.type === 'FILL_IN_THE_BLANK'"
+            :interactive-blanks="currentQuestion.type === 'fill-in-the-blank'"
             :blank-values="currentResponseLines"
             @blank-input="(index, value) => currentQuestion && setBlankResponseValue(currentQuestion, index, value)"
           />
@@ -390,7 +394,7 @@ function confirmSubmit(): void {
               :class="{ 'option-selected': isOptionSelected(currentQuestion, String.fromCharCode(65 + optionIndex)) }"
             >
               <input
-                v-if="currentQuestion.type === 'MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER'"
+                v-if="currentQuestion.type === 'multiple-choice'"
                 type="checkbox"
                 :checked="isOptionSelected(currentQuestion, String.fromCharCode(65 + optionIndex))"
                 @change="toggleOption(currentQuestion, String.fromCharCode(65 + optionIndex), $event)"
@@ -408,7 +412,7 @@ function confirmSubmit(): void {
           </div>
 
           <div
-            v-else-if="currentQuestion.type === 'TRUE_OR_FALSE' || currentQuestion.type === 'TRUE_FALSE'"
+            v-else-if="currentQuestion.type === 'true-false'"
             class="boolean-options"
           >
             <label
@@ -429,7 +433,7 @@ function confirmSubmit(): void {
           </div>
 
           <div
-            v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK' && !hasInlineBlanks(currentQuestion)"
+            v-else-if="currentQuestion.type === 'fill-in-the-blank' && !hasInlineBlanks(currentQuestion)"
             class="blank-fields"
           >
             <label v-for="index in blankCountFor(currentQuestion)" :key="index" class="response-field">
@@ -443,15 +447,15 @@ function confirmSubmit(): void {
               >
             </label>
           </div>
-          <template v-else-if="currentQuestion.type === 'FILL_IN_THE_BLANK' || isProgramFillQuestion(currentQuestion)" />
+          <template v-else-if="currentQuestion.type === 'fill-in-the-blank' || isProgramFillQuestion(currentQuestion)" />
           <div v-else-if="isCodeQuestion(currentQuestion)" class="response-field long-response">
             <span>编写代码</span>
             <CodeEditor
               :key="questionKey(currentQuestion)"
               :model-value="codeResponseFor(currentQuestion)"
-              :label="currentQuestion.type === 'SQL_PROGRAMMING' ? 'SQL 代码答案' : '代码答案'"
+              :label="currentQuestion.type === 'sql-programming' ? 'SQL 代码答案' : '代码答案'"
               :rows="7"
-              :initial-language="currentQuestion.type === 'SQL_PROGRAMMING' ? 'sql' : 'cpp'"
+              :initial-language="currentQuestion.language ?? (currentQuestion.type === 'sql-programming' ? 'sql' : 'cpp')"
               @update:model-value="value => currentQuestion && setResponse(currentQuestion, value)"
             />
           </div>
@@ -535,8 +539,8 @@ function confirmSubmit(): void {
             <span>REFERENCE ANSWER</span>
             <h3>
               参考答案
-              <small v-if="questionAnswer(currentQuestion)?.problemStatus">
-                {{ answerStatusLabel(questionAnswer(currentQuestion)?.problemStatus ?? '') }}
+              <small v-if="questionAnswer(currentQuestion)?.status">
+                {{ answerStatusLabel(questionAnswer(currentQuestion)?.status ?? '', questionAnswer(currentQuestion)?.rawStatus) }}
               </small>
             </h3>
             <template v-if="questionAnswer(currentQuestion)">

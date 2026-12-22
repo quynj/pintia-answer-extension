@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "kind": "answers",
+  "answers": [
+    {
+      "questionId": "q-001",
+      "answer": "A",
+      "status": "accepted",
+      "sourceKind": "standard"
+    }
+  ]
+}

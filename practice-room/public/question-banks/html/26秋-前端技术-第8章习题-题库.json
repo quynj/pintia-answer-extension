@@ -1,0 +1,2223 @@
+{
+  "title": "26秋-前端技术-第8章习题",
+  "problemSetName": "26秋-前端技术-第8章习题",
+  "problemSetId": "2132484786963320832",
+  "examId": "2133394333090054144",
+  "source": "https://pintia.cn/problem-sets/2132484786963320832",
+  "extraction": "api",
+  "exportedAt": "2026-12-18T09:13:41.483Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 15,
+      "totalScore": 15
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 21,
+      "totalScore": 63
+    },
+    "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER": {
+      "total": 11,
+      "totalScore": 22
+    }
+  },
+  "questions": [
+    {
+      "id": "2132484786996875264",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，Math.floor(3.7)的计算结果是4。【考核知识点：8-6.3 Math对象】",
+      "content": "在JavaScript中，Math.floor(3.7)的计算结果是4。【考核知识点：8-6.3 Math对象】",
+      "title": "项目8【考核知识点：8-6.3 Math对象】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875264",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-6.3 Math对象】",
+        "content": "在JavaScript中，Math.floor(3.7)的计算结果是4。【考核知识点：8-6.3 Math对象】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796096749571",
+        "description": "在JavaScript中，Math.floor(3.7)的计算结果是4。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875265",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，&&和||返回的是具体的操作数，而不是布尔值。【考核知识点：8-3.2运算符】",
+      "content": "在JavaScript中，&&和||返回的是具体的操作数，而不是布尔值。【考核知识点：8-3.2运算符】",
+      "title": "项目8【考核知识点：8-3.2运算符】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875265",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-3.2运算符】",
+        "content": "在JavaScript中，&&和||返回的是具体的操作数，而不是布尔值。【考核知识点：8-3.2运算符】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796096749572",
+        "description": "在JavaScript中，&&和||返回的是具体的操作数，而不是布尔值。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875266",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，switch语句中忘记写break，会继续执行后面的case。【考核知识点：8-4.1条件语句】",
+      "content": "在JavaScript中，switch语句中忘记写break，会继续执行后面的case。【考核知识点：8-4.1条件语句】",
+      "title": "项目8【考核知识点：8-4.1条件语句】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875266",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-4.1条件语句】",
+        "content": "在JavaScript中，switch语句中忘记写break，会继续执行后面的case。【考核知识点：8-4.1条件语句】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796100943872",
+        "description": "在JavaScript中，switch语句中忘记写break，会继续执行后面的case。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875267",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，do…while循环的循环体至少会执行一次。【考核知识点：8-4.2循环语句】",
+      "content": "在JavaScript中，do…while循环的循环体至少会执行一次。【考核知识点：8-4.2循环语句】",
+      "title": "项目8【考核知识点：8-4.2循环语句】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875267",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-4.2循环语句】",
+        "content": "在JavaScript中，do…while循环的循环体至少会执行一次。【考核知识点：8-4.2循环语句】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796100943873",
+        "description": "在JavaScript中，do…while循环的循环体至少会执行一次。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875268",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，break用于跳出整个循环，continue只跳过本次循环。【考核知识点：8-4.3跳转语句】",
+      "content": "在JavaScript中，break用于跳出整个循环，continue只跳过本次循环。【考核知识点：8-4.3跳转语句】",
+      "title": "项目8【考核知识点：8-4.3跳转语句】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875268",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-4.3跳转语句】",
+        "content": "在JavaScript中，break用于跳出整个循环，continue只跳过本次循环。【考核知识点：8-4.3跳转语句】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796100943874",
+        "description": "在JavaScript中，break用于跳出整个循环，continue只跳过本次循环。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875269",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，函数定义完成后会自动执行一次。【考核知识点：8-5.1定义与调用】",
+      "content": "在JavaScript中，函数定义完成后会自动执行一次。【考核知识点：8-5.1定义与调用】",
+      "title": "项目8【考核知识点：8-5.1定义与调用】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875269",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-5.1定义与调用】",
+        "content": "在JavaScript中，函数定义完成后会自动执行一次。【考核知识点：8-5.1定义与调用】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796100943875",
+        "description": "在JavaScript中，函数定义完成后会自动执行一次。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875270",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，调用函数时实参可以比形参少，缺少的形参值为undefined。【考核知识点：8-5.1定义与调用】",
+      "content": "在JavaScript中，调用函数时实参可以比形参少，缺少的形参值为undefined。【考核知识点：8-5.1定义与调用】",
+      "title": "项目8【考核知识点：8-5.1定义与调用】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875270",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-5.1定义与调用】",
+        "content": "在JavaScript中，调用函数时实参可以比形参少，缺少的形参值为undefined。【考核知识点：8-5.1定义与调用】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796100943876",
+        "description": "在JavaScript中，调用函数时实参可以比形参少，缺少的形参值为undefined。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875271",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，函数内声明了与全局同名的局部变量时，函数内访问到的是这个局部变量。【考核知识点：8-5.2变量的作用域】",
+      "content": "在JavaScript中，函数内声明了与全局同名的局部变量时，函数内访问到的是这个局部变量。【考核知识点：8-5.2变量的作用域】",
+      "title": "项目8【考核知识点：8-5.2变量的作用域】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875271",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-5.2变量的作用域】",
+        "content": "在JavaScript中，函数内声明了与全局同名的局部变量时，函数内访问到的是这个局部变量。【考核知识点：8-5.2变量的作用域】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796105138176",
+        "description": "在JavaScript中，函数内声明了与全局同名的局部变量时，函数内访问到的是这个局部变量。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875272",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，window.innerWidth读取的是屏幕的总宽度。【考核知识点：8-8.1 BOM对象】",
+      "content": "在JavaScript中，window.innerWidth读取的是屏幕的总宽度。【考核知识点：8-8.1 BOM对象】",
+      "title": "项目8【考核知识点：8-8.1 BOM对象】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875272",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-8.1 BOM对象】",
+        "content": "在JavaScript中，window.innerWidth读取的是屏幕的总宽度。【考核知识点：8-8.1 BOM对象】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796105138177",
+        "description": "在JavaScript中，window.innerWidth读取的是屏幕的总宽度。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875273",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，document.getElementById()找不到对应元素时返回null。【考核知识点：8-8.2 DOM对象】",
+      "content": "在JavaScript中，document.getElementById()找不到对应元素时返回null。【考核知识点：8-8.2 DOM对象】",
+      "title": "项目8【考核知识点：8-8.2 DOM对象】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875273",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-8.2 DOM对象】",
+        "content": "在JavaScript中，document.getElementById()找不到对应元素时返回null。【考核知识点：8-8.2 DOM对象】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796105138178",
+        "description": "在JavaScript中，document.getElementById()找不到对应元素时返回null。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875274",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "JavaScript是解释型语言，修改代码后刷新页面即可看到效果，不需要编译环节。【考核知识点：8-1.1 JavaScript是什么】",
+      "content": "JavaScript是解释型语言，修改代码后刷新页面即可看到效果，不需要编译环节。【考核知识点：8-1.1 JavaScript是什么】",
+      "title": "项目8【考核知识点：8-1.1 JavaScript是什么】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875274",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-1.1 JavaScript是什么】",
+        "content": "JavaScript是解释型语言，修改代码后刷新页面即可看到效果，不需要编译环节。【考核知识点：8-1.1 JavaScript是什么】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796084166656",
+        "description": "JavaScript是解释型语言，修改代码后刷新页面即可看到效果，不需要编译环节。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875275",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "JavaScript严格区分大小写，alert与Alert是两个不同的名字。【考核知识点：8-1.3代码书写规范】",
+      "content": "JavaScript严格区分大小写，alert与Alert是两个不同的名字。【考核知识点：8-1.3代码书写规范】",
+      "title": "项目8【考核知识点：8-1.3代码书写规范】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875275",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-1.3代码书写规范】",
+        "content": "JavaScript严格区分大小写，alert与Alert是两个不同的名字。【考核知识点：8-1.3代码书写规范】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796092555264",
+        "description": "JavaScript严格区分大小写，alert与Alert是两个不同的名字。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875276",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，用let声明变量但没有赋值时，该变量的默认值是0。【考核知识点：8-2.1声明与赋值】",
+      "content": "在JavaScript中，用let声明变量但没有赋值时，该变量的默认值是0。【考核知识点：8-2.1声明与赋值】",
+      "title": "项目8【考核知识点：8-2.1声明与赋值】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875276",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-2.1声明与赋值】",
+        "content": "在JavaScript中，用let声明变量但没有赋值时，该变量的默认值是0。【考核知识点：8-2.1声明与赋值】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796092555265",
+        "description": "在JavaScript中，用let声明变量但没有赋值时，该变量的默认值是0。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875277",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，用const声明的常量，在后面的代码中可以重新赋值。【考核知识点：8-2.1声明与赋值】",
+      "content": "在JavaScript中，用const声明的常量，在后面的代码中可以重新赋值。【考核知识点：8-2.1声明与赋值】",
+      "title": "项目8【考核知识点：8-2.1声明与赋值】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875277",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-2.1声明与赋值】",
+        "content": "在JavaScript中，用const声明的常量，在后面的代码中可以重新赋值。【考核知识点：8-2.1声明与赋值】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796096749568",
+        "description": "在JavaScript中，用const声明的常量，在后面的代码中可以重新赋值。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875278",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在JavaScript中，用typeof检测null，返回的结果是\"null\"。【考核知识点：8-3.1数据类型】",
+      "content": "在JavaScript中，用typeof检测null，返回的结果是\"null\"。【考核知识点：8-3.1数据类型】",
+      "title": "项目8【考核知识点：8-3.1数据类型】",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2132484786996875278",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-3.1数据类型】",
+        "content": "在JavaScript中，用typeof检测null，返回的结果是\"null\"。【考核知识点：8-3.1数据类型】",
+        "type": "TRUE_OR_FALSE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483796096749569",
+        "description": "在JavaScript中，用typeof检测null，返回的结果是\"null\"。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875280",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "JavaScript在浏览器中逐行解释执行，属于（ ）。【考核知识点：8-1.1 JavaScript是什么】",
+      "content": "JavaScript在浏览器中逐行解释执行，属于（    ）。【考核知识点：8-1.1 JavaScript是什么】",
+      "title": "项目8【考核知识点：8-1.1 JavaScript是什么】",
+      "options": [
+        "解释型脚本语言",
+        "需要先编译成机器码的语言",
+        "数据库查询语言",
+        "样式描述语言"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875280",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "解释型脚本语言",
+              "需要先编译成机器码的语言",
+              "数据库查询语言",
+              "样式描述语言"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-1.1 JavaScript是什么】",
+        "content": "JavaScript在浏览器中逐行解释执行，属于（    ）。【考核知识点：8-1.1 JavaScript是什么】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462512648192",
+        "description": "JavaScript在浏览器中逐行解释执行，属于（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875281",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "项目开发中推荐把JavaScript单独保存为文件，再在页面中引入，应使用（ ）。【考核知识点：8-1.2三种引入方式】",
+      "content": "项目开发中推荐把JavaScript单独保存为文件，再在页面中引入，应使用（    ）。【考核知识点：8-1.2三种引入方式】",
+      "title": "项目8【考核知识点：8-1.2三种引入方式】",
+      "options": [
+        "< button onclick=\"alert('hi')\">",
+        "把脚本直接写在body的文字中",
+        "< script src=\"main.js\">< /script>",
+        "在CSS中用@import引入"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875281",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "< button onclick=\"alert('hi')\">",
+              "把脚本直接写在body的文字中",
+              "< script src=\"main.js\">< /script>",
+              "在CSS中用@import引入"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-1.2三种引入方式】",
+        "content": "项目开发中推荐把JavaScript单独保存为文件，再在页面中引入，应使用（    ）。【考核知识点：8-1.2三种引入方式】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462529425408",
+        "description": "项目开发中推荐把JavaScript单独保存为文件，再在页面中引入，应使用（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875282",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于JavaScript的书写规范，下列说法正确的是（ ）。【考核知识点：8-1.3代码书写规范】",
+      "content": "关于JavaScript的书写规范，下列说法正确的是（    ）。【考核知识点：8-1.3代码书写规范】",
+      "title": "项目8【考核知识点：8-1.3代码书写规范】",
+      "options": [
+        "alert与Alert是同一个名字，可以互换使用",
+        "严格区分大小写，alert与Alert不同",
+        "每条语句结尾不写分号一定报错",
+        "只能使用/**/注释，不能使用//注释"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875282",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "alert与Alert是同一个名字，可以互换使用",
+              "严格区分大小写，alert与Alert不同",
+              "每条语句结尾不写分号一定报错",
+              "只能使用/**/注释，不能使用//注释"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-1.3代码书写规范】",
+        "content": "关于JavaScript的书写规范，下列说法正确的是（    ）。【考核知识点：8-1.3代码书写规范】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462533619712",
+        "description": "关于JavaScript的书写规范，下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875283",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，用let声明变量但没有赋值，此时该变量的值是（ ）。【考核知识点：8-2.1声明与赋值】",
+      "content": "在JavaScript中，用let声明变量但没有赋值，此时该变量的值是（    ）。【考核知识点：8-2.1声明与赋值】",
+      "title": "项目8【考核知识点：8-2.1声明与赋值】",
+      "options": [
+        "0",
+        "undefined",
+        "null",
+        "空字符串"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875283",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "0",
+              "undefined",
+              "null",
+              "空字符串"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-2.1声明与赋值】",
+        "content": "在JavaScript中，用let声明变量但没有赋值，此时该变量的值是（    ）。【考核知识点：8-2.1声明与赋值】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462533619713",
+        "description": "在JavaScript中，用let声明变量但没有赋值，此时该变量的值是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875284",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，声明后不允许再次重新赋值的声明方式是（ ）。【考核知识点：8-2.1声明与赋值】",
+      "content": "在JavaScript中，声明后不允许再次重新赋值的声明方式是（    ）。【考核知识点：8-2.1声明与赋值】",
+      "title": "项目8【考核知识点：8-2.1声明与赋值】",
+      "options": [
+        "const",
+        "let",
+        "var",
+        "直接用变量名赋值"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875284",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "const",
+              "let",
+              "var",
+              "直接用变量名赋值"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-2.1声明与赋值】",
+        "content": "在JavaScript中，声明后不允许再次重新赋值的声明方式是（    ）。【考核知识点：8-2.1声明与赋值】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462537814016",
+        "description": "在JavaScript中，声明后不允许再次重新赋值的声明方式是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875285",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，表达式10+'20'的运算结果是（ ）。【考核知识点：8-3.1数据类型】",
+      "content": "在JavaScript中，表达式10+'20'的运算结果是（    ）。【考核知识点：8-3.1数据类型】",
+      "title": "项目8【考核知识点：8-3.1数据类型】",
+      "options": [
+        "数字30",
+        "数字1020",
+        "NaN",
+        "字符串\"1020\""
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875285",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "数字30",
+              "数字1020",
+              "NaN",
+              "字符串\"1020\""
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-3.1数据类型】",
+        "content": "在JavaScript中，表达式10+'20'的运算结果是（    ）。【考核知识点：8-3.1数据类型】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462537814017",
+        "description": "在JavaScript中，表达式10+'20'的运算结果是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875286",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，表达式'5'===5的运算结果是（ ）。【考核知识点：8-3.2运算符】",
+      "content": "在JavaScript中，表达式'5'===5的运算结果是（    ）。【考核知识点：8-3.2运算符】",
+      "title": "项目8【考核知识点：8-3.2运算符】",
+      "options": [
+        "true",
+        "false",
+        "报错",
+        "undefined"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875286",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "true",
+              "false",
+              "报错",
+              "undefined"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-3.2运算符】",
+        "content": "在JavaScript中，表达式'5'===5的运算结果是（    ）。【考核知识点：8-3.2运算符】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462537814018",
+        "description": "在JavaScript中，表达式'5'===5的运算结果是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875287",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，表达式0||'默认'的结果是（ ）。【考核知识点：8-3.2运算符】",
+      "content": "在JavaScript中，表达式0||'默认'的结果是（    ）。【考核知识点：8-3.2运算符】",
+      "title": "项目8【考核知识点：8-3.2运算符】",
+      "options": [
+        "0",
+        "true",
+        "字符串\"默认\"",
+        "false"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875287",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "0",
+              "true",
+              "字符串\"默认\"",
+              "false"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-3.2运算符】",
+        "content": "在JavaScript中，表达式0||'默认'的结果是（    ）。【考核知识点：8-3.2运算符】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462542008320",
+        "description": "在JavaScript中，表达式0||'默认'的结果是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875288",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "阅读下列JavaScript代码，console.log输出的结果是（ ）。【考核知识点：8-4.1条件语句】 let score=78; if(score>=90){console.log(\"优秀\");} else if(score>=60){console.log(\"及格\");} else{console.log(\"不及格\");}",
+      "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-4.1条件语句】\nlet score=78;\nif(score>=90){console.log(\"优秀\");}\nelse if(score>=60){console.log(\"及格\");}\nelse{console.log(\"不及格\");}",
+      "title": "项目8【考核知识点：8-4.1条件语句】",
+      "options": [
+        "优秀",
+        "及格",
+        "不及格",
+        "没有任何输出"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875288",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "优秀",
+              "及格",
+              "不及格",
+              "没有任何输出"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-4.1条件语句】",
+        "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-4.1条件语句】\nlet score=78;\nif(score>=90){console.log(\"优秀\");}\nelse if(score>=60){console.log(\"及格\");}\nelse{console.log(\"不及格\");}",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462542008321",
+        "description": "阅读下列JavaScript代码，console.log输出的结果是（    ）。\\\nlet score=78;\\\nif(score>=90){console.log(\"优秀\");}\\\nelse if(score>=60){console.log(\"及格\");}\\\nelse{console.log(\"不及格\");}",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875289",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，关于switch语句，下列说法正确的是（ ）。【考核知识点：8-4.1条件语句】",
+      "content": "在JavaScript中，关于switch语句，下列说法正确的是（    ）。【考核知识点：8-4.1条件语句】",
+      "title": "项目8【考核知识点：8-4.1条件语句】",
+      "options": [
+        "switch用==比较，会发生隐式类型转换",
+        "case后面不能写字符串",
+        "忘记写break会继续执行后面的case（穿透）",
+        "switch只能用于数字比较"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875289",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "switch用==比较，会发生隐式类型转换",
+              "case后面不能写字符串",
+              "忘记写break会继续执行后面的case（穿透）",
+              "switch只能用于数字比较"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-4.1条件语句】",
+        "content": "在JavaScript中，关于switch语句，下列说法正确的是（    ）。【考核知识点：8-4.1条件语句】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462546202624",
+        "description": "在JavaScript中，关于switch语句，假定匹配分支后还有其他分支，且没有 return等提前退出操作。下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875290",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "阅读下列JavaScript代码，console.log输出的结果是（ ）。【考核知识点：8-4.2循环语句】 let sum=0; for(let i=1;i<=5;i++){ sum+=i; } console.log(sum);",
+      "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-4.2循环语句】\nlet sum=0;\nfor(let i=1;i<=5;i++){\nsum+=i;\n}\nconsole.log(sum);",
+      "title": "项目8【考核知识点：8-4.2循环语句】",
+      "options": [
+        "15",
+        "10",
+        "5",
+        "5050"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875290",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "15",
+              "10",
+              "5",
+              "5050"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-4.2循环语句】",
+        "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-4.2循环语句】\nlet sum=0;\nfor(let i=1;i<=5;i++){\nsum+=i;\n}\nconsole.log(sum);",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462546202625",
+        "description": "阅读下列JavaScript代码，console.log输出的结果是（    ）。\\\nlet sum=0;\\\nfor(let i=1;i<=5;i++){\\\nsum+=i;\\\n}\\\nconsole.log(sum);",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875291",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "阅读下列JavaScript代码，console.log输出的结果是（ ）。【考核知识点：8-4.3跳转语句】 let s=0; for(let i=1;i<=5;i++){ if(i===3)continue; s+=i; } console.log(s);",
+      "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-4.3跳转语句】\nlet s=0;\nfor(let i=1;i<=5;i++){\nif(i===3)continue;\ns+=i;\n}\nconsole.log(s);",
+      "title": "项目8【考核知识点：8-4.3跳转语句】",
+      "options": [
+        "15",
+        "6",
+        "3",
+        "12"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875291",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "15",
+              "6",
+              "3",
+              "12"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-4.3跳转语句】",
+        "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-4.3跳转语句】\nlet s=0;\nfor(let i=1;i<=5;i++){\nif(i===3)continue;\ns+=i;\n}\nconsole.log(s);",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462546202626",
+        "description": "阅读下列JavaScript代码，console.log输出的结果是（    ）。\\\nlet s=0;\\\nfor(let i=1;i<=5;i++){\\\nif(i===3)continue;\\\ns+=i;\\\n}\\\nconsole.log(s);",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 12,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875292",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，关于函数的定义与调用，下列说法正确的是（ ）。【考核知识点：8-5.1定义与调用】",
+      "content": "在JavaScript中，关于函数的定义与调用，下列说法正确的是（    ）。【考核知识点：8-5.1定义与调用】",
+      "title": "项目8【考核知识点：8-5.1定义与调用】",
+      "options": [
+        "函数定义后会自动执行一次",
+        "函数必须调用才会执行",
+        "调用时实参数量必须与形参完全一致",
+        "同名函数会形成重载，各自独立"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875292",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "函数定义后会自动执行一次",
+              "函数必须调用才会执行",
+              "调用时实参数量必须与形参完全一致",
+              "同名函数会形成重载，各自独立"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-5.1定义与调用】",
+        "content": "在JavaScript中，关于函数的定义与调用，下列说法正确的是（    ）。【考核知识点：8-5.1定义与调用】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462550396928",
+        "description": "在JavaScript中，关于函数的定义与调用，下列说法正确的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 13,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875293",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "阅读下列JavaScript代码，console.log输出的结果是（ ）。【考核知识点：8-5.1定义与调用】 function add(a,b){return a+b;} console.log(add(3,5));",
+      "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-5.1定义与调用】\nfunction add(a,b){return a+b;}\nconsole.log(add(3,5));",
+      "title": "项目8【考核知识点：8-5.1定义与调用】",
+      "options": [
+        "字符串\"35\"",
+        "NaN",
+        "8",
+        "undefined"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875293",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "字符串\"35\"",
+              "NaN",
+              "8",
+              "undefined"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-5.1定义与调用】",
+        "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-5.1定义与调用】\nfunction add(a,b){return a+b;}\nconsole.log(add(3,5));",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462550396929",
+        "description": "阅读下列JavaScript代码，console.log输出的结果是（    ）。\\\nfunction add(a,b){return a+b;}\\\nconsole.log(add(3,5));",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 14,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875294",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "阅读下列JavaScript代码，console.log输出的结果是（ ）。【考核知识点：8-5.2变量的作用域】 let a=\"欢迎来到\"; function send1(){let b=\"北京\";return a+b;} function send2(){let c=\"上海\";return a+c;} console.log(send1(),send2());",
+      "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-5.2变量的作用域】\nlet a=\"欢迎来到\";\nfunction send1(){let b=\"北京\";return a+b;}\nfunction send2(){let c=\"上海\";return a+c;}\nconsole.log(send1(),send2());",
+      "title": "项目8【考核知识点：8-5.2变量的作用域】",
+      "options": [
+        "欢迎来到北京欢迎来到上海",
+        "北京上海",
+        "undefined undefined",
+        "报错：a未定义"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875294",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "欢迎来到北京欢迎来到上海",
+              "北京上海",
+              "undefined undefined",
+              "报错：a未定义"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-5.2变量的作用域】",
+        "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-5.2变量的作用域】\nlet a=\"欢迎来到\";\nfunction send1(){let b=\"北京\";return a+b;}\nfunction send2(){let c=\"上海\";return a+c;}\nconsole.log(send1(),send2());",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462554591232",
+        "description": "阅读下列JavaScript代码，console.log输出的结果是（    ）。\\\nlet a=\"欢迎来到\";\\\nfunction send1(){let b=\"北京\";return a+b;}\\\nfunction send2(){let c=\"上海\";return a+c;}\\\nconsole.log(send1(),send2());",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 15,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875295",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，要删除对象book的price属性，正确的写法是（ ）。【考核知识点：8-6.2对象常用操作】",
+      "content": "在JavaScript中，要删除对象book的price属性，正确的写法是（    ）。【考核知识点：8-6.2对象常用操作】",
+      "title": "项目8【考核知识点：8-6.2对象常用操作】",
+      "options": [
+        "remove book.price",
+        "delete book.price",
+        "book.price=null",
+        "book.price.delete()"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875295",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "remove book.price",
+              "delete book.price",
+              "book.price=null",
+              "book.price.delete()"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-6.2对象常用操作】",
+        "content": "在JavaScript中，要删除对象book的price属性，正确的写法是（    ）。【考核知识点：8-6.2对象常用操作】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462554591233",
+        "description": "在JavaScript中，要删除对象book的price属性，正确的写法是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 16,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875296",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，new Date().getMonth()返回值的范围是（ ）。【考核知识点：8-6.3 Date对象】",
+      "content": "在JavaScript中，new Date().getMonth()返回值的范围是（    ）。【考核知识点：8-6.3 Date对象】",
+      "title": "项目8【考核知识点：8-6.3 Date对象】",
+      "options": [
+        "0～11",
+        "1～12",
+        "0～6",
+        "1～31"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875296",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "0～11",
+              "1～12",
+              "0～6",
+              "1～31"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-6.3 Date对象】",
+        "content": "在JavaScript中，new Date().getMonth()返回值的范围是（    ）。【考核知识点：8-6.3 Date对象】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462554591234",
+        "description": "在JavaScript中，new Date().getMonth()返回值的范围是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 17,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875297",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "阅读下列JavaScript代码，console.log输出的结果是（ ）。【考核知识点：8-7.2数组常用属性与方法】 let scores=[85,92,78,90]; console.log(scores.filter(x=>x>=90).join(\",\"));",
+      "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-7.2数组常用属性与方法】\nlet scores=[85,92,78,90];\nconsole.log(scores.filter(x=>x>=90).join(\",\"));",
+      "title": "项目8【考核知识点：8-7.2数组常用属性与方法】",
+      "options": [
+        "85,92,78,90",
+        "92,90",
+        "2",
+        "90,92"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875297",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "85,92,78,90",
+              "92,90",
+              "2",
+              "90,92"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-7.2数组常用属性与方法】",
+        "content": "阅读下列JavaScript代码，console.log输出的结果是（    ）。【考核知识点：8-7.2数组常用属性与方法】\nlet scores=[85,92,78,90];\nconsole.log(scores.filter(x=>x>=90).join(\",\"));",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462558785536",
+        "description": "阅读下列JavaScript代码，console.log输出的结果是（    ）。\\\nlet scores=\\[85,92,78,90\\];\\\nconsole.log(scores.filter(x=>x>=90).join(\",\"));",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 18,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875298",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，二维数组students的students[1][2]表示（ ）。【考核知识点：8-7.3二维数组】",
+      "content": "在JavaScript中，二维数组students的students[1][2]表示（    ）。【考核知识点：8-7.3二维数组】",
+      "title": "项目8【考核知识点：8-7.3二维数组】",
+      "options": [
+        "第1行第3列",
+        "第2行第1列",
+        "第2行第3列",
+        "第3行第2列"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875298",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "第1行第3列",
+              "第2行第1列",
+              "第2行第3列",
+              "第3行第2列"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-7.3二维数组】",
+        "content": "在JavaScript中，二维数组students的students[1][2]表示（    ）。【考核知识点：8-7.3二维数组】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462558785537",
+        "description": "在JavaScript中，二维数组students的students\\[1\\]\\[2\\]表示（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 19,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875299",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，把新建的li元素追加到列表末尾，应调用（ ）。【考核知识点：8-8.2 DOM对象】",
+      "content": "在JavaScript中，把新建的li元素追加到列表末尾，应调用（    ）。【考核知识点：8-8.2 DOM对象】",
+      "title": "项目8【考核知识点：8-8.2 DOM对象】",
+      "options": [
+        "list.textContent(item)",
+        "list.appendChild(item)",
+        "list.setAttribute(item)",
+        "list.style(item)"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875299",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "list.textContent(item)",
+              "list.appendChild(item)",
+              "list.setAttribute(item)",
+              "list.style(item)"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-8.2 DOM对象】",
+        "content": "在JavaScript中，把新建的li元素追加到列表末尾，应调用（    ）。【考核知识点：8-8.2 DOM对象】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462558785538",
+        "description": "在JavaScript中，把新建的li元素追加到列表末尾，应调用（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 20,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875300",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在JavaScript中，读取当前页面地址中#号后面的部分，应使用（ ）。【考核知识点：8-8.1 BOM对象】",
+      "content": "在JavaScript中，读取当前页面地址中#号后面的部分，应使用（    ）。【考核知识点：8-8.1 BOM对象】",
+      "title": "项目8【考核知识点：8-8.1 BOM对象】",
+      "options": [
+        "window.innerWidth",
+        "screen.width",
+        "location.hash",
+        "history.length"
+      ],
+      "images": [],
+      "score": 3,
+      "apiData": {
+        "id": "2132484786996875300",
+        "label": "",
+        "score": 3,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "window.innerWidth",
+              "screen.width",
+              "location.hash",
+              "history.length"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-8.1 BOM对象】",
+        "content": "在JavaScript中，读取当前页面地址中#号后面的部分，应使用（    ）。【考核知识点：8-8.1 BOM对象】",
+        "type": "MULTIPLE_CHOICE",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132482462562979840",
+        "description": "在JavaScript中，读取当前页面地址中#号后面的部分，应使用（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 21,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875301",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "关于JavaScript语言特点，下列说法正确的有（ ）。【考核知识点：8-1.1 JavaScript是什么】",
+      "content": "关于JavaScript语言特点，下列说法正确的有（    ）。【考核知识点：8-1.1 JavaScript是什么】",
+      "title": "项目8【考核知识点：8-1.1 JavaScript是什么】",
+      "options": [
+        "是解释型语言，改完代码刷新即可看到效果",
+        "是弱类型（动态类型）语言，变量不声明类型",
+        "必须先编译成机器码才能运行",
+        "可以运行在浏览器中，借助Node.js也能在服务端运行"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875301",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "是解释型语言，改完代码刷新即可看到效果",
+              "是弱类型（动态类型）语言，变量不声明类型",
+              "必须先编译成机器码才能运行",
+              "可以运行在浏览器中，借助Node.js也能在服务端运行"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-1.1 JavaScript是什么】",
+        "content": "关于JavaScript语言特点，下列说法正确的有（    ）。【考核知识点：8-1.1 JavaScript是什么】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003007815680",
+        "description": "关于JavaScript语言特点，下列说法正确的有（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875302",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "在JavaScript中，下列变量名中合法的有（ ）。【考核知识点：8-2.2命名规则】",
+      "content": "在JavaScript中，下列变量名中合法的有（    ）。【考核知识点：8-2.2命名规则】",
+      "title": "项目8【考核知识点：8-2.2命名规则】",
+      "options": [
+        "_count",
+        "$price",
+        "num1",
+        "2num"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875302",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "_count",
+              "$price",
+              "num1",
+              "2num"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-2.2命名规则】",
+        "content": "在JavaScript中，下列变量名中合法的有（    ）。【考核知识点：8-2.2命名规则】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003020398592",
+        "description": "在JavaScript中，下列变量名中合法的有（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 2,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875303",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "在JavaScript中，关于变量声明，下列说法正确的有（ ）。【考核知识点：8-2.1声明与赋值】",
+      "content": "在JavaScript中，关于变量声明，下列说法正确的有（    ）。【考核知识点：8-2.1声明与赋值】",
+      "title": "项目8【考核知识点：8-2.1声明与赋值】",
+      "options": [
+        "用let声明但未赋值，值为undefined",
+        "const声明后不可再重新赋值",
+        "省略let直接赋值会污染全局作用域，应避免",
+        "let声明的变量可以先使用后声明"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875303",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "用let声明但未赋值，值为undefined",
+              "const声明后不可再重新赋值",
+              "省略let直接赋值会污染全局作用域，应避免",
+              "let声明的变量可以先使用后声明"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-2.1声明与赋值】",
+        "content": "在JavaScript中，关于变量声明，下列说法正确的有（    ）。【考核知识点：8-2.1声明与赋值】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003024592896",
+        "description": "在JavaScript中，关于变量声明，下列说法正确的有（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 3,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875304",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "在JavaScript中，下列表达式的结果为true的有（ ）。【考核知识点：8-3.2运算符】",
+      "content": "在JavaScript中，下列表达式的结果为true的有（    ）。【考核知识点：8-3.2运算符】",
+      "title": "项目8【考核知识点：8-3.2运算符】",
+      "options": [
+        "'5'==5",
+        "''==0",
+        "'5'===5",
+        "null===undefined"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875304",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "'5'==5",
+              "''==0",
+              "'5'===5",
+              "null===undefined"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-3.2运算符】",
+        "content": "在JavaScript中，下列表达式的结果为true的有（    ）。【考核知识点：8-3.2运算符】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003028787200",
+        "description": "在JavaScript中，下列表达式的结果为true的有（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 4,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875305",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "阅读下列JavaScript代码，关于输出的说法正确的有（ ）。【考核知识点：8-3.1数据类型】 let n=10,s=\"20\"; console.log(typeof n,typeof s,n+s);",
+      "content": "阅读下列JavaScript代码，关于输出的说法正确的有（    ）。【考核知识点：8-3.1数据类型】\nlet n=10,s=\"20\";\nconsole.log(typeof n,typeof s,n+s);",
+      "title": "项目8【考核知识点：8-3.1数据类型】",
+      "options": [
+        "第一项输出number",
+        "第二项输出string",
+        "第三项输出数字30",
+        "第三项输出字符串\"1020\""
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875305",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "第一项输出number",
+              "第二项输出string",
+              "第三项输出数字30",
+              "第三项输出字符串\"1020\""
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-3.1数据类型】",
+        "content": "阅读下列JavaScript代码，关于输出的说法正确的有（    ）。【考核知识点：8-3.1数据类型】\nlet n=10,s=\"20\";\nconsole.log(typeof n,typeof s,n+s);",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003028787201",
+        "description": "阅读下列JavaScript代码，关于输出的说法正确的有（    ）。\\\nlet n=10,s=\"20\";\\\nconsole.log(typeof n,typeof s,n+s);",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 5,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875306",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "阅读下列JavaScript代码，关于输出的说法正确的有（ ）。【考核知识点：8-3.2运算符】 let x=5,y=\"5\"; console.log(x+y,x==y,x===y);",
+      "content": "阅读下列JavaScript代码，关于输出的说法正确的有（    ）。【考核知识点：8-3.2运算符】\nlet x=5,y=\"5\";\nconsole.log(x+y,x==y,x===y);",
+      "title": "项目8【考核知识点：8-3.2运算符】",
+      "options": [
+        "第一个输出字符串\"55\"",
+        "第二个输出true",
+        "第三个输出true",
+        "第三个输出false"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875306",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "第一个输出字符串\"55\"",
+              "第二个输出true",
+              "第三个输出true",
+              "第三个输出false"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-3.2运算符】",
+        "content": "阅读下列JavaScript代码，关于输出的说法正确的有（    ）。【考核知识点：8-3.2运算符】\nlet x=5,y=\"5\";\nconsole.log(x+y,x==y,x===y);",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003032981504",
+        "description": "阅读下列JavaScript代码，关于输出的说法正确的有（    ）。\\\nlet x=5,y=\"5\";\\\nconsole.log(x+y,x==y,x===y);",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 6,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875307",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "在JavaScript中，关于流程控制语句，下列说法正确的有（ ）。【考核知识点：8-4流程控制语句】",
+      "content": "在JavaScript中，关于流程控制语句，下列说法正确的有（    ）。【考核知识点：8-4流程控制语句】",
+      "title": "项目8【考核知识点：8-4流程控制语句】",
+      "options": [
+        "if单向判断在条件不成立时不执行语句体",
+        "do…while的循环体至少执行一次",
+        "switch忘记写break会发生穿透",
+        "while的循环体至少执行一次"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875307",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "if单向判断在条件不成立时不执行语句体",
+              "do…while的循环体至少执行一次",
+              "switch忘记写break会发生穿透",
+              "while的循环体至少执行一次"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-4流程控制语句】",
+        "content": "在JavaScript中，关于流程控制语句，下列说法正确的有（    ）。【考核知识点：8-4流程控制语句】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003037175808",
+        "description": "在JavaScript中，关于流程控制语句，下列说法正确的有（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 7,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875308",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "阅读下列JavaScript代码，关于执行结果的说法正确的有（ ）。【考核知识点：8-4.2循环语句】 let i=1; while(i<=3){ console.log(i); i++; }",
+      "content": "阅读下列JavaScript代码，关于执行结果的说法正确的有（    ）。【考核知识点：8-4.2循环语句】\nlet i=1;\nwhile(i<=3){\nconsole.log(i);\ni++;\n}",
+      "title": "项目8【考核知识点：8-4.2循环语句】",
+      "options": [
+        "依次输出1、2、3",
+        "循环结束时i的值为4",
+        "这是一段死循环",
+        "循环体一次都不会执行"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875308",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "依次输出1、2、3",
+              "循环结束时i的值为4",
+              "这是一段死循环",
+              "循环体一次都不会执行"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-4.2循环语句】",
+        "content": "阅读下列JavaScript代码，关于执行结果的说法正确的有（    ）。【考核知识点：8-4.2循环语句】\nlet i=1;\nwhile(i<=3){\nconsole.log(i);\ni++;\n}",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003041370112",
+        "description": "阅读下列JavaScript代码，关于执行结果的说法正确的有（    ）。\\\nlet i=1;\\\nwhile(i<=3){\\\nconsole.log(i);\\\ni++;\\\n}",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 8,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875309",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "在JavaScript中，关于函数，下列说法正确的有（ ）。【考核知识点：8-5.1定义与调用】",
+      "content": "在JavaScript中，关于函数，下列说法正确的有（    ）。【考核知识点：8-5.1定义与调用】",
+      "title": "项目8【考核知识点：8-5.1定义与调用】",
+      "options": [
+        "函数定义后不会自动执行，需调用才运行",
+        "实参可以少于形参，缺少的形参值为undefined",
+        "同名函数后者覆盖前者，JS函数没有重载",
+        "函数必须写return才能被调用"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875309",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "函数定义后不会自动执行，需调用才运行",
+              "实参可以少于形参，缺少的形参值为undefined",
+              "同名函数后者覆盖前者，JS函数没有重载",
+              "函数必须写return才能被调用"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-5.1定义与调用】",
+        "content": "在JavaScript中，关于函数，下列说法正确的有（    ）。【考核知识点：8-5.1定义与调用】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003045564416",
+        "description": "在JavaScript中，关于函数，下列说法正确的有（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 9,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875310",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "阅读下列JavaScript代码，关于输出的说法正确的有（ ）。【考核知识点：8-5.2变量的作用域】 let a=\"欢迎来到\"; function f(){let a=\"北京\";return a;} console.log(f(),a);",
+      "content": "阅读下列JavaScript代码，关于输出的说法正确的有（    ）。【考核知识点：8-5.2变量的作用域】\nlet a=\"欢迎来到\";\nfunction f(){let a=\"北京\";return a;}\nconsole.log(f(),a);",
+      "title": "项目8【考核知识点：8-5.2变量的作用域】",
+      "options": [
+        "f()返回\"北京\"",
+        "最后输出的a是\"欢迎来到\"",
+        "函数内修改的是全局变量a",
+        "整体输出\"北京欢迎来到\""
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875310",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "f()返回\"北京\"",
+              "最后输出的a是\"欢迎来到\"",
+              "函数内修改的是全局变量a",
+              "整体输出\"北京欢迎来到\""
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-5.2变量的作用域】",
+        "content": "阅读下列JavaScript代码，关于输出的说法正确的有（    ）。【考核知识点：8-5.2变量的作用域】\nlet a=\"欢迎来到\";\nfunction f(){let a=\"北京\";return a;}\nconsole.log(f(),a);",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003049758720",
+        "description": "阅读下列JavaScript代码，关于输出的说法正确的有（    ）。\\\nlet a=\"欢迎来到\";\\\nfunction f(){let a=\"北京\";return a;}\\\nconsole.log(f(),a);",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 10,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2132484786996875311",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+      "prompt": "在JavaScript中，关于BOM、DOM与事件，下列说法正确的有（ ）。【考核知识点：8-8 BOM与DOM】",
+      "content": "在JavaScript中，关于BOM、DOM与事件，下列说法正确的有（    ）。【考核知识点：8-8 BOM与DOM】",
+      "title": "项目8【考核知识点：8-8 BOM与DOM】",
+      "options": [
+        "window.innerWidth读取文档显示区宽度",
+        "screen.width读取屏幕宽度",
+        "document.getElementById()按id查找元素",
+        "submit、reset事件应绑定在form元素上"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2132484786996875311",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "multipleChoiceMoreThanOneAnswerProblemConfig": {
+            "optionsCount": 4,
+            "choices": [
+              "window.innerWidth读取文档显示区宽度",
+              "screen.width读取屏幕宽度",
+              "document.getElementById()按id查找元素",
+              "submit、reset事件应绑定在form元素上"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "项目8【考核知识点：8-8 BOM与DOM】",
+        "content": "在JavaScript中，关于BOM、DOM与事件，下列说法正确的有（    ）。【考核知识点：8-8 BOM与DOM】",
+        "type": "MULTIPLE_CHOICE_MORE_THAN_ONE_ANSWER",
+        "author": "方人也",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PRIVATE",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2132484786963320832",
+        "problemId": "2132483003053953024",
+        "description": "在JavaScript中，关于BOM、DOM与事件，下列说法正确的有（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 11,
+        "authorOrganizationId": "972763327604785152",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

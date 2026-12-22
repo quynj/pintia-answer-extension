@@ -1,0 +1,306 @@
+{
+  "title": "26秋《程序设计基础》课堂编程练习1（if-else））2班",
+  "problemSetName": "26秋《程序设计基础》课堂编程练习1（if-else））2班",
+  "problemSetId": "2113476441025933312",
+  "examId": "2113522694913495040",
+  "source": "https://pintia.cn/problem-sets/2113476441025933312",
+  "extraction": "api",
+  "exportedAt": "2026-12-18T09:12:24.944Z",
+  "summaries": {
+    "PROGRAMMING": {
+      "total": 3,
+      "totalScore": 100
+    }
+  },
+  "questions": [
+    {
+      "id": "2113476441038516224",
+      "apiData": {
+        "author": "abc618382",
+        "authorOrganizationId": "926401564535558144",
+        "compiler": "NO_COMPILER",
+        "content": "根据输入的正整数y所代表的年份，计算输出该年份是否为闰年\n闰年的判断标准：\n\n能够被4整除且不能被100整除的年份\n\n或者能够被400整除的年份\n\n### 输入格式:\n输入n取值范围是 【1..3000】\n\n### 输出格式:\n是闰年，输出 yes\n\n非闰年，输出 no\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n100\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\nno\n```\n",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "根据输入的正整数y所代表的年份，计算输出该年份是否为闰年\n闰年的判断标准：\n\n能够被4整除且不能被100整除的年份\n\n或者能够被400整除的年份\n\n### 输入格式:\n输入n取值范围是 【1..3000】\n\n### 输出格式:\n是闰年，输出 yes\n\n非闰年，输出 no\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n100\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\nno\n```\n",
+        "difficulty": 0,
+        "examLabel": "7-1",
+        "hideFromExaminee": false,
+        "id": "2113476441038516224",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 1,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "0": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              },
+              "1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              },
+              "2": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              },
+              "3": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              },
+              "4": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "100",
+                "name": "",
+                "output": "no"
+              },
+              {
+                "input": "100",
+                "name": "",
+                "output": "no"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1080456090979270656",
+        "problemPoolIndex": 1,
+        "problemSetId": "2113476441025933312",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 35,
+        "solution": "",
+        "title": "编程题：判断闰年",
+        "type": "PROGRAMMING"
+      },
+      "content": "根据输入的正整数y所代表的年份，计算输出该年份是否为闰年\n闰年的判断标准：\n\n能够被4整除且不能被100整除的年份\n\n或者能够被400整除的年份\n\n### 输入格式:\n输入n取值范围是 【1..3000】\n\n### 输出格式:\n是闰年，输出 yes\n\n非闰年，输出 no\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n100\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\nno\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 1,
+      "options": [],
+      "prompt": "根据输入的正整数y所代表的年份，计算输出该年份是否为闰年\n闰年的判断标准：\n\n能够被4整除且不能被100整除的年份\n\n或者能够被400整除的年份\n\n### 输入格式:\n输入n取值范围是 【1..3000】\n\n### 输出格式:\n是闰年，输出 yes\n\n非闰年，输出 no\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n100\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\nno\n```",
+      "score": 35,
+      "title": "编程题：判断闰年",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2113476441038516225",
+      "apiData": {
+        "author": "刘芳",
+        "authorOrganizationId": "8",
+        "compiler": "NO_COMPILER",
+        "content": "键盘输入两个整数，输出其中较大的那个数。\n\n### 输入格式:\n\n在一行中给出2个整数。\n\n### 输出格式:\n\n对每一组输入，输出其中较大的那个数。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n18 -299\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n18\n```",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "键盘输入两个整数，输出其中较大的那个数。\n\n### 输入格式:\n\n在一行中给出2个整数。\n\n### 输出格式:\n\n对每一组输入，输出其中较大的那个数。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n18 -299\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n18\n```",
+        "difficulty": 0,
+        "examLabel": "7-2",
+        "hideFromExaminee": false,
+        "id": "2113476441038516225",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 2,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 10,
+                "showHint": false
+              },
+              "2": {
+                "hint": "",
+                "isPublic": false,
+                "score": 10,
+                "showHint": false
+              },
+              "3": {
+                "hint": "",
+                "isPublic": false,
+                "score": 10,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "18 -299\n",
+                "name": "",
+                "output": "18\n"
+              },
+              {
+                "input": "18 -299\n",
+                "name": "",
+                "output": "18\n"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1661984431147835392",
+        "problemPoolIndex": 2,
+        "problemSetId": "2113476441025933312",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 30,
+        "solution": "",
+        "title": "键盘输入两个整数，输出其中较大的那个数",
+        "type": "PROGRAMMING"
+      },
+      "content": "键盘输入两个整数，输出其中较大的那个数。\n\n### 输入格式:\n\n在一行中给出2个整数。\n\n### 输出格式:\n\n对每一组输入，输出其中较大的那个数。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n18 -299\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n18\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 2,
+      "options": [],
+      "prompt": "键盘输入两个整数，输出其中较大的那个数。\n\n### 输入格式:\n\n在一行中给出2个整数。\n\n### 输出格式:\n\n对每一组输入，输出其中较大的那个数。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n18 -299\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n18\n```",
+      "score": 30,
+      "title": "键盘输入两个整数，输出其中较大的那个数",
+      "type": "PROGRAMMING"
+    },
+    {
+      "id": "2113476441038516226",
+      "apiData": {
+        "author": "万静",
+        "authorOrganizationId": "223",
+        "compiler": "NO_COMPILER",
+        "content": "这是一个编程题模板。\n\n一个运输公司使用下面的函数，根据运输重量（以公斤为单位）来计算运输成本。\n\n![屏幕截图 2024-01-08 170658-1.png](~/b158c610-0156-4476-b3c8-4a05bc239c19.png \"屏幕截图 2024-01-08 170658-1.png\")<br>\n\n<br>\n\n编写程序，输人包裹重量并显示运输成本。如果重量为负数或者0，则显示信息“Invalid input”。如果重量大于20，显示信息“the package cannot be shipped”。\n\n### 输入格式:\n\n输入包裹重量。\n\n### 输出格式:\n\n如果重量为负数或者0，则显示信息“Invalid input”。如果重量大于20，显示信息“The package cannot be shipped”。否则，则按照包裹重量，显示运输成本。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n2\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n5.5\n```",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "这是一个编程题模板。\n\n一个运输公司使用下面的函数，根据运输重量（以公斤为单位）来计算运输成本。\n\n![屏幕截图 2024-01-08 170658-1.png](~/b158c610-0156-4476-b3c8-4a05bc239c19.png \"屏幕截图 2024-01-08 170658-1.png\")<br>\n\n<br>\n\n编写程序，输人包裹重量并显示运输成本。如果重量为负数或者0，则显示信息“Invalid input”。如果重量大于20，显示信息“the package cannot be shipped”。\n\n### 输入格式:\n\n输入包裹重量。\n\n### 输出格式:\n\n如果重量为负数或者0，则显示信息“Invalid input”。如果重量大于20，显示信息“The package cannot be shipped”。否则，则按照包裹重量，显示运输成本。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n2\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n5.5\n```",
+        "difficulty": 0,
+        "examLabel": "7-3",
+        "hideFromExaminee": false,
+        "id": "2113476441038516226",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 3,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "1": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              },
+              "2": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              },
+              "3": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              },
+              "4": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              },
+              "5": {
+                "hint": "",
+                "isPublic": false,
+                "score": 7,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [
+              {
+                "input": "2\n",
+                "name": "",
+                "output": "5.5\n"
+              },
+              {
+                "input": "2\n",
+                "name": "",
+                "output": "5.5\n"
+              }
+            ],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "1761685745745387520",
+        "problemPoolIndex": 3,
+        "problemSetId": "2113476441025933312",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 35,
+        "solution": "",
+        "title": "Java程序设计-选择-运输成本",
+        "type": "PROGRAMMING"
+      },
+      "content": "这是一个编程题模板。\n\n一个运输公司使用下面的函数，根据运输重量（以公斤为单位）来计算运输成本。\n\n![屏幕截图 2024-01-08 170658-1.png](~/b158c610-0156-4476-b3c8-4a05bc239c19.png \"屏幕截图 2024-01-08 170658-1.png\")<br>\n\n<br>\n\n编写程序，输人包裹重量并显示运输成本。如果重量为负数或者0，则显示信息“Invalid input”。如果重量大于20，显示信息“the package cannot be shipped”。\n\n### 输入格式:\n\n输入包裹重量。\n\n### 输出格式:\n\n如果重量为负数或者0，则显示信息“Invalid input”。如果重量大于20，显示信息“The package cannot be shipped”。否则，则按照包裹重量，显示运输成本。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n2\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n5.5\n```",
+      "hasStatement": true,
+      "images": [
+        {
+          "index": 50,
+          "location": "content",
+          "markdownPath": "~/b158c610-0156-4476-b3c8-4a05bc239c19.png",
+          "url": "https://images.ptausercontent.com/b158c610-0156-4476-b3c8-4a05bc239c19.png"
+        },
+        {
+          "index": 50,
+          "location": "description",
+          "markdownPath": "~/b158c610-0156-4476-b3c8-4a05bc239c19.png",
+          "url": "https://images.ptausercontent.com/b158c610-0156-4476-b3c8-4a05bc239c19.png"
+        }
+      ],
+      "number": 3,
+      "options": [],
+      "prompt": "这是一个编程题模板。\n\n一个运输公司使用下面的函数，根据运输重量（以公斤为单位）来计算运输成本。\n\n![屏幕截图 2024-01-08 170658-1.png](~/b158c610-0156-4476-b3c8-4a05bc239c19.png \"屏幕截图 2024-01-08 170658-1.png\")<br>\n\n<br>\n\n编写程序，输人包裹重量并显示运输成本。如果重量为负数或者0，则显示信息“Invalid input”。如果重量大于20，显示信息“the package cannot be shipped”。\n\n### 输入格式:\n\n输入包裹重量。\n\n### 输出格式:\n\n如果重量为负数或者0，则显示信息“Invalid input”。如果重量大于20，显示信息“The package cannot be shipped”。否则，则按照包裹重量，显示运输成本。\n\n### 输入样例:\n\n在这里给出一组输入。例如：\n\n```in\n2\n```\n\n### 输出样例:\n\n在这里给出相应的输出。例如：\n\n```out\n5.5\n```",
+      "score": 35,
+      "title": "Java程序设计-选择-运输成本",
+      "type": "PROGRAMMING"
+    }
+  ]
+}

@@ -1,0 +1,4377 @@
+{
+  "title": "26秋《程序设计基础》作业9（Chap3.2-3.4）",
+  "problemSetName": "26秋《程序设计基础》作业9（Chap3.2-3.4）",
+  "problemSetId": "2129865729734275072",
+  "examId": "2129901910953500672",
+  "source": "https://pintia.cn/problem-sets/2129865729734275072",
+  "extraction": "api",
+  "exportedAt": "2026-12-18T09:11:44.981Z",
+  "summaries": {
+    "TRUE_OR_FALSE": {
+      "total": 39,
+      "totalScore": 39
+    },
+    "MULTIPLE_CHOICE": {
+      "total": 57,
+      "totalScore": 61
+    }
+  },
+  "questions": [
+    {
+      "id": "2129866085964234752",
+      "number": 1,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在Java程序中，可以使用protected来修饰一个类。 ~@[](1)",
+      "content": "在Java程序中，可以使用protected来修饰一个类。  ~@[](1)",
+      "title": "在Java程序中，可以使用protected来修饰一个类。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234752",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java程序中，可以使用protected来修饰一个类。",
+        "content": "在Java程序中，可以使用protected来修饰一个类。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "2529",
+        "description": "在Java程序中，可以使用protected来修饰一个类。  ",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234753",
+      "number": 2,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在Java程序中，可以使用private来修饰一个类。 ~@[](1)",
+      "content": "在Java程序中，可以使用private来修饰一个类。  ~@[](1)",
+      "title": "在Java程序中，可以使用private来修饰一个类。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234753",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java程序中，可以使用private来修饰一个类。",
+        "content": "在Java程序中，可以使用private来修饰一个类。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "2530",
+        "description": "在Java程序中，可以使用private来修饰一个类。  ",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234754",
+      "number": 3,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "类可以有两种重要的成员：成员变量和方法，类还可以有一种成员：内部类。 ~@[](1)",
+      "content": "类可以有两种重要的成员：成员变量和方法，类还可以有一种成员：内部类。  ~@[](1)",
+      "title": "类可以有两种重要的成员：成员变量和方法，类还可以有一种成员：内部类。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234754",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类可以有两种重要的成员：成员变量和方法，类还可以有一种成员：内部类。",
+        "content": "类可以有两种重要的成员：成员变量和方法，类还可以有一种成员：内部类。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "2543",
+        "description": "类可以有两种重要的成员：成员变量和方法，类还可以有一种成员：内部类。  ",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234755",
+      "number": 4,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中类和方法都不允许嵌套定义。 ~@[](1)",
+      "content": "Java中类和方法都不允许嵌套定义。  ~@[](1)",
+      "title": "Java中类和方法都不允许嵌套定义。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234755",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中类和方法都不允许嵌套定义。",
+        "content": "Java中类和方法都不允许嵌套定义。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "2597",
+        "description": "Java中类和方法都不允许嵌套定义。  ",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234756",
+      "number": 5,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "构造函数名应与类名相同，返回类型为void。 ~@[](1)",
+      "content": "构造函数名应与类名相同，返回类型为void。  ~@[](1)",
+      "title": "构造函数名应与类名相同，返回类型为void。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234756",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造函数名应与类名相同，返回类型为void。",
+        "content": "构造函数名应与类名相同，返回类型为void。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "2599",
+        "description": "构造函数名应与类名相同，返回类型为void。  ",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234757",
+      "number": 6,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "可以使用protected修饰符来防止方法和数据被不同包的非子类访问。 ~@[](1)",
+      "content": "可以使用protected修饰符来防止方法和数据被不同包的非子类访问。  ~@[](1)",
+      "title": "可以使用protected修饰符来防止方法和数据被不同包的非子类访问。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234757",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "可以使用protected修饰符来防止方法和数据被不同包的非子类访问。",
+        "content": "可以使用protected修饰符来防止方法和数据被不同包的非子类访问。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "张德慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "4687",
+        "description": "可以使用protected修饰符来防止方法和数据被不同包的非子类访问。  ",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "100",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234758",
+      "number": 7,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "构造方法可以有返回值类型的声明。 ~@[](1)",
+      "content": "构造方法可以有返回值类型的声明。  ~@[](1)",
+      "title": "构造方法可以有返回值类型的声明。  ",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234758",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造方法可以有返回值类型的声明。  ",
+        "content": "构造方法可以有返回值类型的声明。  ~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "顾慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1177944898861289472",
+        "description": "构造方法可以有返回值类型的声明。  ",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "10",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234759",
+      "number": 8,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在定义一个类的时候，如果类的成员被private所修饰，该成员不能在类的外部被直接访问。 ~@[](5)",
+      "content": "在定义一个类的时候，如果类的成员被private所修饰，该成员不能在类的外部被直接访问。  ~@[](5)",
+      "title": "在定义一个类的时候，如果类的成员被private所修饰，该成员不能在类的外部被直接访问。  ",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234759",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在定义一个类的时候，如果类的成员被private所修饰，该成员不能在类的外部被直接访问。  ",
+        "content": "在定义一个类的时候，如果类的成员被private所修饰，该成员不能在类的外部被直接访问。  ~@[](5)",
+        "type": "TRUE_OR_FALSE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1228150967085715456",
+        "description": "在定义一个类的时候，如果类的成员被private所修饰，该成员不能在类的外部被直接访问。  ",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234760",
+      "number": 9,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "构造方法没有返回类型，甚至连void也没有。~@[](1)",
+      "content": "构造方法没有返回类型，甚至连void也没有。~@[](1)",
+      "title": "构造方法没有返回类型，甚至连void也没有。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234760",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造方法没有返回类型，甚至连void也没有。",
+        "content": "构造方法没有返回类型，甚至连void也没有。~@[](1)",
+        "type": "TRUE_OR_FALSE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1269963749962473472",
+        "description": "构造方法没有返回类型，甚至连void也没有。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234761",
+      "number": 10,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "构造方法的返回类型只能是void型。",
+      "content": "构造方法的返回类型只能是void型。",
+      "title": "构造方法的返回类型只能是void型。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234761",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造方法的返回类型只能是void型。",
+        "content": "构造方法的返回类型只能是void型。",
+        "type": "TRUE_OR_FALSE",
+        "author": "邱颖豫",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1301474836790988800",
+        "description": "构造方法的返回类型只能是void型。",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "920672097645928448",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234762",
+      "number": 11,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "构造方法是类的一种特殊方法，它的方法名必须与类名相同。",
+      "content": "构造方法是类的一种特殊方法，它的方法名必须与类名相同。",
+      "title": "构造方法是类的一种特殊方法，它的方法名必须与类名相同。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234762",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造方法是类的一种特殊方法，它的方法名必须与类名相同。",
+        "content": "构造方法是类的一种特殊方法，它的方法名必须与类名相同。",
+        "type": "TRUE_OR_FALSE",
+        "author": "邱颖豫",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1301475051459661824",
+        "description": "构造方法是类的一种特殊方法，它的方法名必须与类名相同。",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "920672097645928448",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234763",
+      "number": 12,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "public可以修饰类和类的成员，但private只能修饰类的成员不能修饰类。",
+      "content": "public可以修饰类和类的成员，但private只能修饰类的成员不能修饰类。",
+      "title": "public可以修饰类和类的成员，但private只能修饰类的成员不能修饰类。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234763",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "public可以修饰类和类的成员，但private只能修饰类的成员不能修饰类。",
+        "content": "public可以修饰类和类的成员，但private只能修饰类的成员不能修饰类。",
+        "type": "TRUE_OR_FALSE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1528608069675032576",
+        "description": "public可以修饰类和类的成员，但private只能修饰类的成员不能修饰类。",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234764",
+      "number": 13,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，外部类不能用private修饰。",
+      "content": "Java中，外部类不能用private修饰。",
+      "title": "Java中，外部类不能用private修饰。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234764",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，外部类不能用private修饰。",
+        "content": "Java中，外部类不能用private修饰。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1642746839302299648",
+        "description": "Java中，外部类不能用private修饰。",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234765",
+      "number": 14,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，外部类不能用protected修饰。",
+      "content": "Java中，外部类不能用protected修饰。",
+      "title": "Java中，外部类不能用protected修饰。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234765",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，外部类不能用protected修饰。",
+        "content": "Java中，外部类不能用protected修饰。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1642748675358883840",
+        "description": "Java中，外部类不能用protected修饰。",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234766",
+      "number": 15,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在Java中定义一个类的时候,如果类的成员被private所修饰,则该成员不能在该类的外部被直接访问。",
+      "content": "在Java中定义一个类的时候,如果类的成员被private所修饰,则该成员不能在该类的外部被直接访问。",
+      "title": "在Java中定义一个类的时候,如果类的成员被private所修饰,则该成员不能在该类的外部被直接访问。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234766",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java中定义一个类的时候,如果类的成员被private所修饰,则该成员不能在该类的外部被直接访问。",
+        "content": "在Java中定义一个类的时候,如果类的成员被private所修饰,则该成员不能在该类的外部被直接访问。",
+        "type": "TRUE_OR_FALSE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1685044078867582976",
+        "description": "在Java中定义一个类的时候,如果类的成员被private所修饰,则该成员不能在该类的外部被直接访问。",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234767",
+      "number": 16,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "public可以修饰类、类的成员方法、类的成员变量、方法中的局部变量。",
+      "content": "public可以修饰类、类的成员方法、类的成员变量、方法中的局部变量。",
+      "title": "public可以修饰类、类的成员方法、类的成员变量、方法中的局部变量。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234767",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "public可以修饰类、类的成员方法、类的成员变量、方法中的局部变量。",
+        "content": "public可以修饰类、类的成员方法、类的成员变量、方法中的局部变量。",
+        "type": "TRUE_OR_FALSE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1528909585472475136",
+        "description": "public可以修饰类、类的成员方法、类的成员变量、方法中的局部变量。",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129867641660866560",
+      "number": 17,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "类中所有成员变量在所有成员方法中有效。",
+      "content": "类中所有成员变量在所有成员方法中有效。",
+      "title": "类中所有成员变量在所有成员方法中有效。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129867641660866560",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类中所有成员变量在所有成员方法中有效。",
+        "content": "类中所有成员变量在所有成员方法中有效。",
+        "type": "TRUE_OR_FALSE",
+        "author": "邱颖豫",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1301483533780996096",
+        "description": "类中所有成员变量在所有成员方法中有效。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "920672097645928448",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129867641660866561",
+      "number": 18,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "局部变量可以与成员变量重名。",
+      "content": "局部变量可以与成员变量重名。",
+      "title": "局部变量可以与成员变量重名。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129867641660866561",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "局部变量可以与成员变量重名。",
+        "content": "局部变量可以与成员变量重名。",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1412044963418443776",
+        "description": "局部变量可以与成员变量重名。",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129867641660866562",
+      "number": 19,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，成员变量在使用之前必须赋值，否则报错。",
+      "content": "Java中，成员变量在使用之前必须赋值，否则报错。",
+      "title": "Java中，成员变量在使用之前必须赋值，否则报错。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129867641660866562",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，成员变量在使用之前必须赋值，否则报错。",
+        "content": "Java中，成员变量在使用之前必须赋值，否则报错。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1462689948524937216",
+        "description": "Java中，成员变量在使用之前必须赋值，否则报错。",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868025073319936",
+      "number": 20,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "使用package关键字可以将类放到定义的包中，使用import关键字可以导入一个已存在的包。",
+      "content": "使用package关键字可以将类放到定义的包中，使用import关键字可以导入一个已存在的包。",
+      "title": "使用package关键字可以将类放到定义的包中，使用import关键字可以导入一个已存在的包。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868025073319936",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "使用package关键字可以将类放到定义的包中，使用import关键字可以导入一个已存在的包。",
+        "content": "使用package关键字可以将类放到定义的包中，使用import关键字可以导入一个已存在的包。",
+        "type": "TRUE_OR_FALSE",
+        "author": "顾慧",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1464865082983645184",
+        "description": "使用package关键字可以将类放到定义的包中，使用import关键字可以导入一个已存在的包。",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "10",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868025073319937",
+      "number": 21,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java程序中若包含package语句,则该语句可以放在任意位置。",
+      "content": "Java程序中若包含package语句,则该语句可以放在任意位置。",
+      "title": "Java程序中若包含package语句,则该语句可以放在任意位置。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868025073319937",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java程序中若包含package语句,则该语句可以放在任意位置。",
+        "content": "Java程序中若包含package语句,则该语句可以放在任意位置。\n\n",
+        "type": "TRUE_OR_FALSE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1601587700623462400",
+        "description": "Java程序中若包含package语句,则该语句可以放在任意位置。\n\n",
+        "problemPoolIndex": 21,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868025073319938",
+      "number": 22,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "一个Java源文件中最多只能有一条package语句。",
+      "content": "一个Java源文件中最多只能有一条package语句。",
+      "title": "一个Java源文件中最多只能有一条package语句。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868025073319938",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个Java源文件中最多只能有一条package语句。",
+        "content": "一个Java源文件中最多只能有一条package语句。",
+        "type": "TRUE_OR_FALSE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1601588360173572096",
+        "description": "一个Java源文件中最多只能有一条package语句。",
+        "problemPoolIndex": 22,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868025073319939",
+      "number": 23,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，package语句必须作为Java源文件的第一条语句。",
+      "content": "Java中，package语句必须作为Java源文件的第一条语句。",
+      "title": "Java中，package语句必须作为Java源文件的第一条语句。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868025073319939",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，package语句必须作为Java源文件的第一条语句。",
+        "content": "Java中，package语句必须作为Java源文件的第一条语句。",
+        "type": "TRUE_OR_FALSE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1601588601073430528",
+        "description": "Java中，package语句必须作为Java源文件的第一条语句。",
+        "problemPoolIndex": 23,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868025073319940",
+      "number": 24,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，import语句位置在package和class中间，且可由有多个import语句。",
+      "content": "Java中，import语句位置在package和class中间，且可由有多个import语句。",
+      "title": "Java中，import语句位置在package和class中间，且可由有多个import语句。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868025073319940",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，import语句位置在package和class中间，且可由有多个import语句。",
+        "content": "Java中，import语句位置在package和class中间，且可由有多个import语句。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1642680570364452864",
+        "description": "Java中，import语句位置在package和class中间，且可由有多个import语句。",
+        "problemPoolIndex": 24,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868025073319941",
+      "number": 25,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，默认修饰符修饰的类或成员是不能跨包访问的。",
+      "content": "Java中，默认修饰符修饰的类或成员是不能跨包访问的。",
+      "title": "Java中，默认修饰符修饰的类或成员是不能跨包访问的。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868025073319941",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，默认修饰符修饰的类或成员是不能跨包访问的。",
+        "content": "Java中，默认修饰符修饰的类或成员是不能跨包访问的。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1642682668917358592",
+        "description": "Java中，默认修饰符修饰的类或成员是不能跨包访问的。",
+        "problemPoolIndex": 25,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868025073319942",
+      "number": 26,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "这是一个判断题的样例。答案为T，分值为5分。",
+      "content": "这是一个判断题的样例。答案为T，分值为5分。",
+      "title": "Java中，不同包下的无关类，必须用public修饰才能被访问。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868025073319942",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，不同包下的无关类，必须用public修饰才能被访问。",
+        "content": "这是一个判断题的样例。答案为T，分值为5分。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "2044027384640823296",
+        "description": "Java中，不同包下的无关类，必须用public修饰才能被访问。",
+        "problemPoolIndex": 26,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236224",
+      "number": 27,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中的每个类都至少有一个构造方法，一个类如果没有显式地定义构造方法，系统会自动为这个类创建一个默认的无参的构造方法。",
+      "content": "Java中的每个类都至少有一个构造方法，一个类如果没有显式地定义构造方法，系统会自动为这个类创建一个默认的无参的构造方法。",
+      "title": "Java中的每个类都至少有一个构造方法，一个类如果没有显式地定义构造方法，系统会自动为这个类创建一个默认的无参的构造方法。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236224",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中的每个类都至少有一个构造方法，一个类如果没有显式地定义构造方法，系统会自动为这个类创建一个默认的无参的构造方法。",
+        "content": "Java中的每个类都至少有一个构造方法，一个类如果没有显式地定义构造方法，系统会自动为这个类创建一个默认的无参的构造方法。",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1412051839988248576",
+        "description": "Java中的每个类都至少有一个构造方法，一个类如果没有显式地定义构造方法，系统会自动为这个类创建一个默认的无参的构造方法。",
+        "problemPoolIndex": 27,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236225",
+      "number": 28,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "定义一个类时，无论有没有显示地给出构造方法的定义，系统都会提供一个默认的、无参的构造方法。",
+      "content": "定义一个类时，无论有没有显示地给出构造方法的定义，系统都会提供一个默认的、无参的构造方法。",
+      "title": "定义一个类时，无论有没有显示地给出构造方法的定义，系统都会提供一个默认的、无参的构造方法。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236225",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "定义一个类时，无论有没有显示地给出构造方法的定义，系统都会提供一个默认的、无参的构造方法。",
+        "content": "定义一个类时，无论有没有显示地给出构造方法的定义，系统都会提供一个默认的、无参的构造方法。\n",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1424181211974332416",
+        "description": "定义一个类时，无论有没有显示地给出构造方法的定义，系统都会提供一个默认的、无参的构造方法。\n",
+        "problemPoolIndex": 28,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236226",
+      "number": 29,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "构造方法返回值类型可以用void进行声明。",
+      "content": "构造方法返回值类型可以用void进行声明。",
+      "title": "构造方法返回值类型可以用void进行声明。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236226",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造方法返回值类型可以用void进行声明。",
+        "content": "构造方法返回值类型可以用void进行声明。\n",
+        "type": "TRUE_OR_FALSE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1424181372779753472",
+        "description": "构造方法返回值类型可以用void进行声明。\n",
+        "problemPoolIndex": 29,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236227",
+      "number": 30,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，如果自己定义的类中只定义了有参构造方法，还能使用系统提供的默认的无参构造方法。",
+      "content": "Java中，如果自己定义的类中只定义了有参构造方法，还能使用系统提供的默认的无参构造方法。",
+      "title": "Java中，如果自己定义的类中只定义了有参构造方法，还能使用系统提供的默认的无参构造方法。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236227",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，如果自己定义的类中只定义了有参构造方法，还能使用系统提供的默认的无参构造方法。",
+        "content": "Java中，如果自己定义的类中只定义了有参构造方法，还能使用系统提供的默认的无参构造方法。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1462721581311393792",
+        "description": "Java中，如果自己定义的类中只定义了有参构造方法，还能使用系统提供的默认的无参构造方法。",
+        "problemPoolIndex": 30,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236228",
+      "number": 31,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，构造方法定义返回值类型时，必须用void修饰。",
+      "content": "Java中，构造方法定义返回值类型时，必须用void修饰。",
+      "title": "Java中，构造方法定义返回值类型时，必须用void修饰。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236228",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，构造方法定义返回值类型时，必须用void修饰。",
+        "content": "Java中，构造方法定义返回值类型时，必须用void修饰。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1462721739503661056",
+        "description": "Java中，构造方法定义返回值类型时，必须用void修饰。",
+        "problemPoolIndex": 31,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236229",
+      "number": 32,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "这是一个判断题的样例。答案为T，分值为5分。",
+      "content": "这是一个判断题的样例。答案为T，分值为5分。",
+      "title": "在Java中，如果一个类没有定义任何构造方法，编译时会报错。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236229",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java中，如果一个类没有定义任何构造方法，编译时会报错。",
+        "content": "这是一个判断题的样例。答案为T，分值为5分。",
+        "type": "TRUE_OR_FALSE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1601587555081121792",
+        "description": "这是一个判断题的样例。答案为T，分值为5分。",
+        "problemPoolIndex": 32,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236230",
+      "number": 33,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，构造方法中不能有return语句。",
+      "content": "Java中，构造方法中不能有return语句。",
+      "title": "Java中，构造方法中不能有return语句。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236230",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，构造方法中不能有return语句。",
+        "content": "Java中，构造方法中不能有return语句。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1635863898157428736",
+        "description": "Java中，构造方法中不能有return语句。",
+        "problemPoolIndex": 33,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236231",
+      "number": 34,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，构造方法不能使用 对象名.构造方法名调用。",
+      "content": "Java中，构造方法不能使用 对象名.构造方法名调用。",
+      "title": "Java中，构造方法不能使用 对象名.构造方法名调用。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236231",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，构造方法不能使用 对象名.构造方法名调用。",
+        "content": "Java中，构造方法不能使用 对象名.构造方法名调用。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1635864790327836672",
+        "description": "Java中，构造方法不能使用 对象名.构造方法名调用。",
+        "problemPoolIndex": 34,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236232",
+      "number": 35,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，在定义类的时候，如果用户只定义了有参构造方法，仍然可以使用无参构造方法实例化对象。",
+      "content": "Java中，在定义类的时候，如果用户只定义了有参构造方法，仍然可以使用无参构造方法实例化对象。",
+      "title": "Java中，在定义类的时候，如果用户只定义了有参构造方法，仍然可以使用无参构造方法实例化对象。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236232",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，在定义类的时候，如果用户只定义了有参构造方法，仍然可以使用无参构造方法实例化对象。",
+        "content": "Java中，在定义类的时候，如果用户只定义了有参构造方法，仍然可以使用无参构造方法实例化对象。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1635866191040823296",
+        "description": "Java中，在定义类的时候，如果用户只定义了有参构造方法，仍然可以使用无参构造方法实例化对象。",
+        "problemPoolIndex": 35,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236233",
+      "number": 36,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，子类中所有的构造方法默认都会访问父类中空参数的构造方法。",
+      "content": "Java中，子类中所有的构造方法默认都会访问父类中空参数的构造方法。",
+      "title": "Java中，子类中所有的构造方法默认都会访问父类中空参数的构造方法。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236233",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，子类中所有的构造方法默认都会访问父类中空参数的构造方法。",
+        "content": "Java中，子类中所有的构造方法默认都会访问父类中空参数的构造方法。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1637484034878554112",
+        "description": "Java中，子类中所有的构造方法默认都会访问父类中空参数的构造方法。",
+        "problemPoolIndex": 36,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236234",
+      "number": 37,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "在Java中，如果一个类没有定义任何构造方法，编译时会报错。",
+      "content": "在Java中，如果一个类没有定义任何构造方法，编译时会报错。",
+      "title": "在Java中，如果一个类没有定义任何构造方法，编译时会报错。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236234",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java中，如果一个类没有定义任何构造方法，编译时会报错。",
+        "content": "在Java中，如果一个类没有定义任何构造方法，编译时会报错。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吴光生",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1672179965531914240",
+        "description": "在Java中，如果一个类没有定义任何构造方法，编译时会报错。",
+        "problemPoolIndex": 37,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "974911818648657920",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236235",
+      "number": 38,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "类的构造方法没有返回值。",
+      "content": "类的构造方法没有返回值。",
+      "title": "构造方法没有返回值。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236235",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造方法没有返回值。",
+        "content": "类的构造方法没有返回值。",
+        "type": "TRUE_OR_FALSE",
+        "author": "郑珺",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1673702192572125184",
+        "description": "类的构造方法没有返回值。",
+        "problemPoolIndex": 38,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129882021165236236",
+      "number": 39,
+      "type": "TRUE_OR_FALSE",
+      "prompt": "Java中，类的构造方法没有返回值。",
+      "content": "Java中，类的构造方法没有返回值。",
+      "title": "Java中，类的构造方法没有返回值。",
+      "options": [],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129882021165236236",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中，类的构造方法没有返回值。",
+        "content": "Java中，类的构造方法没有返回值。",
+        "type": "TRUE_OR_FALSE",
+        "author": "吕行军",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1772555253934850048",
+        "description": "Java中，类的构造方法没有返回值。",
+        "problemPoolIndex": 39,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234768",
+      "number": 1,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下关于构造函数的描述错误的是（ ）。 @[](1) A. 构造函数的返回类型只能是void型。 B. 构造函数是类的一种特殊函数，它的方法名必须与类名相同。 C. 构造函数的主要作用是完成对类的对象的初始化工作。 D. 一般在创建新对象时，系统会自动调用构造函数。",
+      "content": "以下关于构造函数的描述错误的是（    ）。    @[](1)\nA. 构造函数的返回类型只能是void型。\nB. 构造函数是类的一种特殊函数，它的方法名必须与类名相同。 \nC. 构造函数的主要作用是完成对类的对象的初始化工作。 \nD. 一般在创建新对象时，系统会自动调用构造函数。",
+      "title": "以下关于构造函数的描述错误的是（    ）。",
+      "options": [
+        "构造函数的返回类型只能是void型。",
+        "构造函数是类的一种特殊函数，它的方法名必须与类名相同。",
+        "构造函数的主要作用是完成对类的对象的初始化工作。",
+        "一般在创建新对象时，系统会自动调用构造函数。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234768",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "构造函数的返回类型只能是void型。",
+              "构造函数是类的一种特殊函数，它的方法名必须与类名相同。",
+              "构造函数的主要作用是完成对类的对象的初始化工作。",
+              "一般在创建新对象时，系统会自动调用构造函数。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下关于构造函数的描述错误的是（    ）。",
+        "content": "以下关于构造函数的描述错误的是（    ）。    @[](1)\nA. 构造函数的返回类型只能是void型。\nB. 构造函数是类的一种特殊函数，它的方法名必须与类名相同。 \nC. 构造函数的主要作用是完成对类的对象的初始化工作。 \nD. 一般在创建新对象时，系统会自动调用构造函数。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "2734",
+        "description": "以下关于构造函数的描述错误的是（    ）。",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234769",
+      "number": 2,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于被私有访问控制符private修饰的成员变量，以下说法正确的是（ ） @[](2) A. 可以被三种类所引用：该类自身、与它在同一个包中的其他类、在其他包中的该类的子类 B. 可以被两种类访问和引用：该类本身、该类的所有子类 C. 只能被该类自身所访问和修改 D. 只能被同一个包中的类访问",
+      "content": "关于被私有访问控制符private修饰的成员变量，以下说法正确的是（  ）  @[](2)\nA. 可以被三种类所引用：该类自身、与它在同一个包中的其他类、在其他包中的该类的子类 \nB. 可以被两种类访问和引用：该类本身、该类的所有子类 \nC. 只能被该类自身所访问和修改 \nD. 只能被同一个包中的类访问",
+      "title": "关于被私有访问控制符private修饰的成员变量，以下说法正确的是（  ）",
+      "options": [
+        "可以被三种类所引用：该类自身、与它在同一个包中的其他类、在其他包中的该类的子类",
+        "可以被两种类访问和引用：该类本身、该类的所有子类",
+        "只能被该类自身所访问和修改",
+        "只能被同一个包中的类访问"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234769",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "可以被三种类所引用：该类自身、与它在同一个包中的其他类、在其他包中的该类的子类",
+              "可以被两种类访问和引用：该类本身、该类的所有子类",
+              "只能被该类自身所访问和修改",
+              "只能被同一个包中的类访问"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于被私有访问控制符private修饰的成员变量，以下说法正确的是（  ）",
+        "content": "关于被私有访问控制符private修饰的成员变量，以下说法正确的是（  ）  @[](2)\nA. 可以被三种类所引用：该类自身、与它在同一个包中的其他类、在其他包中的该类的子类 \nB. 可以被两种类访问和引用：该类本身、该类的所有子类 \nC. 只能被该类自身所访问和修改 \nD. 只能被同一个包中的类访问",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "2750",
+        "description": "关于被私有访问控制符private修饰的成员变量，以下说法正确的是（  ）",
+        "problemPoolIndex": 2,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234770",
+      "number": 3,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列方法头中哪一个不与其他方法形成重载(overload)关系?（ ） @[](2) A. void mmm() B. void mmm(int i) C. void mmm(String s) D. int mm()",
+      "content": "下列方法头中哪一个不与其他方法形成重载(overload)关系?（    ）  @[](2)      \nA.  void mmm()                          \nB. void mmm(int i)        \nC. void mmm(String s)                      \nD. int mm()",
+      "title": "下列方法头中哪一个不与其他方法形成重载(overload)关系?（    ）",
+      "options": [
+        "void mmm()",
+        "void mmm(int i)",
+        "void mmm(String s)",
+        "int mm()"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234770",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "void mmm()",
+              "void mmm(int i)",
+              "void mmm(String s)",
+              "int mm()"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列方法头中哪一个不与其他方法形成重载(overload)关系?（    ）",
+        "content": "下列方法头中哪一个不与其他方法形成重载(overload)关系?（    ）  @[](2)      \nA.  void mmm()                          \nB. void mmm(int i)        \nC. void mmm(String s)                      \nD. int mm()",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王从银",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "2752",
+        "description": "下列方法头中哪一个不与其他方法形成重载(overload)关系?（    ）",
+        "problemPoolIndex": 3,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "36",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234771",
+      "number": 4,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "一个*.java文件中可以包含多少个public类？ @[](2) A. 最多1个 B. 最少1个 C. 只能是0个 D. 不限制",
+      "content": "一个*.java文件中可以包含多少个public类？   @[](2)\n\nA. 最多1个\nB. 最少1个\nC. 只能是0个\nD. 不限制",
+      "title": "一个*.java文件中可以包含多少个public类？   ",
+      "options": [
+        "最多1个",
+        "最少1个",
+        "只能是0个",
+        "不限制"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234771",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "最多1个",
+              "最少1个",
+              "只能是0个",
+              "不限制"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "一个*.java文件中可以包含多少个public类？   ",
+        "content": "一个*.java文件中可以包含多少个public类？   @[](2)\n\nA. 最多1个\nB. 最少1个\nC. 只能是0个\nD. 不限制\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "张峰",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1078268025439387648",
+        "description": "一个*.java文件中可以包含多少个public类？",
+        "problemPoolIndex": 4,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234772",
+      "number": 5,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "访问修饰符作用范围由大到小是 @[](1) A. private-default-protected-public B. public-default-protected-private C. private-protected-default-public D. public-protected-default-private",
+      "content": "访问修饰符作用范围由大到小是   @[](1)\n\nA. private-default-protected-public\nB. public-default-protected-private\nC. private-protected-default-public\nD. public-protected-default-private",
+      "title": "访问修饰符作用范围由大到小是   ",
+      "options": [
+        "private-default-protected-public",
+        "public-default-protected-private",
+        "private-protected-default-public",
+        "public-protected-default-private"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234772",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "private-default-protected-public",
+              "public-default-protected-private",
+              "private-protected-default-public",
+              "public-protected-default-private"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "访问修饰符作用范围由大到小是   ",
+        "content": "访问修饰符作用范围由大到小是   @[](1)\n\nA. private-default-protected-public\nB. public-default-protected-private\nC. private-protected-default-public\nD. public-protected-default-private\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "郑如滨",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1205027308216573952",
+        "description": "访问修饰符作用范围由大到小是",
+        "problemPoolIndex": 5,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "46",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234773",
+      "number": 6,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于下面的类描述中正确的是： @[](1) ``` class Test{ void test(int i){ System.out.println(\"I am an int.\"); } void test(String s){ System.out.println(\"I am a char\"); } public static void main(String args[]){ Test t=new Test(); t.test('a'); } } ``` A. 编译出错 B. 编译通过，运行出错 C. 编译通过，运行时输出“I am an int” D. 编译通过，运行时输出“I am a char\"",
+      "content": "关于下面的类描述中正确的是：   @[](1)\n```\nclass Test{                                     \n    void test(int i){                             \n        System.out.println(\"I am an int.\");             \n    }                                             \n    void test(String s){                              \n        System.out.println(\"I am a char\");             \n    }                                             \n    public static void main(String args[]){           \n        Test t=new Test();                            \n        t.test('a');                                  \n    }                                         \n}       \n```\nA. 编译出错\nB. 编译通过，运行出错\nC. 编译通过，运行时输出“I am an int”\nD. 编译通过，运行时输出“I am a char\"",
+      "title": "关于下面的类描述中正确的是：   ",
+      "options": [
+        "编译出错",
+        "编译通过，运行出错",
+        "编译通过，运行时输出“I am an int”",
+        "编译通过，运行时输出“I am a char\""
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234773",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "编译出错",
+              "编译通过，运行出错",
+              "编译通过，运行时输出“I am an int”",
+              "编译通过，运行时输出“I am a char\""
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于下面的类描述中正确的是：   ",
+        "content": "关于下面的类描述中正确的是：   @[](1)\n```\nclass Test{                                     \n    void test(int i){                             \n        System.out.println(\"I am an int.\");             \n    }                                             \n    void test(String s){                              \n        System.out.println(\"I am a char\");             \n    }                                             \n    public static void main(String args[]){           \n        Test t=new Test();                            \n        t.test('a');                                  \n    }                                         \n}       \n```\nA. 编译出错\nB. 编译通过，运行出错\nC. 编译通过，运行时输出“I am an int”\nD. 编译通过，运行时输出“I am a char\"\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "郑如滨",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1205284708274200576",
+        "description": "关于下面的类描述中正确的是：\n```\nclass Test{\n    void test(int i){\n        System.out.println(\"I am an int.\");\n    }\n    void test(String s){\n        System.out.println(\"I am a char\");\n    }\n    public static void main(String args[]){\n        Test t=new Test();\n        t.test('a');\n    }\n}\n```",
+        "problemPoolIndex": 6,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "46",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234774",
+      "number": 7,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "指出下列程序的运行结果: ``` public class Example{ String str = new String(“good”); char[] ch = {‘a’,’b’,’c’}; public static void main(String[] args){ Example ex= new Example(); ex.change(ex.str,ex.ch); System.out.print(ex.str += ” and ”); System.out.print(ex.ch); } public void change(String str,char ch[]){ str = “test ok”; ch[0] = ‘g’; } } ```",
+      "content": "指出下列程序的运行结果:\n```\npublic class Example{\n\tString str = new String(“good”);\n\tchar[] ch = {‘a’,’b’,’c’};\n\tpublic static void main(String[] args){\n\t\tExample ex= new Example();\n\t\tex.change(ex.str,ex.ch);\n\t\tSystem.out.print(ex.str += ” and  ”);\n\t\tSystem.out.print(ex.ch);\n}\npublic void change(String str,char ch[]){\n\tstr = “test ok”;\n\tch[0] = ‘g’;\n}\n}\n\n```",
+      "title": "指出下列程序的运行结果:  ",
+      "options": [
+        "good and abc",
+        "good and gbc",
+        "test ok and abc",
+        "test ok and gbc"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234774",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "good and abc",
+              "good and gbc",
+              "test ok and abc",
+              "test ok and gbc"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "指出下列程序的运行结果:  ",
+        "content": "指出下列程序的运行结果:\n```\npublic class Example{\n\tString str = new String(“good”);\n\tchar[] ch = {‘a’,’b’,’c’};\n\tpublic static void main(String[] args){\n\t\tExample ex= new Example();\n\t\tex.change(ex.str,ex.ch);\n\t\tSystem.out.print(ex.str += ” and  ”);\n\t\tSystem.out.print(ex.ch);\n}\npublic void change(String str,char ch[]){\n\tstr = “test ok”;\n\tch[0] = ‘g’;\n}\n}\n\n```",
+        "type": "MULTIPLE_CHOICE",
+        "author": "郑如滨",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1205293288821948416",
+        "description": "指出下列程序的运行结果:\n```\npublic class Example{\n\tString str = new String(“good”);\n\tchar[] ch = {‘a’,’b’,’c’};\n\tpublic static void main(String[] args){\n\t\tExample ex= new Example();\n\t\tex.change(ex.str,ex.ch);\n\t\tSystem.out.print(ex.str += ” and  ”);\n\t\tSystem.out.print(ex.ch);\n}\npublic void change(String str,char ch[]){\n\tstr = “test ok”;\n\tch[0] = ‘g’;\n}\n}\n\n```",
+        "problemPoolIndex": 7,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "46",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234775",
+      "number": 8,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "类中的一个成员方法被下面那个修饰符修饰时，该方法只能在本类被访问 ( )。 @[](2) A. public B. protected C. private D. default",
+      "content": "类中的一个成员方法被下面那个修饰符修饰时，该方法只能在本类被访问 (    )。\n\n\n@[](2)\n\nA. public\nB. protected\nC. private\nD. default",
+      "title": "类中的一个成员方法被下面那个修饰符修饰时，该方法只能在本类被访问 (    )。",
+      "options": [
+        "public",
+        "protected",
+        "private",
+        "default"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234775",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "public",
+              "protected",
+              "private",
+              "default"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类中的一个成员方法被下面那个修饰符修饰时，该方法只能在本类被访问 (    )。",
+        "content": "类中的一个成员方法被下面那个修饰符修饰时，该方法只能在本类被访问 (    )。\n\n\n@[](2)\n\nA. public\nB. protected\nC. private\nD. default",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1227222586638880768",
+        "description": "类中的一个成员方法被下面那个修饰符修饰时，该方法只能在本类被访问 (    )。",
+        "problemPoolIndex": 8,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234776",
+      "number": 9,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数的个数、类型或顺序各不相同，传回的值也可以不相同，这种面相对象程序特性称为（ ）。 @[](2) A. 隐藏 B. 覆盖 C. 重载 D. Java不支持此特性",
+      "content": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数的个数、类型或顺序各不相同，传回的值也可以不相同，这种面相对象程序特性称为（ ）。   @[](2)\n\nA. 隐藏\nB. 覆盖\nC. 重载\nD. Java不支持此特性",
+      "title": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数的个数、类型或顺序各不相同，传回的值也可以不相同，这种面相对象程",
+      "options": [
+        "隐藏",
+        "覆盖",
+        "重载",
+        "Java不支持此特性"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234776",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "隐藏",
+              "覆盖",
+              "重载",
+              "Java不支持此特性"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数的个数、类型或顺序各不相同，传回的值也可以不相同，这种面相对象程",
+        "content": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数的个数、类型或顺序各不相同，传回的值也可以不相同，这种面相对象程序特性称为（ ）。   @[](2)\n\nA. 隐藏\nB. 覆盖\nC. 重载\nD. Java不支持此特性\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1235102510843342848",
+        "description": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数的个数、类型或顺序各不相同，传回的值也可以不相同，这种面相对象程序特性称为（ ）。",
+        "problemPoolIndex": 9,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234777",
+      "number": 10,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在下面类的定义中，填出空缺的内容 ： ``` public class Person { String name ; int age ; public _________ toString( ) { return ( name+\" \"+age ); } } ```",
+      "content": "在下面类的定义中，填出空缺的内容 ：\n```\npublic class Person {\n\t  String name  ;\n\t  int age  ;\n\t  public _________ toString( ) {\n\t\treturn  ( name+\" \"+age );\n\t  }\n}\n```",
+      "title": "在下面类的定义中，填出空缺的内容 ：",
+      "options": [
+        "void",
+        "String",
+        "int",
+        "char"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234777",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "void",
+              "String",
+              "int",
+              "char"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在下面类的定义中，填出空缺的内容 ：",
+        "content": "在下面类的定义中，填出空缺的内容 ：\n```\npublic class Person {\n\t  String name  ;\n\t  int age  ;\n\t  public _________ toString( ) {\n\t\treturn  ( name+\" \"+age );\n\t  }\n}\n```",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邱颖豫",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1242396689902739456",
+        "description": "在下面类的定义中，填出空缺的内容 ：\n```\npublic class Person {\n\t  String name  ;\n\t  int age  ;\n\t  public _________ toString( ) {\n\t\treturn  ( name+\" \"+age );\n\t  }\n}\n```",
+        "problemPoolIndex": 10,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "920672097645928448",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234778",
+      "number": 11,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面哪句说法是正确的？ @[](2) A. 在类中若无显式定义构造函数，会自动产生一个缺省构造器。 B. 必须显式定义一个构造函数。 C. 每个类都有一个缺省构造函数。 D. 缺省构造函数可以有参数也可以没有参数。",
+      "content": "下面哪句说法是正确的？   @[](2)\n\nA. 在类中若无显式定义构造函数，会自动产生一个缺省构造器。\nB. 必须显式定义一个构造函数。\nC. 每个类都有一个缺省构造函数。\nD. 缺省构造函数可以有参数也可以没有参数。",
+      "title": "下面哪句说法是正确的？   ",
+      "options": [
+        "在类中若无显式定义构造函数，会自动产生一个缺省构造器。",
+        "必须显式定义一个构造函数。",
+        "每个类都有一个缺省构造函数。",
+        "缺省构造函数可以有参数也可以没有参数。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234778",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "在类中若无显式定义构造函数，会自动产生一个缺省构造器。",
+              "必须显式定义一个构造函数。",
+              "每个类都有一个缺省构造函数。",
+              "缺省构造函数可以有参数也可以没有参数。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面哪句说法是正确的？   ",
+        "content": "下面哪句说法是正确的？   @[](2)\n\nA. 在类中若无显式定义构造函数，会自动产生一个缺省构造器。\nB. 必须显式定义一个构造函数。\nC. 每个类都有一个缺省构造函数。\nD. 缺省构造函数可以有参数也可以没有参数。\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1243337002423218176",
+        "description": "下面哪句说法是正确的？",
+        "problemPoolIndex": 11,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234779",
+      "number": 12,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "分析如下代码，正确的是（ ）。 @[](2) ``` class TempClass { int i; public void TempClass(int j) { int i = j; } } public class C { public static void main(String[] args) { TempClass temp = new TempClass(2); } } ``` A. 程序编译错误，因为TempClass没有缺省构造函数。 B. 程序编译错误，因为TempClass没有带一个int参数的构造函数。 C. 程序编译正确，但无法运行因为类C不是公共类。 D. 程序编译和运行都正确。",
+      "content": "分析如下代码，正确的是（  ）。   @[](2)\n```\nclass TempClass {\n  int i;\n  public void TempClass(int j) {\n    int i = j; \n  }\n}\n\npublic class C {\n  public static void main(String[] args) {\n    TempClass temp = new TempClass(2);\n  }\n}\n\n```\n\nA. 程序编译错误，因为TempClass没有缺省构造函数。\nB. 程序编译错误，因为TempClass没有带一个int参数的构造函数。\nC. 程序编译正确，但无法运行因为类C不是公共类。\nD. 程序编译和运行都正确。",
+      "title": "分析如下代码，正确的是（  ）。   ",
+      "options": [
+        "程序编译错误，因为TempClass没有缺省构造函数。",
+        "程序编译错误，因为TempClass没有带一个int参数的构造函数。",
+        "程序编译正确，但无法运行因为类C不是公共类。",
+        "程序编译和运行都正确。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234779",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序编译错误，因为TempClass没有缺省构造函数。",
+              "程序编译错误，因为TempClass没有带一个int参数的构造函数。",
+              "程序编译正确，但无法运行因为类C不是公共类。",
+              "程序编译和运行都正确。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "分析如下代码，正确的是（  ）。   ",
+        "content": "分析如下代码，正确的是（  ）。   @[](2)\n```\nclass TempClass {\n  int i;\n  public void TempClass(int j) {\n    int i = j; \n  }\n}\n\npublic class C {\n  public static void main(String[] args) {\n    TempClass temp = new TempClass(2);\n  }\n}\n\n```\n\nA. 程序编译错误，因为TempClass没有缺省构造函数。\nB. 程序编译错误，因为TempClass没有带一个int参数的构造函数。\nC. 程序编译正确，但无法运行因为类C不是公共类。\nD. 程序编译和运行都正确。\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1243339057527320576",
+        "description": "分析如下代码，正确的是（  ）。   \n```\nclass TempClass {\n  int i;\n  public void TempClass(int j) {\n    int i = j; \n  }\n}\n\npublic class C {\n  public static void main(String[] args) {\n    TempClass temp = new TempClass(2);\n  }\n}\n\n```\n\n",
+        "problemPoolIndex": 12,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234780",
+      "number": 13,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "分析如下代码。 @[](2) ``` public class Test { public static void main(String[] args) { double radius; final double PI= 3.15169; double area = radius * radius * PI; System.out.println(\"Area is \" + area); } } ``` 如下说法哪句是正确的？ A. 程序编译错误，因为变量radius没有初始化。 B. 程序编译错误，因为常量PI定义在方法中。 C. 程序没有编译错误但运行时会出错，因为radius没有初始化。 D. 程序编译和运行正确。",
+      "content": "分析如下代码。   @[](2)\n```\npublic class Test {\n  public static void main(String[] args) {\n    double radius;\n    final double PI= 3.15169;\n    double area = radius * radius * PI;\n    System.out.println(\"Area is \" + area);\n  }\n}\n\n```\n如下说法哪句是正确的？\nA. 程序编译错误，因为变量radius没有初始化。\nB. 程序编译错误，因为常量PI定义在方法中。\nC. 程序没有编译错误但运行时会出错，因为radius没有初始化。\nD. 程序编译和运行正确。",
+      "title": "分析如下代码。   ",
+      "options": [
+        "程序编译错误，因为变量radius没有初始化。",
+        "程序编译错误，因为常量PI定义在方法中。",
+        "程序没有编译错误但运行时会出错，因为radius没有初始化。",
+        "程序编译和运行正确。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234780",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序编译错误，因为变量radius没有初始化。",
+              "程序编译错误，因为常量PI定义在方法中。",
+              "程序没有编译错误但运行时会出错，因为radius没有初始化。",
+              "程序编译和运行正确。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "分析如下代码。   ",
+        "content": "分析如下代码。   @[](2)\n```\npublic class Test {\n  public static void main(String[] args) {\n    double radius;\n    final double PI= 3.15169;\n    double area = radius * radius * PI;\n    System.out.println(\"Area is \" + area);\n  }\n}\n\n```\n如下说法哪句是正确的？\nA. 程序编译错误，因为变量radius没有初始化。\nB. 程序编译错误，因为常量PI定义在方法中。\nC. 程序没有编译错误但运行时会出错，因为radius没有初始化。\nD. 程序编译和运行正确。\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1243341301182164992",
+        "description": "分析如下代码。\n```\npublic class Test {\n  public static void main(String[] args) {\n    double radius;\n    final double PI= 3.15169;\n    double area = radius * radius * PI;\n    System.out.println(\"Area is \" + area);\n  }\n}\n\n```\n如下说法哪句是正确的？",
+        "problemPoolIndex": 13,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234781",
+      "number": 14,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "指出下列程序的运行结果( ) @[](2) ``` public class ObParm{ static int j=20; public static void main(String argv[]){ int i=10; ObParm p=new ObParm(); p.amethod(i); System.out.println(i); System.out.println(j); } public void amethod(int x){ x=x*2; j=j*2; } } ``` A. 10 40 B. 20 40 C. 10 20 D. 20 20",
+      "content": "指出下列程序的运行结果(    )   @[](2)\n```\npublic class ObParm{\n\tstatic int j=20;\n\tpublic static void main(String argv[]){\n\t\tint i=10;\n\t\tObParm p=new ObParm();\n\t\tp.amethod(i);\n\t\tSystem.out.println(i);\n\t\tSystem.out.println(j);\n\t}\n\tpublic void amethod(int x){\n\t\tx=x*2;\n\t\tj=j*2;\n\t} \n}\n```\nA. 10  \n    40\nB. 20   \n    40\nC. 10  \n    20\nD. 20  \n    20",
+      "title": "指出下列程序的运行结果(    )   ",
+      "options": [
+        "10 40",
+        "20 40",
+        "10 20",
+        "20 20"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129866085964234781",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "10   40",
+              "20    40",
+              "10   20",
+              "20   20"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "指出下列程序的运行结果(    )   ",
+        "content": "指出下列程序的运行结果(    )   @[](2)\n```\npublic class ObParm{\n\tstatic int j=20;\n\tpublic static void main(String argv[]){\n\t\tint i=10;\n\t\tObParm p=new ObParm();\n\t\tp.amethod(i);\n\t\tSystem.out.println(i);\n\t\tSystem.out.println(j);\n\t}\n\tpublic void amethod(int x){\n\t\tx=x*2;\n\t\tj=j*2;\n\t} \n}\n```\nA. 10  \n    40\nB. 20   \n    40\nC. 10  \n    20\nD. 20  \n    20\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1249170790718025728",
+        "description": "指出下列程序的运行结果(    )   \n```\npublic class ObParm{\n\tstatic int j=20;\n\tpublic static void main(String argv[]){\n\t\tint i=10;\n\t\tObParm p=new ObParm();\n\t\tp.amethod(i);\n\t\tSystem.out.println(i);\n\t\tSystem.out.println(j);\n\t}\n\tpublic void amethod(int x){\n\t\tx=x*2;\n\t\tj=j*2;\n\t} \n}\n```\n",
+        "problemPoolIndex": 14,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234782",
+      "number": 15,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "类ABC定义如下： @[](2) ``` 1．public class ABC{ 2． public int max( int a, int b) { } 3． 4．} ``` 将以下哪个方法插入行3是不合法的。( ) A. public float max(float a, float b, float c){ } B. public int max(int c, int d){ } C. public float max(float a, float b){ } D. private int max(int a, int b, int c){ }",
+      "content": "类ABC定义如下：   @[](2)\n```\n1．public  class  ABC{\n2．   public int max( int  a, int  b) {   }\n3．\t\t\n4．}\t\n\n```\n将以下哪个方法插入行3是不合法的。( )\nA. public float max(float a, float b, float c){  }\nB. public int max(int c, int d){  }\nC. public float max(float a, float b){  }\nD. private int max(int a, int b, int c){  }",
+      "title": "类ABC定义如下：   ",
+      "options": [
+        "public float max(float a, float b, float c){ }",
+        "public int max(int c, int d){ }",
+        "public float max(float a, float b){ }",
+        "private int max(int a, int b, int c){ }"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234782",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "public float max(float a, float b, float c){  }",
+              "public int max(int c, int d){  }",
+              "public float max(float a, float b){  }",
+              "private int max(int a, int b, int c){  }"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类ABC定义如下：   ",
+        "content": "类ABC定义如下：   @[](2)\n```\n1．public  class  ABC{\n2．   public int max( int  a, int  b) {   }\n3．\t\t\n4．}\t\n\n```\n将以下哪个方法插入行3是不合法的。( )\nA. public float max(float a, float b, float c){  }\nB. public int max(int c, int d){  }\nC. public float max(float a, float b){  }\nD. private int max(int a, int b, int c){  }\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1249171966230441984",
+        "description": "类ABC定义如下：   \n```\n1．public  class  ABC{\n2．   public int max( int  a, int  b) {   }\n3．\t\t\n4．}\t\n\n```\n将以下哪个方法插入行3是不合法的。( )\n",
+        "problemPoolIndex": 15,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234783",
+      "number": 16,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列哪个叙述是正确的? @[](1) A. Java应用程序由若干个类所构成,这些类必须在一个源文件中。 B. Java应用程序由若干个类所构成,这些类可以在一个源文件中,也可以分布在若干个源文件中,其中必须有一个源文件含有主类。 C. Java源文件必须含有主类。 D. Java源文件如果含有主类,主类必须是public类。",
+      "content": "下列哪个叙述是正确的?\n@[](1)\n\nA. Java应用程序由若干个类所构成,这些类必须在一个源文件中。\nB. Java应用程序由若干个类所构成,这些类可以在一个源文件中,也可以分布在若干个源文件中,其中必须有一个源文件含有主类。\nC. Java源文件必须含有主类。\nD. Java源文件如果含有主类,主类必须是public类。",
+      "title": "下列哪个叙述是正确的?",
+      "options": [
+        "Java应用程序由若干个类所构成,这些类必须在一个源文件中。",
+        "Java应用程序由若干个类所构成,这些类可以在一个源文件中,也可以分布在若干个源文件中,其中必须有一个源文件含有主类。",
+        "Java源文件必须含有主类。",
+        "Java源文件如果含有主类,主类必须是public类。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234783",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Java应用程序由若干个类所构成,这些类必须在一个源文件中。",
+              "Java应用程序由若干个类所构成,这些类可以在一个源文件中,也可以分布在若干个源文件中,其中必须有一个源文件含有主类。",
+              "Java源文件必须含有主类。",
+              "Java源文件如果含有主类,主类必须是public类。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列哪个叙述是正确的?",
+        "content": "下列哪个叙述是正确的?\n@[](1)\n\nA. Java应用程序由若干个类所构成,这些类必须在一个源文件中。\nB. Java应用程序由若干个类所构成,这些类可以在一个源文件中,也可以分布在若干个源文件中,其中必须有一个源文件含有主类。\nC. Java源文件必须含有主类。\nD. Java源文件如果含有主类,主类必须是public类。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "sunyu",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1322746348924256256",
+        "description": "下列哪个叙述是正确的?",
+        "problemPoolIndex": 16,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "35",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234784",
+      "number": 17,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "既能作为类的修饰符, 也能作为类成员的修饰符的是( )。 @[](2) A. extends B. Float C. public D. static",
+      "content": "既能作为类的修饰符, 也能作为类成员的修饰符的是( )。\n@[](2)\n\nA. extends\nB. Float\nC. public \nD. static",
+      "title": "既能作为类的修饰符, 也能作为类成员的修饰符的是( )。",
+      "options": [
+        "extends",
+        "Float",
+        "public",
+        "static"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234784",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "extends",
+              "Float",
+              "public ",
+              "static"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "既能作为类的修饰符, 也能作为类成员的修饰符的是( )。",
+        "content": "既能作为类的修饰符, 也能作为类成员的修饰符的是( )。\n@[](2)\n\nA. extends\nB. Float\nC. public \nD. static",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zheng'jun",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1331735524926083072",
+        "description": "既能作为类的修饰符, 也能作为类成员的修饰符的是( )。",
+        "problemPoolIndex": 17,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234785",
+      "number": 18,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "现有如下类声明 ```java public class SomeClass { private int myA; private int myB; private int myC; // Constructor(s) not shown public int getA() { return myA; } public void setB(int value) { myB = value; } } ``` 另一个类中有如下声明 ```java SomeClass obj = new SomeClass(); ``` 以下哪一个代码段编译时不会出错？",
+      "content": "现有如下类声明\n```java\npublic class SomeClass  \n{ \n  private int myA; \n  private int myB; \n  private int myC; \n  // Constructor(s) not shown\n  public int getA() \n  {  return myA;  } \n  public void setB(int value)  \n  {  myB = value;  } \n} \n\n```\n另一个类中有如下声明\n```java\nSomeClass obj = new SomeClass(); \n\n```\n以下哪一个代码段编译时不会出错？",
+      "title": "类与对象",
+      "options": [
+        "```java int x = obj.getA(); ```",
+        "```java int x; obj.getA(x)=x; ```",
+        "```java int x = obj.myA; ```",
+        "```java int x = SomeClass.getA(); ```",
+        "```java int x = getA(obj); ```"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234785",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "```java\nint x = obj.getA();\n```",
+              "```java\nint x;   \nobj.getA(x)=x;\n```",
+              "```java\nint x = obj.myA;\n```",
+              "```java\nint x = SomeClass.getA();\n```",
+              "```java\nint x = getA(obj); \n```"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类与对象",
+        "content": "现有如下类声明\n```java\npublic class SomeClass  \n{ \n  private int myA; \n  private int myB; \n  private int myC; \n  // Constructor(s) not shown\n  public int getA() \n  {  return myA;  } \n  public void setB(int value)  \n  {  myB = value;  } \n} \n\n```\n另一个类中有如下声明\n```java\nSomeClass obj = new SomeClass(); \n\n```\n以下哪一个代码段编译时不会出错？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "Ma",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1582655569689137152",
+        "description": "现有如下类声明\n```java\npublic class SomeClass  \n{ \n  private int myA; \n  private int myB; \n  private int myC; \n  // Constructor(s) not shown\n  public int getA() \n  {  return myA;  } \n  public void setB(int value)  \n  {  myB = value;  } \n} \n\n```\n另一个类中有如下声明\n```java\nSomeClass obj = new SomeClass(); \n\n```\n以下哪一个代码段编译时不会出错？",
+        "problemPoolIndex": 18,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234786",
+      "number": 19,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "现有如下类声明 ```java public class Point { private double x; // x-coordinate private double y; // y-coordinate public Point() { x = 0; y = 0; } public Point(double a, double b) { x = a; y = b; } // There may be instance variables, constructors, and methods that are not shown. } public class Circle { private Point center; private double radius; // Constructs a circle where (a, b) is the center and r is the radius. public Circle(double a, double b, double r) { /* missing code */ } } ``` 以下哪个可以替换`/* missing code */`补全`Circle`类的构造函数？ I. ```java center = new Point(); radius = r; ``` II. ```java center = new Point(a, b); radius = r; ``` III. ```java center = new Point(); center.x = a; center.y = b; radius = r; ```",
+      "content": "现有如下类声明\n```java\npublic class Point\n{\n\tprivate double x;  //  x-coordinate\n\tprivate double y;  //  y-coordinate\n\tpublic Point()\n\t{\n\t\tx = 0;\n\t\ty = 0;\n\t}\n\tpublic Point(double a, double b)\n\t{\n\t\tx = a;\n\t\ty = b;\n\t}\n\t//  There may be instance variables, constructors, and methods that are not shown.\n\t}\n\tpublic class Circle\n\t{\n\t\tprivate Point center;\n\t\tprivate double radius;\n\t//  Constructs a circle where (a, b)   is the center and r  is the radius.\n\tpublic Circle(double a, double b, double r)\n\t{\n\t/* missing code  */\n\t}\n}\n```\n以下哪个可以替换`/* missing code */`补全`Circle`类的构造函数？\n\nI.  \n```java\ncenter = new Point();\nradius = r;\n```\nII.  \n```java\ncenter = new Point(a, b);\nradius = r;\n```\nIII.  \n```java\ncenter = new Point();\ncenter.x = a;\ncenter.y = b;\nradius = r;\n```",
+      "title": "构造函数",
+      "options": [
+        "I",
+        "II",
+        "III",
+        "II和III",
+        "I、II和III"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234786",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "I",
+              "II",
+              "III",
+              "II和III",
+              "I、II和III"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造函数",
+        "content": "现有如下类声明\n```java\npublic class Point\n{\n\tprivate double x;  //  x-coordinate\n\tprivate double y;  //  y-coordinate\n\tpublic Point()\n\t{\n\t\tx = 0;\n\t\ty = 0;\n\t}\n\tpublic Point(double a, double b)\n\t{\n\t\tx = a;\n\t\ty = b;\n\t}\n\t//  There may be instance variables, constructors, and methods that are not shown.\n\t}\n\tpublic class Circle\n\t{\n\t\tprivate Point center;\n\t\tprivate double radius;\n\t//  Constructs a circle where (a, b)   is the center and r  is the radius.\n\tpublic Circle(double a, double b, double r)\n\t{\n\t/* missing code  */\n\t}\n}\n```\n以下哪个可以替换`/* missing code */`补全`Circle`类的构造函数？\n\nI.  \n```java\ncenter = new Point();\nradius = r;\n```\nII.  \n```java\ncenter = new Point(a, b);\nradius = r;\n```\nIII.  \n```java\ncenter = new Point();\ncenter.x = a;\ncenter.y = b;\nradius = r;\n```\n\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "Ma",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1582743731455213568",
+        "description": "现有如下类声明\n```java\npublic class Point\n{\n\tprivate double x;  //  x-coordinate\n\tprivate double y;  //  y-coordinate\n\tpublic Point()\n\t{\n\t\tx = 0;\n\t\ty = 0;\n\t}\n\tpublic Point(double a, double b)\n\t{\n\t\tx = a;\n\t\ty = b;\n\t}\n\t//  There may be instance variables, constructors, and methods that are not shown.\n\t}\n\tpublic class Circle\n\t{\n\t\tprivate Point center;\n\t\tprivate double radius;\n\t//  Constructs a circle where (a, b)   is the center and r  is the radius.\n\tpublic Circle(double a, double b, double r)\n\t{\n\t/* missing code  */\n\t}\n}\n```\n以下哪个可以替换`/* missing code */`补全`Circle`类的构造函数？\n\nI.  \n```java\ncenter = new Point();\nradius = r;\n```\nII.  \n```java\ncenter = new Point(a, b);\nradius = r;\n```\nIII.  \n```java\ncenter = new Point();\ncenter.x = a;\ncenter.y = b;\nradius = r;\n```\n\n\n",
+        "problemPoolIndex": 19,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234787",
+      "number": 20,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "现有如下类定义 ```java public class Person { private String myName; private int myYearOfBirth; public Person(String name, int yearOfBirth) { myName = name; myYearOfBirth = yearOfBirth; } public String getName() { return myName; } public void setName(String name) { myName = name; } // There may be instance variables, constructors, and methods that are not shown. } ``` 假设有如下代码： `Person student = new Person(\"Thomas\", 1995); ` 请问以下哪个代码可以只将 \"Thomas\"替换为\"Tom\"？",
+      "content": "现有如下类定义\n```java\npublic class Person \n{ \n  private String myName; \n  private int myYearOfBirth; \n  public Person(String name, int yearOfBirth) \n  { \n    myName = name; \n    myYearOfBirth = yearOfBirth; \n  } \n  public String getName() \n  {  return myName;  } \n  public void setName(String name) \n  {  myName = name;  } \n  // There may be instance variables, constructors, and methods that are not shown.\n} \n```\n假设有如下代码：\n`Person student = new Person(\"Thomas\", 1995); `\n请问以下哪个代码可以只将 \"Thomas\"替换为\"Tom\"？",
+      "title": "类与对象",
+      "options": [
+        "`student = new Person(\"Tom\", 1996);`",
+        "`student.getName(\"Tom\");`",
+        "`student.myName = \"Tom\";`",
+        "`student.setName(\"Tom\");`",
+        "`Person.setName(\"Tom\");`"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234787",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "`student = new Person(\"Tom\", 1996);`",
+              "`student.getName(\"Tom\");`",
+              "`student.myName = \"Tom\";`",
+              "`student.setName(\"Tom\");`",
+              "`Person.setName(\"Tom\");`"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "类与对象",
+        "content": "现有如下类定义\n```java\npublic class Person \n{ \n  private String myName; \n  private int myYearOfBirth; \n  public Person(String name, int yearOfBirth) \n  { \n    myName = name; \n    myYearOfBirth = yearOfBirth; \n  } \n  public String getName() \n  {  return myName;  } \n  public void setName(String name) \n  {  myName = name;  } \n  // There may be instance variables, constructors, and methods that are not shown.\n} \n```\n假设有如下代码：\n`Person student = new Person(\"Thomas\", 1995); `\n请问以下哪个代码可以只将 \"Thomas\"替换为\"Tom\"？ \n\n\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "Ma",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1584929838989197312",
+        "description": "现有如下类定义\n```java\npublic class Person \n{ \n  private String myName; \n  private int myYearOfBirth; \n  public Person(String name, int yearOfBirth) \n  { \n    myName = name; \n    myYearOfBirth = yearOfBirth; \n  } \n  public String getName() \n  {  return myName;  } \n  public void setName(String name) \n  {  myName = name;  } \n  // There may be instance variables, constructors, and methods that are not shown.\n} \n```\n假设有如下代码：\n`Person student = new Person(\"Thomas\", 1995); `\n请问以下哪个代码可以只将 \"Thomas\"替换为\"Tom\"？ \n\n\n\n",
+        "problemPoolIndex": 20,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234788",
+      "number": 21,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "private 级的成员可以被哪些对象访问",
+      "content": "private 级的成员可以被哪些对象访问",
+      "title": "访问修饰符",
+      "options": [
+        "同一包中的其他类",
+        "仅同一类的私有成员方法",
+        "仅同一类的所有成员方法",
+        "所有其他类"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234788",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "同一包中的其他类",
+              "仅同一类的私有成员方法",
+              "仅同一类的所有成员方法",
+              "所有其他类"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "访问修饰符",
+        "content": "private 级的成员可以被哪些对象访问\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "大数据2021",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1586158053999800320",
+        "description": "private 级的成员可以被哪些对象访问\n\n",
+        "problemPoolIndex": 21,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234789",
+      "number": 22,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于类的构造方法，以下描述中错误的是",
+      "content": "关于类的构造方法，以下描述中错误的是",
+      "title": "构造方法",
+      "options": [
+        "当创建一个对象时，该对象的构造方法会被自动调用",
+        "同一个类可以有几个构造方法，各构造方法的参数必须不同",
+        "同一个类可以有几个构造方法，各构造方法的参数必须相同",
+        "构造方法的名称与类的名称相同"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234789",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "当创建一个对象时，该对象的构造方法会被自动调用",
+              "同一个类可以有几个构造方法，各构造方法的参数必须不同",
+              "同一个类可以有几个构造方法，各构造方法的参数必须相同\n",
+              "构造方法的名称与类的名称相同"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造方法",
+        "content": "关于类的构造方法，以下描述中错误的是\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "大数据2021",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1586161772271271936",
+        "description": "关于类的构造方法，以下描述中错误的是\n",
+        "problemPoolIndex": 22,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "153",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234790",
+      "number": 23,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中，下面哪个关键字用于将类中的属性私有化？",
+      "content": "在Java中，下面哪个关键字用于将类中的属性私有化？",
+      "title": "在Java中，下面哪个关键字用于将类中的属性私有化？",
+      "options": [
+        "default",
+        "public",
+        "private",
+        "protected"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234790",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "default",
+              "public",
+              "private",
+              "protected"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java中，下面哪个关键字用于将类中的属性私有化？",
+        "content": "在Java中，下面哪个关键字用于将类中的属性私有化？\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1600816921111687168",
+        "description": "在Java中，下面哪个关键字用于将类中的属性私有化？\n\n",
+        "problemPoolIndex": 23,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234791",
+      "number": 24,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Java中以下关于protected的说法中,正确的是？",
+      "content": "Java中以下关于protected的说法中,正确的是？",
+      "title": "Java中以下关于protected的说法中,正确的是？",
+      "options": [
+        "protected修饰的方法,只能给子类使用",
+        "protected修饰的类,类中的所有方法只能给子类使用",
+        "如果一个类的成员被protected修饰,那么这个成员既能被同一包下的其它类访问,也能被不同包 下该类的子类访问",
+        "以上都不对"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234791",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "protected修饰的方法,只能给子类使用",
+              "protected修饰的类,类中的所有方法只能给子类使用",
+              "如果一个类的成员被protected修饰,那么这个成员既能被同一包下的其它类访问,也能被不同包\n下该类的子类访问",
+              "以上都不对"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java中以下关于protected的说法中,正确的是？",
+        "content": "Java中以下关于protected的说法中,正确的是？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1601033505147179008",
+        "description": "Java中以下关于protected的说法中,正确的是？",
+        "problemPoolIndex": 24,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129866085964234792",
+      "number": 25,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序的特性称为",
+      "content": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序的特性称为",
+      "title": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序",
+      "options": [
+        "隐藏",
+        "覆盖",
+        "重载",
+        "重写"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129866085964234792",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "隐藏",
+              "覆盖",
+              "重载",
+              "重写"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序",
+        "content": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序的特性称为",
+        "type": "MULTIPLE_CHOICE",
+        "author": "郑珺",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1660932212076044288",
+        "description": "在Java中，一个类可同时定义许多同名的方法，这些方法的形式参数个数、类型或顺序各不相同，传回的值也可以不相同。这种面向对象程序的特性称为",
+        "problemPoolIndex": 25,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744384",
+      "number": 26,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于类中成员变量的作用范围，下述说法中正确的是（ ）。 @[](2) A. 只有用public修饰的变量才能在所有方法中使用 B. 用private修饰的成员变量可以在main方法中直接使用 C. 类中所有成员变量在所有成员方法中有效 D. 用static修饰的成员变量只能在用static修饰的方法中使用",
+      "content": "关于类中成员变量的作用范围，下述说法中正确的是（ ）。 @[](2)\nA. 只有用public修饰的变量才能在所有方法中使用\nB. 用private修饰的成员变量可以在main方法中直接使用\nC. 类中所有成员变量在所有成员方法中有效\nD. 用static修饰的成员变量只能在用static修饰的方法中使用",
+      "title": "关于类中成员变量的作用范围，下述说法中正确的是（ ）。",
+      "options": [
+        "只有用public修饰的变量才能在所有方法中使用",
+        "用private修饰的成员变量可以在main方法中直接使用",
+        "类中所有成员变量在所有成员方法中有效",
+        "用static修饰的成员变量只能在用static修饰的方法中使用"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744384",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "只有用public修饰的变量才能在所有方法中使用",
+              "用private修饰的成员变量可以在main方法中直接使用",
+              "类中所有成员变量在所有成员方法中有效",
+              "用static修饰的成员变量只能在用static修饰的方法中使用"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于类中成员变量的作用范围，下述说法中正确的是（ ）。",
+        "content": "关于类中成员变量的作用范围，下述说法中正确的是（ ）。 @[](2)\nA. 只有用public修饰的变量才能在所有方法中使用\nB. 用private修饰的成员变量可以在main方法中直接使用\nC. 类中所有成员变量在所有成员方法中有效\nD. 用static修饰的成员变量只能在用static修饰的方法中使用",
+        "type": "MULTIPLE_CHOICE",
+        "author": "强彦",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "3115",
+        "description": "关于类中成员变量的作用范围，下述说法中正确的是（ ）。",
+        "problemPoolIndex": 26,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "97",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744385",
+      "number": 27,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "方法体内定义的变量称局部变量，下述关于局部变量的说法中错误的是（ ）。@[](2) A. 局部变量仅在所定义的代码块内（花括号对内）有效 B. 局部变量不能加修饰词修饰 C. 局部变量不能与类中的成员变量同名 D. 局部变量未经赋值不能使用",
+      "content": "方法体内定义的变量称局部变量，下述关于局部变量的说法中错误的是（ ）。@[](2)\nA. 局部变量仅在所定义的代码块内（花括号对内）有效 \nB. 局部变量不能加修饰词修饰\nC. 局部变量不能与类中的成员变量同名\nD. 局部变量未经赋值不能使用",
+      "title": "方法体内定义的变量称局部变量，下述关于局部变量的说法中错误的是（ ）。",
+      "options": [
+        "局部变量仅在所定义的代码块内（花括号对内）有效",
+        "局部变量不能加修饰词修饰",
+        "局部变量不能与类中的成员变量同名",
+        "局部变量未经赋值不能使用"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744385",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "局部变量仅在所定义的代码块内（花括号对内）有效",
+              "局部变量不能加修饰词修饰",
+              "局部变量不能与类中的成员变量同名",
+              "局部变量未经赋值不能使用"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "方法体内定义的变量称局部变量，下述关于局部变量的说法中错误的是（ ）。",
+        "content": "方法体内定义的变量称局部变量，下述关于局部变量的说法中错误的是（ ）。@[](2)\nA. 局部变量仅在所定义的代码块内（花括号对内）有效 \nB. 局部变量不能加修饰词修饰\nC. 局部变量不能与类中的成员变量同名\nD. 局部变量未经赋值不能使用",
+        "type": "MULTIPLE_CHOICE",
+        "author": "强彦",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "3116",
+        "description": "方法体内定义的变量称局部变量，下述关于局部变量的说法中错误的是（ ）。",
+        "problemPoolIndex": 27,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "97",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744386",
+      "number": 28,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面的（ ）操作符可以使其修饰的变量只能对同包中的类或子类可见 @[](2) A. private B. public C. protected D. default",
+      "content": "下面的（   ）操作符可以使其修饰的变量只能对同包中的类或子类可见 @[](2)\n\nA. private\nB. public\nC. protected\nD. default",
+      "title": "下面的（   ）操作符可以使其修饰的变量只能对同包中的类或子类可见 ",
+      "options": [
+        "private",
+        "public",
+        "protected",
+        "default"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744386",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "private",
+              "public",
+              "protected",
+              "default"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下面的（   ）操作符可以使其修饰的变量只能对同包中的类或子类可见 ",
+        "content": "下面的（   ）操作符可以使其修饰的变量只能对同包中的类或子类可见 @[](2)\n\nA. private\nB. public\nC. protected\nD. default\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1229928808655769600",
+        "description": "下面的（   ）操作符可以使其修饰的变量只能对同包中的类或子类可见",
+        "problemPoolIndex": 28,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744387",
+      "number": 29,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "分析如下代码。 @[](2) ``` class Circle { private double radius; public Circle(double radius) { radius = radius; } } ``` 如下哪句是正确的？ A. 程序有一个编译错误，因为没有main方法。 B. 程序可以编译，但没有创建一个特定radius的Circle对象。对象的radius始终为0。 C. 程序有一个编译错误，因为不能radius = radius。 D. 程序无法编译，因为Circle没有缺省的构造函数。",
+      "content": "分析如下代码。   @[](2)\n```\nclass Circle {\n  private double radius;\n  \n  public Circle(double radius) {\n    radius = radius;  \n  }\n}\t\n\n```\n如下哪句是正确的？\nA. 程序有一个编译错误，因为没有main方法。\nB. 程序可以编译，但没有创建一个特定radius的Circle对象。对象的radius始终为0。\nC. 程序有一个编译错误，因为不能radius = radius。\nD. 程序无法编译，因为Circle没有缺省的构造函数。",
+      "title": "分析如下代码。   ",
+      "options": [
+        "程序有一个编译错误，因为没有main方法。",
+        "程序可以编译，但没有创建一个特定radius的Circle对象。对象的radius始终为0。",
+        "程序有一个编译错误，因为不能radius = radius。",
+        "程序无法编译，因为Circle没有缺省的构造函数。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744387",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "程序有一个编译错误，因为没有main方法。",
+              "程序可以编译，但没有创建一个特定radius的Circle对象。对象的radius始终为0。",
+              "程序有一个编译错误，因为不能radius = radius。",
+              "程序无法编译，因为Circle没有缺省的构造函数。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "分析如下代码。   ",
+        "content": "分析如下代码。   @[](2)\n```\nclass Circle {\n  private double radius;\n  \n  public Circle(double radius) {\n    radius = radius;  \n  }\n}\t\n\n```\n如下哪句是正确的？\nA. 程序有一个编译错误，因为没有main方法。\nB. 程序可以编译，但没有创建一个特定radius的Circle对象。对象的radius始终为0。\nC. 程序有一个编译错误，因为不能radius = radius。\nD. 程序无法编译，因为Circle没有缺省的构造函数。\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1243343022167826432",
+        "description": "分析如下代码。\n```\nclass Circle {\n  private double radius;\n\n  public Circle(double radius) {\n    radius = radius;\n  }\n}\n\n```\n如下哪句是正确的？",
+        "problemPoolIndex": 29,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744388",
+      "number": 30,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "执行下面的程序，输出结果是（ ）。 @[](2) ``` public class Test { int x= 12; public void method(int x) { x+=x; System.out.println(x); } public static void main(String[] args){ Test t = new Test(); t.method(5); } } ``` A. 5 B. 10 C. 12 D. 24",
+      "content": "执行下面的程序，输出结果是（ ）。   @[](2)\n```\npublic class Test {\n        int x= 12;\n         public void method(int x) {\n               x+=x;\n              System.out.println(x);\n         }\n         public static void main(String[] args){\n                 Test t = new Test();\n                 t.method(5);\n         }\n}\n```\n\nA. 5\nB. 10\nC. 12\nD. 24",
+      "title": "执行下面的程序，输出结果是（ ）。   ",
+      "options": [
+        "5",
+        "10",
+        "12",
+        "24"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129868682569744388",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "5",
+              "10",
+              "12",
+              "24"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "执行下面的程序，输出结果是（ ）。   ",
+        "content": "执行下面的程序，输出结果是（ ）。   @[](2)\n```\npublic class Test {\n        int x= 12;\n         public void method(int x) {\n               x+=x;\n              System.out.println(x);\n         }\n         public static void main(String[] args){\n                 Test t = new Test();\n                 t.method(5);\n         }\n}\n```\n\nA. 5\nB. 10\nC. 12\nD. 24\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1247788482081501184",
+        "description": "执行下面的程序，输出结果是（ ）。   \n```\npublic class Test {\n        int x= 12;\n         public void method(int x) {\n               x+=x;\n              System.out.println(x);\n         }\n         public static void main(String[] args){\n                 Test t = new Test();\n                 t.method(5);\n         }\n}\n```\n\n",
+        "problemPoolIndex": 30,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744389",
+      "number": 31,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "myCount.count的结果是多少？ @[](2) ``` public class Test { public static void main(String[] args) { Count myCount = new Count(); int times = 0; for (int i=0; i<100; i++) increment(myCount, times); System.out.println(\"myCount.count = \" + myCount.count); System.out.println(\"times = \"+ times); } public static void increment(Count c, int times) { c.count++; times++; } } class Count { int count; Count(int c) { count = c; } Count() { count = 1; } } ``` A. 101 B. 100 C. 1 D. 0",
+      "content": "myCount.count的结果是多少？   @[](2)\n```\npublic class Test {\n  public static void main(String[] args) {\n    Count myCount = new Count();\n    int times = 0;\n\n    for (int i=0; i<100; i++)\n      increment(myCount, times);\n\n    System.out.println(\"myCount.count =   \" + myCount.count);\n    System.out.println(\"times = \"+ times);\n  }\n\n  public static void increment(Count c, int times) {\n    c.count++;\n    times++;\n  }\n}\n\nclass Count {\n   int count;\n\n  Count(int c) {\n    count = c;\n  }\n\n  Count() {\n    count = 1;\n  }\n}\n```\n\nA. 101\nB. 100\nC. 1\nD. 0",
+      "title": "myCount.count的结果是多少？   ",
+      "options": [
+        "101",
+        "100",
+        "1",
+        "0"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744389",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "101",
+              "100",
+              "1",
+              "0"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "myCount.count的结果是多少？   ",
+        "content": "myCount.count的结果是多少？   @[](2)\n```\npublic class Test {\n  public static void main(String[] args) {\n    Count myCount = new Count();\n    int times = 0;\n\n    for (int i=0; i<100; i++)\n      increment(myCount, times);\n\n    System.out.println(\"myCount.count =   \" + myCount.count);\n    System.out.println(\"times = \"+ times);\n  }\n\n  public static void increment(Count c, int times) {\n    c.count++;\n    times++;\n  }\n}\n\nclass Count {\n   int count;\n\n  Count(int c) {\n    count = c;\n  }\n\n  Count() {\n    count = 1;\n  }\n}\n```\n\nA. 101\nB. 100\nC. 1\nD. 0\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1247864093999280128",
+        "description": "myCount.count的结果是多少？   \n```\npublic class Test {\n  public static void main(String[] args) {\n    Count myCount = new Count();\n    int times = 0;\n\n    for (int i=0; i<100; i++)\n      increment(myCount, times);\n\n    System.out.println(\"myCount.count =   \" + myCount.count);\n    System.out.println(\"times = \"+ times);\n  }\n\n  public static void increment(Count c, int times) {\n    c.count++;\n    times++;\n  }\n}\n\nclass Count {\n   int count;\n\n  Count(int c) {\n    count = c;\n  }\n\n  Count() {\n    count = 1;\n  }\n}\n```\n\n",
+        "problemPoolIndex": 31,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744390",
+      "number": 32,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "times的结果是多少？ @[](2) ``` public class Test { public static void main(String[] args) { Count myCount = new Count(); int times = 0; for (int i=0; i<100; i++) increment(myCount, times); System.out.println(\"myCount.count = \" + myCount.count); System.out.println(\"times = \"+ times); } public static void increment(Count c, int times) { c.count++; times++; } } class Count { int count; Count(int c) { count = c; } Count() { count = 1; } } ``` A. 101 B. 100 C. 1 D. 0",
+      "content": "times的结果是多少？   @[](2)\n```\npublic class Test {\n  public static void main(String[] args) {\n    Count myCount = new Count();\n    int times = 0;\n\n    for (int i=0; i<100; i++)\n      increment(myCount, times);\n\n    System.out.println(\"myCount.count =   \" + myCount.count);\n    System.out.println(\"times = \"+ times);\n  }\n\n  public static void increment(Count c, int times) {\n    c.count++;\n    times++;\n  }\n}\n\nclass Count {\n   int count;\n\n  Count(int c) {\n    count = c;\n  }\n\n  Count() {\n    count = 1;\n  }\n}\n```\n\nA. 101\nB. 100\nC. 1\nD. 0",
+      "title": "times的结果是多少？   ",
+      "options": [
+        "101",
+        "100",
+        "1",
+        "0"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744390",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "101",
+              "100",
+              "1",
+              "0"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "times的结果是多少？   ",
+        "content": "\ntimes的结果是多少？   @[](2)\n```\npublic class Test {\n  public static void main(String[] args) {\n    Count myCount = new Count();\n    int times = 0;\n\n    for (int i=0; i<100; i++)\n      increment(myCount, times);\n\n    System.out.println(\"myCount.count =   \" + myCount.count);\n    System.out.println(\"times = \"+ times);\n  }\n\n  public static void increment(Count c, int times) {\n    c.count++;\n    times++;\n  }\n}\n\nclass Count {\n   int count;\n\n  Count(int c) {\n    count = c;\n  }\n\n  Count() {\n    count = 1;\n  }\n}\n```\n\nA. 101\nB. 100\nC. 1\nD. 0\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1247864842468634624",
+        "description": "\ntimes的结果是多少？   \n```\npublic class Test {\n  public static void main(String[] args) {\n    Count myCount = new Count();\n    int times = 0;\n\n    for (int i=0; i<100; i++)\n      increment(myCount, times);\n\n    System.out.println(\"myCount.count =   \" + myCount.count);\n    System.out.println(\"times = \"+ times);\n  }\n\n  public static void increment(Count c, int times) {\n    c.count++;\n    times++;\n  }\n}\n\nclass Count {\n   int count;\n\n  Count(int c) {\n    count = c;\n  }\n\n  Count() {\n    count = 1;\n  }\n}\n```\n\n",
+        "problemPoolIndex": 32,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744391",
+      "number": 33,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "要使类中的某个成员变量只能被它自身访问到，该变量可用什么修饰符修饰？( )",
+      "content": "要使类中的某个成员变量只能被它自身访问到，该变量可用什么修饰符修饰？(  )",
+      "title": "要使类中的某个成员变量只能被它自身访问到，该变量可用什么修饰符修饰？(  )",
+      "options": [
+        "protected",
+        "public",
+        "private",
+        "不可以加修饰符"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744391",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "protected",
+              "public",
+              "private",
+              "不可以加修饰符"
+            ],
+            "maxDisplayChoicesPerLine": 4
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "要使类中的某个成员变量只能被它自身访问到，该变量可用什么修饰符修饰？(  )",
+        "content": "要使类中的某个成员变量只能被它自身访问到，该变量可用什么修饰符修饰？(  )   \n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1249169526852829184",
+        "description": "要使类中的某个成员变量只能被它自身访问到，该变量可用什么修饰符修饰？(  )   \n\n",
+        "problemPoolIndex": 33,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744392",
+      "number": 34,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "``` public class Main { public static void main(String[] args){ Circle c1 = new Circle(6); Circle c2 = new Circle(8); f(c1, c2); System.out.println(c1.getRadius()); System.out.println(c2.getRadius()); } static void f(Circle c1, Circle c2){ c1.setRadius(8); c2.setRadius(6); } } class Circle { private double radius; Circle(double r){ radius = r; } public double getRadius() { return radius; } public void setRadius(double radius) { this.radius = radius; } public double getArea(){ return Math.PI * radius * radius; } public double getLength(){ return 2 * Math.PI * radius; } } ``` 以上代码输出结果为 @[](2) A. 6 8 B. 6 6 C. 8 6 D. 8 8",
+      "content": "```\npublic class Main {\n    public static void main(String[] args){\n        Circle c1 = new Circle(6);\n        Circle c2 = new Circle(8);\n        f(c1, c2);\n        System.out.println(c1.getRadius());\n        System.out.println(c2.getRadius());\n    }\n\n    static void f(Circle c1, Circle c2){\n        c1.setRadius(8);\n        c2.setRadius(6);\n    }\n}\n\nclass Circle {\n    private double radius;\n\n    Circle(double r){\n        radius = r;\n    }\n\n    public double getRadius() {\n        return radius;\n    }\n\n    public void setRadius(double radius) {\n        this.radius = radius;\n    }\n\n    public double getArea(){\n        return Math.PI * radius * radius;\n    }\n\n    public double getLength(){\n        return 2 * Math.PI * radius;\n    }\n}\n```\n\n以上代码输出结果为\n@[](2)\n\nA. 6\n8\nB. 6\n6\nC. 8\n6\nD. 8\n8",
+      "title": "```public class Main {    public static void main(String[] args)",
+      "options": [
+        "6 8",
+        "6 6",
+        "8 6",
+        "8 8"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744392",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "6\n8",
+              "6\n6",
+              "8\n6",
+              "8\n8"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "```public class Main {    public static void main(String[] args)",
+        "content": "```\npublic class Main {\n    public static void main(String[] args){\n        Circle c1 = new Circle(6);\n        Circle c2 = new Circle(8);\n        f(c1, c2);\n        System.out.println(c1.getRadius());\n        System.out.println(c2.getRadius());\n    }\n\n    static void f(Circle c1, Circle c2){\n        c1.setRadius(8);\n        c2.setRadius(6);\n    }\n}\n\nclass Circle {\n    private double radius;\n\n    Circle(double r){\n        radius = r;\n    }\n\n    public double getRadius() {\n        return radius;\n    }\n\n    public void setRadius(double radius) {\n        this.radius = radius;\n    }\n\n    public double getArea(){\n        return Math.PI * radius * radius;\n    }\n\n    public double getLength(){\n        return 2 * Math.PI * radius;\n    }\n}\n```\n\n以上代码输出结果为\n@[](2)\n\nA. 6\n8\nB. 6\n6\nC. 8\n6\nD. 8\n8",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zhengjun",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1329215844432596992",
+        "description": "```\npublic class Main {\n    public static void main(String[] args){\n        Circle c1 = new Circle(6);\n        Circle c2 = new Circle(8);\n        f(c1, c2);\n        System.out.println(c1.getRadius());\n        System.out.println(c2.getRadius());\n    }\n\n    static void f(Circle c1, Circle c2){\n        c1.setRadius(8);\n        c2.setRadius(6);\n    }\n}\n\nclass Circle {\n    private double radius;\n\n    Circle(double r){\n        radius = r;\n    }\n\n    public double getRadius() {\n        return radius;\n    }\n\n    public void setRadius(double radius) {\n        this.radius = radius;\n    }\n\n    public double getArea(){\n        return Math.PI * radius * radius;\n    }\n\n    public double getLength(){\n        return 2 * Math.PI * radius;\n    }\n}\n```\n\n以上代码输出结果为",
+        "problemPoolIndex": 34,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744393",
+      "number": 35,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "``` public class Main { public static void main(String[] args){ Circle c1 = new Circle(6); Circle c2 = new Circle(8); f(c1, c2); System.out.println(c1.getRadius()); System.out.println(c2.getRadius()); } static void f(Circle c1, Circle c2){ c1.setRadius(8); c2 = new Circle(6); } } class Circle { private double radius; Circle(double r){ radius = r; } public double getRadius() { return radius; } public void setRadius(double radius) { this.radius = radius; } public double getArea(){ return Math.PI * radius * radius; } public double getLength(){ return 2 * Math.PI * radius; } } ``` 以上代码的输出结果为 @[](2) A. 8.0 6.0 B. 6.0 8.0 C. 8.0 8.0 D. 6.0 6.0",
+      "content": "```\npublic class Main {\n    public static void main(String[] args){\n        Circle c1 = new Circle(6);\n        Circle c2 = new Circle(8);\n        f(c1, c2);\n        System.out.println(c1.getRadius());\n        System.out.println(c2.getRadius());\n    }\n\n    static void f(Circle c1, Circle c2){\n        c1.setRadius(8);\n        c2 = new Circle(6);\n    }\n}\n\nclass Circle {\n    private double radius;\n\n    Circle(double r){\n        radius = r;\n    }\n\n    public double getRadius() {\n        return radius;\n    }\n\n    public void setRadius(double radius) {\n        this.radius = radius;\n    }\n\n    public double getArea(){\n        return Math.PI * radius * radius;\n    }\n\n    public double getLength(){\n        return 2 * Math.PI * radius;\n    }\n}\n```\n以上代码的输出结果为\n@[](2)\n\nA. 8.0\n6.0\nB. 6.0\n8.0\nC. 8.0\n8.0\nD. 6.0\n6.0",
+      "title": "```public class Main {    public static void main(String[] args)",
+      "options": [
+        "8.0 6.0",
+        "6.0 8.0",
+        "8.0 8.0",
+        "6.0 6.0"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744393",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "8.0\n6.0",
+              "6.0\n8.0",
+              "8.0\n8.0",
+              "6.0\n6.0"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "```public class Main {    public static void main(String[] args)",
+        "content": "```\npublic class Main {\n    public static void main(String[] args){\n        Circle c1 = new Circle(6);\n        Circle c2 = new Circle(8);\n        f(c1, c2);\n        System.out.println(c1.getRadius());\n        System.out.println(c2.getRadius());\n    }\n\n    static void f(Circle c1, Circle c2){\n        c1.setRadius(8);\n        c2 = new Circle(6);\n    }\n}\n\nclass Circle {\n    private double radius;\n\n    Circle(double r){\n        radius = r;\n    }\n\n    public double getRadius() {\n        return radius;\n    }\n\n    public void setRadius(double radius) {\n        this.radius = radius;\n    }\n\n    public double getArea(){\n        return Math.PI * radius * radius;\n    }\n\n    public double getLength(){\n        return 2 * Math.PI * radius;\n    }\n}\n```\n以上代码的输出结果为\n@[](2)\n\nA. 8.0\n6.0\nB. 6.0\n8.0\nC. 8.0\n8.0\nD. 6.0\n6.0",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zhengjun",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1329216303637581824",
+        "description": "```\npublic class Main {\n    public static void main(String[] args){\n        Circle c1 = new Circle(6);\n        Circle c2 = new Circle(8);\n        f(c1, c2);\n        System.out.println(c1.getRadius());\n        System.out.println(c2.getRadius());\n    }\n\n    static void f(Circle c1, Circle c2){\n        c1.setRadius(8);\n        c2 = new Circle(6);\n    }\n}\n\nclass Circle {\n    private double radius;\n\n    Circle(double r){\n        radius = r;\n    }\n\n    public double getRadius() {\n        return radius;\n    }\n\n    public void setRadius(double radius) {\n        this.radius = radius;\n    }\n\n    public double getArea(){\n        return Math.PI * radius * radius;\n    }\n\n    public double getLength(){\n        return 2 * Math.PI * radius;\n    }\n}\n```\n以上代码的输出结果为",
+        "problemPoolIndex": 35,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744394",
+      "number": 36,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列哪个叙述是正确的？ @[](2) A. 类的成员变量的名字不可以与类的方法中局部变量的名字相同。 B. 方法的参数的名字可以和方法中的局部变量的名字相同。 C. 局部变量没有默认值。 D. 成员变量没有默认值。",
+      "content": "下列哪个叙述是正确的？\n@[](2)\n\nA. 类的成员变量的名字不可以与类的方法中局部变量的名字相同。\nB. 方法的参数的名字可以和方法中的局部变量的名字相同。\nC. 局部变量没有默认值。\nD. 成员变量没有默认值。",
+      "title": "下列哪个叙述是正确的？",
+      "options": [
+        "类的成员变量的名字不可以与类的方法中局部变量的名字相同。",
+        "方法的参数的名字可以和方法中的局部变量的名字相同。",
+        "局部变量没有默认值。",
+        "成员变量没有默认值。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744394",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "类的成员变量的名字不可以与类的方法中局部变量的名字相同。",
+              "方法的参数的名字可以和方法中的局部变量的名字相同。",
+              "局部变量没有默认值。",
+              "成员变量没有默认值。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列哪个叙述是正确的？",
+        "content": "下列哪个叙述是正确的？\n@[](2)\n\nA. 类的成员变量的名字不可以与类的方法中局部变量的名字相同。\nB. 方法的参数的名字可以和方法中的局部变量的名字相同。\nC. 局部变量没有默认值。\nD. 成员变量没有默认值。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zheng'jun",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1331737173220438016",
+        "description": "下列哪个叙述是正确的？",
+        "problemPoolIndex": 36,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744395",
+      "number": 37,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在一个类中定义的成员变量和成员方法时，不允许（ ）。 @[](2) A. 成员变量与成员方法名相同 B. 两个成员方法名相同 C. 两个成员变量名相同 D. 成员方法中的参数与成员变量名相同",
+      "content": "在一个类中定义的成员变量和成员方法时，不允许（ ）。\n@[](2)\n\nA. 成员变量与成员方法名相同\nB. 两个成员方法名相同\nC. 两个成员变量名相同\nD. 成员方法中的参数与成员变量名相同",
+      "title": "在一个类中定义的成员变量和成员方法时，不允许（ ）。",
+      "options": [
+        "成员变量与成员方法名相同",
+        "两个成员方法名相同",
+        "两个成员变量名相同",
+        "成员方法中的参数与成员变量名相同"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682569744395",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "成员变量与成员方法名相同",
+              "两个成员方法名相同",
+              "两个成员变量名相同",
+              "成员方法中的参数与成员变量名相同"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在一个类中定义的成员变量和成员方法时，不允许（ ）。",
+        "content": "在一个类中定义的成员变量和成员方法时，不允许（ ）。\n@[](2)\n\nA. 成员变量与成员方法名相同\nB. 两个成员方法名相同\nC. 两个成员变量名相同\nD. 成员方法中的参数与成员变量名相同",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zheng'jun",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1331737415382781952",
+        "description": "在一个类中定义的成员变量和成员方法时，不允许（ ）。",
+        "problemPoolIndex": 37,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682569744396",
+      "number": 38,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "已如类A的定义如下，程序代码执行结果是：（ ）。 ``` class A { int v = 10; public void print() { int v = 100; System.out.println(v); } } public class Main { public static void main(String[] args) { A a=new A(); a.print(); } } ```",
+      "content": "已如类A的定义如下，程序代码执行结果是：（        ）。\n```\nclass A {\n int v = 10;\n\n public void print() {\n  int v = 100;\n  System.out.println(v);\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  A a=new A();\n  a.print();\n }\n}\n```",
+      "title": "已如类A的定义如下，程序代码执行结果是：（        ）。",
+      "options": [
+        "10",
+        "100",
+        "程序出现编译错误",
+        "程序出现运行错误"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129868682569744396",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "10",
+              "100",
+              "程序出现编译错误\n",
+              "程序出现运行错误\n"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "已如类A的定义如下，程序代码执行结果是：（        ）。",
+        "content": "已如类A的定义如下，程序代码执行结果是：（        ）。\n```\nclass A {\n int v = 10;\n\n public void print() {\n  int v = 100;\n  System.out.println(v);\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  A a=new A();\n  a.print();\n }\n}\n```\n\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1407351950534696960",
+        "description": "已如类A的定义如下，程序代码执行结果是：（        ）。\n```\nclass A {\n int v = 10;\n\n public void print() {\n  int v = 100;\n  System.out.println(v);\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  A a=new A();\n  a.print();\n }\n}\n```\n\n\n",
+        "problemPoolIndex": 38,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682573938688",
+      "number": 39,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "已知：Student类的定义如下： ``` class Student{ int age; } ``` 在主方法中，有如下两段程序代码A和B： ``` int a; //变量a是局部变量 System.out.println(a); //A段代码 ``` ``` Student student=new Student(); System.out.println(student.age); //B段代码 ``` 关于A和B两段代码的合法性，说法正确的是：（ ）。",
+      "content": "已知：Student类的定义如下：\n```\nclass Student{\n int age;\n}\n```\n\n在主方法中，有如下两段程序代码A和B：\n```\n int a;        //变量a是局部变量\n System.out.println(a);    //A段代码\n```\n  \n```\n Student student=new Student();\n System.out.println(student.age);   //B段代码\n```\n \n 关于A和B两段代码的合法性，说法正确的是：（      ）。",
+      "title": "已知：Student类的定义如下：",
+      "options": [
+        "都不合法",
+        "都合法，将输出0和0",
+        "A段合法，输出0；B段不合法",
+        "A段不合法；B段合法，输出0"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682573938688",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "都不合法",
+              "都合法，将输出0和0\n",
+              "A段合法，输出0；B段不合法",
+              "A段不合法；B段合法，输出0"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "已知：Student类的定义如下：",
+        "content": "已知：Student类的定义如下：\n```\nclass Student{\n int age;\n}\n```\n\n在主方法中，有如下两段程序代码A和B：\n```\n int a;        //变量a是局部变量\n System.out.println(a);    //A段代码\n```\n  \n```\n Student student=new Student();\n System.out.println(student.age);   //B段代码\n```\n \n 关于A和B两段代码的合法性，说法正确的是：（      ）。\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1412051577164779520",
+        "description": "已知：Student类的定义如下：\n```\nclass Student{\n int age;\n}\n```\n\n在主方法中，有如下两段程序代码A和B：\n```\n int a;        //变量a是局部变量\n System.out.println(a);    //A段代码\n```\n  \n```\n Student student=new Student();\n System.out.println(student.age);   //B段代码\n```\n \n 关于A和B两段代码的合法性，说法正确的是：（      ）。\n",
+        "problemPoolIndex": 39,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682573938689",
+      "number": 40,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "某个类的方法中，在成员变量和局部变量重名的情况下，（ ）变量优先使用。 如果要使用（ ）变量，必须使用关键字（ ）进行限定。",
+      "content": "某个类的方法中，在成员变量和局部变量重名的情况下，（     ）变量优先使用。\n\n如果要使用（      ）变量，必须使用关键字（       ）进行限定。",
+      "title": "成员变量与局部变量--某个类的方法中，在成员变量和局部变量重名的情况下，（     ）变量优先使用。",
+      "options": [
+        "局部 成员 this",
+        "成员 局部 this",
+        "类 实例 this",
+        "实例 类 this"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682573938689",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "局部   成员    this\n",
+              "成员   局部    this\n",
+              "类     实例    this\n",
+              "实例   类      this\n"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "成员变量与局部变量--某个类的方法中，在成员变量和局部变量重名的情况下，（     ）变量优先使用。",
+        "content": "某个类的方法中，在成员变量和局部变量重名的情况下，（     ）变量优先使用。\n\n如果要使用（      ）变量，必须使用关键字（       ）进行限定。\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1424264845393653760",
+        "description": "某个类的方法中，在成员变量和局部变量重名的情况下，（     ）变量优先使用。\n\n如果要使用（      ）变量，必须使用关键字（       ）进行限定。\n",
+        "problemPoolIndex": 40,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129868682573938690",
+      "number": 41,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中，当局部变量和成员变量名称冲突时，可以通过以下哪个关键字访问成员变量？",
+      "content": "在Java中，当局部变量和成员变量名称冲突时，可以通过以下哪个关键字访问成员变量？",
+      "title": "this关键字的使用",
+      "options": [
+        "this",
+        "super",
+        "class",
+        "throw"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129868682573938690",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "this",
+              "super",
+              "class",
+              "throw"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "this关键字的使用",
+        "content": "在Java中，当局部变量和成员变量名称冲突时，可以通过以下哪个关键字访问成员变量？\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1600826339744272384",
+        "description": "在Java中，当局部变量和成员变量名称冲突时，可以通过以下哪个关键字访问成员变量？\n",
+        "problemPoolIndex": 41,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273728",
+      "number": 42,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下代码的输出结果为（ ）。 @[](2) public class Pass{ static int j = 20; public void amethod(int x){ x = x*2; j = j*2; } public static void main(String args[]){ int i = 10; Pass p = new Pass(); p.amethod(i); System.out.println(i+\" and \"+j); } } A. 错误:方法参数与变量不匹配 B. 20 and 40 C. 10 and 40 D. 10 and 20",
+      "content": "以下代码的输出结果为（ ）。  @[](2)\n        \n    public class Pass{    \n         static int j = 20;\n         public void amethod(int x){\n             x = x*2;\n             j = j*2;\n        }\n        public static void main(String args[]){\n            int i = 10;\t   \n            Pass p = new Pass();\n            p.amethod(i);\n            System.out.println(i+\" and \"+j); \n      }\n    }\nA. 错误:方法参数与变量不匹配       \nB. 20 and 40\nC. 10 and 40                        \nD. 10 and 20",
+      "title": "以下代码的输出结果为（ ）。",
+      "options": [
+        "错误:方法参数与变量不匹配",
+        "20 and 40",
+        "10 and 40",
+        "10 and 20"
+      ],
+      "images": [],
+      "score": 2,
+      "apiData": {
+        "id": "2129883095155273728",
+        "label": "",
+        "score": 2,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "错误:方法参数与变量不匹配",
+              "20 and 40",
+              "10 and 40",
+              "10 and 20"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下代码的输出结果为（ ）。",
+        "content": "以下代码的输出结果为（ ）。  @[](2)\n        \n    public class Pass{    \n         static int j = 20;\n         public void amethod(int x){\n             x = x*2;\n             j = j*2;\n        }\n        public static void main(String args[]){\n            int i = 10;\t   \n            Pass p = new Pass();\n            p.amethod(i);\n            System.out.println(i+\" and \"+j); \n      }\n    }\nA. 错误:方法参数与变量不匹配       \nB. 20 and 40\nC. 10 and 40                        \nD. 10 and 20",
+        "type": "MULTIPLE_CHOICE",
+        "author": "强彦",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "REVIEWED",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "3121",
+        "description": "以下代码的输出结果为（ ）。\n\n    public class Pass{\n         static int j = 20;\n         public void amethod(int x){\n             x = x*2;\n             j = j*2;\n        }\n        public static void main(String args[]){\n            int i = 10;\n            Pass p = new Pass();\n            p.amethod(i);\n            System.out.println(i+\" and \"+j);\n      }\n    }",
+        "problemPoolIndex": 42,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "97",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273729",
+      "number": 43,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "对于构造方法，下列叙述不正确的是（ ）。 @[](2) A. 构造方法的方法名必须与类名相同 B. 构造方法的返回类型只能是void型 C. 构造方法可以对该类对象的实例变量进行初始化工作 D. 一般在创建新对象时，系统会自动调用构造方法",
+      "content": "对于构造方法，下列叙述不正确的是（   ）。   @[](2)\n\nA. 构造方法的方法名必须与类名相同\nB. 构造方法的返回类型只能是void型\nC. 构造方法可以对该类对象的实例变量进行初始化工作\nD. 一般在创建新对象时，系统会自动调用构造方法",
+      "title": "对于构造方法，下列叙述不正确的是（   ）。   ",
+      "options": [
+        "构造方法的方法名必须与类名相同",
+        "构造方法的返回类型只能是void型",
+        "构造方法可以对该类对象的实例变量进行初始化工作",
+        "一般在创建新对象时，系统会自动调用构造方法"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273729",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "构造方法的方法名必须与类名相同",
+              "构造方法的返回类型只能是void型",
+              "构造方法可以对该类对象的实例变量进行初始化工作",
+              "一般在创建新对象时，系统会自动调用构造方法"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "对于构造方法，下列叙述不正确的是（   ）。   ",
+        "content": "对于构造方法，下列叙述不正确的是（   ）。   @[](2)\n\nA. 构造方法的方法名必须与类名相同\nB. 构造方法的返回类型只能是void型\nC. 构造方法可以对该类对象的实例变量进行初始化工作\nD. 一般在创建新对象时，系统会自动调用构造方法\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "刘海",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1056883587507580928",
+        "description": "对于构造方法，下列叙述不正确的是（   ）。",
+        "problemPoolIndex": 43,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "100",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273730",
+      "number": 44,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "对于构造方法，下列叙述不正确的是（ ）。 @[](2) A. 构造方法是类的一种特殊方法，它的方法名必须与类名相同 B. 构造方法的返回类型只能是void型，即在方法名前加void C. 构造方法的主要作用是完成对类的对象的初始化工作 D. 一般在创建新对象时，系统会自动调用构造方法",
+      "content": "对于构造方法，下列叙述不正确的是（  ）。   @[](2)\n\nA. 构造方法是类的一种特殊方法，它的方法名必须与类名相同\nB. 构造方法的返回类型只能是void型，即在方法名前加void\nC. 构造方法的主要作用是完成对类的对象的初始化工作\nD. 一般在创建新对象时，系统会自动调用构造方法",
+      "title": "对于构造方法，下列叙述不正确的是（  ）。   ",
+      "options": [
+        "构造方法是类的一种特殊方法，它的方法名必须与类名相同",
+        "构造方法的返回类型只能是void型，即在方法名前加void",
+        "构造方法的主要作用是完成对类的对象的初始化工作",
+        "一般在创建新对象时，系统会自动调用构造方法"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273730",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "构造方法是类的一种特殊方法，它的方法名必须与类名相同",
+              "构造方法的返回类型只能是void型，即在方法名前加void",
+              "构造方法的主要作用是完成对类的对象的初始化工作",
+              "一般在创建新对象时，系统会自动调用构造方法"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "对于构造方法，下列叙述不正确的是（  ）。   ",
+        "content": "对于构造方法，下列叙述不正确的是（  ）。   @[](2)\n\nA. 构造方法是类的一种特殊方法，它的方法名必须与类名相同\nB. 构造方法的返回类型只能是void型，即在方法名前加void\nC. 构造方法的主要作用是完成对类的对象的初始化工作\nD. 一般在创建新对象时，系统会自动调用构造方法\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1235103818132402176",
+        "description": "对于构造方法，下列叙述不正确的是（  ）。",
+        "problemPoolIndex": 44,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273731",
+      "number": 45,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "找出下面程序中的错误所在的行号： ``` 1. class Person{ 2. String name = \"Peter\"; 3. int age =10; 4. void sayHi() { 5. System.out.println(p.name+\" \"+p.age); 6. } 7. } 8. class PersonDemo{ 9. public static void main(String args[]) { 10. Person p = new Person(); 11. System.out.println(name+\" \"+age); 12. } 13. } ```",
+      "content": "找出下面程序中的错误所在的行号：\n```\n1.   class Person{\n2.     \tString name = \"Peter\";\n3. \t    int age =10;\n4. \t    void sayHi() {\n5. \t\t        System.out.println(p.name+\" \"+p.age);\n6. \t    }\n7.   }\n8.  class PersonDemo{\n9. \t     public static void main(String args[]) {\n10. \t\t     Person p = new Person();\n11. \t\t    System.out.println(name+\" \"+age);\n12. \t  }\n13.  }\n```",
+      "title": "找出下面程序中的错误所在的行号：",
+      "options": [
+        "5",
+        "11",
+        "5和11",
+        "没有错误"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273731",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "5",
+              "11",
+              "5和11",
+              "没有错误"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "找出下面程序中的错误所在的行号：",
+        "content": "找出下面程序中的错误所在的行号：\n```\n1.   class Person{\n2.     \tString name = \"Peter\";\n3. \t    int age =10;\n4. \t    void sayHi() {\n5. \t\t        System.out.println(p.name+\" \"+p.age);\n6. \t    }\n7.   }\n8.  class PersonDemo{\n9. \t     public static void main(String args[]) {\n10. \t\t     Person p = new Person();\n11. \t\t    System.out.println(name+\" \"+age);\n12. \t  }\n13.  }\n```",
+        "type": "MULTIPLE_CHOICE",
+        "author": "邱颖豫",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1242409283564740608",
+        "description": "找出下面程序中的错误所在的行号：\n```\n1.   class Person{\n2.     \tString name = \"Peter\";\n3. \t    int age =10;\n4. \t    void sayHi() {\n5. \t\t        System.out.println(p.name+\" \"+p.age);\n6. \t    }\n7.   }\n8.  class PersonDemo{\n9. \t     public static void main(String args[]) {\n10. \t\t     Person p = new Person();\n11. \t\t    System.out.println(name+\" \"+age);\n12. \t  }\n13.  }\n```",
+        "problemPoolIndex": 45,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "920672097645928448",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273732",
+      "number": 46,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下程序中，横线处正确的语句是? ``` class ____________ { int x; int get(){ return x; } ABC(int i){ x = i; } void show(){ System.out.println(x); } } ``` @[](2) A. show B. get C. ABC D. 以上都可以",
+      "content": "以下程序中，横线处正确的语句是?\n```\n  class ____________ {\n     int x;\n     int get(){ return x; }\n      ABC(int i){ x = i; }\n      void show(){ System.out.println(x); }\n}\n```\n@[](2)\n\nA. show\nB. get\nC. ABC\nD. 以上都可以",
+      "title": "以下程序中，横线处正确的语句是?",
+      "options": [
+        "show",
+        "get",
+        "ABC",
+        "以上都可以"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273732",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "show",
+              "get",
+              "ABC",
+              "以上都可以"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下程序中，横线处正确的语句是?",
+        "content": "以下程序中，横线处正确的语句是?\n```\n  class ____________ {\n     int x;\n     int get(){ return x; }\n      ABC(int i){ x = i; }\n      void show(){ System.out.println(x); }\n}\n```\n@[](2)\n\nA. show\nB. get\nC. ABC\nD. 以上都可以\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1247787676511125504",
+        "description": "以下程序中，横线处正确的语句是?\n```\n  class ____________ {\n     int x;\n     int get(){ return x; }\n      ABC(int i){ x = i; }\n      void show(){ System.out.println(x); }\n}\n```",
+        "problemPoolIndex": 46,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273733",
+      "number": 47,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "对于下列Dog类，哪个叙述是错误的？ @[](2) ``` class Dog { Dog(int m) { } Dog(double m) { } int Dog（int m） { return 23; } void Dog(double m) { } } ``` A. Dog(int m)与 Dog(double m)是互为重载的构造方法。 B. int Dog(int m)与void Dog(double m)是互为重载的非构造方法。 C. Dog类只有两个构造方法，而且没有无参数的构造方法 D. Dog类有3个构造方法",
+      "content": "对于下列Dog类，哪个叙述是错误的？ @[](2)\n```\n class Dog { \n      Dog(int m) { } \n      Dog(double m) { }\n      int Dog（int m） { return 23; } \n      void Dog(double m) { } \n}\n```\n\nA. Dog(int m)与 Dog(double m)是互为重载的构造方法。\nB. int Dog(int m)与void Dog(double m)是互为重载的非构造方法。\nC. Dog类只有两个构造方法，而且没有无参数的构造方法\nD. Dog类有3个构造方法",
+      "title": "对于下列Dog类，哪个叙述是错误的？ ",
+      "options": [
+        "Dog(int m)与 Dog(double m)是互为重载的构造方法。",
+        "int Dog(int m)与void Dog(double m)是互为重载的非构造方法。",
+        "Dog类只有两个构造方法，而且没有无参数的构造方法",
+        "Dog类有3个构造方法"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273733",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Dog(int m)与 Dog(double m)是互为重载的构造方法。",
+              "int Dog(int m)与void Dog(double m)是互为重载的非构造方法。",
+              "Dog类只有两个构造方法，而且没有无参数的构造方法",
+              "Dog类有3个构造方法 "
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "对于下列Dog类，哪个叙述是错误的？ ",
+        "content": "对于下列Dog类，哪个叙述是错误的？ @[](2)\n```\n class Dog { \n      Dog(int m) { } \n      Dog(double m) { }\n      int Dog（int m） { return 23; } \n      void Dog(double m) { } \n}\n```\n\nA. Dog(int m)与 Dog(double m)是互为重载的构造方法。\nB. int Dog(int m)与void Dog(double m)是互为重载的非构造方法。\nC. Dog类只有两个构造方法，而且没有无参数的构造方法\nD. Dog类有3个构造方法 \n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "殷伟凤",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1248217983722864640",
+        "description": "对于下列Dog类，哪个叙述是错误的？ \n```\n class Dog { \n      Dog(int m) { } \n      Dog(double m) { }\n      int Dog（int m） { return 23; } \n      void Dog(double m) { } \n}\n```\n\n",
+        "problemPoolIndex": 47,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273734",
+      "number": 48,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下列哪些是重载后的构造函数？ @[](2) > public class ConstOver { public ConstOver (int x, int y, int z) { } } A. Public void ConstOver (byte x, byte y, byte z) { } B. Protected int ConstOver ( ) { } C. Private ConstOver (int z, int y, byte x) { } D. Public Object ConstOver (int x, int y, int z) { }",
+      "content": "下列哪些是重载后的构造函数？   @[](2)\n> public class ConstOver {\npublic ConstOver (int x, int y, int z) {\n}\n}\n\nA. Public void ConstOver (byte x, byte y, byte z) { }\nB. Protected int ConstOver ( ) { }\nC. Private ConstOver (int z, int y, byte x) { }\nD. Public Object ConstOver (int x, int y, int z) { }",
+      "title": "下列哪些是重载后的构造函数？   ",
+      "options": [
+        "Public void ConstOver (byte x, byte y, byte z) { }",
+        "Protected int ConstOver ( ) { }",
+        "Private ConstOver (int z, int y, byte x) { }",
+        "Public Object ConstOver (int x, int y, int z) { }"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273734",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Public void ConstOver (byte x, byte y, byte z) { }",
+              "Protected int ConstOver ( ) { }",
+              "Private ConstOver (int z, int y, byte x) { }",
+              "Public Object ConstOver (int x, int y, int z) { }"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "下列哪些是重载后的构造函数？   ",
+        "content": "下列哪些是重载后的构造函数？   @[](2)\n> public class ConstOver {\npublic ConstOver (int x, int y, int z) {\n}\n}\n\nA. Public void ConstOver (byte x, byte y, byte z) { }\nB. Protected int ConstOver ( ) { }\nC. Private ConstOver (int z, int y, byte x) { }\nD. Public Object ConstOver (int x, int y, int z) { }\n\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "王斌",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1270916878728093696",
+        "description": "下列哪些是重载后的构造函数？\n> public class ConstOver {\npublic ConstOver (int x, int y, int z) {\n}\n}",
+        "problemPoolIndex": 48,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "75",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273735",
+      "number": 49,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下关于构造方法的描述错误的是（ ）。 @[](2) A. 构造方法是类的一种特殊方法，它的方法名必须与类名相同。 B. 构造方法的主要作用是完成对类的对象的初始化工作。 C. 构造方法的返回类型只能是void型。 D. 一般在创建新对象时，系统会自动调用构造方法。",
+      "content": "以下关于构造方法的描述错误的是（ ）。\n@[](2)\n\nA. 构造方法是类的一种特殊方法，它的方法名必须与类名相同。\nB. 构造方法的主要作用是完成对类的对象的初始化工作。\nC. 构造方法的返回类型只能是void型。\nD. 一般在创建新对象时，系统会自动调用构造方法。",
+      "title": "以下关于构造方法的描述错误的是（ ）。",
+      "options": [
+        "构造方法是类的一种特殊方法，它的方法名必须与类名相同。",
+        "构造方法的主要作用是完成对类的对象的初始化工作。",
+        "构造方法的返回类型只能是void型。",
+        "一般在创建新对象时，系统会自动调用构造方法。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273735",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "构造方法是类的一种特殊方法，它的方法名必须与类名相同。",
+              "构造方法的主要作用是完成对类的对象的初始化工作。",
+              "构造方法的返回类型只能是void型。",
+              "一般在创建新对象时，系统会自动调用构造方法。"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下关于构造方法的描述错误的是（ ）。",
+        "content": "以下关于构造方法的描述错误的是（ ）。\n@[](2)\n\nA. 构造方法是类的一种特殊方法，它的方法名必须与类名相同。\nB. 构造方法的主要作用是完成对类的对象的初始化工作。\nC. 构造方法的返回类型只能是void型。\nD. 一般在创建新对象时，系统会自动调用构造方法。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zheng'jun",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1331734935613788160",
+        "description": "以下关于构造方法的描述错误的是（ ）。",
+        "problemPoolIndex": 49,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273736",
+      "number": 50,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "MyClass类定义如下,创建对象是正确的语句是( )。 ``` class MyClass{ public MyClass(int x){ ... } } ``` @[](2) A. MyClass myobj=new MyClass( ); B. Myclass myobj=new MyClass; C. MyClass myobj=new MyClass(1); D. MyClass myobj=new MyClass(1,2);",
+      "content": "MyClass类定义如下,创建对象是正确的语句是( )。\n\n```\nclass MyClass{  \n    public MyClass(int x){  \n        ...\n    }  \n} \n```\n@[](2)\n\nA. MyClass myobj=new MyClass( );\nB. Myclass myobj=new MyClass; \nC. MyClass myobj=new MyClass(1);\nD. MyClass myobj=new MyClass(1,2);",
+      "title": "MyClass类定义如下,创建对象是正确的语句是( )。```class MyClass{      public MyClas",
+      "options": [
+        "MyClass myobj=new MyClass( );",
+        "Myclass myobj=new MyClass;",
+        "MyClass myobj=new MyClass(1);",
+        "MyClass myobj=new MyClass(1,2);"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273736",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "MyClass myobj=new MyClass( );",
+              "Myclass myobj=new MyClass; ",
+              "MyClass myobj=new MyClass(1);",
+              "MyClass myobj=new MyClass(1,2); \t"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "MyClass类定义如下,创建对象是正确的语句是( )。```class MyClass{      public MyClas",
+        "content": "MyClass类定义如下,创建对象是正确的语句是( )。\n\n```\nclass MyClass{  \n    public MyClass(int x){  \n        ...\n    }  \n} \n```\n@[](2)\n\nA. MyClass myobj=new MyClass( );\nB. Myclass myobj=new MyClass; \nC. MyClass myobj=new MyClass(1);\nD. MyClass myobj=new MyClass(1,2); \t",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zheng'jun",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1331736025696620544",
+        "description": "MyClass类定义如下,创建对象是正确的语句是( )。\n\n```\nclass MyClass{  \n    public MyClass(int x){  \n        ...\n    }  \n} \n```",
+        "problemPoolIndex": 50,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273737",
+      "number": 51,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "对于下列Dog类，哪个叙述是错误的？ ``` class Dog { Dog(int m) { } Dog(double m) { } int Dog（int m） { return 23; } void Dog(double m) { } } ``` @[](2) A. Dog(int m)与 Dog(double m)是互为重载的构造方法。 B. int Dog(int m)与void Dog(double m)是互为重载的非构造方法 C. Dog类有3个构造方法 D. Dog类只有两个构造方法，而且没有无参数的构造方法",
+      "content": "对于下列Dog类，哪个叙述是错误的？\n```\nclass  Dog {\n   Dog(int  m) { }\n   Dog(double  m) { }\n   int  Dog（int  m） {\n       return 23;\n   }\n   void  Dog(double  m) {\n   }\n}\n\n```\n@[](2)\n\nA. Dog(int m)与 Dog(double m)是互为重载的构造方法。\nB. int Dog(int m)与void Dog(double m)是互为重载的非构造方法\nC. Dog类有3个构造方法\nD. Dog类只有两个构造方法，而且没有无参数的构造方法",
+      "title": "对于下列Dog类，哪个叙述是错误的？```class  Dog {   Dog(int  m) { }   Dog(double",
+      "options": [
+        "Dog(int m)与 Dog(double m)是互为重载的构造方法。",
+        "int Dog(int m)与void Dog(double m)是互为重载的非构造方法",
+        "Dog类有3个构造方法",
+        "Dog类只有两个构造方法，而且没有无参数的构造方法"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273737",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Dog(int m)与 Dog(double m)是互为重载的构造方法。",
+              "int Dog(int m)与void Dog(double m)是互为重载的非构造方法",
+              "Dog类有3个构造方法",
+              "Dog类只有两个构造方法，而且没有无参数的构造方法"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "对于下列Dog类，哪个叙述是错误的？```class  Dog {   Dog(int  m) { }   Dog(double",
+        "content": "对于下列Dog类，哪个叙述是错误的？\n```\nclass  Dog {\n   Dog(int  m) { }\n   Dog(double  m) { }\n   int  Dog（int  m） {\n       return 23;\n   }\n   void  Dog(double  m) {\n   }\n}\n\n```\n@[](2)\n\nA. Dog(int m)与 Dog(double m)是互为重载的构造方法。\nB. int Dog(int m)与void Dog(double m)是互为重载的非构造方法\nC. Dog类有3个构造方法\nD. Dog类只有两个构造方法，而且没有无参数的构造方法",
+        "type": "MULTIPLE_CHOICE",
+        "author": "zheng'jun",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1331736881846341632",
+        "description": "对于下列Dog类，哪个叙述是错误的？\n```\nclass  Dog {\n   Dog(int  m) { }\n   Dog(double  m) { }\n   int  Dog（int  m） {\n       return 23;\n   }\n   void  Dog(double  m) {\n   }\n}\n\n```",
+        "problemPoolIndex": 51,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "17",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273738",
+      "number": 52,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "Test类的定义如下，程序的运行结果为下列哪一项？（ ）。 ``` public class Test { public Test() { System.out.println(\"构造方法一被调用了。。\"); } public Test(int x) { System.out.println(\"构造方法二被调用了。。\"); } public Test(boolean b) { System.out.println(\"构造方法三被调用了。。\"); } public static void main(String[] args) { Test test=new Test(true); } } ```",
+      "content": "Test类的定义如下，程序的运行结果为下列哪一项？（    ）。\n```\npublic class Test { \n  public Test() { \n    System.out.println(\"构造方法一被调用了。。\"); \n  } \n  public Test(int x) { \n    System.out.println(\"构造方法二被调用了。。\"); \n   } \n  public Test(boolean b) { \n    System.out.println(\"构造方法三被调用了。。\"); \n   } \n   \n\t public static void main(String[] args) { \n      Test test=new Test(true); \n   } \n} \n\n```",
+      "title": "Test类的定义如下，程序的运行结果为下列哪一项？（    ）。",
+      "options": [
+        "构造方法一被调用了。。",
+        "构造方法二被调用了。。",
+        "构造方法三被调用了。。",
+        "构造方法一被调用了。。 构造方法二被调用了。。 构造方法三被调用了。。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273738",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "构造方法一被调用了。。\n\n",
+              "构造方法二被调用了。。",
+              "构造方法三被调用了。。",
+              "构造方法一被调用了。。\n\n构造方法二被调用了。。\n\n构造方法三被调用了。。\n"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Test类的定义如下，程序的运行结果为下列哪一项？（    ）。",
+        "content": "Test类的定义如下，程序的运行结果为下列哪一项？（    ）。\n```\npublic class Test { \n  public Test() { \n    System.out.println(\"构造方法一被调用了。。\"); \n  } \n  public Test(int x) { \n    System.out.println(\"构造方法二被调用了。。\"); \n   } \n  public Test(boolean b) { \n    System.out.println(\"构造方法三被调用了。。\"); \n   } \n   \n\t public static void main(String[] args) { \n      Test test=new Test(true); \n   } \n} \n\n```",
+        "type": "MULTIPLE_CHOICE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1407933619763511296",
+        "description": "Test类的定义如下，程序的运行结果为下列哪一项？（    ）。\n```\npublic class Test { \n  public Test() { \n    System.out.println(\"构造方法一被调用了。。\"); \n  } \n  public Test(int x) { \n    System.out.println(\"构造方法二被调用了。。\"); \n   } \n  public Test(boolean b) { \n    System.out.println(\"构造方法三被调用了。。\"); \n   } \n   \n\t public static void main(String[] args) { \n      Test test=new Test(true); \n   } \n} \n\n```",
+        "problemPoolIndex": 52,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273739",
+      "number": 53,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "关于构造方法定义与作用，下列说法**错误**的是：（ ）。",
+      "content": "关于构造方法定义与作用，下列说法**错误**的是：（    ）。",
+      "title": "关于构造方法定义与作用，下列说法错误的是：（    ）。",
+      "options": [
+        "用来创建类的实例时调用的方法",
+        "调用该方法时，对实例变量赋值",
+        "定义时，方法名称与类名相同，返回值类型可以不写，也可以写成void",
+        "一个类的构造方法可以定义多个，多个构造方法的参数有明显区别。"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273739",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "用来创建类的实例时调用的方法\n",
+              "调用该方法时，对实例变量赋值\n",
+              "定义时，方法名称与类名相同，返回值类型可以不写，也可以写成void\n",
+              "一个类的构造方法可以定义多个，多个构造方法的参数有明显区别。\n"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "关于构造方法定义与作用，下列说法错误的是：（    ）。",
+        "content": "关于构造方法定义与作用，下列说法**错误**的是：（    ）。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1424181825965850624",
+        "description": "关于构造方法定义与作用，下列说法**错误**的是：（    ）。",
+        "problemPoolIndex": 53,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273740",
+      "number": 54,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "以下有关构造方法的说法，正确的是： ____。",
+      "content": "以下有关构造方法的说法，正确的是： ____。",
+      "title": "以下有关构造方法的说法，正确的是：（      ）",
+      "options": [
+        "一个类的构造方法可以有多个",
+        "构造方法在类定义时被调用",
+        "构造方法只能由对象的其它方法调用",
+        "构造方法可以和类同名，也可以和类名不同"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273740",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "一个类的构造方法可以有多个\n",
+              "构造方法在类定义时被调用\n",
+              "构造方法只能由对象的其它方法调用\n",
+              "构造方法可以和类同名，也可以和类名不同\n"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "以下有关构造方法的说法，正确的是：（      ）",
+        "content": "以下有关构造方法的说法，正确的是： ____。",
+        "type": "MULTIPLE_CHOICE",
+        "author": "周雪芹",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1424184094744576000",
+        "description": "以下有关构造方法的说法，正确的是： ____。",
+        "problemPoolIndex": 54,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "77",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273741",
+      "number": 55,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "下面关于构造方法的调用，正确的是？",
+      "content": "下面关于构造方法的调用，正确的是？",
+      "title": "构造方法的调用",
+      "options": [
+        "构造方法在类定义的时候被调用",
+        "构造方法在创建对象的时候被调用",
+        "构造方法在类加载的时候被调用",
+        "构造方法在使用对象的变量时被调用"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273741",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "构造方法在类定义的时候被调用",
+              "构造方法在创建对象的时候被调用",
+              "构造方法在类加载的时候被调用",
+              "构造方法在使用对象的变量时被调用"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "构造方法的调用",
+        "content": "下面关于构造方法的调用，正确的是？\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1600812322694905856",
+        "description": "下面关于构造方法的调用，正确的是？\n\n",
+        "problemPoolIndex": 55,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273742",
+      "number": 56,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中，设 m、n、h 为类 Test 中定义的 int 型变量名，下列类 Test 的构造方法中不正确的是？",
+      "content": "在Java中，设 m、n、h 为类 Test 中定义的 int 型变量名，下列类 Test 的构造方法中不正确的是？",
+      "title": "Java构造方法",
+      "options": [
+        "Test( int m){ ... }",
+        "void Test( int m){ ... }",
+        "Test( int m,int n){ ... }",
+        "Test( int m,int n,int h){ ... }"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273742",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "Test( int m){ ... }",
+              "void Test( int m){ ... }",
+              "Test( int m,int n){ ... }",
+              "Test( int m,int n,int h){ ... }"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "Java构造方法",
+        "content": "在Java中，设 m、n、h 为类 Test 中定义的 int 型变量名，下列类 Test 的构造方法中不正确的是？\n\n",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1601020174499835904",
+        "description": "在Java中，设 m、n、h 为类 Test 中定义的 int 型变量名，下列类 Test 的构造方法中不正确的是？\n\n",
+        "problemPoolIndex": 56,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2129883095155273743",
+      "number": 57,
+      "type": "MULTIPLE_CHOICE",
+      "prompt": "在Java中，以下构造方法的调用方式中，正确的是？",
+      "content": "在Java中，以下构造方法的调用方式中，正确的是？",
+      "title": "在Java中，以下构造方法的调用方式中，正确的是？",
+      "options": [
+        "按照一般方法调用",
+        "由用户直接调用",
+        "只能通过new自动调用",
+        "被系统调用"
+      ],
+      "images": [],
+      "score": 1,
+      "apiData": {
+        "id": "2129883095155273743",
+        "label": "",
+        "score": 1,
+        "problemConfig": {
+          "solutionVisible": false,
+          "answerVisible": false,
+          "multipleChoiceProblemConfig": {
+            "choices": [
+              "按照一般方法调用",
+              "由用户直接调用",
+              "只能通过new自动调用",
+              "被系统调用"
+            ],
+            "maxDisplayChoicesPerLine": 1
+          }
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "在Java中，以下构造方法的调用方式中，正确的是？",
+        "content": "在Java中，以下构造方法的调用方式中，正确的是？",
+        "type": "MULTIPLE_CHOICE",
+        "author": "马俊",
+        "difficulty": 0,
+        "compiler": "NO_COMPILER",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2129865729734275072",
+        "problemId": "1601118091797590016",
+        "description": "在Java中，以下构造方法的调用方式中，正确的是？",
+        "problemPoolIndex": 57,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "205",
+        "hideFromExaminee": false
+      }
+    }
+  ]
+}

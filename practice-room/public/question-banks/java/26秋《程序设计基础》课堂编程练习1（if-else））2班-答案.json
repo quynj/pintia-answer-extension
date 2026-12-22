@@ -1,0 +1,26 @@
+{
+  "problemSetId": "2113476441025933312",
+  "answers": [
+    {
+      "problemId": "2113476441038516224",
+      "questionNumber": 1,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main {\n    public static void main(String args[]) {\n        Scanner scanner = new Scanner(System.in);\n        int num = scanner.nextInt();\n        if (num % 4 == 0 && num % 100 != 0) {\n            System.out.println(\"yes\");\n        }else if (num % 400 == 0) {\n            System.out.println(\"yes\");\n        }else {\n            System.out.println(\"no\");\n        }\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2113476441038516225",
+      "questionNumber": 2,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\npublic class Main{\n    public static void main(String args[]) {\n        Scanner scanner = new Scanner(System.in);\n        int x = scanner.nextInt();\n        int y = scanner.nextInt();\n        int max = x>y?x:y;\n        System.out.println(max);\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    },
+    {
+      "problemId": "2113476441038516226",
+      "questionNumber": 3,
+      "type": "PROGRAMMING",
+      "answer": "import java.util.Scanner;\n\npublic class Main{\n    public static void main(String args[]){\n        Scanner scanner = new Scanner(System.in);\n        int weight = scanner.nextInt();\n        double num;\n        if (weight <= 0) {\n            System.out.println(\"Invalid input\");\n        }else if(weight > 20) {\n            System.out.println(\"The package cannot be shipped\");\n        }else if(weight <= 1) {\n            num = 3.5;\n            System.out.println(num);\n        }else if(weight <= 3){\n            num = 5.5;\n            System.out.println(num);\n        }else if(weight <= 10){\n            num = 8.5;\n            System.out.println(num);\n        }else{\n            num = 10.5;\n            System.out.println(num);\n        }\n    }\n}",
+      "problemStatus": "PROBLEM_ACCEPTED"
+    }
+  ]
+}

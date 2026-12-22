@@ -1,0 +1,156 @@
+{
+  "title": "26秋《程序设计基础》编程练习9（Chap3.7Static）",
+  "problemSetName": "26秋《程序设计基础》编程练习9（Chap3.7Static）",
+  "problemSetId": "2133740889601548288",
+  "examId": "2133814316773556224",
+  "source": "https://pintia.cn/problem-sets/2133740889601548288",
+  "extraction": "api",
+  "exportedAt": "2026-12-18T09:11:40.446Z",
+  "summaries": {
+    "CODE_COMPLETION": {
+      "total": 1,
+      "totalScore": 50
+    },
+    "PROGRAMMING": {
+      "total": 1,
+      "totalScore": 50
+    }
+  },
+  "questions": [
+    {
+      "id": "2133741552557428736",
+      "number": 1,
+      "type": "CODE_COMPLETION",
+      "prompt": "创建 Java 类Conversion，实现两个静态方法，能进行公里、英里转换。\n\nConversion类包括：\n\n1个私有静态常量 N=0.621 \n\n2个公有静态方法 getMile(double k)，getKilometer(double m),两个方法的返回值都是double型。\n\n方法应实现如下功能：\n\ngetMile(double k)方法功能：将参数k保存的公里数转换成英里，并返回英里数。\n\ngetKilometer(double m)方法功能：将参数m保存的英里数转换成公里，并返回公里数。\n\n转换规则：1 kilometre（公里） = 0.621 mile（英里）\n\n\n### 裁判测试程序样例：\n```Java\n在这里给出函数被调用进行测试的例子。例如：\nimport java.util.Scanner;\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\t Scanner sc = new Scanner(System.in);\n\t\t//键盘输入公里数\n\t\t double a = sc.nextDouble();\n\t\t//转换为英里数并输出\n\t\t System.out.printf(\"%.2f \", Conversion.getMile(a));\n\t\t//键盘输入英里数\n\t\t double b = sc.nextDouble();\n\t\t//转换为公里数并输出\n\t\t System.out.printf(\"%.2f\", Conversion.getKilometer(b));\n\t\t sc.close();\n\t}\n}\n/* 请在这里填写答案 */\n```\n\n### 输入样例：\n\n在这里给出一组输入。例如：\n\n```in\n10 10\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n6.21 16.10\n```",
+      "content": "创建 Java 类Conversion，实现两个静态方法，能进行公里、英里转换。\n\nConversion类包括：\n\n1个私有静态常量 N=0.621 \n\n2个公有静态方法 getMile(double k)，getKilometer(double m),两个方法的返回值都是double型。\n\n方法应实现如下功能：\n\ngetMile(double k)方法功能：将参数k保存的公里数转换成英里，并返回英里数。\n\ngetKilometer(double m)方法功能：将参数m保存的英里数转换成公里，并返回公里数。\n\n转换规则：1 kilometre（公里） = 0.621 mile（英里）\n\n\n### 裁判测试程序样例：\n```Java\n在这里给出函数被调用进行测试的例子。例如：\nimport java.util.Scanner;\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\t Scanner sc = new Scanner(System.in);\n\t\t//键盘输入公里数\n\t\t double a = sc.nextDouble();\n\t\t//转换为英里数并输出\n\t\t System.out.printf(\"%.2f \", Conversion.getMile(a));\n\t\t//键盘输入英里数\n\t\t double b = sc.nextDouble();\n\t\t//转换为公里数并输出\n\t\t System.out.printf(\"%.2f\", Conversion.getKilometer(b));\n\t\t sc.close();\n\t}\n}\n/* 请在这里填写答案 */\n```\n\n### 输入样例：\n\n在这里给出一组输入。例如：\n\n```in\n10 10\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n6.21 16.10\n```",
+      "hasStatement": true,
+      "title": "公里英里转换",
+      "options": [],
+      "images": [],
+      "score": 50,
+      "apiData": {
+        "id": "2133741552557428736",
+        "label": "",
+        "score": 50,
+        "problemConfig": {
+          "codeCompletionProblemConfig": {
+            "timeLimit": 400,
+            "memoryLimit": 65536,
+            "codeSizeLimit": 16,
+            "cases": {
+              "0": {
+                "hint": "",
+                "showHint": false,
+                "score": 25,
+                "isPublic": false
+              },
+              "1": {
+                "hint": "",
+                "showHint": false,
+                "score": 25,
+                "isPublic": false
+              }
+            },
+            "exampleTestDatas": [
+              {
+                "name": "",
+                "input": "10 10",
+                "output": "6.21 16.10"
+              },
+              {
+                "name": "",
+                "input": "10 10",
+                "output": "6.21 16.10"
+              }
+            ],
+            "testdataDescriptionCode": "",
+            "tools": [],
+            "ignorePresentationError": false,
+            "pathAsStdin": "",
+            "pathAsStdout": ""
+          },
+          "solutionVisible": false,
+          "answerVisible": false
+        },
+        "deadline": "1970-01-01T00:00:00Z",
+        "title": "公里英里转换",
+        "content": "创建 Java 类Conversion，实现两个静态方法，能进行公里、英里转换。\n\nConversion类包括：\n\n1个私有静态常量 N=0.621 \n\n2个公有静态方法 getMile(double k)，getKilometer(double m),两个方法的返回值都是double型。\n\n方法应实现如下功能：\n\ngetMile(double k)方法功能：将参数k保存的公里数转换成英里，并返回英里数。\n\ngetKilometer(double m)方法功能：将参数m保存的英里数转换成公里，并返回公里数。\n\n转换规则：1 kilometre（公里） = 0.621 mile（英里）\n\n\n### 裁判测试程序样例：\n```Java\n在这里给出函数被调用进行测试的例子。例如：\nimport java.util.Scanner;\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\t Scanner sc = new Scanner(System.in);\n\t\t//键盘输入公里数\n\t\t double a = sc.nextDouble();\n\t\t//转换为英里数并输出\n\t\t System.out.printf(\"%.2f \", Conversion.getMile(a));\n\t\t//键盘输入英里数\n\t\t double b = sc.nextDouble();\n\t\t//转换为公里数并输出\n\t\t System.out.printf(\"%.2f\", Conversion.getKilometer(b));\n\t\t sc.close();\n\t}\n}\n/* 请在这里填写答案 */\n```\n\n### 输入样例：\n\n在这里给出一组输入。例如：\n\n```in\n10 10\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n6.21 16.10\n```\n",
+        "type": "CODE_COMPLETION",
+        "author": "clk",
+        "difficulty": 0,
+        "compiler": "JAVAC",
+        "problemStatus": "PENDING_REVIEW",
+        "lastSubmissionId": "0",
+        "solution": "",
+        "problemSetId": "2133740889601548288",
+        "problemId": "1450084853022052352",
+        "description": "创建 Java 类Conversion，实现两个静态方法，能进行公里、英里转换。\n\nConversion类包括：\n\n1个私有静态常量 N=0.621 \n\n2个公有静态方法 getMile(double k)，getKilometer(double m),两个方法的返回值都是double型。\n\n方法应实现如下功能：\n\ngetMile(double k)方法功能：将参数k保存的公里数转换成英里，并返回英里数。\n\ngetKilometer(double m)方法功能：将参数m保存的英里数转换成公里，并返回公里数。\n\n转换规则：1 kilometre（公里） = 0.621 mile（英里）\n\n\n### 裁判测试程序样例：\n```Java\n在这里给出函数被调用进行测试的例子。例如：\nimport java.util.Scanner;\npublic class Main {\n\tpublic static void main(String[] args) {\n\t\t Scanner sc = new Scanner(System.in);\n\t\t//键盘输入公里数\n\t\t double a = sc.nextDouble();\n\t\t//转换为英里数并输出\n\t\t System.out.printf(\"%.2f \", Conversion.getMile(a));\n\t\t//键盘输入英里数\n\t\t double b = sc.nextDouble();\n\t\t//转换为公里数并输出\n\t\t System.out.printf(\"%.2f\", Conversion.getKilometer(b));\n\t\t sc.close();\n\t}\n}\n/* 请在这里填写答案 */\n```\n\n### 输入样例：\n\n在这里给出一组输入。例如：\n\n```in\n10 10\n```\n\n### 输出样例：\n\n在这里给出相应的输出。例如：\n\n```out\n6.21 16.10\n```\n",
+        "problemPoolIndex": 1,
+        "indexInProblemPool": 1,
+        "authorOrganizationId": "978644436037267456",
+        "hideFromExaminee": false
+      }
+    },
+    {
+      "id": "2133742268583866368",
+      "apiData": {
+        "author": "强彦",
+        "authorOrganizationId": "97",
+        "compiler": "NO_COMPILER",
+        "content": "声明一个图书类，其数据成员为书名、编号（利用静态变量实现自动编号）、书价，并拥有静态数据成员册数，记录图书的总册数；在构造方法中，利用静态变量为对象的编号赋值，在主方法中定义对象数组，并求出总册数。\n\n\n\n### 输出格式:\n\n请输出每本图书对应的书名，书号，书价以及总图书数。\n\n\n\n### 输出样例:\n```out\n书名：Java程序设计, 书号：1, 书价：34.5\n书名：数据结构, 书号：2, 书价：44.8\n书名：C++程序设计, 书号：3, 书价：35.0\n图书总册数为：3\n\n```",
+        "deadline": "1970-01-01T00:00:00Z",
+        "description": "声明一个图书类，其数据成员为书名、编号（利用静态变量实现自动编号）、书价，并拥有静态数据成员册数，记录图书的总册数；在构造方法中，利用静态变量为对象的编号赋值，在主方法中定义对象数组，并求出总册数。\n\n\n\n### 输出格式:\n\n请输出每本图书对应的书名，书号，书价以及总图书数。\n\n\n\n### 输出样例:\n```out\n书名：Java程序设计, 书号：1, 书价：34.5\n书名：数据结构, 书号：2, 书价：44.8\n书名：C++程序设计, 书号：3, 书价：35.0\n图书总册数为：3\n\n```",
+        "difficulty": 0,
+        "examLabel": "7-1",
+        "hideFromExaminee": false,
+        "id": "2133742268583866368",
+        "indexInProblemPool": 1,
+        "label": "",
+        "lastSubmissionId": "0",
+        "number": 1,
+        "problemConfig": {
+          "answerVisible": false,
+          "programmingProblemConfig": {
+            "cases": {
+              "Book": {
+                "hint": "",
+                "isPublic": false,
+                "score": 50,
+                "showHint": false
+              }
+            },
+            "codeSizeLimit": 16,
+            "customizeLimits": [],
+            "exampleTestDatas": [],
+            "ignorePresentationError": false,
+            "memoryLimit": 65536,
+            "pathAsStdin": "",
+            "pathAsStdout": "",
+            "stackSizeLimit": 8192,
+            "testdataDescriptionCode": "",
+            "timeLimit": 400,
+            "tools": []
+          },
+          "solutionVisible": false
+        },
+        "problemId": "3234",
+        "problemPoolIndex": 1,
+        "problemSetId": "2133740889601548288",
+        "problemStatus": "PENDING_REVIEW",
+        "score": 50,
+        "solution": "",
+        "title": "声明图书类，记录图书总册数，利用静态变量赋值。",
+        "type": "PROGRAMMING"
+      },
+      "content": "声明一个图书类，其数据成员为书名、编号（利用静态变量实现自动编号）、书价，并拥有静态数据成员册数，记录图书的总册数；在构造方法中，利用静态变量为对象的编号赋值，在主方法中定义对象数组，并求出总册数。\n\n\n\n### 输出格式:\n\n请输出每本图书对应的书名，书号，书价以及总图书数。\n\n\n\n### 输出样例:\n```out\n书名：Java程序设计, 书号：1, 书价：34.5\n书名：数据结构, 书号：2, 书价：44.8\n书名：C++程序设计, 书号：3, 书价：35.0\n图书总册数为：3\n\n```",
+      "hasStatement": true,
+      "images": [],
+      "number": 1,
+      "options": [],
+      "prompt": "声明一个图书类，其数据成员为书名、编号（利用静态变量实现自动编号）、书价，并拥有静态数据成员册数，记录图书的总册数；在构造方法中，利用静态变量为对象的编号赋值，在主方法中定义对象数组，并求出总册数。\n\n\n\n### 输出格式:\n\n请输出每本图书对应的书名，书号，书价以及总图书数。\n\n\n\n### 输出样例:\n```out\n书名：Java程序设计, 书号：1, 书价：34.5\n书名：数据结构, 书号：2, 书价：44.8\n书名：C++程序设计, 书号：3, 书价：35.0\n图书总册数为：3\n\n```",
+      "score": 50,
+      "title": "声明图书类，记录图书总册数，利用静态变量赋值。",
+      "type": "PROGRAMMING"
+    }
+  ]
+}
